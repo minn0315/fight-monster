@@ -1,6 +1,6 @@
-// ファイトモンスター ゲームデータ（editor.html で編集できます）
+// ファイトモンスター ゲームデータ（管理者用エディタで編集）
 window.FM_DATA = {
- "version": 1,
+ "version": 1796072835,
  "title": "ファイトモンスター",
  "types": [
   {
@@ -272,7 +272,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "desc": "正面の相手に威力40の攻撃。",
    "fx": "star"
   },
@@ -284,7 +284,7 @@ window.FM_DATA = {
    "power": 45,
    "tier": 1,
    "target": "random",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "desc": "ランダムな相手に威力45の攻撃。",
    "fx": "star"
   },
@@ -362,7 +362,7 @@ window.FM_DATA = {
    "power": 0,
    "tier": 1,
    "target": "self",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "stats": {
     "atk": 1
    },
@@ -405,7 +405,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "status": "burn",
    "chance": 0.1,
    "desc": "正面の相手に威力40の攻撃。10%でやけどにする。",
@@ -529,7 +529,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "desc": "正面の相手に威力40の攻撃。",
    "fx": "bubble"
   },
@@ -635,7 +635,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "crit": true,
    "desc": "正面の相手に威力40の攻撃。急所に当たりやすい。",
    "fx": "slash"
@@ -749,7 +749,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "status": "paralyze",
    "chance": 0.1,
    "desc": "正面の相手に威力40の攻撃。10%でまひにする。",
@@ -860,7 +860,7 @@ window.FM_DATA = {
    "power": 45,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "desc": "正面の相手に威力45の攻撃。",
    "fx": "punch"
   },
@@ -971,7 +971,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "desc": "正面の相手に威力40の攻撃。",
    "fx": "punch"
   },
@@ -983,7 +983,7 @@ window.FM_DATA = {
    "power": 45,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "targetDebuff": {
     "stat": "spd",
     "n": -1,
@@ -1078,7 +1078,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "status": "poison",
    "chance": 0.3,
    "desc": "正面の相手に威力40の攻撃。30%でどくにする。",
@@ -1177,7 +1177,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "targetDebuff": {
     "stat": "spd",
     "n": -1,
@@ -1269,7 +1269,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "desc": "正面の相手に威力40の攻撃。",
    "fx": "wind"
   },
@@ -1357,7 +1357,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "desc": "正面の相手に威力40の攻撃。",
    "fx": "psy"
   },
@@ -1464,7 +1464,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "desc": "正面の相手に威力40の攻撃。",
    "fx": "bite"
   },
@@ -1539,7 +1539,7 @@ window.FM_DATA = {
    "power": 0,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "stats": {
     "spd": -2
    },
@@ -1569,7 +1569,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "random",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "desc": "ランダムな相手に威力40の攻撃。",
    "fx": "rock"
   },
@@ -1658,7 +1658,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "desc": "正面の相手に威力40の攻撃。",
    "fx": "shadow"
   },
@@ -1759,7 +1759,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "desc": "正面の相手に威力40の攻撃。",
    "fx": "punch"
   },
@@ -1848,7 +1848,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "desc": "正面の相手に威力40の攻撃。",
    "fx": "kick"
   },
@@ -1921,7 +1921,7 @@ window.FM_DATA = {
    "power": 0,
    "tier": 1,
    "target": "all",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "stats": {
     "def": -1
    },
@@ -1951,7 +1951,7 @@ window.FM_DATA = {
    "power": 45,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "desc": "正面の相手に威力45の攻撃。",
    "fx": "punch"
   },
@@ -2044,7 +2044,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "desc": "正面の相手に威力40の攻撃。",
    "fx": "sparkle"
   },
@@ -2122,7 +2122,7 @@ window.FM_DATA = {
    "power": 0,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "stats": {
     "atk": -2
    },
@@ -2137,7 +2137,7 @@ window.FM_DATA = {
    "power": 20,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "diceScale": 5,
    "fx": "dice",
    "desc": "正面の相手に威力20＋出目×5の攻撃。"
@@ -2150,7 +2150,7 @@ window.FM_DATA = {
    "power": 20,
    "tier": 1,
    "target": "random",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "star",
    "hits": [
     2,
@@ -2166,7 +2166,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "bite",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -2178,7 +2178,7 @@ window.FM_DATA = {
    "power": 45,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "kick",
    "desc": "正面の相手に威力45の攻撃。"
   },
@@ -2357,7 +2357,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "punch",
    "status": "burn",
    "chance": 0.2,
@@ -2371,7 +2371,7 @@ window.FM_DATA = {
    "power": 30,
    "tier": 1,
    "target": "all",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "flame",
    "desc": "相手全体に威力30の攻撃。"
   },
@@ -2383,7 +2383,7 @@ window.FM_DATA = {
    "power": 15,
    "tier": 1,
    "target": "random",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "fireball",
    "hits": [
     2,
@@ -2399,7 +2399,7 @@ window.FM_DATA = {
    "power": 20,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "diceScale": 4,
    "fx": "dice",
    "status": "burn",
@@ -2592,7 +2592,7 @@ window.FM_DATA = {
    "power": 20,
    "tier": 1,
    "target": "random",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "bubble",
    "hits": [
     2,
@@ -2608,7 +2608,7 @@ window.FM_DATA = {
    "power": 15,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "multi",
    "hits": [
     2,
@@ -2624,7 +2624,7 @@ window.FM_DATA = {
    "power": 25,
    "tier": 1,
    "target": "all",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "wave",
    "desc": "相手全体に威力25の攻撃。"
   },
@@ -2636,7 +2636,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "bubble",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -2817,7 +2817,7 @@ window.FM_DATA = {
    "power": 35,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "leaf",
    "desc": "正面の相手に威力35の攻撃。"
   },
@@ -2829,7 +2829,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "punch",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -2841,7 +2841,7 @@ window.FM_DATA = {
    "power": 45,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "bite",
    "status": "sleep",
    "chance": 0.1,
@@ -2855,7 +2855,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "hit",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -3046,7 +3046,7 @@ window.FM_DATA = {
    "power": 45,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "punch",
    "status": "paralyze",
    "chance": 0.1,
@@ -3060,7 +3060,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "kick",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -3072,7 +3072,7 @@ window.FM_DATA = {
    "power": 15,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "multi",
    "hits": [
     2,
@@ -3088,7 +3088,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "hit",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -3274,7 +3274,7 @@ window.FM_DATA = {
    "power": 45,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "bite",
    "desc": "正面の相手に威力45の攻撃。"
   },
@@ -3286,7 +3286,7 @@ window.FM_DATA = {
    "power": 35,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "punch",
    "desc": "正面の相手に威力35の攻撃。"
   },
@@ -3298,7 +3298,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "ice",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -3310,7 +3310,7 @@ window.FM_DATA = {
    "power": 15,
    "tier": 1,
    "target": "random",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "ice",
    "hits": [
     2,
@@ -3505,7 +3505,7 @@ window.FM_DATA = {
    "power": 35,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "hit",
    "desc": "正面の相手に威力35の攻撃。"
   },
@@ -3517,7 +3517,7 @@ window.FM_DATA = {
    "power": 15,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "multi",
    "hits": [
     2,
@@ -3533,7 +3533,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "kick",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -3545,7 +3545,7 @@ window.FM_DATA = {
    "power": 25,
    "tier": 1,
    "target": "all",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "kick",
    "desc": "相手全体に威力25の攻撃。"
   },
@@ -3723,7 +3723,7 @@ window.FM_DATA = {
    "power": 35,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "sludge",
    "status": "poison",
    "chance": 0.1,
@@ -3737,7 +3737,7 @@ window.FM_DATA = {
    "power": 20,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "diceScale": 5,
    "fx": "dice",
    "status": "poison",
@@ -3752,7 +3752,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "punch",
    "status": "poison",
    "chance": 0.2,
@@ -3766,7 +3766,7 @@ window.FM_DATA = {
    "power": 35,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "bite",
    "status": "poison",
    "chance": 0.2,
@@ -3959,7 +3959,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "punch",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -3971,7 +3971,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "mud",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -3983,7 +3983,7 @@ window.FM_DATA = {
    "power": 15,
    "tier": 1,
    "target": "random",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "mud",
    "hits": [
     2,
@@ -3999,7 +3999,7 @@ window.FM_DATA = {
    "power": 20,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "diceScale": 4,
    "fx": "dice",
    "desc": "正面の相手に威力20＋出目×4の攻撃。"
@@ -4180,7 +4180,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "bite",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -4192,7 +4192,7 @@ window.FM_DATA = {
    "power": 45,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "wind",
    "desc": "正面の相手に威力45の攻撃。"
   },
@@ -4204,7 +4204,7 @@ window.FM_DATA = {
    "power": 30,
    "tier": 1,
    "target": "all",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "storm",
    "desc": "相手全体に威力30の攻撃。"
   },
@@ -4216,7 +4216,7 @@ window.FM_DATA = {
    "power": 15,
    "tier": 1,
    "target": "random",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "wind",
    "hits": [
     2,
@@ -4403,7 +4403,7 @@ window.FM_DATA = {
    "power": 15,
    "tier": 1,
    "target": "random",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "psy",
    "hits": [
     2,
@@ -4419,7 +4419,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "bite",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -4431,7 +4431,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "hit",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -4443,7 +4443,7 @@ window.FM_DATA = {
    "power": 15,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "multi",
    "hits": [
     2,
@@ -4633,7 +4633,7 @@ window.FM_DATA = {
    "power": 25,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "diceScale": 5,
    "fx": "dice",
    "desc": "正面の相手に威力25＋出目×5の攻撃。"
@@ -4646,7 +4646,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "bite",
    "status": "poison",
    "chance": 0.1,
@@ -4660,7 +4660,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "kick",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -4672,7 +4672,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "hit",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -4867,7 +4867,7 @@ window.FM_DATA = {
    "power": 45,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "kick",
    "desc": "正面の相手に威力45の攻撃。"
   },
@@ -4879,7 +4879,7 @@ window.FM_DATA = {
    "power": 35,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "rock",
    "desc": "正面の相手に威力35の攻撃。"
   },
@@ -4891,7 +4891,7 @@ window.FM_DATA = {
    "power": 35,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "hit",
    "desc": "正面の相手に威力35の攻撃。"
   },
@@ -4903,7 +4903,7 @@ window.FM_DATA = {
    "power": 20,
    "tier": 1,
    "target": "random",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "rock",
    "hits": [
     2,
@@ -5092,7 +5092,7 @@ window.FM_DATA = {
    "power": 20,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "diceScale": 4,
    "fx": "dice",
    "desc": "正面の相手に威力20＋出目×4の攻撃。"
@@ -5105,7 +5105,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "hit",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -5117,7 +5117,7 @@ window.FM_DATA = {
    "power": 45,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "kick",
    "desc": "正面の相手に威力45の攻撃。"
   },
@@ -5129,7 +5129,7 @@ window.FM_DATA = {
    "power": 25,
    "tier": 1,
    "target": "all",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "shadow",
    "desc": "相手全体に威力25の攻撃。"
   },
@@ -5329,7 +5329,7 @@ window.FM_DATA = {
    "power": 15,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "multi",
    "hits": [
     2,
@@ -5345,7 +5345,7 @@ window.FM_DATA = {
    "power": 25,
    "tier": 1,
    "target": "all",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "dragon",
    "desc": "相手全体に威力25の攻撃。"
   },
@@ -5357,7 +5357,7 @@ window.FM_DATA = {
    "power": 45,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "punch",
    "desc": "正面の相手に威力45の攻撃。"
   },
@@ -5369,7 +5369,7 @@ window.FM_DATA = {
    "power": 20,
    "tier": 1,
    "target": "random",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "dragon",
    "hits": [
     2,
@@ -5553,7 +5553,7 @@ window.FM_DATA = {
    "power": 45,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "punch",
    "desc": "正面の相手に威力45の攻撃。"
   },
@@ -5565,7 +5565,7 @@ window.FM_DATA = {
    "power": 30,
    "tier": 1,
    "target": "all",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "dark",
    "desc": "相手全体に威力30の攻撃。"
   },
@@ -5577,7 +5577,7 @@ window.FM_DATA = {
    "power": 15,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "multi",
    "hits": [
     2,
@@ -5593,7 +5593,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "hit",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -5772,7 +5772,7 @@ window.FM_DATA = {
    "power": 15,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "multi",
    "hits": [
     2,
@@ -5788,7 +5788,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "punch",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -5800,7 +5800,7 @@ window.FM_DATA = {
    "power": 20,
    "tier": 1,
    "target": "random",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "metal",
    "hits": [
     2,
@@ -5816,7 +5816,7 @@ window.FM_DATA = {
    "power": 40,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "kick",
    "desc": "正面の相手に威力40の攻撃。"
   },
@@ -5998,7 +5998,7 @@ window.FM_DATA = {
    "power": 10,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "multi",
    "hits": [
     2,
@@ -6014,7 +6014,7 @@ window.FM_DATA = {
    "power": 35,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "hit",
    "desc": "正面の相手に威力35の攻撃。"
   },
@@ -6026,7 +6026,7 @@ window.FM_DATA = {
    "power": 35,
    "tier": 1,
    "target": "front",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "kick",
    "desc": "正面の相手に威力35の攻撃。"
   },
@@ -6038,7 +6038,7 @@ window.FM_DATA = {
    "power": 20,
    "tier": 1,
    "target": "random",
-   "missRisk": 0.0,
+   "missRisk": 0,
    "fx": "sparkle",
    "hits": [
     2,
@@ -24975,7 +24975,7 @@ window.FM_DATA = {
    "shop": true,
    "rarity": 1,
    "effect": {
-    "mult": 1.0
+    "mult": 1
    }
   },
   {
@@ -24999,7 +24999,7 @@ window.FM_DATA = {
    "shop": true,
    "rarity": 3,
    "effect": {
-    "mult": 2.0
+    "mult": 2
    }
   },
   {
@@ -25023,7 +25023,7 @@ window.FM_DATA = {
    "shop": true,
    "rarity": 2,
    "effect": {
-    "mult": 1.0,
+    "mult": 1,
     "types": [
      "grass",
      "bug",
@@ -25041,7 +25041,7 @@ window.FM_DATA = {
    "shop": true,
    "rarity": 2,
    "effect": {
-    "mult": 1.0,
+    "mult": 1,
     "types": [
      "water",
      "ice"
@@ -25058,7 +25058,7 @@ window.FM_DATA = {
    "shop": true,
    "rarity": 2,
    "effect": {
-    "mult": 1.0,
+    "mult": 1,
     "types": [
      "ghost",
      "dark",
@@ -25076,7 +25076,7 @@ window.FM_DATA = {
    "shop": true,
    "rarity": 2,
    "effect": {
-    "mult": 1.0,
+    "mult": 1,
     "types": [
      "rock",
      "ground",
@@ -25094,7 +25094,7 @@ window.FM_DATA = {
    "shop": true,
    "rarity": 2,
    "effect": {
-    "mult": 1.0,
+    "mult": 1,
     "types": [
      "fire",
      "electric",
@@ -25112,14 +25112,14 @@ window.FM_DATA = {
    "shop": true,
    "rarity": 2,
    "effect": {
-    "mult": 1.0,
+    "mult": 1,
     "types": [
      "normal",
      "fairy",
      "dragon",
      "poison"
     ],
-    "typeMult": 3.0
+    "typeMult": 3
    }
   },
   {
@@ -25131,8 +25131,8 @@ window.FM_DATA = {
    "shop": true,
    "rarity": 2,
    "effect": {
-    "mult": 1.0,
-    "quickMult": 4.0
+    "mult": 1,
+    "quickMult": 4
    }
   },
   {
@@ -25144,8 +25144,8 @@ window.FM_DATA = {
    "shop": true,
    "rarity": 2,
    "effect": {
-    "mult": 1.0,
-    "pinchMult": 3.0
+    "mult": 1,
+    "pinchMult": 3
    }
   },
   {
@@ -25183,8 +25183,8 @@ window.FM_DATA = {
    "shop": true,
    "rarity": 3,
    "effect": {
-    "mult": 1.0,
-    "rareMult": 3.0
+    "mult": 1,
+    "rareMult": 3
    }
   },
   {
@@ -25220,7 +25220,7 @@ window.FM_DATA = {
    "shop": true,
    "rarity": 3,
    "effect": {
-    "pct": 1.0
+    "pct": 1
    }
   },
   {
@@ -25257,7 +25257,7 @@ window.FM_DATA = {
    "shop": false,
    "rarity": 4,
    "effect": {
-    "revive": 1.0
+    "revive": 1
    }
   },
   {
@@ -29081,9 +29081,9 @@ window.FM_DATA = {
   ]
  },
  "balance": {
-  "expMult": 1.0,
-  "moneyMult": 1.0,
-  "catchMult": 1.0,
+  "expMult": 1,
+  "moneyMult": 1,
+  "catchMult": 1,
   "fileusRate": 0.04,
   "fileusExp": 1.2,
   "startMoney": 1000,
@@ -29095,13 +29095,13 @@ window.FM_DATA = {
   "missCountWild": 2,
   "missCountTrainer": 2,
   "missCountBoss": 1,
-  "legendHpMult": 3.0,
+  "legendHpMult": 3,
   "postBattleRegen": 0.15,
   "damageDiv": 42,
   "starterLevel": 6,
   "ownStatMult": 1.25,
   "legendActions": 2,
-  "bossHpMult": 1.0,
+  "bossHpMult": 1,
   "critBase": 0.0625,
   "nodeWeights": {
    "wild": 36,
