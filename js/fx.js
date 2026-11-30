@@ -1,0 +1,248 @@
+'use strict';
+// ===== わざエフェクト（パーティクル演出） =====
+// わざデータの fx に下記の名前を指定すると その演出が出る（エディタで変更可）
+const FX = (() => {
+  let cvs = null, ctx = null, field = null, parts = [], raf = null, last = 0;
+  const W = 960, H = 480;
+  const spd = () => Settings.v.battleSpeed || 1;
+  const wait = ms => UI.bsleep(ms);
+  const R = (a, b) => a + Math.random() * (b - a);
+  const pick = a => a[Math.floor(Math.random() * a.length)];
+
+  function attach(fieldEl) {
+    field = fieldEl; parts = [];
+    cvs = document.createElement('canvas'); cvs.width = W; cvs.height = H; cvs.className = 'fxcanvas';
+    fieldEl.appendChild(cvs); ctx = cvs.getContext('2d');
+  }
+  function center(el, dy = 0) {
+    const r = el.getBoundingClientRect(), fr = field.getBoundingClientRect(), s = UI.scale || 1;
+    return { x: (r.left - fr.left + r.width / 2) / s, y: (r.top - fr.top + r.height * .62) / s + dy };
+  }
+  function add(p) {
+    parts.push(Object.assign({ x: 0, y: 0, vx: 0, vy: 0, ax: 0, ay: 0, drag: 1, life: 0, max: 500, size: 6, grow: 0, color: '#fff', shape: 'circle', rot: 0, vr: 0, alpha: 1, glow: false, delay: 0, lw: 3 }, p));
+    if (!raf) { last = 0; raf = requestAnimationFrame(loop); }
+  }
+  function loop(t) {
+    const dt = Math.min(48, last ? t - last : 16) * spd(); last = t;
+    ctx.clearRect(0, 0, W, H);
+    parts = parts.filter(p => {
+      if (p.delay > 0) { p.delay -= dt; return true; }
+      p.life += dt; if (p.life >= p.max) return false;
+      const k = dt / 16;
+      p.vx += p.ax * k; p.vy += p.ay * k;
+      if (p.drag !== 1) { const d = Math.pow(p.drag, k); p.vx *= d; p.vy *= d; }
+      p.x += p.vx * k; p.y += p.vy * k; p.rot += p.vr * k;
+      if (p.follow) p.follow(p);
+      draw(p); return true;
+    });
+    if (parts.length && cvs && cvs.isConnected) raf = requestAnimationFrame(loop);
+    else { raf = null; parts = []; }
+  }
+  function draw(p) {
+    const f = p.life / p.max;
+    const a = p.alpha * (p.fade === false ? 1 : f < .65 ? 1 : 1 - (f - .65) / .35);
+    const s = Math.max(.2, p.size + p.grow * p.life / 16);
+    ctx.save(); ctx.globalAlpha = Math.max(0, a);
+    if (p.glow) ctx.globalCompositeOperation = 'lighter';
+    ctx.fillStyle = ctx.strokeStyle = p.color; ctx.lineWidth = p.lw; ctx.lineCap = 'round';
+    if (p.shape === 'bolt') {
+      ctx.beginPath(); p.pts.forEach((q, i) => i ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1])); ctx.stroke();
+      ctx.lineWidth = p.lw / 3; ctx.strokeStyle = '#fff'; ctx.stroke(); ctx.restore(); return;
+    }
+    if (p.shape === 'beam') {
+      ctx.lineWidth = s; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x2, p.y2); ctx.stroke();
+      ctx.lineWidth = s / 3; ctx.strokeStyle = '#fff'; ctx.stroke(); ctx.restore(); return;
+    }
+    ctx.translate(p.x, p.y); ctx.rotate(p.rot);
+    switch (p.shape) {
+      case 'circle': ctx.beginPath(); ctx.arc(0, 0, s, 0, 7); ctx.fill(); break;
+      case 'square': ctx.fillRect(-s / 2, -s / 2, s, s); break;
+      case 'ring': ctx.beginPath(); ctx.arc(0, 0, s, 0, 7); ctx.stroke(); break;
+      case 'bubble': ctx.beginPath(); ctx.arc(0, 0, s, 0, 7); ctx.stroke(); ctx.fillStyle = '#fff'; ctx.fillRect(-s * .5, -s * .5, s * .35, s * .35); break;
+      case 'star': ctx.beginPath(); for (let i = 0; i < 8; i++) { const r = i % 2 ? s * .35 : s; const an = i * Math.PI / 4; ctx.lineTo(Math.cos(an) * r, Math.sin(an) * r); } ctx.fill(); break;
+      case 'leaf': ctx.beginPath(); ctx.ellipse(0, 0, s, s * .42, 0, 0, 7); ctx.fill(); ctx.strokeStyle = '#0003'; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(-s, 0); ctx.lineTo(s, 0); ctx.stroke(); break;
+      case 'shard': ctx.beginPath(); ctx.moveTo(s, 0); ctx.lineTo(-s * .6, s * .45); ctx.lineTo(-s * .6, -s * .45); ctx.fill(); break;
+      case 'line': ctx.beginPath(); ctx.moveTo(-s, 0); ctx.lineTo(s, 0); ctx.stroke(); break;
+      case 'arc': ctx.beginPath(); ctx.arc(0, 0, s, -1.1, 1.1); ctx.stroke(); break;
+      case 'plus': ctx.fillRect(-s / 2, -s / 6, s, s / 3); ctx.fillRect(-s / 6, -s / 2, s / 3, s); break;
+      case 'arrow': ctx.beginPath(); ctx.moveTo(0, -s); ctx.lineTo(s * .8, 0); ctx.lineTo(s * .3, 0); ctx.lineTo(s * .3, s); ctx.lineTo(-s * .3, s); ctx.lineTo(-s * .3, 0); ctx.lineTo(-s * .8, 0); ctx.fill(); break;
+      case 'drop': ctx.beginPath(); ctx.arc(0, s * .3, s * .6, 0, Math.PI); ctx.lineTo(0, -s); ctx.closePath(); ctx.fill(); break;
+      case 'fist': ctx.beginPath(); ctx.arc(0, 0, s, 0, 7); ctx.fill(); ctx.strokeStyle = '#2b2433'; ctx.lineWidth = 3; ctx.stroke(); ctx.beginPath(); for (let i = -1; i <= 1; i++) { ctx.moveTo(i * s * .35, -s * .7); ctx.lineTo(i * s * .35, -s * .1); } ctx.stroke(); break;
+      case 'die': { ctx.fillStyle = '#fff'; ctx.fillRect(-s, -s, s * 2, s * 2); ctx.strokeStyle = '#2b2433'; ctx.lineWidth = 2; ctx.strokeRect(-s, -s, s * 2, s * 2); ctx.fillStyle = p.color2 || '#e8434a'; const n = p.n || 1, d = s * .5; const P = { 1: [[0, 0]], 2: [[-d, -d], [d, d]], 3: [[-d, -d], [0, 0], [d, d]], 4: [[-d, -d], [d, -d], [-d, d], [d, d]], 5: [[-d, -d], [d, -d], [0, 0], [-d, d], [d, d]], 6: [[-d, -d], [d, -d], [-d, 0], [d, 0], [-d, d], [d, d]] }[n]; P.forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x, y, s * .17, 0, 7); ctx.fill(); }); break; }
+      case 'text': ctx.font = `bold ${s}px DotGothic16, sans-serif`; ctx.textAlign = 'center'; ctx.fillText(p.text, 0, s / 3); break;
+    }
+    ctx.restore();
+  }
+
+  // ---------- プリミティブ ----------
+  function burst(c, o = {}) {
+    const n = o.n || 12;
+    for (let i = 0; i < n; i++) {
+      const an = o.angle != null ? o.angle + R(-o.spread || -.5, o.spread || .5) : R(0, Math.PI * 2);
+      const sp = R(o.min || 1.5, o.speed || 5);
+      add({ x: c.x + R(-4, 4), y: c.y + R(-4, 4), vx: Math.cos(an) * sp, vy: Math.sin(an) * sp, drag: o.drag || .9, ay: o.grav || 0, size: R(o.size * .6 || 3, o.size || 6), grow: o.grow || 0,
+        color: Array.isArray(o.color) ? pick(o.color) : (o.color || '#fff'), shape: o.shape || 'circle', max: o.max || R(350, 600), glow: o.glow, vr: o.spin ? R(-.3, .3) : 0, rot: R(0, 6), lw: o.lw || 3 });
+    }
+  }
+  function ring(c, color, o = {}) { add({ x: c.x, y: c.y, shape: 'ring', size: o.size || 6, grow: o.grow || 2.6, color, max: o.max || 360, lw: o.lw || 4, glow: o.glow }); }
+  function flash(c, color = '#fff', size = 30) { add({ x: c.x, y: c.y, size: 6, grow: size / 14, color, max: 200, glow: true, alpha: .8 }); }
+  async function proj(a, b, o) {
+    const dur = o.dur || 320, n = o.count || 1;
+    for (let i = 0; i < n; i++) {
+      const off = n > 1 ? R(-14, 14) : 0;
+      add({ x: a.x, y: a.y, shape: o.shape, color: Array.isArray(o.color) ? pick(o.color) : o.color, size: o.size || 9, max: dur, delay: i * 70, glow: o.glow, vr: o.spin || 0, fade: false,
+        follow: p => {
+          const f = Math.min(1, p.life / dur);
+          p.x = a.x + (b.x - a.x) * f + Math.sin(f * 10 + i) * (o.wobble || 0) + off * Math.sin(f * Math.PI);
+          p.y = a.y + (b.y - a.y) * f - Math.sin(f * Math.PI) * (o.arc || 0);
+          if (o.aim) p.rot = Math.atan2(b.y - a.y, b.x - a.x);
+          if (o.trail && Math.random() < .7) add({ x: p.x + R(-3, 3), y: p.y + R(-3, 3), shape: o.trailShape || 'circle', size: p.size * .6, grow: -.12, max: 260, color: o.trailColor || p.color, glow: o.glow });
+        } });
+    }
+    await wait(dur + (n - 1) * 70);
+  }
+  const each = (ts, fn) => Promise.all(ts.map((t, i) => fn(t, i)));
+
+  // ---------- 演出ライブラリ ----------
+  const T = {
+    hit: async (u, ts, c) => { ts.forEach(t => { flash(t, '#fff', 26); burst(t, { n: 10, color: ['#fff', c], shape: 'star', speed: 6, size: 7 }); ring(t, '#fff'); }); await wait(170); },
+    star: async (u, ts, c) => { await each(ts, t => proj(u, t, { shape: 'star', color: '#fff6b0', size: 10, spin: .4, trail: true, trailShape: 'star', glow: true })); T.hit(u, ts, c); await wait(80); },
+    punch: async (u, ts, c) => {
+      ts.forEach(t => { add({ x: t.x - 40, y: t.y + 20, shape: 'fist', size: 14, grow: .5, color: '#ffe0c0', max: 220, vx: 3.2, vy: -1.4, fade: false }); });
+      await wait(200);
+      ts.forEach(t => { flash(t, '#fff', 40); ring(t, c, { lw: 6 }); burst(t, { n: 14, color: ['#fff', '#ffd23f', c], shape: 'star', speed: 7, size: 8 }); });
+      UI.shake(field); await wait(120);
+    },
+    kick: async (u, ts, c) => {
+      ts.forEach(t => { for (let i = 0; i < 5; i++) add({ x: t.x - 70 + i * 6, y: t.y + 30 - i * 6, shape: 'line', size: 18, color: '#fff', lw: 4, rot: -.6, max: 220, delay: i * 25, vx: 5, vy: -5 }); });
+      await wait(190);
+      ts.forEach(t => { flash(t, c, 36); burst(t, { n: 16, color: ['#fff', c], shape: 'square', speed: 7, size: 7 }); });
+      UI.shake(field); await wait(100);
+    },
+    claw: async (u, ts, c) => {
+      ts.forEach(t => { for (let i = -1; i <= 1; i++) add({ x: t.x + i * 14, y: t.y, shape: 'line', size: 4, grow: 2.2, rot: 1.1, color: '#fff', lw: 5, max: 260, delay: (i + 1) * 50, glow: true }); });
+      await wait(230); ts.forEach(t => burst(t, { n: 8, color: c, shape: 'shard', speed: 5, spin: true })); await wait(60);
+    },
+    slash: async (u, ts, c) => {
+      ts.forEach(t => { add({ x: t.x, y: t.y, shape: 'line', size: 6, grow: 3.4, rot: -.7, color: '#fff', lw: 6, max: 240, glow: true }); add({ x: t.x, y: t.y, shape: 'line', size: 6, grow: 3.4, rot: .7, color: c, lw: 5, max: 240, delay: 90, glow: true }); });
+      await wait(240); ts.forEach(t => burst(t, { n: 10, color: ['#fff', c], shape: 'shard', speed: 6, spin: true })); await wait(60);
+    },
+    bite: async (u, ts, c) => {
+      ts.forEach(t => {
+        add({ x: t.x, y: t.y - 40, shape: 'arc', size: 26, rot: Math.PI / 2, color: '#fff', lw: 7, max: 220, vy: 2.6, fade: false });
+        add({ x: t.x, y: t.y + 40, shape: 'arc', size: 26, rot: -Math.PI / 2, color: '#fff', lw: 7, max: 220, vy: -2.6, fade: false });
+      });
+      await wait(210); ts.forEach(t => { flash(t, c, 30); burst(t, { n: 12, color: ['#fff', '#e8434a', c], shape: 'shard', speed: 6, spin: true }); }); UI.shake(field); await wait(80);
+    },
+    fireball: async (u, ts) => { await each(ts, t => proj(u, t, { shape: 'circle', color: '#ffb02e', size: 12, trail: true, trailColor: '#ff5a1f', glow: true })); ts.forEach(t => { flash(t, '#ffcf3a', 50); burst(t, { n: 22, color: ['#ff5a1f', '#ffb02e', '#ffe15a'], speed: 7, size: 8, grow: -.15, glow: true, grav: -.1 }); }); await wait(120); },
+    flame: async (u, ts) => {
+      ts.forEach(t => { for (let i = 0; i < 26; i++) add({ x: t.x + R(-40, 40), y: t.y + R(10, 50), vy: R(-4.5, -2), vx: R(-.5, .5), size: R(6, 12), grow: -.18, color: pick(['#ff5a1f', '#ffb02e', '#ffe15a']), glow: true, max: R(400, 650), delay: R(0, 200) }); });
+      await wait(380);
+    },
+    bubble: async (u, ts) => { await each(ts, t => proj(u, t, { shape: 'bubble', color: '#8fd6ff', size: 8, count: 4, wobble: 8, lw: 2 })); ts.forEach(t => burst(t, { n: 14, color: ['#8fd6ff', '#fff'], shape: 'bubble', speed: 4, size: 6, lw: 2 })); await wait(100); },
+    wave: async (u, ts) => {
+      ts.forEach(t => { for (let i = 0; i < 4; i++) add({ x: t.x - 90, y: t.y + 20 - i * 14, vx: 6.5, shape: 'arc', size: 22, rot: 0, color: pick(['#3fa9f5', '#8fd6ff', '#fff']), lw: 6, max: 420, delay: i * 70 }); burst(t, { n: 14, color: ['#8fd6ff', '#fff'], shape: 'drop', speed: 5, grav: .25, size: 6, max: 600 }); });
+      await wait(380);
+    },
+    leaf: async (u, ts) => { await each(ts, t => proj(u, t, { shape: 'leaf', color: ['#49b843', '#7ee06a'], size: 9, count: 5, spin: .5, arc: 30 })); ts.forEach(t => burst(t, { n: 12, color: ['#49b843', '#7ee06a'], shape: 'leaf', speed: 5, spin: true })); await wait(80); },
+    petal: async (u, ts) => {
+      ts.forEach(t => { for (let i = 0; i < 18; i++) { const r0 = R(20, 60), a0 = R(0, 6); add({ shape: 'leaf', size: R(5, 8), color: pick(['#ff9ac8', '#ffd6ec', '#fff']), max: 600, vr: .3, delay: R(0, 150), follow: p => { const f = p.life / p.max; const an = a0 + f * 8; const r = r0 * (1 - f * .7); p.x = t.x + Math.cos(an) * r; p.y = t.y + Math.sin(an) * r * .6; } }); } });
+      await wait(450);
+    },
+    spark: async (u, ts) => { await each(ts, t => proj(u, t, { shape: 'star', color: '#fff27a', size: 9, wobble: 14, trail: true, glow: true })); ts.forEach(t => burst(t, { n: 14, color: ['#fff27a', '#fff'], shape: 'line', speed: 7, size: 6, lw: 2, glow: true })); await wait(80); },
+    thunder: async (u, ts) => {
+      ts.forEach(t => { for (let k = 0; k < 2; k++) { const pts = []; let x = t.x + R(-30, 30); for (let y = -10; y < t.y; y += 22) { pts.push([x, y]); x += R(-18, 18); } pts.push([t.x, t.y]); add({ shape: 'bolt', pts, color: '#ffe94a', lw: 7, max: 260, glow: true, delay: k * 90 }); } });
+      await wait(200); ts.forEach(t => { flash(t, '#fff7a0', 60); burst(t, { n: 14, color: ['#fff27a', '#fff'], shape: 'line', speed: 8, size: 7, lw: 2, glow: true }); }); UI.shake(field); await wait(100);
+    },
+    ice: async (u, ts) => { await each(ts, t => proj(u, t, { shape: 'shard', color: ['#bff6ff', '#ffffff', '#7fd8e8'], size: 11, count: 3, aim: true, trail: true, trailShape: 'square', trailColor: '#e8fbff' })); ts.forEach(t => burst(t, { n: 16, color: ['#bff6ff', '#fff'], shape: 'shard', speed: 6, spin: true })); await wait(80); },
+    snow: async (u, ts) => {
+      ts.forEach(t => { for (let i = 0; i < 30; i++) add({ x: t.x + R(-70, 70), y: t.y - R(60, 130), vy: R(2, 4), vx: R(-1, 1), shape: 'square', size: R(3, 6), color: pick(['#fff', '#d8f6ff']), max: R(450, 650), delay: R(0, 200) }); ring(t, '#bff6ff', { lw: 5, max: 450 }); });
+      await wait(420); ts.forEach(t => burst(t, { n: 10, color: ['#bff6ff', '#fff'], shape: 'shard', speed: 5, spin: true }));
+    },
+    sludge: async (u, ts) => { await each(ts, t => proj(u, t, { shape: 'circle', color: '#b04fd0', size: 10, arc: 60, trail: true, trailColor: '#7c2d9a' })); ts.forEach(t => burst(t, { n: 16, color: ['#b04fd0', '#7ce05a', '#7c2d9a'], shape: 'drop', speed: 5, grav: .3, size: 7, max: 600 })); await wait(80); },
+    poison: async (u, ts) => {
+      ts.forEach(t => { for (let i = 0; i < 20; i++) add({ x: t.x + R(-40, 40), y: t.y + R(0, 40), vy: R(-2.5, -1), shape: 'bubble', size: R(4, 9), lw: 2, color: pick(['#c45bd8', '#7ce05a', '#a33ea1']), max: R(400, 650), delay: R(0, 220) }); });
+      await wait(380);
+    },
+    mud: async (u, ts) => { await each(ts, t => proj(u, t, { shape: 'circle', color: '#8a5a2e', size: 10, count: 3, arc: 50 })); ts.forEach(t => burst(t, { n: 16, color: ['#8a5a2e', '#c9a06a'], shape: 'square', speed: 5, grav: .35, size: 6, max: 600 })); await wait(80); },
+    quake: async (u, ts) => {
+      UI.shake(field); setTimeout(() => UI.shake(field), 200 / spd());
+      ts.forEach(t => { for (let i = 0; i < 16; i++) add({ x: t.x + R(-60, 60), y: t.y + 50, vy: R(-7, -3), vx: R(-1.5, 1.5), ay: .35, shape: 'square', size: R(4, 9), color: pick(['#a8763e', '#e2bf65', '#6d5a3a']), max: 700, delay: R(0, 200), vr: .2 }); });
+      await wait(400);
+    },
+    wind: async (u, ts) => { await each(ts, t => proj(u, t, { shape: 'arc', color: '#e8f2ff', size: 14, count: 3, spin: .5, lw: 4 })); ts.forEach(t => burst(t, { n: 10, color: ['#fff', '#d8e6ff'], shape: 'line', speed: 6, size: 8, lw: 2 })); await wait(80); },
+    storm: async (u, ts) => {
+      ts.forEach(t => { for (let i = 0; i < 22; i++) { const r0 = R(10, 70), a0 = R(0, 6), h0 = R(-50, 40); add({ shape: i % 3 ? 'line' : 'leaf', size: R(5, 10), lw: 2, color: pick(['#fff', '#d8e6ff', '#a98ff3']), max: 650, delay: R(0, 150), follow: p => { const f = p.life / p.max; const an = a0 + f * 12; p.x = t.x + Math.cos(an) * r0; p.y = t.y + h0 - f * 40 + Math.sin(an) * 10; p.rot = an; } }); } });
+      await wait(480);
+    },
+    psy: async (u, ts) => {
+      ts.forEach(t => { for (let i = 0; i < 4; i++) add({ x: t.x, y: t.y, shape: 'ring', size: 4, grow: 2.2, color: pick(['#ff5fa2', '#ffb3d6', '#c46bff']), lw: 4, max: 420, delay: i * 90, glow: true }); add({ x: t.x, y: t.y, size: 20, grow: -.2, color: '#ff5fa2', max: 400, glow: true, alpha: .5 }); });
+      await wait(400);
+    },
+    sting: async (u, ts) => { await each(ts, t => proj(u, t, { shape: 'line', color: '#e8f27a', size: 9, count: 3, aim: true, lw: 3, dur: 250 })); ts.forEach(t => burst(t, { n: 8, color: ['#a6b91a', '#fff'], shape: 'star', speed: 5, size: 6 })); await wait(60); },
+    swarm: async (u, ts) => {
+      ts.forEach(t => { for (let i = 0; i < 24; i++) { const a0 = R(0, 6), r0 = R(15, 55), sp0 = R(6, 14); add({ shape: 'square', size: R(3, 5), color: pick(['#3c3c2c', '#a6b91a', '#e8f27a']), max: 600, delay: R(0, 120), follow: p => { const f = p.life / 1000; p.x = t.x + Math.cos(a0 + f * sp0) * r0; p.y = t.y + Math.sin(a0 * 2 + f * sp0 * 1.3) * r0 * .5; } }); } });
+      await wait(450);
+    },
+    rock: async (u, ts) => { await each(ts, t => proj(u, t, { shape: 'square', color: ['#8a7a4a', '#b6a136', '#6d5a3a'], size: 14, spin: .3, arc: 40 })); ts.forEach(t => { burst(t, { n: 14, color: ['#8a7a4a', '#d9cc98'], shape: 'square', speed: 6, grav: .3, size: 7, spin: true, max: 600 }); }); UI.shake(field); await wait(80); },
+    rockfall: async (u, ts) => {
+      ts.forEach(t => { for (let i = 0; i < 6; i++) add({ x: t.x + R(-40, 40), y: -20, vy: 9, shape: 'square', size: R(12, 20), color: pick(['#8a7a4a', '#b6a136', '#6d5a3a']), vr: .15, max: Math.max(120, (t.y + 20) / 9 * 16), delay: i * 60, fade: false }); });
+      await wait(380); ts.forEach(t => burst(t, { n: 18, color: ['#d9cc98', '#8a7a4a'], shape: 'square', speed: 6, grav: .3, size: 6, max: 600 })); UI.shake(field);
+    },
+    shadow: async (u, ts) => {
+      ts.forEach(t => { for (let i = 0; i < 10; i++) { const a0 = R(0, 6), r0 = R(60, 90); add({ shape: 'circle', size: R(6, 11), color: pick(['#735797', '#3b2a5a', '#b48af0']), max: 380, delay: i * 18, follow: p => { const f = p.life / p.max; p.x = t.x + Math.cos(a0 + f * 3) * r0 * (1 - f); p.y = t.y + Math.sin(a0 + f * 3) * r0 * (1 - f) * .7; } }); } });
+      await wait(380); ts.forEach(t => { flash(t, '#b48af0', 40); burst(t, { n: 14, color: ['#735797', '#b48af0', '#2a2030'], speed: 6, size: 7 }); }); await wait(80);
+    },
+    dragon: async (u, ts) => {
+      await each(ts, t => proj(u, t, { shape: 'circle', color: '#8a5cff', size: 13, trail: true, trailColor: '#4fd0ff', glow: true, wobble: 10 }));
+      ts.forEach(t => { ring(t, '#c9a8ff', { lw: 6, glow: true }); ring(t, '#4fd0ff', { lw: 4, grow: 3.4, glow: true }); burst(t, { n: 20, color: ['#6f35fc', '#4fd0ff', '#fff'], speed: 8, size: 8, glow: true }); });
+      UI.shake(field); await wait(120);
+    },
+    dark: async (u, ts) => {
+      ts.forEach(t => { add({ x: t.x, y: t.y, shape: 'line', size: 6, grow: 3, rot: .8, color: '#2a2030', lw: 9, max: 300 }); add({ x: t.x, y: t.y, shape: 'line', size: 6, grow: 3, rot: -.8, color: '#e33b3b', lw: 4, max: 300, delay: 70 }); });
+      await wait(240); ts.forEach(t => burst(t, { n: 14, color: ['#2a2030', '#705746', '#e33b3b'], shape: 'shard', speed: 6, spin: true })); await wait(60);
+    },
+    metal: async (u, ts) => { await each(ts, t => proj(u, t, { shape: 'star', color: '#dfe6f2', size: 11, spin: .6, trail: true, trailShape: 'square', trailColor: '#9aa6bd' })); ts.forEach(t => { flash(t, '#fff', 36); burst(t, { n: 16, color: ['#dfe6f2', '#9aa6bd', '#fff27a'], shape: 'line', speed: 8, size: 7, lw: 2 }); }); UI.shake(field); await wait(80); },
+    sparkle: async (u, ts) => {
+      ts.forEach(t => { for (let i = 0; i < 16; i++) add({ x: t.x + R(-50, 50), y: t.y + R(-50, 40), shape: 'star', size: 2, grow: .5, color: pick(['#ff8fc8', '#fff', '#ffe36b']), max: 420, delay: R(0, 250), glow: true, vr: .1 }); });
+      await wait(380); ts.forEach(t => { flash(t, '#ffd6ec', 40); burst(t, { n: 10, color: ['#ff8fc8', '#fff'], shape: 'star', speed: 5, size: 6, glow: true }); });
+    },
+    beam: async (u, ts, c) => {
+      ts.forEach(t => add({ x: u.x, y: u.y, x2: t.x, y2: t.y, shape: 'beam', size: 18, grow: -.3, color: c, max: 420, glow: true }));
+      await wait(160); ts.forEach(t => { flash(t, '#fff', 50); burst(t, { n: 18, color: ['#fff', c], speed: 8, size: 7, glow: true }); }); UI.shake(field); await wait(160);
+    },
+    blast: async (u, ts, c) => {
+      ts.forEach(t => { flash(t, '#fff', 70); ring(t, '#ffe15a', { lw: 7, grow: 3.4 }); ring(t, c, { lw: 4, grow: 2.2 }); burst(t, { n: 28, color: ['#ffe15a', '#ff8a3a', '#fff', c], speed: 9, size: 9, grow: -.1, glow: true }); burst(t, { n: 10, color: '#8888', speed: 3, size: 12, grow: .2, max: 700 }); });
+      UI.shake(field); await wait(220);
+    },
+    multi: async (u, ts, c) => { ts.forEach(t => { burst({ x: t.x + R(-20, 20), y: t.y + R(-20, 20) }, { n: 8, color: ['#fff', c], shape: 'star', speed: 5, size: 6 }); flash(t, '#fff', 18); }); await wait(110); },
+    dice: async (u, ts, c, o) => {
+      await each(ts, t => proj(u, t, { shape: 'die', color: '#fff', size: 9, spin: .5, arc: 70, dur: 380 }));
+      ts.forEach(t => { add({ x: t.x, y: t.y - 30, shape: 'die', n: o.roll || 6, size: 14, vy: -1.2, max: 700, fade: true }); burst(t, { n: 14, color: ['#fff', '#e8434a', c], shape: 'star', speed: 6, size: 7 }); });
+      await wait(140);
+    },
+    drain: async (u, ts, c) => {
+      ts.forEach(t => { flash(t, '#7ef08a', 30); burst(t, { n: 10, color: ['#7ef08a', c], speed: 5, size: 6 }); });
+      await wait(120);
+      ts.forEach(t => { for (let i = 0; i < 8; i++) { const ox = R(-15, 15), oy = R(-15, 15); add({ shape: 'circle', size: 5, color: '#7ef08a', glow: true, max: 450, delay: i * 40, follow: p => { const f = p.life / p.max; p.x = t.x + ox + (u.x - t.x - ox) * f; p.y = t.y + oy + (u.y - t.y - oy) * f - Math.sin(f * Math.PI) * 30; } }); } });
+      await wait(120);
+    },
+    heal: async (u, ts) => { ts.forEach(t => { for (let i = 0; i < 12; i++) add({ x: t.x + R(-35, 35), y: t.y + R(0, 40), vy: R(-2.5, -1.2), shape: i % 2 ? 'plus' : 'star', size: R(7, 12), color: pick(['#7ef08a', '#c8ffb8', '#fff']), max: 600, delay: R(0, 200), glow: true }); }); await wait(350); },
+    cleanse: async (u, ts) => { ts.forEach(t => { ring(t, '#fff', { lw: 5, glow: true }); for (let i = 0; i < 10; i++) add({ x: t.x + R(-30, 30), y: t.y + R(0, 30), vy: R(-3, -1.5), shape: 'star', size: R(4, 8), color: pick(['#fff', '#bff6ff']), max: 520, delay: R(0, 150), glow: true }); }); await wait(320); },
+    buff: async (u, ts) => { ts.forEach(t => { for (let i = 0; i < 6; i++) add({ x: t.x + R(-35, 35), y: t.y + 30, vy: -3, shape: 'arrow', size: 8, color: pick(['#ff6a6f', '#ffb0b0']), max: 500, delay: i * 50 }); ring(t, '#ff6a6f', { lw: 3 }); }); await wait(300); },
+    debuff: async (u, ts) => { ts.forEach(t => { for (let i = 0; i < 6; i++) add({ x: t.x + R(-35, 35), y: t.y - 40, vy: 3, rot: Math.PI, shape: 'arrow', size: 8, color: pick(['#6fa8ff', '#b0d0ff']), max: 500, delay: i * 50 }); }); await wait(300); },
+    status: async (u, ts, c) => { ts.forEach(t => { for (let i = 0; i < 16; i++) add({ x: t.x + R(-40, 40), y: t.y + R(-20, 40), vx: R(-.6, .6), vy: R(-1.2, -.3), shape: 'circle', size: R(6, 12), grow: .1, color: c, alpha: .45, max: 600, delay: R(0, 150) }); }); await wait(350); },
+  };
+  const LIST = Object.keys(T);
+
+  async function play(name, user, targets, opt = {}) {
+    if (!Settings.v.fx || !cvs || !field) return;
+    const fn = T[name] || T.hit;
+    try {
+      const u = center(user, 0);
+      const ts = targets.filter(Boolean).map(t => center(t, 0));
+      await fn(u, ts, opt.color || '#fff', opt);
+    } catch (e) { console.warn('fx', e); }
+  }
+  return { attach, play, LIST };
+})();

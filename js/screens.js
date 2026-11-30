@@ -1,6 +1,25 @@
 'use strict';
 // ===== 各画面 =====
 const Screens = {
+  // ---------- 人物（主人公・トレーナー）の能力 ----------
+  personInfo(p, opt = {}) {
+    if (!p) return;
+    const ab = p.ability || { name: 'なし', desc: '', effects: [] };
+    const purl = p.portraitUrl || Sprites.portraitURL(p);
+    const body = h('div', { class: 'pinfo' },
+      h('div', { class: 'pihead' }, h('img', { class: 'pportrait', src: purl }),
+        h('div', null, h('small', null, p.title || (opt.hero ? 'しゅじんこう' : '')), h('h3', null, p.name), p.type ? UI.typeBadge(p.type) : null)),
+      h('div', { class: 'piabil' }, h('div', { class: 'pin' }, '★ とくせい「', ab.name, '」'), h('p', null, ab.desc),
+        h('ul', null, (ab.effects || []).map(e => h('li', null, Eng.effText(e))))),
+      opt.team && opt.team.length ? h('div', { class: 'piteam' }, h('b', null, 'てもち'), h('div', { class: 'pimons' }, opt.team.map(m => h('div', { class: 'pimon' + (m.hp <= 0 ? ' down' : '') },
+        UI.monImg(m.sp, 56), h('small', null, `${DB.mon(m.sp).name} Lv${m.lv}`), h('div', null, DB.mon(m.sp).types.map(t => UI.typeBadge(t, true))))))) : null,
+      opt.teamHidden ? h('p', { class: 'muted' }, `てもち: ${opt.teamHidden}体（くわしくは たたかって たしかめよう）`) : null);
+    return UI.modal(body, { title: opt.hero ? 'しゅじんこうの のうりょく' : 'あいての のうりょく', closable: true, cls: 'wide' });
+  },
+  credits() {
+    UI.modal(h('div', { class: 'help' }, h('section', null, h('h3', null, 'ファイトモンスター'), h('p', null, 'ゲームデザイン・プログラム・ドット絵・音楽: Fight Monster Project'), h('p', null, 'フォント: DotGothic16 (Google Fonts)'), h('p', null, 'Thank you for playing!'))), { title: 'クレジット', closable: true });
+  },
+
   // ---------- タイトル ----------
   title() {
     Sound.playBgm('title');
@@ -27,8 +46,8 @@ const Screens = {
         h('button', { class: 'btn', onclick: () => Screens.dex() }, `ずかん  ${regCount}/${DB.data.monsters.length}`),
         h('button', { class: 'btn', onclick: () => Screens.settings() }, 'せってい'),
         h('button', { class: 'btn', onclick: () => Screens.help() }, 'あそびかた'),
-        h('a', { class: 'btn', href: 'editor.html', target: '_blank' }, 'データエディタ')),
-      h('div', { class: 'tfoot' }, `クリア回数 ${dex.clears} ・ 挑戦回数 ${dex.runs}${DB.custom ? ' ・ カスタムデータ使用中' : ''}`, h('span', null, 'v1.0  © Fight Monster Project')));
+        h('button', { class: 'btn', onclick: () => Screens.credits() }, 'クレジット')),
+      h('div', { class: 'tfoot' }, `クリア回数 ${dex.clears} ・ 挑戦回数 ${dex.runs}`, h('span', null, `v${DB.data.version || 1}  © Fight Monster Project`)));
     UI.setScreen(el, 'scr-title');
   },
 
@@ -75,6 +94,7 @@ const Screens = {
       row('バトル速度', seg('battleSpeed', [[1, '×1'], [1.5, '×1.5'], [2, '×2'], [3, '×3']])),
       row('メッセージ自動送り', tog('autoText')),
       row('ダメージ表示', tog('damageNum')),
+      row('わざエフェクト', tog('fx')),
       h('h4', null, '表示・アクセシビリティ'),
       row('画面のゆれ', tog('shake')),
       row('フラッシュ演出', tog('flash')),
@@ -84,7 +104,6 @@ const Screens = {
       h('div', { class: 'sdata' },
         h('button', { class: 'btn sm', onclick: async () => { if (await UI.confirm('ずかん・記録を すべて けしますか？')) { localStorage.removeItem('fm_dex'); UI.toast('ずかんを リセットしました'); } } }, 'ずかんリセット'),
         !inGame ? h('button', { class: 'btn sm', onclick: async () => { if (await UI.confirm('中断データを けしますか？')) { Save.clearRun(); UI.toast('中断データを けしました'); } } }, '中断データ削除') : null,
-        DB.custom ? h('button', { class: 'btn sm', onclick: async () => { if (await UI.confirm('エディタで適用したカスタムデータを解除して、標準データに戻しますか？')) { localStorage.removeItem('fm_custom_data'); location.reload(); } } }, 'カスタムデータ解除') : null,
         h('button', { class: 'btn sm', onclick: () => { Settings.v = Object.assign({}, Settings.def); Settings.save(); Sound.applyVolume(); m.close(); Screens.settings(inGame); } }, '設定を初期化')));
     const m = UI.modal(body, { title: 'せってい', closable: true, cls: 'wide' });
     m.onclose = () => { if (!inGame && UI.screen.className === 'scr-title') Screens.title(); };

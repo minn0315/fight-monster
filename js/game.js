@@ -104,7 +104,7 @@ const Game = {
     hud.innerHTML = '';
     hud.append(
       h('div', { class: 'hstage' }, h('small', null, `STAGE ${run.stage}`), h('b', null, st.name)),
-      h('div', { class: 'hhero', title: hero.ability.desc }, h('img', { src: Sprites.portraitURL(hero) }), h('div', null, h('b', null, hero.name), h('small', null, '★' + hero.ability.name))),
+      h('button', { class: 'hhero', onclick: () => Screens.personInfo(hero, { hero: true, team: run.party }) }, h('img', { src: Sprites.portraitURL(hero) }), h('div', null, h('b', null, hero.name), h('small', null, '★' + hero.ability.name))),
       h('div', { class: 'hparty' }, [0, 1, 2].map(slot => {
         const p = run.party.find(x => x.slot === slot);
         return h('button', { class: 'hmon' + (p && p.hp <= 0 ? ' fainted' : ''), onclick: () => Screens.party('view').then(() => Game.refreshHud()) },
@@ -114,6 +114,7 @@ const Game = {
       h('div', { class: 'hbtns' },
         h('button', { class: 'btn sm', onclick: () => Screens.party('view').then(() => Game.refreshHud()) }, 'てもち'),
         h('button', { class: 'btn sm', onclick: () => Screens.bag() }, 'バッグ'),
+        h('button', { class: 'btn sm', onclick: () => Game.bossPreview() }, 'ボス'),
         h('button', { class: 'btn sm', onclick: () => Game.menu() }, 'メニュー')));
   },
   async menu() {
@@ -127,6 +128,30 @@ const Game = {
     if (v === 'quit' && await UI.confirm('ほんとうに あきらめますか？ 中断データは きえます。')) { Save.clearRun(); Game.run = null; Screens.title(); }
   },
 
+  // このステージのボス情報
+  bossDef(kind, idx) {
+    const run = Game.run, d = DB.data;
+    const org = d.evilOrgs.find(o => o.id === run.orgId) || d.evilOrgs[0];
+    if (kind === 'gym') return d.gymLeaders.find(x => x.id === run.gymId);
+    if (kind === 'evilExec') return org.exec;
+    if (kind === 'evilBoss') return org.boss;
+    if (kind === 'elite') { const ei = d.stages[run.stage - 1].bosses.slice(0, idx).filter(b => b.kind === 'elite').length; return d.eliteFour.find(x => x.id === run.eliteIds[ei]); }
+    if (kind === 'champ') return d.champions.find(x => x.id === run.champId);
+    return null;
+  },
+  bossPreview() {
+    const st = DB.data.stages[Game.run.stage - 1];
+    const list = h('div', { class: 'bosslist' });
+    st.bosses.forEach((b, i) => {
+      const p = Game.bossDef(b.kind, i);
+      if (!p) { list.appendChild(h('div', { class: 'bossrow' }, h('div', { class: 'bq' }, '？'), h('div', null, h('b', null, 'でんせつの ファイモン'), h('small', null, ` Lv${b.lv}前後`), h('p', { class: 'muted' }, 'すがたは まだ わからない…')))); return; }
+      list.appendChild(h('button', { class: 'bossrow', onclick: () => Screens.personInfo(p, { teamHidden: (p.team || []).length }) },
+        h('img', { src: Sprites.portraitURL(p) }),
+        h('div', null, h('small', null, p.title), h('b', null, ' ', p.name), ' ', p.type ? UI.typeBadge(p.type, true) : null, h('small', null, ` Lv${b.lv}前後`),
+          h('p', null, '★', p.ability.name, '：', p.ability.desc))));
+    });
+    UI.modal(list, { title: `STAGE ${Game.run.stage} の ボス`, closable: true, cls: 'wide' });
+  },
   bossLabel(kind, idx) {
     const run = Game.run; const d = DB.data;
     const org = d.evilOrgs.find(o => o.id === run.orgId);
@@ -234,7 +259,8 @@ const Game = {
       if (ei === 0) await Game.say(['てんくうの せいでんに ついた…！', 'ここから さきは してんのうが まちうけている。かくごを きめよう！']);
     }
     else if (b.kind === 'champ') { t = Game.mkBoss(d.champions.find(x => x.id === run.champId) || d.champions[0], b.lv, missB); bgm = 'champion'; }
-    UI.setScreen(h('div', { class: 'vsscr boss' }, h('img', { class: 'vsp', src: t.portraitUrl }), h('div', { class: 'vsname' }, h('small', null, t.title), t.name)), 'scr-vs');
+    UI.setScreen(h('div', { class: 'vsscr boss' }, h('img', { class: 'vsp', src: t.portraitUrl }), h('div', { class: 'vsname' }, h('small', null, t.title), t.name),
+      t.ability ? h('div', { class: 'vsabil' }, h('b', null, '★ ', t.ability.name), h('div', null, t.ability.desc)) : null), 'scr-vs');
     Sound.playBgm(bgm);
     await UI.dialog([t.intro], { name: `${t.title} ${t.name}`, portrait: t.portraitUrl });
     res = await Game.battle({ kind: 'boss', enemies: t.team, trainer: t, bgm, bossKind: b.kind });
@@ -529,6 +555,6 @@ const Game = {
   },
 };
 
-Screens.monDetailPopup = mon => UI.modal(Screens.monDetail(mon), { title: DB.mon(mon.sp).name, closable: true, cls: 'xwide' });
+Screens.monDetailPopup = (mon, foe) => UI.modal(Screens.monDetail(mon), { title: (foe ? 'あいての ' : '') + DB.mon(mon.sp).name, closable: true, cls: 'xwide' });
 
 window.addEventListener('DOMContentLoaded', () => Game.init());

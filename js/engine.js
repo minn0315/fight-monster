@@ -170,5 +170,31 @@ const Eng = {
   },
   hasEff(list, k) { return list.some(e => e.k === k); },
 
+  effText(e) {
+    const T = t => (DB.type(t) || {}).name || t, S = Eng.STAT_JP, ST = Eng.STATUS_JP, P = x => Math.round(x * 100) + '%';
+    switch (e.k) {
+      case 'typePower': return `${T(e.type)}タイプの わざの いりょく ×${e.mult}`;
+      case 'allPower': return `すべての わざの いりょく ×${e.mult}`;
+      case 'startStage': return `せんとう かいし時、みかたの ${S[e.stat]} ${e.n > 0 ? '+' : ''}${e.n}`;
+      case 'enemyStartStage': return `せんとう かいし時、あいての ${S[e.stat]} ${e.n > 0 ? '+' : ''}${e.n}`;
+      case 'turnHeal': return `まいターン みかたの HPが ${P(e.pct)} かいふく`;
+      case 'afterBattleHeal': return `せんとう後 みかたの HPが ${P(e.pct)} かいふく`;
+      case 'shopDiscount': return `ショップの ねだんが ${P(e.pct)} やすい`;
+      case 'expMult': return `もらえる けいけんち ×${e.mult}`;
+      case 'moneyMult': return `もらえる おかね ×${e.mult}`;
+      case 'catchMult': return `つかまえやすさ ×${e.mult}`;
+      case 'healItemMult': return `かいふく アイテムの こうか ×${e.mult}`;
+      case 'critUp': return `きゅうしょりつ アップ（+${e.n}だんかい）`;
+      case 'inflictOnHit': return `こうげき時 ${P(e.chance)}で あいてを ${ST[e.status]}に する`;
+      case 'damageTaken': return `うける ダメージ ×${e.mult}`;
+      case 'endure': return `たおれる ダメージを ${P(e.chance)}で HP1で たえる`;
+      case 'statusImmune': return `${(e.statuses || []).map(x => ST[x]).join('・')} に ならない`;
+      case 'reroll': return `1せんとうに ${e.n}かい サイコロを ふりなおせる`;
+      case 'chooseDice': return `1せんとうに ${e.n}かい サイコロの 目を えらべる`;
+      case 'missReroll': return `「ミス」が でても ${P(e.chance)}で べつの わざを だす`;
+      case 'firstStrike': return 'つねに 先攻を とる';
+      default: return e.k;
+    }
+  },
   stageMult(n) { return n >= 0 ? (2 + n) / 2 : 2 / (2 - n); },
 };

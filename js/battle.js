@@ -32,6 +32,7 @@ const Battle = (() => {
     const wrap = h('div', { class: 'spritewrap' }, h('div', { class: 'shadow' }), img, h('div', { class: 'mvlabel' }));
     const el = h('div', { class: 'bslot s' + b.slot + (b.side === 0 ? ' mine' : ' foe') + (sp.legendary ? ' legend' : '') }, b.side === 1 ? [plate, wrap] : [wrap, plate]);
     el.addEventListener('mouseenter', () => showTip(b, el));
+    el.addEventListener('click', () => { hideTip(); Screens.monDetailPopup(b.mon, b.side === 1); });
     el.addEventListener('mouseleave', hideTip);
     b.el = el; b.img = img; b.plate = plate;
     refresh(b);
@@ -188,12 +189,16 @@ const Battle = (() => {
     if (d > 0) popup(t, '+' + d, 'heal');
   }
 
-  function calcDamage(b, t, mv) {
+  function calcDamage(b, t, mv, ctx = {}) {
     const us = Eng.stats(b.mon), ts = Eng.stats(t.mon);
     const A = us.atk * Eng.stageMult(b.stages.atk) * (b.mon.status === 'burn' ? .75 : 1);
     const D = ts.def * Eng.stageMult(t.stages.def);
     const L = b.mon.lv;
-    const base = Math.floor((2 * L / 5 + 2) * mv.power * A / Math.max(1, D) / (DB.bal.damageDiv || 42)) + 1;
+    let pw = mv.power || 0;
+    if (mv.diceScale) pw += (ctx.roll || 1) * mv.diceScale;
+    if (mv.lowHpBoost && b.hp <= b.maxHp / 3) pw *= 2;
+    if (mv.statusBoost && t.mon.status) pw *= 2;
+    const base = Math.floor((2 * L / 5 + 2) * pw * A / Math.max(1, D) / (DB.bal.damageDiv || 42)) + 1;
     const eff = DB.eff(mv.type, typesOf(t));
     const stab = typesOf(b).includes(mv.type) ? 1.5 : 1;
     const se = sideEff(b.side), te = sideEff(t.side), he = heldEff(b);
@@ -205,12 +210,13 @@ const Battle = (() => {
     const crit = Math.random() < (DB.bal.critBase || .0625) * (1 + critN);
     const rnd = .85 + Math.random() * .15;
     let dmg = base * stab * eff * pm * dt * rnd * (crit ? 1.5 : 1);
+    if (mv.fixedLevel) dmg = L * (crit ? 1.5 : 1);
     dmg = eff === 0 ? 0 : Math.max(1, Math.floor(dmg));
     return { dmg, eff, crit };
   }
 
-  async function hitOne(b, t, mv) {
-    const { dmg, eff, crit } = calcDamage(b, t, mv);
+  async function hitOne(b, t, mv, ctx = {}) {
+    const { dmg, eff, crit } = calcDamage(b, t, mv, ctx);
     if (eff === 0) { popup(t, 'むこう', 'weak'); await msg(`${nameOf(t)}には こうかが ないようだ…`, 550); return 0; }
     let d = dmg;
     if (d >= t.hp) {
@@ -227,7 +233,7 @@ const Battle = (() => {
     if (eff > 1 || crit) UI.shake(S.root);
     popup(t, String(d), (eff > 1 ? 'super' : eff < 1 ? 'weak' : '') + (crit ? ' crit' : ''));
     refresh(t);
-    await UI.bsleep(300);
+    await UI.bsleep(ctx.quick ? 120 : 300);
     if (crit) await msg('きゅうしょに あたった！', 450);
     if (eff > 1) await msg('こうかは ばつぐんだ！', 500); else if (eff < 1) await msg('こうかは いまひとつの ようだ…', 500);
     while (S.pendingMsgs.length) await msg(S.pendingMsgs.shift(), 500);
@@ -263,22 +269,42 @@ const Battle = (() => {
     }
     const foeSide = 1 - b.side;
     await msg(`${extraLabel || ''}${nameOf(b)}の ${mv.name}！`, 380);
+    const fxName = mv.fx || 'hit';
+    const fxColor = DB.type(mv.type).color;
+    const fxPlay = (targets, name = fxName) => FX.play(name, b.img, targets.map(t => t.img), { color: fxColor, roll: n });
     if (mv.kind === 'attack') {
-      const targets = pickTargets(b, mv.target, foeSide);
+      let targets = pickTargets(b, mv.target, foeSide);
       if (!targets.length) return;
-      await anim(b.img, b.side === 0 ? 'lunge-up' : 'lunge-down', 260);
+      if (mv.diceScale) await msg(`サイコロの 目 ${n}！ いりょく ${mv.power + n * mv.diceScale}！`, 400);
+      anim(b.img, b.side === 0 ? 'lunge-up' : 'lunge-down', 260);
+      await UI.bsleep(120);
       let total = 0;
-      for (const t of targets) {
-        if (!alive(t)) continue;
-        const d = await hitOne(b, t, mv);
-        total += d;
-        if (d > 0 && alive(t)) {
-          if (mv.status) await tryStatus(t, mv.status, mv.chance || 0);
-          if (mv.targetDebuff && Math.random() < (mv.targetDebuff.chance || 1)) await changeStage(t, { [mv.targetDebuff.stat]: mv.targetDebuff.n });
-          for (const e of sideEff(b.side)) if (e.k === 'inflictOnHit') await tryStatus(t, e.status, e.chance);
+      const hits = mv.hits ? U.ri(mv.hits[0], mv.hits[1]) : 1;
+      let done = 0;
+      const struck = new Set();
+      for (let hi = 0; hi < hits; hi++) {
+        if (hi > 0) {
+          if (mv.target === 'random') targets = pickTargets(b, 'random', foeSide);
+          else targets = targets.filter(alive);
+          if (!targets.length) targets = pickTargets(b, mv.target === 'all' ? 'all' : 'front', foeSide);
+          if (!targets.length) break;
         }
-        if (t.hp <= 0) await faint(t);
+        await fxPlay(targets, hi > 0 ? 'multi' : fxName);
+        for (const t of targets) {
+          if (!alive(t)) continue;
+          const d = await hitOne(b, t, mv, { roll: n, quick: hits > 1 });
+          total += d; struck.add(t);
+          if (d > 0 && alive(t)) {
+            if (mv.status) await tryStatus(t, mv.status, mv.chance || 0);
+            if (mv.targetDebuff && Math.random() < (mv.targetDebuff.chance || 1)) await changeStage(t, { [mv.targetDebuff.stat]: mv.targetDebuff.n });
+            for (const e of sideEff(b.side)) if (e.k === 'inflictOnHit') await tryStatus(t, e.status, e.chance);
+          }
+          if (t.hp <= 0) await faint(t);
+        }
+        done++;
+        if (!field(foeSide).some(alive)) break;
       }
+      if (hits > 1) await msg(`${done}かい あたった！`, 450);
       if (mv.drain && total > 0 && alive(b)) { await heal(b, Math.max(1, Math.floor(total * mv.drain))); await msg(`${nameOf(b)}は たいりょくを すいとった！`, 400); }
       if (mv.recoil && total > 0 && alive(b)) {
         const rc = Math.max(1, Math.floor(total * mv.recoil));
@@ -286,22 +312,30 @@ const Battle = (() => {
         await msg(`${nameOf(b)}は はんどうで ダメージを うけた！`, 450);
         if (b.hp <= 0) await faint(b);
       }
+      if (mv.selfStats && alive(b)) await changeStage(b, mv.selfStats);
     } else if (mv.kind === 'buff') {
       const ts = mv.target === 'allies' ? field(b.side).filter(alive) : [b];
-      await anim(b.img, 'pulse', 350);
+      anim(b.img, 'pulse', 350); await fxPlay(ts);
       for (const t of ts) await changeStage(t, mv.stats || {});
     } else if (mv.kind === 'debuff') {
       const ts = mv.target === 'all' ? field(foeSide).filter(alive) : pickTargets(b, 'front', foeSide);
-      await anim(b.img, 'pulse', 300);
+      anim(b.img, 'pulse', 300); await fxPlay(ts);
       for (const t of ts) await changeStage(t, mv.stats || {});
     } else if (mv.kind === 'heal') {
-      const ts = mv.target === 'allies' ? field(b.side).filter(alive) : [b];
-      Sound.se('heal');
+      let ts = mv.target === 'allies' ? field(b.side).filter(alive) : [b];
+      if (mv.target === 'lowestAlly') ts = [field(b.side).filter(alive).sort((x, y) => x.hp / x.maxHp - y.hp / y.maxHp)[0]];
+      Sound.se('heal'); await fxPlay(ts);
       for (const t of ts) await heal(t, Math.floor(t.maxHp * (mv.pct || .3)));
-      await msg(mv.target === 'allies' ? 'みかたの たいりょくが かいふくした！' : `${nameOf(b)}の たいりょくが かいふくした！`, 450);
+      await msg(mv.target === 'allies' ? 'みかたの たいりょくが かいふくした！' : `${nameOf(ts[0])}の たいりょくが かいふくした！`, 450);
+    } else if (mv.kind === 'cleanse') {
+      const ts = field(b.side).filter(alive);
+      Sound.se('heal'); await fxPlay(ts);
+      for (const t of ts) { if (t.mon.status) t.mon.status = null; t.mon.sleepT = 0; for (const k in t.stages) if (t.stages[k] < 0) t.stages[k] = 0; refresh(t); }
+      await msg('みかたの じょうたいが きれいに なった！', 450);
     } else if (mv.kind === 'inflict') {
       const ts = mv.target === 'all' ? field(foeSide).filter(alive) : pickTargets(b, 'front', foeSide);
-      await anim(b.img, 'pulse', 300);
+      anim(b.img, 'pulse', 300);
+      await FX.play('status', b.img, ts.map(t => t.img), { color: Eng.STATUS_COL[mv.status] || fxColor });
       let any = false;
       for (const t of ts) any = (await tryStatus(t, mv.status, mv.chance || 1)) || any;
       if (!any) await msg('しかし うまく きまらなかった！', 450);
@@ -570,12 +604,13 @@ const Battle = (() => {
     const top = [];
     if (S.trainer) {
       S.benchEl = h('div', { class: 'benchballs' });
-      top.push(h('div', { class: 'tcard' }, h('img', { src: S.trainer.portraitUrl }), h('div', null, h('small', null, S.trainer.title), h('b', null, S.trainer.name), S.benchEl),
+      top.push(h('div', { class: 'tcard', onclick: () => Screens.personInfo(S.trainer, { teamHidden: S.enemyAll.length }) }, h('img', { src: S.trainer.portraitUrl }), h('div', null, h('small', null, S.trainer.title), h('b', null, S.trainer.name), S.benchEl),
         S.trainer.ability ? h('div', { class: 'tabil', title: S.trainer.ability.desc }, '★', S.trainer.ability.name) : null));
     }
-    const heroCard = h('div', { class: 'hcard', title: hero.ability.desc }, h('img', { src: Sprites.portraitURL(hero) }), h('div', null, h('b', null, hero.name), h('small', null, '★' + hero.ability.name)));
+    const heroCard = h('div', { class: 'hcard', onclick: () => Screens.personInfo(hero, { hero: true, team: Game.run.party }) }, h('img', { src: Sprites.portraitURL(hero) }), h('div', null, h('b', null, hero.name), h('small', null, '★' + hero.ability.name)));
     root.append(h('div', { class: 'bfield' }, top, eRow, mid, pRow, heroCard), h('div', { class: 'bbottom' }, S.msgEl, S.cmdEl));
     UI.setScreen(root, 'scr-battle');
+    FX.attach(root.querySelector('.bfield'));
     refreshBench();
     Sound.playBgm(cfg.bgm || 'battle');
 

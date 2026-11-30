@@ -3,12 +3,8 @@
 const DB = {
   custom: false,
   load() {
-    let data = window.FM_DATA;
-    try {
-      const c = localStorage.getItem('fm_custom_data');
-      if (c) { data = JSON.parse(c); DB.custom = true; }
-    } catch (e) { console.warn('custom data broken', e); }
-    DB.data = data;
+    localStorage.removeItem('fm_custom_data'); // 旧バージョンのローカル上書きは使わない（全員共通データ）
+    DB.data = window.FM_DATA;
     DB.reindex();
   },
   reindex() {
@@ -47,7 +43,7 @@ const DB = {
 const Settings = {
   def: {
     master: 0.8, bgm: 0.6, se: 0.8, textSpeed: 2, battleSpeed: 1, autoText: false,
-    shake: true, flash: true, damageNum: true, confirmDialog: true, showMoveNames: true, crt: false,
+    shake: true, flash: true, damageNum: true, fx: true, confirmDialog: true, showMoveNames: true, crt: false,
   },
   v: {},
   load() {

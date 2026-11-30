@@ -175,7 +175,7 @@ const UI = {
     const mv = DB.move(id);
     const isMiss = mv.kind === 'miss';
     const ty = DB.type(mv.type);
-    const kindJ = { attack: 'こうげき', buff: 'のうりょく', debuff: 'のうりょく', heal: 'かいふく', inflict: 'じょうたい', miss: '—' }[mv.kind];
+    const kindJ = { attack: 'こうげき', buff: 'のうりょく', debuff: 'のうりょく', heal: 'かいふく', inflict: 'じょうたい', cleanse: 'かいふく', miss: '—' }[mv.kind] || '';
     return h('div', { class: 'mcard' + (isMiss ? ' miss' : '') + (opt.cls ? ' ' + opt.cls : ''), style: { borderColor: isMiss ? '#aaa' : ty.color }, onclick: opt.onclick },
       idx != null ? h('div', { class: 'mnum' }, h('span', null, idx)) : null,
       h('div', { class: 'minfo' },
