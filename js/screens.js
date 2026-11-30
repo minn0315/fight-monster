@@ -1,0 +1,358 @@
+'use strict';
+// ===== 各画面 =====
+const Screens = {
+  // ---------- タイトル ----------
+  title() {
+    Sound.playBgm('title');
+    const dex = Save.dex();
+    const regCount = Object.keys(dex.reg).length;
+    const pool = DB.data.monsters.filter(m => !m.legendary);
+    const parade = h('div', { class: 'parade' });
+    U.shuffle(pool).slice(0, 7).forEach((m, i) => {
+      const im = UI.monImg(m.id, 96, 'pmon');
+      im.style.animationDelay = (i * .35) + 's';
+      parade.appendChild(im);
+    });
+    const has = Save.hasRun();
+    const el = h('div', { class: 'title' },
+      h('div', { class: 'sky' }, h('div', { class: 'cloud c1' }), h('div', { class: 'cloud c2' }), h('div', { class: 'cloud c3' })),
+      h('div', { class: 'logo' },
+        h('div', { class: 'logo-sub' }, 'ローグライク・ダイスバトル'),
+        h('div', { class: 'logo-main' }, h('span', { class: 'l1' }, 'ファイト'), h('span', { class: 'l2' }, 'モンスター')),
+        h('div', { class: 'logo-dice' }, UI.dieFace(3), UI.dieFace(6), UI.dieFace(1))),
+      parade,
+      h('div', { class: 'tmenu' },
+        h('button', { class: 'btn primary big', onclick: () => Game.newRun() }, 'はじめから'),
+        h('button', { class: 'btn big', disabled: !has, onclick: () => Game.continueRun() }, 'つづきから'),
+        h('button', { class: 'btn', onclick: () => Screens.dex() }, `ずかん  ${regCount}/${DB.data.monsters.length}`),
+        h('button', { class: 'btn', onclick: () => Screens.settings() }, 'せってい'),
+        h('button', { class: 'btn', onclick: () => Screens.help() }, 'あそびかた'),
+        h('a', { class: 'btn', href: 'editor.html', target: '_blank' }, 'データエディタ')),
+      h('div', { class: 'tfoot' }, `クリア回数 ${dex.clears} ・ 挑戦回数 ${dex.runs}${DB.custom ? ' ・ カスタムデータ使用中' : ''}`, h('span', null, 'v1.0  © Fight Monster Project')));
+    UI.setScreen(el, 'scr-title');
+  },
+
+  // ---------- あそびかた ----------
+  help() {
+    const sec = (t, ...p) => h('section', null, h('h3', null, t), ...p.map(x => h('p', null, x)));
+    const body = h('div', { class: 'help' },
+      sec('ぼうけんの ながれ', '博士から もらった パートナーと いっしょに、4つの ステージを すすみます。ステージは あみだくじの ような ロードマップに なっていて、すすむ マスを じぶんで えらべます。ステージの さいごには ボスが まっています。'),
+      sec('バトル', 'てもちの ファイモン（さいだい3体）が ぜんいん 場に でます。サイコロを ふって でた目の わざを 3体 いっせいに くりだします。相手も サイコロを ふります。すばやさの 合計が 高い がわが 先攻です。', 'こうげきは 基本的に 正面の 相手へ。正面が いなければ ななめの 相手を ねらいます。'),
+      sec('わざスロット', '各ファイモンは 1〜6 の わざスロットを もっています。「ミス」の 目が でると なにも しません。レベルアップで あたらしい わざを おぼえられますが、強い わざほど「+ミス」も いっしょに おぼえる ことが あります。'),
+      sec('つかまえる', '野生の ファイモンは ホカクダイスで つかまえられます。HPが 少ないほど、状態異常のときほど つかまえやすく なります。てもちが 4体に なったら 1体 にがします。'),
+      sec('マス', '🌿野生 / 👤トレーナー / 🛍ショップ / ✚ファイモンセンター（回復・はいち変更） / ？イベント / 宝箱'),
+      sec('しんか', 'きまった レベルに なると 進化できます。進化は キャンセルも できます。進化すると つよく なりますが、レベルアップに 必要な 経験値が ふえます。'),
+      sec('ずかん', 'ゲームを クリアすると、その時の てもちが ずかんに とうろくされます。'));
+    UI.modal(body, { title: 'あそびかた', closable: true, cls: 'wide' });
+  },
+
+  // ---------- 設定 ----------
+  settings(inGame) {
+    const v = Settings.v;
+    const row = (label, ctrl) => h('div', { class: 'srow' }, h('label', null, label), ctrl);
+    const slider = key => {
+      const out = h('span', { class: 'sval' }, Math.round(v[key] * 100));
+      const inp = h('input', { type: 'range', min: 0, max: 1, step: .05, value: v[key] });
+      inp.addEventListener('input', () => { v[key] = +inp.value; out.textContent = Math.round(v[key] * 100); Sound.applyVolume(); Settings.save(); });
+      inp.addEventListener('change', () => Sound.se('cursor'));
+      return h('div', { class: 'sctl' }, inp, out);
+    };
+    const seg = (key, opts) => {
+      const box = h('div', { class: 'seg' });
+      opts.forEach(([val, lab]) => box.appendChild(h('button', {
+        class: 'segb' + (v[key] === val ? ' on' : ''), onclick: e => {
+          v[key] = val; Settings.save(); $$('.segb', box).forEach(b => b.classList.remove('on')); e.currentTarget.classList.add('on'); UI.applyFx();
+        },
+      }, lab)));
+      return box;
+    };
+    const tog = key => seg(key, [[true, 'ON'], [false, 'OFF']]);
+    const body = h('div', { class: 'settings' },
+      h('h4', null, 'サウンド'),
+      row('マスターボリューム', slider('master')), row('BGM', slider('bgm')), row('効果音', slider('se')),
+      h('h4', null, 'ゲーム'),
+      row('メッセージ速度', seg('textSpeed', [[0, 'おそい'], [1, 'ふつう'], [2, 'はやい'], [3, 'しゅんかん']])),
+      row('バトル速度', seg('battleSpeed', [[1, '×1'], [1.5, '×1.5'], [2, '×2'], [3, '×3']])),
+      row('メッセージ自動送り', tog('autoText')),
+      row('ダメージ表示', tog('damageNum')),
+      h('h4', null, '表示・アクセシビリティ'),
+      row('画面のゆれ', tog('shake')),
+      row('フラッシュ演出', tog('flash')),
+      row('ブラウン管フィルター', tog('crt')),
+      row('フルスクリーン', h('button', { class: 'btn sm', onclick: () => { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => { }); } }, '切りかえ')),
+      h('h4', null, 'データ'),
+      h('div', { class: 'sdata' },
+        h('button', { class: 'btn sm', onclick: async () => { if (await UI.confirm('ずかん・記録を すべて けしますか？')) { localStorage.removeItem('fm_dex'); UI.toast('ずかんを リセットしました'); } } }, 'ずかんリセット'),
+        !inGame ? h('button', { class: 'btn sm', onclick: async () => { if (await UI.confirm('中断データを けしますか？')) { Save.clearRun(); UI.toast('中断データを けしました'); } } }, '中断データ削除') : null,
+        DB.custom ? h('button', { class: 'btn sm', onclick: async () => { if (await UI.confirm('エディタで適用したカスタムデータを解除して、標準データに戻しますか？')) { localStorage.removeItem('fm_custom_data'); location.reload(); } } }, 'カスタムデータ解除') : null,
+        h('button', { class: 'btn sm', onclick: () => { Settings.v = Object.assign({}, Settings.def); Settings.save(); Sound.applyVolume(); m.close(); Screens.settings(inGame); } }, '設定を初期化')));
+    const m = UI.modal(body, { title: 'せってい', closable: true, cls: 'wide' });
+    m.onclose = () => { if (!inGame && UI.screen.className === 'scr-title') Screens.title(); };
+  },
+
+  // ---------- 図鑑 ----------
+  dex() {
+    const dex = Save.dex();
+    const list = DB.data.monsters.slice().sort((a, b) => a.no - b.no);
+    let filter = 'all';
+    const grid = h('div', { class: 'dexgrid' });
+    const detail = h('div', { class: 'dexdetail' }, h('div', { class: 'dexempty' }, 'ファイモンを えらんでね'));
+    const draw = () => {
+      grid.innerHTML = '';
+      list.filter(m => filter === 'all' || (filter === 'reg' && dex.reg[m.id]) || (filter === 'leg' && m.legendary)).forEach(m => {
+        const reg = !!dex.reg[m.id];
+        const cell = h('button', { class: 'dexcell' + (reg ? ' reg' : '') + (m.legendary ? ' leg' : ''), onclick: () => show(m) },
+          h('span', { class: 'dno' }, String(m.no).padStart(3, '0')),
+          UI.monImg(m.id, 48, reg ? '' : 'sil'),
+          h('span', { class: 'dnm' }, reg ? m.name : '？？？'));
+        grid.appendChild(cell);
+      });
+    };
+    const show = m => {
+      const reg = !!dex.reg[m.id];
+      detail.innerHTML = '';
+      if (!reg) {
+        detail.append(h('div', { class: 'dexhead' }, UI.monImg(m.id, 160, 'sil')), h('h3', null, `No.${String(m.no).padStart(3, '0')} ？？？`),
+          h('p', { class: 'muted' }, dex.seen[m.id] ? 'みかけた ことが ある。クリアした ときの てもちに いれると とうろく される。' : 'まだ データが ない。'));
+        return;
+      }
+      const b = m.base;
+      const bar = (k, v) => h('div', { class: 'statrow' }, h('span', null, Eng.STAT_JP[k]), h('div', { class: 'sbar' }, h('i', { style: { width: Math.min(100, v / 1.6) + '%' } })), h('b', null, v));
+      const chain = DB.evoChain(m.id);
+      detail.append(
+        h('div', { class: 'dexhead' }, UI.monImg(m.id, 160)),
+        h('h3', null, `No.${String(m.no).padStart(3, '0')} ${m.name}`, m.legendary ? h('span', { class: 'legtag' }, 'でんせつ') : null),
+        h('div', { class: 'dtypes' }, m.types.map(t => UI.typeBadge(t)), h('span', { class: 'rar' }, 'レア度 ', UI.stars(m.rarity))),
+        h('p', { class: 'ddesc' }, m.desc),
+        h('div', { class: 'stats' }, ['hp', 'atk', 'def', 'spd'].map(k => bar(k, b[k]))),
+        chain.length > 1 ? h('div', { class: 'evochain' }, chain.map((id, i) => [i ? h('span', { class: 'arr' }, `→Lv${DB.mon(chain[i - 1]).evo.level}`) : null, h('div', { class: 'evo' }, UI.monImg(id, 48, dex.reg[id] ? '' : 'sil'), h('small', null, dex.reg[id] ? DB.mon(id).name : '？？？'))])) : null,
+        h('div', { class: 'dlearn' }, h('b', null, 'おぼえる わざ: '), m.learnset.slice(0, 40).map(id => { const mv = DB.move(id); return h('span', { class: 'lchip', style: { borderColor: DB.type(mv.type).color } }, mv.name); })));
+    };
+    const tabs = h('div', { class: 'seg' }, [['all', 'すべて'], ['reg', 'とうろくずみ'], ['leg', 'でんせつ']].map(([k, l]) => h('button', {
+      class: 'segb' + (k === filter ? ' on' : ''), onclick: e => { filter = k; $$('.segb', tabs).forEach(b => b.classList.remove('on')); e.currentTarget.classList.add('on'); draw(); },
+    }, l)));
+    const hof = h('button', { class: 'btn sm', onclick: () => Screens.hof() }, 'でんどういり');
+    const el = h('div', { class: 'dexscr' },
+      h('div', { class: 'dextop' }, h('button', { class: 'btn sm cancel', onclick: () => Screens.title() }, '◀ もどる'), h('h2', null, 'ファイモンずかん'),
+        h('span', { class: 'dcount' }, `とうろく ${Object.keys(dex.reg).length} / ${list.length}`), tabs, hof),
+      h('div', { class: 'dexbody' }, grid, detail));
+    UI.setScreen(el, 'scr-dex');
+    draw();
+  },
+  hof() {
+    const dex = Save.dex();
+    const body = h('div', { class: 'hof' });
+    if (!dex.hof.length) body.appendChild(h('p', { class: 'muted' }, 'まだ でんどういりの きろくは ない。'));
+    dex.hof.slice().reverse().forEach((r, i) => {
+      const hero = DB.heroMap[r.hero];
+      body.appendChild(h('div', { class: 'hofrow' }, h('b', null, `#${dex.hof.length - i}`), h('span', null, r.date), hero ? h('img', { src: Sprites.portraitURL(hero), class: 'hofp' }) : null,
+        r.party.map(p => DB.mon(p.sp) ? h('div', { class: 'hofm' }, UI.monImg(p.sp, 48), h('small', null, `${DB.mon(p.sp).name} Lv${p.lv}`)) : null)));
+    });
+    UI.modal(body, { title: 'でんどういり', closable: true, cls: 'wide' });
+  },
+
+  // ---------- 主人公選択 ----------
+  pickHero(candidates) {
+    return new Promise(resolve => {
+      const cards = candidates.map(hr => h('button', { class: 'herocard', onclick: () => resolve(hr.id) },
+        h('img', { class: 'hp', src: Sprites.portraitURL(hr) }),
+        h('div', { class: 'hname' }, hr.name), UI.typeBadge(hr.type),
+        h('div', { class: 'habil' }, h('b', null, '★ ', hr.ability.name), h('p', null, hr.ability.desc))));
+      const el = h('div', { class: 'pickscr' }, h('h2', null, 'あなたは だれ？'), h('p', { class: 'muted' }, '18人の なかから ランダムに えらばれた 3人。それぞれ タイプに あった とくせいを もっている。'), h('div', { class: 'herorow' }, cards));
+      UI.setScreen(el, 'scr-pick');
+    });
+  },
+  pickStarter(ids) {
+    return new Promise(resolve => {
+      const cards = ids.map(id => {
+        const sp = DB.mon(id);
+        const chain = DB.evoChain(id);
+        return h('button', { class: 'startercard', style: { '--tc': DB.type(sp.types[0]).color }, onclick: () => resolve(id) },
+          h('div', { class: 'ball' }), UI.monImg(id, 128, 'bob'),
+          h('div', { class: 'sname' }, sp.name), h('div', null, sp.types.map(t => UI.typeBadge(t))),
+          h('p', { class: 'sdesc' }, sp.desc),
+          h('small', { class: 'muted' }, `${chain.length}だんかい しんか`));
+      });
+      const el = h('div', { class: 'pickscr starter' }, h('h2', null, 'さいしょの パートナーを えらぼう！'), h('div', { class: 'herorow' }, cards));
+      UI.setScreen(el, 'scr-pick');
+    });
+  },
+
+  // ---------- ファイモン詳細 ----------
+  monDetail(mon, opt = {}) {
+    const sp = DB.mon(mon.sp);
+    const st = Eng.stats(mon);
+    const need = Eng.expToNext(mon);
+    const box = h('div', { class: 'mondetail' });
+    const held = mon.held ? DB.item(mon.held) : null;
+    box.append(
+      h('div', { class: 'mdleft' },
+        UI.monImg(mon.sp, 144),
+        h('h3', null, sp.name, h('small', null, ' Lv', mon.lv)),
+        h('div', null, sp.types.map(t => UI.typeBadge(t)), mon.status ? UI.statusBadge(mon.status) : null, mon.fileus ? h('span', { class: 'fbadge big', title: 'ファイルス感染中：経験値1.2倍' }, 'ファイルス') : null),
+        UI.hpBar(mon.hp, st.hp, true), h('div', { class: 'hpnum' }, `HP ${mon.hp} / ${st.hp}`),
+        h('div', { class: 'expbar' }, h('span', null, 'EXP'), h('div', { class: 'track' }, h('i', { style: { width: (mon.exp / need * 100) + '%' } })), h('small', null, `${mon.exp}/${need}`)),
+        h('table', { class: 'sttable' }, ['atk', 'def', 'spd'].map(k => h('tr', null, h('td', null, Eng.STAT_JP[k]), h('td', null, st[k])))),
+        h('div', { class: 'helditem' }, h('b', null, 'もちもの: '), held ? held.name : 'なし',
+          opt.editable ? h('div', { class: 'hbtns' },
+            held ? h('button', { class: 'btn sm', onclick: () => { Game.giveItem(mon.held); mon.held = null; opt.onChange && opt.onChange(); } }, 'はずす') : null,
+            h('button', { class: 'btn sm', onclick: async () => { await Screens.giveHeld(mon); opt.onChange && opt.onChange(); } }, 'もたせる')) : null),
+        sp.evo && DB.mon(sp.evo.to) ? h('small', { class: 'muted' }, `Lv${sp.evo.level}で しんか`) : null),
+      h('div', { class: 'mdright' }, h('div', { class: 'mvhead' }, 'わざスロット（サイコロの目）'), mon.moves.map((id, i) => UI.moveCard(id, i + 1))));
+    return box;
+  },
+  async giveHeld(mon) {
+    const run = Game.run;
+    const ids = Object.keys(run.bag).filter(id => run.bag[id] > 0 && DB.item(id) && DB.item(id).cat === 'held');
+    if (!ids.length) { UI.toast('もたせられる どうぐが ない'); return; }
+    const id = await UI.choose('なにを もたせる？', ids.map(id => ({ label: `${DB.item(id).name} ×${run.bag[id]}`, desc: DB.item(id).desc, value: id })), { cancel: 'やめる', cls: 'wide' });
+    if (!id) return;
+    if (mon.held) Game.giveItem(mon.held);
+    Game.takeItem(id); mon.held = id;
+    const oldMax = Eng.maxHp(mon); mon.hp = Math.min(mon.hp, oldMax);
+    UI.toast(`${DB.item(id).name}を もたせた`);
+  },
+
+  // ---------- てもち ----------
+  party(mode = 'view') {
+    return new Promise(resolve => {
+      const run = Game.run;
+      let sel = run.party[0] ? run.party[0].uid : null;
+      let swapFrom = null;
+      const body = h('div', { class: 'partyscr' });
+      const m = UI.modal(body, { title: mode === 'center' ? 'はいち へんこう（2つ えらんで 入れかえ）' : 'てもち ファイモン', closable: true, cls: 'xwide' });
+      m.onclose = () => resolve();
+      const draw = () => {
+        body.innerHTML = '';
+        const form = h('div', { class: 'formation' });
+        ['ひだり', 'まんなか', 'みぎ'].forEach((lab, slot) => {
+          const mon = run.party.find(p => p.slot === slot);
+          const card = h('button', {
+            class: 'fslot' + (mon && mon.uid === sel ? ' sel' : '') + (swapFrom === slot ? ' swap' : '') + (mon && mon.hp <= 0 ? ' fainted' : ''),
+            onclick: () => {
+              if (mode === 'center') {
+                if (swapFrom == null) { swapFrom = slot; if (mon) sel = mon.uid; }
+                else {
+                  const a = run.party.find(p => p.slot === swapFrom), b = run.party.find(p => p.slot === slot);
+                  if (a) a.slot = slot; if (b) b.slot = swapFrom;
+                  swapFrom = null; Sound.se('select');
+                }
+              } else if (mon) sel = mon.uid;
+              draw();
+            },
+          }, h('div', { class: 'flab' }, lab),
+            mon ? [UI.monImg(mon.sp, 72), h('div', { class: 'fname' }, DB.mon(mon.sp).name), h('div', { class: 'flv' }, 'Lv' + mon.lv), UI.hpBar(mon.hp, Eng.maxHp(mon)), UI.moveStrip(mon)] : h('div', { class: 'fempty' }, 'あき'));
+          form.appendChild(card);
+        });
+        body.appendChild(h('div', { class: 'formwrap' }, h('div', { class: 'enemyhint' }, '▲ 相手がわ（正面の 相手を こうげき）'), form));
+        const mon = run.party.find(p => p.uid === sel);
+        if (mon) {
+          body.appendChild(Screens.monDetail(mon, { editable: true, onChange: draw }));
+          if (run.party.length > 1) body.appendChild(h('div', { class: 'relbox' }, h('button', {
+            class: 'btn sm cancel', onclick: async () => {
+              if (await UI.confirm(`${DB.mon(mon.sp).name}を にがしますか？\n（もちものは バッグに もどります）`)) {
+                if (mon.held) Game.giveItem(mon.held);
+                run.party = run.party.filter(p => p !== mon); sel = run.party[0].uid; draw(); Game.refreshHud && Game.refreshHud();
+              }
+            },
+          }, 'にがす')));
+        }
+      };
+      draw();
+    });
+  },
+
+  // ---------- バッグ ----------
+  bag() {
+    return new Promise(resolve => {
+      const run = Game.run;
+      const cats = [['dice', 'ダイス'], ['heal', 'かいふく'], ['status', 'じょうたい'], ['battle', 'バトル'], ['held', 'もちもの'], ['special', 'とくべつ']];
+      let cat = 'heal';
+      const body = h('div', { class: 'bagscr' });
+      const m = UI.modal(body, { title: 'バッグ', closable: true, cls: 'wide' });
+      m.onclose = () => { Game.refreshHud && Game.refreshHud(); resolve(); };
+      const draw = () => {
+        body.innerHTML = '';
+        body.appendChild(h('div', { class: 'seg' }, cats.map(([k, l]) => h('button', { class: 'segb' + (k === cat ? ' on' : ''), onclick: () => { cat = k; draw(); } }, l))));
+        const ids = Object.keys(run.bag).filter(id => run.bag[id] > 0 && DB.item(id) && DB.item(id).cat === cat);
+        const list = h('div', { class: 'baglist' });
+        if (!ids.length) list.appendChild(h('p', { class: 'muted' }, 'なにも もっていない'));
+        ids.forEach(id => {
+          const it = DB.item(id);
+          const usable = ['heal', 'status', 'special', 'held'].includes(cat);
+          list.appendChild(h('div', { class: 'bagrow' }, h('div', { class: 'bi' }, h('b', null, it.name), h('small', null, it.desc)), h('span', { class: 'cnt' }, '×' + run.bag[id]),
+            usable ? h('button', { class: 'btn sm', onclick: async () => { await Game.useItemOnMap(id); draw(); } }, cat === 'held' ? 'もたせる' : 'つかう') : h('small', { class: 'muted' }, 'バトルで つかう')));
+        });
+        body.appendChild(list);
+      };
+      draw();
+    });
+  },
+
+  // ---------- ショップ ----------
+  shop() {
+    return new Promise(resolve => {
+      const run = Game.run;
+      Sound.playBgm('shop');
+      const disc = Eng.sumEff(Eng.effList(DB.heroMap[run.hero]), 'shopDiscount', 'pct', 0, 'add');
+      const pool = DB.data.items.filter(i => i.shop && i.rarity <= run.stage + 1);
+      const fixed = ['dice_basic', 'potion', 'antidote'].concat(run.stage >= 2 ? ['revive', 'potion2', 'dice_super'] : []).concat(run.stage >= 3 ? ['dice_hyper', 'fullheal'] : []);
+      const offers = fixed.filter(id => DB.item(id));
+      const rnd = U.shuffle(pool.filter(i => !offers.includes(i.id)));
+      while (offers.length < 12 && rnd.length) { const i = U.weighted(rnd, x => ({ 1: 10, 2: 6, 3: 3, 4: 1, 5: .3 }[x.rarity] || 1)); offers.push(i.id); rnd.splice(rnd.indexOf(i), 1); }
+      const price = it => Math.max(10, Math.round(it.price * (1 - disc) / 10) * 10);
+      const body = h('div', { class: 'shopscr' });
+      const draw = () => {
+        body.innerHTML = '';
+        body.append(h('div', { class: 'shophead' }, h('div', { class: 'clerk' }, 'いらっしゃいませ！'), h('div', { class: 'money' }, `所持金 ¥${run.money}`), disc ? h('small', null, `とくせいで ${Math.round(disc * 100)}%OFF`) : null));
+        const list = h('div', { class: 'shoplist' });
+        offers.forEach(id => {
+          const it = DB.item(id); const p = price(it);
+          list.appendChild(h('div', { class: 'shoprow r' + it.rarity }, h('div', { class: 'bi' }, h('b', null, it.name), h('small', null, it.desc)),
+            h('span', { class: 'own' }, `もちもの ${run.bag[id] || 0}`),
+            h('button', { class: 'btn sm', disabled: run.money < p, 'data-nosnd': '1', onclick: () => { if (run.money < p) return; run.money -= p; Game.giveItem(id); Sound.se('buy'); draw(); } }, `¥${p}`)));
+        });
+        body.appendChild(list);
+        body.appendChild(h('div', { class: 'shopfoot' }, h('button', { class: 'btn cancel', onclick: () => { m.close(); } }, 'みせを でる')));
+      };
+      const m = UI.modal(body, { title: 'アイテムショップ', cls: 'wide' });
+      m.onclose = () => resolve();
+      draw();
+    });
+  },
+
+  // ---------- ファイモンセンター ----------
+  center() {
+    return new Promise(resolve => {
+      const run = Game.run;
+      Sound.playBgm('center');
+      let healed = false;
+      const body = h('div', { class: 'centerscr' });
+      const m = UI.modal(body, { title: 'ファイモンセンター', cls: 'wide' });
+      m.onclose = () => resolve();
+      const draw = () => {
+        body.innerHTML = '';
+        body.append(h('div', { class: 'nurse' }, h('div', { class: 'nurseicon' }, '✚'), h('p', null, healed ? 'おまちどうさま！ あなたの ファイモンは げんきに なりましたよ！' : 'ファイモンセンターへ ようこそ！ ファイモンを かいふく しますか？')),
+          h('div', { class: 'cparty' }, run.party.slice().sort((a, b) => a.slot - b.slot).map(p => h('div', { class: 'cmon' + (p.hp <= 0 ? ' fainted' : '') }, UI.monImg(p.sp, 64), h('small', null, DB.mon(p.sp).name), UI.hpBar(p.hp, Eng.maxHp(p)), p.fileus ? h('span', { class: 'fbadge' }, 'ファイルス') : null))),
+          h('div', { class: 'cbtns' },
+            h('button', {
+              class: 'btn primary', disabled: healed, onclick: async () => {
+                healed = true;
+                run.party.forEach(p => { p.hp = Eng.maxHp(p); p.status = null; p.sleepT = 0; });
+                Sound.se('heal'); UI.flash('#ffd6e7');
+                draw();
+                const cand = run.party.filter(p => !p.fileus);
+                if (cand.length && Math.random() < (DB.bal.fileusRate || .04)) {
+                  const p = U.pick(cand); p.fileus = true;
+                  await UI.dialog([`…あら？ ${DB.mon(p.sp).name}が ファイルスに かんせん しているみたい！`, 'ファイルスは わるい ものじゃ ないの。けいけんちが 1.2ばい もらえるように なるのよ！'], { name: 'センターの おねえさん' });
+                  draw();
+                }
+              },
+            }, healed ? 'かいふく ずみ' : 'かいふく する'),
+            h('button', { class: 'btn', onclick: async () => { await Screens.party('center'); draw(); } }, 'はいちを かえる'),
+            h('button', { class: 'btn cancel', onclick: () => m.close() }, 'でる')));
+      };
+      draw();
+    });
+  },
+};

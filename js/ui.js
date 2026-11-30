@@ -1,0 +1,186 @@
+'use strict';
+// ===== UI 共通部品 =====
+const UI = {
+  W: 960, H: 600,
+  init() {
+    const app = $('#app');
+    UI.stage = h('div', { id: 'stage' });
+    UI.screen = h('div', { id: 'screen' });
+    UI.overlay = h('div', { id: 'overlay' });
+    UI.toastBox = h('div', { id: 'toast' });
+    UI.stage.append(UI.screen, UI.overlay, UI.toastBox);
+    app.appendChild(UI.stage);
+    const fit = () => {
+      const s = Math.min(window.innerWidth / UI.W, window.innerHeight / UI.H);
+      UI.stage.style.transform = `translate(-50%,-50%) scale(${s})`;
+      UI.scale = s;
+    };
+    window.addEventListener('resize', fit); fit();
+    document.addEventListener('pointerdown', () => Sound.init(), { capture: true });
+    document.addEventListener('keydown', () => Sound.init(), { capture: true });
+    document.addEventListener('click', e => {
+      const b = e.target.closest('button');
+      if (b && !b.disabled && !b.dataset.nosnd) Sound.se(b.classList.contains('cancel') ? 'cancel' : 'select');
+    }, true);
+    // キーボード: スペース/Enter でバトルのメインボタン
+    document.addEventListener('keydown', e => {
+      if (![' ', 'Enter'].includes(e.key) || $('.dlayer') || $('.mlayer')) return;
+      const b = $('.bcmd .btn.primary');
+      if (b && !b.disabled) { e.preventDefault(); b.click(); }
+    });
+    UI.applyFx();
+  },
+  applyFx() { document.body.classList.toggle('crt', !!Settings.v.crt); },
+  setScreen(el, cls = '') {
+    UI.screen.innerHTML = ''; UI.screen.className = cls;
+    UI.screen.appendChild(el);
+    UI.screen.scrollTop = 0;
+  },
+  sleep(ms) { return new Promise(r => setTimeout(r, ms)); },
+  bsleep(ms) { return new Promise(r => setTimeout(r, ms / (Settings.v.battleSpeed || 1))); },
+  typeBadge(t, small) {
+    const ty = DB.type(t);
+    return h('span', { class: 'tbadge' + (small ? ' sm' : ''), style: { background: ty.color } }, ty.name);
+  },
+  statusBadge(s) { return s ? h('span', { class: 'sbadge', style: { background: Eng.STATUS_COL[s] } }, Eng.STATUS_JP[s]) : null; },
+  monImg(spId, size = 96, cls = '') {
+    const sp = DB.mon(spId);
+    return h('img', { class: 'mimg ' + cls, src: Sprites.monURL(sp), width: size, height: size, draggable: 'false', alt: sp ? sp.name : '' });
+  },
+  hpBar(cur, max, wide) {
+    const p = max > 0 ? U.clamp(cur / max, 0, 1) : 0;
+    const col = p > .5 ? 'g' : p > .2 ? 'y' : 'r';
+    return h('div', { class: 'hpbar' + (wide ? ' wide' : '') }, h('span', { class: 'lbl' }, 'HP'), h('div', { class: 'track' }, h('div', { class: 'fill ' + col, style: { width: (p * 100) + '%' } })));
+  },
+  setHp(bar, cur, max) {
+    const p = max > 0 ? U.clamp(cur / max, 0, 1) : 0;
+    const f = bar.querySelector('.fill');
+    f.style.width = (p * 100) + '%';
+    f.className = 'fill ' + (p > .5 ? 'g' : p > .2 ? 'y' : 'r');
+  },
+  stars(n) { return '★'.repeat(n) + '☆'.repeat(Math.max(0, 5 - n)); },
+
+  // ---------- 会話ウィンドウ ----------
+  dialog(lines, opt = {}) {
+    if (!Array.isArray(lines)) lines = [lines];
+    return new Promise(resolve => {
+      const box = h('div', { class: 'dialog' + (opt.top ? ' top' : '') });
+      const por = opt.portrait ? h('img', { class: 'dportrait', src: opt.portrait }) : null;
+      const name = opt.name ? h('div', { class: 'dname' }, opt.name) : null;
+      const text = h('div', { class: 'dtext' });
+      const arrow = h('div', { class: 'darrow' }, '▼');
+      box.append(...[por, h('div', { class: 'dbody' }, name, text, arrow)].filter(Boolean));
+      const layer = h('div', { class: 'dlayer' }, box);
+      UI.overlay.appendChild(layer);
+      let i = 0, typing = false, timer = null, full = '', autoT = null;
+      const speed = [40, 22, 10, 0][Settings.v.textSpeed ?? 2];
+      const show = () => {
+        full = U.fmt(lines[i], opt.vars || {});
+        text.textContent = ''; arrow.style.visibility = 'hidden';
+        if (!speed) { text.textContent = full; done(); return; }
+        typing = true; let k = 0;
+        timer = setInterval(() => {
+          k++; text.textContent = full.slice(0, k);
+          if (k % 2 === 0) Sound.se('cursor');
+          if (k >= full.length) { clearInterval(timer); done(); }
+        }, speed);
+      };
+      const done = () => {
+        typing = false; arrow.style.visibility = 'visible';
+        if (Settings.v.autoText) autoT = setTimeout(next, 1400);
+      };
+      const next = () => {
+        clearTimeout(autoT);
+        if (typing) { clearInterval(timer); text.textContent = full; done(); return; }
+        i++;
+        if (i >= lines.length) { cleanup(); resolve(); } else show();
+      };
+      const key = e => { if (['Enter', ' ', 'z', 'Z'].includes(e.key)) { e.preventDefault(); next(); } };
+      const cleanup = () => { document.removeEventListener('keydown', key); layer.remove(); };
+      layer.addEventListener('click', next);
+      document.addEventListener('keydown', key);
+      show();
+    });
+  },
+
+  // ---------- モーダル ----------
+  modal(content, opt = {}) {
+    const box = h('div', { class: 'modal ' + (opt.cls || '') });
+    if (opt.title) box.appendChild(h('div', { class: 'mtitle' }, opt.title));
+    const body = h('div', { class: 'mbody' }); box.appendChild(body);
+    if (content) body.appendChild(content);
+    const layer = h('div', { class: 'mlayer' }, box);
+    UI.overlay.appendChild(layer);
+    const api = {
+      el: box, body, layer,
+      close() { layer.remove(); if (api.onclose) api.onclose(); },
+    };
+    if (opt.closable) {
+      const x = h('button', { class: 'mclose cancel', onclick: () => api.close() }, '×');
+      box.appendChild(x);
+      layer.addEventListener('click', e => { if (e.target === layer) api.close(); });
+    }
+    return api;
+  },
+  choose(title, options, opt = {}) {
+    return new Promise(resolve => {
+      const list = h('div', { class: 'choices' + (opt.grid ? ' grid' : '') });
+      const m = UI.modal(list, { title, cls: opt.cls || 'small' });
+      options.forEach(o => {
+        list.appendChild(h('button', {
+          class: 'btn' + (o.cls ? ' ' + o.cls : ''), disabled: o.disabled,
+          onclick: () => { m.close(); resolve(o.value); },
+        }, o.label, o.desc ? h('small', null, o.desc) : null));
+      });
+      if (opt.cancel) list.appendChild(h('button', { class: 'btn cancel', onclick: () => { m.close(); resolve(null); } }, opt.cancel));
+    });
+  },
+  confirm(msg, yes = 'はい', no = 'いいえ') {
+    return UI.choose(msg, [{ label: yes, value: true }, { label: no, value: false, cls: 'cancel' }]).then(v => !!v);
+  },
+  toast(msg, ms = 1800) {
+    const t = h('div', { class: 'toastmsg' }, msg);
+    UI.toastBox.appendChild(t);
+    setTimeout(() => t.classList.add('out'), ms);
+    setTimeout(() => t.remove(), ms + 400);
+  },
+  flash(color = '#fff') {
+    if (!Settings.v.flash) return;
+    const f = h('div', { class: 'flash', style: { background: color } });
+    UI.overlay.appendChild(f); setTimeout(() => f.remove(), 400);
+  },
+  shake(el) {
+    if (!Settings.v.shake || !el) return;
+    el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake');
+  },
+
+  // ---------- 6面ダイス ----------
+  dieFace(n, cls = '') {
+    const pips = { 1: [5], 2: [1, 9], 3: [1, 5, 9], 4: [1, 3, 7, 9], 5: [1, 3, 5, 7, 9], 6: [1, 3, 4, 6, 7, 9] }[n] || [];
+    const d = h('div', { class: 'die ' + cls + (n === 1 ? ' one' : '') });
+    for (let i = 1; i <= 9; i++) d.appendChild(h('span', { class: pips.includes(i) ? 'pip' : '' }));
+    return d;
+  },
+  // わざスロット（1〜6）表示
+  moveStrip(mon, hl) {
+    const row = h('div', { class: 'mstrip' });
+    mon.moves.forEach((id, i) => {
+      const mv = DB.move(id);
+      const col = mv.kind === 'miss' ? '#bbb' : DB.type(mv.type).color;
+      row.appendChild(h('span', { class: 'mslot' + (hl === i + 1 ? ' hl' : '') + (mv.kind === 'miss' ? ' miss' : ''), style: { background: col }, title: `${i + 1}: ${mv.name}` }, String(i + 1)));
+    });
+    return row;
+  },
+  moveCard(id, idx, opt = {}) {
+    const mv = DB.move(id);
+    const isMiss = mv.kind === 'miss';
+    const ty = DB.type(mv.type);
+    const kindJ = { attack: 'こうげき', buff: 'のうりょく', debuff: 'のうりょく', heal: 'かいふく', inflict: 'じょうたい', miss: '—' }[mv.kind];
+    return h('div', { class: 'mcard' + (isMiss ? ' miss' : '') + (opt.cls ? ' ' + opt.cls : ''), style: { borderColor: isMiss ? '#aaa' : ty.color }, onclick: opt.onclick },
+      idx != null ? h('div', { class: 'mnum' }, h('span', null, idx)) : null,
+      h('div', { class: 'minfo' },
+        h('div', { class: 'mname' }, mv.name, isMiss ? null : UI.typeBadge(mv.type, true)),
+        isMiss ? h('div', { class: 'mdesc' }, 'この目が出ると なにもしない') :
+          h('div', { class: 'mdesc' }, h('b', null, `${kindJ}${mv.power ? ' 威力' + mv.power : ''}`), ' ', '★'.repeat(mv.tier), ' ', mv.desc)));
+  },
+};

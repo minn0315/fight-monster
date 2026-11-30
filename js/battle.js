@@ -1,0 +1,638 @@
+'use strict';
+// ===== バトル =====
+const Battle = (() => {
+  let S = null; // 現在のバトル状態
+
+  const alive = b => b && b.hp > 0 && !b.gone;
+  const nameOf = b => (b.side === 1 && S.kind === 'wild' ? 'やせいの ' : b.side === 1 && S.trainer ? 'あいての ' : '') + DB.mon(b.mon.sp).name;
+  const field = side => S.slots[side].filter(Boolean);
+  const sideEff = side => side === 0 ? S.pEff : S.eEff;
+  const heldEff = b => { const it = b.mon.held && DB.item(b.mon.held); return it ? it.effect : {}; };
+  const typesOf = b => DB.mon(b.mon.sp).types;
+
+  function mkBattler(mon, side, slot, mult = 1) {
+    const st = Eng.stats(mon);
+    const b = { mon, side, slot, stages: { atk: 0, def: 0, spd: 0 }, sashUsed: false, mult, maxHp: Math.round(st.hp * mult), hp: 0, actions: 1, enteredTurn: 0 };
+    b.hp = mult !== 1 ? Math.round(mon.hp / st.hp * b.maxHp) : mon.hp;
+    b.hp = U.clamp(b.hp, 0, b.maxHp);
+    return b;
+  }
+  function syncHp(b) { if (b.side === 0) b.mon.hp = U.clamp(Math.round(b.hp), 0, Eng.maxHp(b.mon)); }
+
+  // ---------- 描画 ----------
+  function slotEl(b) {
+    const sp = DB.mon(b.mon.sp);
+    const plate = h('div', { class: 'plate' },
+      h('div', { class: 'pname' }, h('span', { class: 'nm' }, sp.name), h('span', { class: 'lv' }, 'Lv' + b.mon.lv)),
+      h('div', { class: 'ptypes' }, sp.types.map(t => UI.typeBadge(t, true)), h('span', { class: 'pst' }), b.mon.fileus ? h('span', { class: 'fbadge' }, 'FV') : null),
+      UI.hpBar(b.hp, b.maxHp),
+      b.side === 0 ? h('div', { class: 'hpnum' }, `${Math.ceil(b.hp)}/${b.maxHp}`) : null,
+      UI.moveStrip(b.mon));
+    const img = UI.monImg(b.mon.sp, b.mult > 1 ? 176 : 144, 'bspr');
+    const wrap = h('div', { class: 'spritewrap' }, h('div', { class: 'shadow' }), img, h('div', { class: 'mvlabel' }));
+    const el = h('div', { class: 'bslot s' + b.slot + (b.side === 0 ? ' mine' : ' foe') + (sp.legendary ? ' legend' : '') }, b.side === 1 ? [plate, wrap] : [wrap, plate]);
+    el.addEventListener('mouseenter', () => showTip(b, el));
+    el.addEventListener('mouseleave', hideTip);
+    b.el = el; b.img = img; b.plate = plate;
+    refresh(b);
+    return el;
+  }
+  let tipEl = null;
+  function showTip(b, el) {
+    hideTip();
+    const sp = DB.mon(b.mon.sp);
+    const st = Eng.stats(b.mon);
+    const stg = k => b.stages[k] ? ` (${b.stages[k] > 0 ? '+' : ''}${b.stages[k]})` : '';
+    tipEl = h('div', { class: 'btip' + (b.side === 1 ? ' foe' : '') },
+      h('div', { class: 'tt' }, sp.name, ' Lv', b.mon.lv),
+      h('div', { class: 'ts' }, `こうげき ${st.atk}${stg('atk')}  ぼうぎょ ${st.def}${stg('def')}  すばやさ ${st.spd}${stg('spd')}`),
+      b.mon.held ? h('div', { class: 'ts' }, 'もちもの: ', DB.item(b.mon.held).name) : null,
+      h('div', { class: 'tmoves' }, b.mon.moves.map((id, i) => { const m = DB.move(id); return h('div', { class: m.kind === 'miss' ? 'miss' : '' }, h('b', null, i + 1), ' ', m.name, m.power ? ` (${m.power})` : '', m.kind !== 'miss' ? h('i', { style: { background: DB.type(m.type).color } }) : null); })));
+    S.root.appendChild(tipEl);
+    const r = el.getBoundingClientRect(), rr = S.root.getBoundingClientRect();
+    const sc = UI.scale || 1;
+    let x = (r.left - rr.left) / sc + r.width / sc / 2 - 130;
+    let y = b.side === 1 ? (r.bottom - rr.top) / sc - 10 : (r.top - rr.top) / sc - 200;
+    tipEl.style.left = U.clamp(x, 4, 960 - 264) + 'px'; tipEl.style.top = U.clamp(y, 4, 600 - 210) + 'px';
+  }
+  function hideTip() { if (tipEl) { tipEl.remove(); tipEl = null; } }
+
+  function refresh(b) {
+    if (!b.el) return;
+    UI.setHp(b.plate.querySelector('.hpbar'), b.hp, b.maxHp);
+    const n = b.plate.querySelector('.hpnum'); if (n) n.textContent = `${Math.max(0, Math.ceil(b.hp))}/${b.maxHp}`;
+    const st = b.plate.querySelector('.pst'); st.innerHTML = ''; if (b.mon.status) st.appendChild(UI.statusBadge(b.mon.status));
+    const stg = Object.entries(b.stages).filter(([k, v]) => v);
+    stg.forEach(([k, v]) => st.appendChild(h('span', { class: 'stg ' + (v > 0 ? 'up' : 'dn') }, { atk: 'A', def: 'B', spd: 'S' }[k] + (v > 0 ? '+' : '') + v)));
+    b.el.classList.toggle('fainted', b.hp <= 0);
+  }
+  function highlightRoll(side, n) {
+    field(side).forEach(b => {
+      const strip = b.plate.querySelector('.mstrip');
+      strip.replaceWith(UI.moveStrip(b.mon, n));
+      const lab = b.el.querySelector('.mvlabel');
+      if (n && alive(b)) { const mv = DB.move(b.mon.moves[n - 1]); lab.textContent = mv.name; lab.className = 'mvlabel show' + (mv.kind === 'miss' ? ' miss' : ''); lab.style.background = mv.kind === 'miss' ? '' : DB.type(mv.type).color; }
+      else { lab.className = 'mvlabel'; }
+    });
+  }
+  function popup(b, text, cls) {
+    if (!Settings.v.damageNum && /^\d/.test(text)) return;
+    const p = h('div', { class: 'popup ' + (cls || '') }, text);
+    b.el.querySelector('.spritewrap').appendChild(p);
+    setTimeout(() => p.remove(), 1100 / (Settings.v.battleSpeed || 1) + 200);
+  }
+  async function msg(t, wait = 650) {
+    S.msgEl.textContent = t;
+    S.msgEl.classList.remove('pop'); void S.msgEl.offsetWidth; S.msgEl.classList.add('pop');
+    await UI.bsleep(wait);
+  }
+  async function anim(el, cls, ms) {
+    if (!el) return;
+    el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls);
+    el.style.animationDuration = (ms / (Settings.v.battleSpeed || 1)) + 'ms';
+    await UI.bsleep(ms);
+    el.classList.remove(cls); el.style.animationDuration = '';
+  }
+
+  // ---------- 先攻判定 ----------
+  function speedSum(side) {
+    return field(side).filter(alive).reduce((s, b) => {
+      let v = Eng.stats(b.mon).spd * Eng.stageMult(b.stages.spd);
+      if (b.mon.status === 'paralyze') v *= .5;
+      return s + v;
+    }, 0);
+  }
+  function playerFirst() {
+    const pf = Eng.hasEff(S.pEff, 'firstStrike'), ef = Eng.hasEff(S.eEff, 'firstStrike');
+    if (pf && !ef) return true; if (ef && !pf) return false;
+    const a = speedSum(0), b = speedSum(1);
+    if (a === b) return Math.random() < .5;
+    return a > b;
+  }
+  function updateInit() {
+    const a = Math.round(speedSum(0)), b = Math.round(speedSum(1));
+    const first = S.firstCache = playerFirst();
+    S.initEl.innerHTML = '';
+    S.initEl.append(h('span', { class: first ? 'me on' : 'me' }, `あなた ${a}`), h('span', { class: 'vs' }, first ? '◀ 先攻' : '先攻 ▶'), h('span', { class: !first ? 'en on' : 'en' }, `${b} あいて`));
+  }
+
+  // ---------- サイコロ ----------
+  async function rollDie(el, fixed) {
+    Sound.se('dice');
+    el.classList.add('rolling');
+    const spins = 8;
+    for (let i = 0; i < spins; i++) {
+      el.replaceChildren(...UI.dieFace(U.ri(1, 6)).childNodes);
+      await UI.bsleep(55);
+    }
+    const n = fixed || U.ri(1, 6);
+    el.replaceChildren(...UI.dieFace(n).childNodes);
+    el.classList.toggle('one', n === 1);
+    el.classList.remove('rolling');
+    el.classList.add('landed'); setTimeout(() => el.classList.remove('landed'), 300);
+    Sound.se('diceLand');
+    el.dataset.n = n;
+    return n;
+  }
+
+  // ---------- 行動 ----------
+  function pickTargets(b, tgt, foeSide) {
+    const foes = field(foeSide).filter(alive);
+    if (!foes.length) return [];
+    if (tgt === 'all') return foes;
+    if (tgt === 'lowest') return [foes.slice().sort((x, y) => x.hp / x.maxHp - y.hp / y.maxHp)[0]];
+    if (tgt === 'random') return [U.pick(foes)];
+    const f = foes.find(x => x.slot === b.slot); if (f) return [f];
+    const adj = foes.filter(x => Math.abs(x.slot - b.slot) === 1); if (adj.length) return [U.pick(adj)];
+    return [foes.slice().sort((x, y) => Math.abs(x.slot - b.slot) - Math.abs(y.slot - b.slot))[0]];
+  }
+  function statusImmune(t, status) {
+    const ty = typesOf(t);
+    if (status === 'burn' && ty.includes('fire')) return true;
+    if (status === 'freeze' && ty.includes('ice')) return true;
+    if (status === 'poison' && (ty.includes('poison') || ty.includes('steel'))) return true;
+    if (status === 'paralyze' && ty.includes('electric')) return true;
+    for (const e of sideEff(t.side)) if (e.k === 'statusImmune' && (e.statuses || []).includes(status)) return true;
+    return false;
+  }
+  async function tryStatus(t, status, chance, silent) {
+    if (!alive(t) || t.mon.status || statusImmune(t, status)) return false;
+    if (Math.random() >= chance) return false;
+    t.mon.status = status;
+    if (status === 'sleep') t.mon.sleepT = U.ri(1, 3);
+    refresh(t);
+    popup(t, Eng.STATUS_JP[status], 'st');
+    Sound.se('debuff');
+    await msg(`${nameOf(t)}は ${Eng.STATUS_JP[status]}に なった！`, 550);
+    return true;
+  }
+  async function changeStage(t, stats) {
+    for (const k in stats) {
+      const n = stats[k];
+      const before = t.stages[k];
+      t.stages[k] = U.clamp(before + n, -6, 6);
+      const d = t.stages[k] - before;
+      refresh(t);
+      if (d === 0) { await msg(`${nameOf(t)}の ${Eng.STAT_JP[k]}は もう ${n > 0 ? 'あがらない' : 'さがらない'}！`, 450); continue; }
+      Sound.se(d > 0 ? 'buff' : 'debuff');
+      popup(t, `${Eng.STAT_JP[k]}${d > 0 ? '↑' : '↓'}`, d > 0 ? 'up' : 'dn');
+      await msg(`${nameOf(t)}の ${Eng.STAT_JP[k]}が ${Math.abs(d) >= 2 ? 'ぐーんと ' : ''}${d > 0 ? 'あがった' : 'さがった'}！`, 450);
+    }
+  }
+  async function heal(t, amt) {
+    if (!alive(t)) return;
+    const before = t.hp;
+    t.hp = Math.min(t.maxHp, t.hp + amt);
+    syncHp(t); refresh(t);
+    const d = Math.round(t.hp - before);
+    if (d > 0) popup(t, '+' + d, 'heal');
+  }
+
+  function calcDamage(b, t, mv) {
+    const us = Eng.stats(b.mon), ts = Eng.stats(t.mon);
+    const A = us.atk * Eng.stageMult(b.stages.atk) * (b.mon.status === 'burn' ? .75 : 1);
+    const D = ts.def * Eng.stageMult(t.stages.def);
+    const L = b.mon.lv;
+    const base = Math.floor((2 * L / 5 + 2) * mv.power * A / Math.max(1, D) / (DB.bal.damageDiv || 42)) + 1;
+    const eff = DB.eff(mv.type, typesOf(t));
+    const stab = typesOf(b).includes(mv.type) ? 1.5 : 1;
+    const se = sideEff(b.side), te = sideEff(t.side), he = heldEff(b);
+    let pm = Eng.sumEff(se, 'typePower', 'mult', 1, 'mul', e => e.type === mv.type) * Eng.sumEff(se, 'allPower', 'mult', 1);
+    if (he.typePower && he.typePower.type === mv.type) pm *= he.typePower.mult;
+    if (he.allPower) pm *= he.allPower;
+    const dt = Eng.sumEff(te, 'damageTaken', 'mult', 1);
+    const critN = Eng.sumEff(se, 'critUp', 'n', 0, 'add') + (he.critUp || 0) + (mv.crit ? 2 : 0);
+    const crit = Math.random() < (DB.bal.critBase || .0625) * (1 + critN);
+    const rnd = .85 + Math.random() * .15;
+    let dmg = base * stab * eff * pm * dt * rnd * (crit ? 1.5 : 1);
+    dmg = eff === 0 ? 0 : Math.max(1, Math.floor(dmg));
+    return { dmg, eff, crit };
+  }
+
+  async function hitOne(b, t, mv) {
+    const { dmg, eff, crit } = calcDamage(b, t, mv);
+    if (eff === 0) { popup(t, 'むこう', 'weak'); await msg(`${nameOf(t)}には こうかが ないようだ…`, 550); return 0; }
+    let d = dmg;
+    if (d >= t.hp) {
+      const he = heldEff(t);
+      if (he.sash && !t.sashUsed && t.hp >= t.maxHp) { t.sashUsed = true; d = t.hp - 1; S.pendingMsgs.push(`${nameOf(t)}は がんばりハチマキで もちこたえた！`); }
+      else {
+        const ch = Eng.sumEff(sideEff(t.side), 'endure', 'chance', 0, 'add');
+        if (ch > 0 && Math.random() < ch) { d = t.hp - 1; S.pendingMsgs.push(`${nameOf(t)}は ふしぎなちからで もちこたえた！`); }
+      }
+    }
+    t.hp = Math.max(0, t.hp - d); syncHp(t);
+    Sound.se(eff > 1 ? 'super' : eff < 1 ? 'weak' : 'hit');
+    anim(t.img, 'hit', 420);
+    if (eff > 1 || crit) UI.shake(S.root);
+    popup(t, String(d), (eff > 1 ? 'super' : eff < 1 ? 'weak' : '') + (crit ? ' crit' : ''));
+    refresh(t);
+    await UI.bsleep(300);
+    if (crit) await msg('きゅうしょに あたった！', 450);
+    if (eff > 1) await msg('こうかは ばつぐんだ！', 500); else if (eff < 1) await msg('こうかは いまひとつの ようだ…', 500);
+    while (S.pendingMsgs.length) await msg(S.pendingMsgs.shift(), 500);
+    return d;
+  }
+
+  async function act(b, n, extraLabel) {
+    if (!alive(b)) return;
+    const m = b.mon;
+    // 状態異常チェック
+    if (m.status === 'sleep') {
+      if ((m.sleepT || 0) > 0) { m.sleepT--; popup(b, 'Zzz', 'st'); await msg(`${nameOf(b)}は ぐうぐう ねむっている…`, 550); return; }
+      m.status = null; refresh(b); await msg(`${nameOf(b)}は めを さました！`, 450);
+    }
+    if (m.status === 'freeze') {
+      if (Math.random() < .3) { m.status = null; refresh(b); await msg(`${nameOf(b)}の こおりが とけた！`, 450); }
+      else { await msg(`${nameOf(b)}は こおって うごけない！`, 550); return; }
+    }
+    if (m.status === 'paralyze' && Math.random() < .25) { await msg(`${nameOf(b)}は からだが しびれて うごけない！`, 550); return; }
+    let mv = DB.move(m.moves[n - 1]);
+    if (mv.kind === 'miss') {
+      const ch = Math.max(Eng.sumEff(sideEff(b.side), 'missReroll', 'chance', 0, 'add'), heldEff(b).missDodge || 0);
+      const others = m.moves.filter(id => DB.move(id).kind !== 'miss');
+      if (others.length && Math.random() < ch) {
+        mv = DB.move(U.pick(others));
+        await msg(`${nameOf(b)}は ミスを ふみとどまった！`, 450);
+      } else {
+        Sound.se('miss'); popup(b, 'MISS', 'miss');
+        await anim(b.img, 'wobble', 500);
+        await msg(`${nameOf(b)}の ミス！ なにも おこらなかった…`, 500);
+        return;
+      }
+    }
+    const foeSide = 1 - b.side;
+    await msg(`${extraLabel || ''}${nameOf(b)}の ${mv.name}！`, 380);
+    if (mv.kind === 'attack') {
+      const targets = pickTargets(b, mv.target, foeSide);
+      if (!targets.length) return;
+      await anim(b.img, b.side === 0 ? 'lunge-up' : 'lunge-down', 260);
+      let total = 0;
+      for (const t of targets) {
+        if (!alive(t)) continue;
+        const d = await hitOne(b, t, mv);
+        total += d;
+        if (d > 0 && alive(t)) {
+          if (mv.status) await tryStatus(t, mv.status, mv.chance || 0);
+          if (mv.targetDebuff && Math.random() < (mv.targetDebuff.chance || 1)) await changeStage(t, { [mv.targetDebuff.stat]: mv.targetDebuff.n });
+          for (const e of sideEff(b.side)) if (e.k === 'inflictOnHit') await tryStatus(t, e.status, e.chance);
+        }
+        if (t.hp <= 0) await faint(t);
+      }
+      if (mv.drain && total > 0 && alive(b)) { await heal(b, Math.max(1, Math.floor(total * mv.drain))); await msg(`${nameOf(b)}は たいりょくを すいとった！`, 400); }
+      if (mv.recoil && total > 0 && alive(b)) {
+        const rc = Math.max(1, Math.floor(total * mv.recoil));
+        b.hp = Math.max(0, b.hp - rc); syncHp(b); refresh(b); popup(b, String(rc), 'weak');
+        await msg(`${nameOf(b)}は はんどうで ダメージを うけた！`, 450);
+        if (b.hp <= 0) await faint(b);
+      }
+    } else if (mv.kind === 'buff') {
+      const ts = mv.target === 'allies' ? field(b.side).filter(alive) : [b];
+      await anim(b.img, 'pulse', 350);
+      for (const t of ts) await changeStage(t, mv.stats || {});
+    } else if (mv.kind === 'debuff') {
+      const ts = mv.target === 'all' ? field(foeSide).filter(alive) : pickTargets(b, 'front', foeSide);
+      await anim(b.img, 'pulse', 300);
+      for (const t of ts) await changeStage(t, mv.stats || {});
+    } else if (mv.kind === 'heal') {
+      const ts = mv.target === 'allies' ? field(b.side).filter(alive) : [b];
+      Sound.se('heal');
+      for (const t of ts) await heal(t, Math.floor(t.maxHp * (mv.pct || .3)));
+      await msg(mv.target === 'allies' ? 'みかたの たいりょくが かいふくした！' : `${nameOf(b)}の たいりょくが かいふくした！`, 450);
+    } else if (mv.kind === 'inflict') {
+      const ts = mv.target === 'all' ? field(foeSide).filter(alive) : pickTargets(b, 'front', foeSide);
+      await anim(b.img, 'pulse', 300);
+      let any = false;
+      for (const t of ts) any = (await tryStatus(t, mv.status, mv.chance || 1)) || any;
+      if (!any) await msg('しかし うまく きまらなかった！', 450);
+    }
+  }
+
+  async function faint(t) {
+    if (t.fainting) return; t.fainting = true;
+    Sound.se('faint');
+    t.el.classList.add('fainting');
+    await UI.bsleep(450);
+    refresh(t);
+    await msg(`${nameOf(t)}は たおれた！`, 550);
+    t.fainting = false;
+    if (t.side === 1) {
+      S.defeated.push(t.mon);
+      t.gone = true;
+      t.el.classList.add('gone');
+      // 控えを出す
+      if (S.bench.length) {
+        const mon = S.bench.shift();
+        const nb = mkBattler(mon, 1, t.slot, S.hpMult);
+        nb.enteredTurn = S.turn;
+        applyStartStages(nb, 1);
+        S.slots[1][t.slot] = nb;
+        const el = slotEl(nb);
+        el.classList.add('enter');
+        t.el.replaceWith(el);
+        refreshBench();
+        await msg(`${S.trainer.name}は ${DB.mon(mon.sp).name}を くりだした！`, 600);
+      }
+    }
+  }
+  function applyStartStages(b, side) {
+    for (const e of sideEff(side)) if (e.k === 'startStage') b.stages[e.stat] = U.clamp(b.stages[e.stat] + e.n, -6, 6);
+    for (const e of sideEff(1 - side)) if (e.k === 'enemyStartStage') b.stages[e.stat] = U.clamp(b.stages[e.stat] + e.n, -6, 6);
+  }
+  function refreshBench() {
+    if (!S.benchEl) return;
+    S.benchEl.innerHTML = '';
+    const total = S.enemyAll.length;
+    const down = S.defeated.length + S.caught.length;
+    for (let i = 0; i < total; i++) S.benchEl.appendChild(h('span', { class: 'ball' + (i < total - down ? '' : ' down') }));
+  }
+
+  function checkEnd() {
+    const eAlive = field(1).some(alive) || S.bench.length;
+    const pAlive = field(0).some(alive);
+    if (!eAlive) return 'win';
+    if (!pAlive) return 'lose';
+    return null;
+  }
+
+  async function endOfTurn() {
+    for (const side of [0, 1]) for (const b of field(side)) {
+      if (!alive(b)) continue;
+      const s = b.mon.status;
+      if (s === 'poison' || s === 'burn') {
+        const d = Math.max(1, Math.floor(b.maxHp / (s === 'poison' ? 8 : 16)));
+        b.hp = Math.max(0, b.hp - d); syncHp(b); refresh(b); popup(b, String(d), 'st');
+        anim(b.img, 'hit', 300);
+        await msg(`${nameOf(b)}は ${Eng.STATUS_JP[s]}の ダメージを うけた！`, 450);
+        if (b.hp <= 0) { await faint(b); continue; }
+      }
+      const he = heldEff(b);
+      if (he.selfDmg) { const d = Math.max(1, Math.floor(b.maxHp * he.selfDmg)); b.hp = Math.max(0, b.hp - d); syncHp(b); refresh(b); popup(b, String(d), 'weak'); if (b.hp <= 0) { await faint(b); continue; } }
+      let hp = Eng.sumEff(sideEff(side), 'turnHeal', 'pct', 0, 'add') + (he.turnHeal || 0);
+      if (hp > 0 && b.hp < b.maxHp) await heal(b, Math.max(1, Math.floor(b.maxHp * hp)));
+    }
+    S.turn++;
+    S.turnEl.textContent = `ターン ${S.turn}`;
+  }
+
+  // ---------- コマンド ----------
+  function setCmd(buttons) {
+    S.cmdEl.innerHTML = '';
+    return new Promise(resolve => {
+      buttons.forEach(bt => {
+        if (!bt) return;
+        S.cmdEl.appendChild(h('button', { class: 'btn ' + (bt.cls || ''), disabled: bt.disabled, onclick: () => { S.cmdEl.innerHTML = ''; resolve(bt.value); } }, bt.label, bt.sub ? h('small', null, bt.sub) : null));
+      });
+    });
+  }
+
+  async function playerRoll() {
+    let fixed = null;
+    const canChoose = S.chooseLeft > 0 || S.itemChoose;
+    if (canChoose) {
+      const v = await UI.choose('サイコロの目を えらびますか？', [1, 2, 3, 4, 5, 6].map(n => ({ label: String(n), value: n })).concat([{ label: 'ふつうに ふる', value: 0, cls: 'cancel' }]), { grid: true });
+      if (v) { fixed = v; if (S.itemChoose) S.itemChoose = false; else S.chooseLeft--; }
+    }
+    let n = await rollDie(S.pDie, fixed);
+    highlightRoll(0, n);
+    while (!fixed && (S.rerollLeft > 0 || S.itemReroll)) {
+      const v = await setCmd([{ label: `${n} で いく！`, value: 'ok', cls: 'primary' }, { label: 'ふりなおす', sub: S.itemReroll ? 'どうぐ' : `のこり${S.rerollLeft}`, value: 're' }]);
+      if (v !== 're') break;
+      if (S.itemReroll) S.itemReroll = false; else S.rerollLeft--;
+      n = await rollDie(S.pDie); highlightRoll(0, n);
+    }
+    return n;
+  }
+
+  async function runSides(pRoll, eRoll) {
+    const first = playerFirst();
+    const order = first ? [0, 1] : [1, 0];
+    for (const side of order) {
+      const roll = side === 0 ? pRoll : eRoll;
+      if (roll == null) continue;
+      const actors = field(side).slice().sort((a, b) => a.slot - b.slot);
+      for (const b of actors) {
+        if (!alive(b) || b.enteredTurn === S.turn) continue;
+        if (S.slots[b.side][b.slot] !== b) continue;
+        b.el.classList.add('acting');
+        for (let a = 0; a < (b.actions || 1); a++) {
+          let n = roll, label = '';
+          if (a > 0) { n = await rollDie(S.eDie); highlightRoll(1, n); label = 'れんぞくこうどう！ '; }
+          await act(b, n, label);
+          if (checkEnd()) { b.el.classList.remove('acting'); return; }
+        }
+        b.el.classList.remove('acting');
+      }
+    }
+  }
+
+  async function useItemMenu() {
+    const run = Game.run;
+    const ids = Object.keys(run.bag).filter(id => run.bag[id] > 0 && DB.item(id) && ['heal', 'status', 'battle'].includes(DB.item(id).cat));
+    if (!ids.length) { UI.toast('つかえる どうぐが ない'); return false; }
+    const id = await UI.choose('どうぐを えらぶ', ids.map(id => { const it = DB.item(id); return { label: `${it.name} ×${run.bag[id]}`, desc: it.desc, value: id }; }), { cancel: 'もどる', cls: 'wide' });
+    if (!id) return false;
+    const it = DB.item(id), e = it.effect;
+    const hm = Eng.sumEff(S.pEff, 'healItemMult', 'mult', 1);
+    if (it.cat === 'battle') {
+      if (e.stats) { for (const b of field(0).filter(alive)) await changeStage(b, e.stats); }
+      if (e.chooseDice) { S.itemChoose = true; UI.toast('このターン サイコロの目を えらべる！'); }
+      if (e.reroll) { S.itemReroll = true; UI.toast('このターン サイコロを ふりなおせる！'); }
+    } else {
+      const targets = field(0);
+      const tid = e.all ? 1 : await UI.choose(`${it.name}を だれに つかう？`, targets.map(b => {
+        const ok = e.revive ? b.hp <= 0 : (b.hp > 0 && ((e.pct && b.hp < b.maxHp) || (e.cure && (e.cure.includes(b.mon.status) || (e.clearDebuff && Object.values(b.stages).some(v => v < 0))))));
+        return { label: `${DB.mon(b.mon.sp).name} Lv${b.mon.lv}  HP ${Math.ceil(b.hp)}/${b.maxHp}`, value: b.slot + 1, disabled: e.all ? false : !ok };
+      }), { cancel: 'もどる' });
+      if (!tid) return false;
+      const tb = e.all ? null : field(0).find(b => b.slot === tid - 1);
+      if (e.all) { for (const b of field(0).filter(alive)) await heal(b, Math.floor(b.maxHp * e.pct * hm)); }
+      else if (e.revive) { tb.hp = Math.max(1, Math.floor(tb.maxHp * Math.min(1, e.revive * hm))); syncHp(tb); tb.el.classList.remove('fainting'); refresh(tb); popup(tb, 'ふっかつ', 'heal'); }
+      else if (e.pct) await heal(tb, Math.floor(tb.maxHp * e.pct * hm));
+      if (tb && e.cure && e.cure.includes(tb.mon.status)) { tb.mon.status = null; refresh(tb); }
+      if (tb && e.clearDebuff) { for (const k in tb.stages) if (tb.stages[k] < 0) tb.stages[k] = 0; refresh(tb); }
+      Sound.se('heal');
+    }
+    run.bag[id]--; if (run.bag[id] <= 0) delete run.bag[id];
+    await msg(`${it.name}を つかった！`, 500);
+    return true;
+  }
+
+  async function tryCatch() {
+    const run = Game.run;
+    const ids = Object.keys(run.bag).filter(id => run.bag[id] > 0 && DB.item(id) && DB.item(id).cat === 'dice');
+    if (!ids.length) { UI.toast('ホカクダイスを もっていない！'); return null; }
+    const foes = field(1).filter(alive);
+    let target = foes[0];
+    const id = await UI.choose('どのダイスを なげる？', ids.map(id => {
+      const it = DB.item(id);
+      const best = Math.max(...foes.map(t => Eng.catchChance({ sp: t.mon.sp, hp: t.hp, lv: t.mon.lv, status: t.mon.status }, t.maxHp, it, { turn: S.turn, catchMult: Eng.sumEff(S.pEff, 'catchMult', 'mult', 1) })));
+      return { label: `${it.name} ×${run.bag[id]}`, desc: `${it.desc}（めやす ${Math.round(best * 100)}%）`, value: id };
+    }), { cancel: 'もどる', cls: 'wide' });
+    if (!id) return null;
+    if (foes.length > 1) {
+      const s = await UI.choose('どれを ねらう？', foes.map(t => ({ label: `${DB.mon(t.mon.sp).name} Lv${t.mon.lv}`, value: t.slot + 1 })), { cancel: 'もどる' });
+      if (!s) return null;
+      target = foes.find(t => t.slot === s - 1);
+    }
+    const it = DB.item(id);
+    run.bag[id]--; if (run.bag[id] <= 0) delete run.bag[id];
+    const chance = Eng.catchChance({ sp: target.mon.sp, hp: target.hp, lv: target.mon.lv, status: target.mon.status }, target.maxHp, it, { turn: S.turn, catchMult: Eng.sumEff(S.pEff, 'catchMult', 'mult', 1) });
+    await msg(`${it.name}を なげた！`, 400);
+    // 演出
+    const dice = h('div', { class: 'throwdice' }, UI.dieFace(6, 'cap'));
+    target.el.querySelector('.spritewrap').appendChild(dice);
+    Sound.se('dice');
+    await UI.bsleep(450);
+    target.img.classList.add('sucked');
+    await UI.bsleep(400);
+    const p = Math.pow(chance, 1 / 3);
+    let shakes = 0;
+    for (let i = 0; i < 3; i++) {
+      Sound.se('shake');
+      dice.classList.remove('wob'); void dice.offsetWidth; dice.classList.add('wob');
+      await UI.bsleep(650);
+      if (Math.random() < p) shakes++; else break;
+    }
+    if (shakes === 3) {
+      Sound.se('catch');
+      dice.classList.add('caught');
+      await msg(`やった！ ${DB.mon(target.mon.sp).name}を つかまえた！`, 1000);
+      target.gone = true;
+      target.mon.hp = Math.max(1, Math.ceil(target.hp / target.mult));
+      if (target.mult !== 1) target.mon.hp = Math.max(1, Math.ceil(Eng.maxHp(target.mon) * target.hp / target.maxHp));
+      if (it.effect.heal) { target.mon.hp = Eng.maxHp(target.mon); target.mon.status = null; }
+      if (it.effect.levelUp) { target.mon.lv = Math.min(100, target.mon.lv + it.effect.levelUp); target.mon.hp = Math.min(Eng.maxHp(target.mon), target.mon.hp + 5 * it.effect.levelUp); }
+      target.mon.status = target.mon.status === 'sleep' || target.mon.status === 'freeze' ? null : target.mon.status;
+      target.mon.sleepT = 0;
+      S.caught.push(target.mon);
+      target.el.classList.add('gone');
+      refreshBench();
+      return true;
+    }
+    dice.remove();
+    target.img.classList.remove('sucked');
+    Sound.se('cancel');
+    await msg(['ああっ！ ダイスから でてしまった！', 'あと すこしで つかまえられたのに！', 'おしい！ もうすこしだった！'][Math.min(2, shakes)], 700);
+    return false;
+  }
+
+  async function tryRun() {
+    S.runTries = (S.runTries || 0) + 1;
+    const a = speedSum(0), b = Math.max(1, speedSum(1));
+    const ch = U.clamp(.45 + (a - b) / b * .5 + S.runTries * .12, .3, .97);
+    if (Math.random() < ch) { await msg('うまく にげきれた！', 600); return true; }
+    await msg('にげられない！', 600);
+    return false;
+  }
+
+  // ---------- メインループ ----------
+  async function start(cfg) {
+    const run = Game.run;
+    const hero = DB.heroMap[run.hero];
+    S = {
+      kind: cfg.kind, trainer: cfg.trainer || null, turn: 1, defeated: [], caught: [], pendingMsgs: [],
+      pEff: Eng.effList(hero), eEff: (cfg.trainer && cfg.trainer.effects) || [],
+      hpMult: cfg.hpMult || 1, slots: [[null, null, null], [null, null, null]], bench: [], enemyAll: cfg.enemies.slice(),
+      rerollLeft: Eng.sumEff(Eng.effList(hero), 'reroll', 'n', 0, 'add'), chooseLeft: Eng.sumEff(Eng.effList(hero), 'chooseDice', 'n', 0, 'add'),
+      itemChoose: false, itemReroll: false,
+    };
+    // 配置
+    run.party.forEach(mon => { const b = mkBattler(mon, 0, mon.slot ?? 0); S.slots[0][b.slot] = b; });
+    const en = cfg.enemies.slice();
+    const onField = en.splice(0, 3);
+    S.bench = en;
+    const layout = onField.length === 1 ? [1] : onField.length === 2 ? (Math.random() < .5 ? [0, 1] : [1, 2]) : [0, 1, 2];
+    onField.forEach((mon, i) => { const b = mkBattler(mon, 1, layout[i], S.hpMult); if (cfg.actions) b.actions = cfg.actions; S.slots[1][b.slot] = b; });
+    for (const b of field(0)) applyStartStages(b, 0);
+    for (const b of field(1)) applyStartStages(b, 1);
+    // 図鑑 seen
+    const dex = Save.dex(); cfg.enemies.forEach(m => dex.seen[m.sp] = 1); Save.saveDex(dex);
+
+    // DOM
+    const theme = DB.data.stages[run.stage - 1].theme;
+    const root = h('div', { class: 'battle th-' + theme + (cfg.kind === 'legend' ? ' legendbg' : '') });
+    S.root = root;
+    const eRow = h('div', { class: 'brow foe' }), pRow = h('div', { class: 'brow mine' });
+    for (let i = 0; i < 3; i++) {
+      eRow.appendChild(S.slots[1][i] ? slotEl(S.slots[1][i]) : h('div', { class: 'bslot empty s' + i }));
+      pRow.appendChild(S.slots[0][i] ? slotEl(S.slots[0][i]) : h('div', { class: 'bslot empty s' + i }));
+    }
+    S.pDie = UI.dieFace(1, 'pdie'); S.eDie = UI.dieFace(1, 'edie');
+    S.initEl = h('div', { class: 'initbar' });
+    S.turnEl = h('div', { class: 'turnlbl' }, 'ターン 1');
+    const mid = h('div', { class: 'bmid' },
+      h('div', { class: 'dieBox me' }, h('span', null, 'あなた'), S.pDie),
+      h('div', { class: 'midinfo' }, S.turnEl, S.initEl),
+      h('div', { class: 'dieBox en' }, S.eDie, h('span', null, 'あいて')));
+    S.msgEl = h('div', { class: 'bmsg' });
+    S.cmdEl = h('div', { class: 'bcmd' });
+    const top = [];
+    if (S.trainer) {
+      S.benchEl = h('div', { class: 'benchballs' });
+      top.push(h('div', { class: 'tcard' }, h('img', { src: S.trainer.portraitUrl }), h('div', null, h('small', null, S.trainer.title), h('b', null, S.trainer.name), S.benchEl),
+        S.trainer.ability ? h('div', { class: 'tabil', title: S.trainer.ability.desc }, '★', S.trainer.ability.name) : null));
+    }
+    const heroCard = h('div', { class: 'hcard', title: hero.ability.desc }, h('img', { src: Sprites.portraitURL(hero) }), h('div', null, h('b', null, hero.name), h('small', null, '★' + hero.ability.name)));
+    root.append(h('div', { class: 'bfield' }, top, eRow, mid, pRow, heroCard), h('div', { class: 'bbottom' }, S.msgEl, S.cmdEl));
+    UI.setScreen(root, 'scr-battle');
+    refreshBench();
+    Sound.playBgm(cfg.bgm || 'battle');
+
+    // 開始メッセージ
+    if (cfg.kind === 'wild') await msg(`あっ！ やせいの ${onField.map(m => DB.mon(m.sp).name).join('と ')}が とびだしてきた！`, 900);
+    else if (cfg.kind === 'legend') await msg(`${DB.mon(onField[0].sp).name}が たちはだかる！`, 900);
+    else await msg(`${S.trainer.title}の ${S.trainer.name}が しょうぶを しかけてきた！`, 900);
+    if (S.pEff.some(e => e.k === 'startStage' || e.k === 'enemyStartStage')) await msg(`${hero.name}の とくせい「${hero.ability.name}」が はつどう！`, 600);
+    if (S.eEff.some(e => e.k === 'startStage' || e.k === 'enemyStartStage')) await msg(`${S.trainer.name}の とくせい「${S.trainer.ability.name}」が はつどう！`, 600);
+    [...field(0), ...field(1)].forEach(refresh);
+
+    let result = null;
+    let itemUsed = false;
+    while (!result) {
+      updateInit();
+      highlightRoll(0, 0); highlightRoll(1, 0);
+      S.msgEl.textContent = 'どうする？';
+      const canCatch = cfg.canCatch;
+      const v = await setCmd([
+        { label: '🎲 サイコロを ふる', value: 'roll', cls: 'primary big' },
+        { label: 'どうぐ', value: 'item', disabled: itemUsed, sub: itemUsed ? 'このターンは つかった' : '1ターン1かい' },
+        canCatch ? { label: 'ホカクダイス', value: 'catch', cls: 'catch' } : null,
+        cfg.canRun ? { label: 'にげる', value: 'run', cls: 'cancel' } : null,
+      ]);
+      if (v === 'item') { const used = await useItemMenu(); if (used) itemUsed = true; continue; }
+      let pRoll = null, skipPlayer = false;
+      if (v === 'run') { if (await tryRun()) { result = 'ran'; break; } skipPlayer = true; }
+      if (v === 'catch') {
+        const r = await tryCatch();
+        if (r === null) continue;
+        if (checkEnd() === 'win') { result = 'win'; break; }
+        skipPlayer = true;
+      }
+      if (!skipPlayer) pRoll = await playerRoll();
+      const eRoll = await rollDie(S.eDie); highlightRoll(1, eRoll);
+      await UI.bsleep(250);
+      await runSides(pRoll, eRoll);
+      result = checkEnd();
+      if (result) break;
+      await endOfTurn();
+      result = checkEnd();
+      itemUsed = false; S.itemChoose = false; S.itemReroll = false;
+    }
+    hideTip();
+    // 後処理
+    for (const b of field(0)) { syncHp(b); if (b.mon.status === 'sleep' || b.mon.status === 'freeze') b.mon.status = null; b.mon.sleepT = 0; }
+    if (result === 'win') {
+      Sound.stopBgm();
+      Sound.se('victory');
+      if (S.kind === 'wild') await msg('やせいの ファイモンとの しょうぶに かった！', 900);
+      else if (S.kind === 'legend') await msg('でんせつの ファイモンを しずめた！', 900);
+      else await msg(`${S.trainer.name}との しょうぶに かった！`, 900);
+    } else if (result === 'lose') {
+      await msg('てもちの ファイモンが ぜんめつした…', 1200);
+    }
+    return { result, defeated: S.defeated, caught: S.caught, kind: S.kind, msg };
+  }
+
+  return { start, get state() { return S; } };
+})();

@@ -1,0 +1,174 @@
+'use strict';
+// ===== ゲームロジック（UI非依存） =====
+const Eng = {
+  STAT_JP: { hp: 'たいりょく', atk: 'こうげき', def: 'ぼうぎょ', spd: 'すばやさ' },
+  STATUS_JP: { poison: 'どく', burn: 'やけど', paralyze: 'まひ', sleep: 'ねむり', freeze: 'こおり' },
+  STATUS_COL: { poison: '#A33EA1', burn: '#EE8130', paralyze: '#D4A800', sleep: '#7A7A8C', freeze: '#4CB8C4' },
+  LEARN_W: { 0: 0, 1: 100, 2: 45, 3: 18, 4: 7, 5: 2.5 },
+
+  // ---------- ステータス ----------
+  stats(mon) {
+    const sp = DB.mon(mon.sp); const L = mon.lv; const b = sp.base;
+    const s = {
+      hp: Math.floor(b.hp * 2 * L / 100) + L + 10,
+      atk: Math.floor(b.atk * 2 * L / 100) + 5,
+      def: Math.floor(b.def * 2 * L / 100) + 5,
+      spd: Math.floor(b.spd * 2 * L / 100) + 5,
+    };
+    if (mon.own) { const k = DB.bal.ownStatMult ?? 1.25; for (const x in s) s[x] = Math.floor(s[x] * k); } // トレーナーボーナス
+    const it = mon.held && DB.item(mon.held);
+    if (it && it.effect.statMult) for (const k in it.effect.statMult) s[k] = Math.floor(s[k] * it.effect.statMult[k]);
+    return s;
+  },
+  maxHp(mon) { return Eng.stats(mon).hp; },
+  expMultStage(sp) {
+    if (sp.legendary) return 1.8;
+    let n = 0, cur = sp.id; while (DB.prevo[cur] && n < 5) { n++; cur = DB.prevo[cur]; }
+    if (n === 0) return sp.evo ? 1 : 1.2;
+    return 1 + n * .35;
+  },
+  expToNext(mon) {
+    const sp = DB.mon(mon.sp);
+    return Math.floor((4 * mon.lv + 15 + mon.lv * mon.lv / 22) * Eng.expMultStage(sp));
+  },
+
+  // ---------- 個体生成 ----------
+  learnWeight(tier, lv) { return (Eng.LEARN_W[tier] || 1) * (1 + lv * .025 * tier); },
+  genMoves(spId, lv, missCount) {
+    const sp = DB.mon(spId);
+    const pool = sp.learnset.map(id => DB.move(id)).filter(m => m && m.id !== 'miss');
+    const n = 6 - missCount;
+    const chosen = [];
+    let avail = pool.slice();
+    for (let i = 0; i < n; i++) {
+      if (!avail.length) avail = pool.slice();
+      if (!avail.length) break;
+      const m = U.weighted(avail, x => Eng.learnWeight(x.tier, lv) * (sp.types.includes(x.type) ? 1.6 : 1) * (x.kind === 'attack' ? 1 : .3));
+      chosen.push(m.id); avail = avail.filter(x => x !== m);
+    }
+    while (chosen.length < 6) chosen.push('miss');
+    // ミスはランダムな位置に
+    return U.shuffle(chosen);
+  },
+  createMon(spId, lv, opt = {}) {
+    lv = U.clamp(Math.round(lv), 1, 100);
+    const sp = DB.mon(spId);
+    const mon = { uid: U.uid(), sp: spId, lv, exp: 0, hp: 1, moves: null, held: null, status: null, fileus: false };
+    mon.moves = Eng.genMoves(spId, lv, opt.miss != null ? opt.miss : 2);
+    mon.hp = Eng.maxHp(mon);
+    if (opt.held) mon.held = opt.held;
+    return mon;
+  },
+  normalizeSpecies(spId, lv, allowStay = false) {
+    let cur = spId, g = 0;
+    while (g++ < 5) {
+      const m = DB.mon(cur);
+      if (m && m.evo && m.evo.to && DB.mon(m.evo.to) && lv >= m.evo.level) {
+        if (allowStay && Math.random() < .15) break;
+        cur = m.evo.to;
+      } else break;
+    }
+    g = 0;
+    while (g++ < 5) {
+      const pv = DB.prevo[cur];
+      if (pv && lv < DB.mon(pv).evo.level) cur = pv; else break;
+    }
+    return cur;
+  },
+
+  // ---------- わざ習得 ----------
+  randomLearn(mon) {
+    const sp = DB.mon(mon.sp);
+    let pool = sp.learnset.map(id => DB.move(id)).filter(m => m && m.id !== 'miss' && !mon.moves.includes(m.id));
+    if (!pool.length) pool = sp.learnset.map(id => DB.move(id)).filter(m => m && m.id !== 'miss');
+    if (!pool.length) return null;
+    const m = U.weighted(pool, x => Eng.learnWeight(x.tier, mon.lv) * (x.kind === 'attack' ? 1 : .5));
+    const needMiss = Math.random() < (m.missRisk || 0);
+    return { move: m.id, needMiss };
+  },
+
+  // ---------- 経験値 ----------
+  // 返り値: [{mon, gained, levels:[{from,to,diff}]}]
+  expGain(defeated, participant, kind, mult) {
+    const sp = DB.mon(defeated.sp);
+    const E = defeated.lv, Pl = participant.lv;
+    let g = (sp.expYield || 25) * (E + 6) / 8;
+    if (kind !== 'wild') g *= 1.5;
+    g *= Math.pow((2 * E + 10) / (E + Pl + 10), 2.5);
+    g *= mult;
+    return Math.max(1, Math.floor(g));
+  },
+
+  // ---------- 捕獲 ----------
+  catchChance(target, maxHp, dice, ctx) {
+    const sp = DB.mon(target.sp);
+    const e = dice.effect || {};
+    if (e.mult >= 999) return 1;
+    const base = sp.legendary ? .07 : ({ 1: .85, 2: .65, 3: .48, 4: .32, 5: .2 }[sp.rarity] || .5);
+    let m = e.mult || 1;
+    if (e.types && sp.types.some(t => e.types.includes(t))) m *= e.typeMult || 3;
+    if (e.quickMult && ctx.turn === 1) m *= e.quickMult;
+    if (e.pinchMult && target.hp / maxHp <= .25) m *= e.pinchMult;
+    if (e.rareMult && sp.rarity >= 4) m *= e.rareMult;
+    const hpF = 1 - .7 * (target.hp / maxHp);
+    let st = 1;
+    if (target.status === 'sleep' || target.status === 'freeze') st = 2; else if (target.status) st = 1.5;
+    const lvF = U.clamp(1.15 - target.lv / 120, .55, 1.15);
+    return U.clamp(base * m * hpF * st * lvF * (ctx.catchMult || 1) * (DB.bal.catchMult || 1), 0, 1);
+  },
+
+  // ---------- 野生・トレーナー生成 ----------
+  RAR_W: { 1: 40, 2: 28, 3: 16, 4: 8, 5: 3 },
+  pickWild(stage, progress, opt = {}) {
+    const st = DB.data.stages[stage - 1];
+    const lvBase = st.lv[0] + (st.lv[1] - st.lv[0]) * progress;
+    const lv = Math.max(2, Math.round(lvBase + U.ri(-1, 2)));
+    const pool = DB.data.monsters.filter(m => !m.legendary && !DB.prevo[m.id]);
+    const useStageTypes = Math.random() < .88;
+    let cand = useStageTypes ? pool.filter(m => m.types.some(t => st.wildTypes.includes(t))) : pool;
+    if (!cand.length) cand = pool;
+    const rb = opt.rareBoost || 0;
+    const single = m => !m.evo && !DB.prevo[m.id];
+    const sp = U.weighted(cand, m => Eng.RAR_W[m.rarity] * (1 + rb * (m.rarity - 1)) * (single(m) ? (stage === 1 ? .25 : .7) : 1));
+    const id = Eng.normalizeSpecies(sp.id, lv, true);
+    const L = lv + (opt.lvBonus || 0) - (single(sp) && stage === 1 ? 1 : 0);
+    return Eng.createMon(id, Math.max(2, L), { miss: U.ri(2, 4) });
+  },
+  teamFromList(list, lv, miss, spread = 0) {
+    return list.map((id, i) => {
+      const L = lv - spread + Math.round(i * spread / Math.max(1, list.length - 1)) + (i === list.length - 1 ? 1 : 0);
+      return Eng.createMon(Eng.normalizeSpecies(id, L), L, { miss });
+    });
+  },
+  genCommonTrainer(stage, progress, strong) {
+    const d = DB.data;
+    const cls = U.pick(d.trainerClasses);
+    const st = d.stages[stage - 1];
+    const lv = Math.round(st.lv[0] + (st.lv[1] - st.lv[0]) * progress) + (strong ? 2 : 0);
+    const types = cls.types && cls.types.length ? cls.types : U.shuffle(d.types.map(t => t.id)).slice(0, 2);
+    const pool = d.monsters.filter(m => !m.legendary && !DB.prevo[m.id] && m.types.some(t => types.includes(t)));
+    const n = stage === 1 ? (progress < .3 ? 1 : progress < .6 ? U.ri(1, 2) : 2) : U.ri(2, 3);
+    const team = [];
+    for (let i = 0; i < n; i++) {
+      const sp = U.weighted(pool.length ? pool : d.monsters.filter(m => !m.legendary), m => Eng.RAR_W[m.rarity]);
+      const L = Math.max(2, lv + U.ri(-2, 0));
+      team.push(Eng.createMon(Eng.normalizeSpecies(sp.id, L), L, { miss: DB.bal.missCountTrainer }));
+    }
+    const name = U.pick(d.trainerNames[cls.gender] || d.trainerNames.m);
+    return {
+      name, title: cls.title, gender: cls.gender, type: types[0], portrait: { seed: U.ri(1, 1e9) },
+      intro: U.pick(d.trainerLines.intro), lose: U.pick(d.trainerLines.lose), team, effects: [],
+    };
+  },
+
+  // ---------- アビリティ効果 ----------
+  effList(src) { return (src && src.ability && src.ability.effects) || []; },
+  sumEff(list, k, field, init, op = 'mul', filter) {
+    let v = init;
+    for (const e of list) if (e.k === k && (!filter || filter(e))) v = op === 'mul' ? v * (e[field] ?? 1) : v + (e[field] ?? 0);
+    return v;
+  },
+  hasEff(list, k) { return list.some(e => e.k === k); },
+
+  stageMult(n) { return n >= 0 ? (2 + n) / 2 : 2 / (2 - n); },
+};
