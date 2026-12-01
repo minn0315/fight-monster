@@ -12,7 +12,7 @@ const Screens = {
       h('div', { class: 'piabil' }, h('div', { class: 'pin' }, '★ とくせい「', ab.name, '」'), h('p', null, ab.desc),
         h('ul', null, (ab.effects || []).map(e => h('li', null, Eng.effText(e))))),
       opt.team && opt.team.length ? h('div', { class: 'piteam' }, h('b', null, 'てもち'), h('div', { class: 'pimons' }, opt.team.map(m => h('div', { class: 'pimon' + (m.hp <= 0 ? ' down' : '') },
-        UI.monImg(m.sp, 56), h('small', null, `${DB.mon(m.sp).name} Lv${m.lv}`), h('div', null, DB.mon(m.sp).types.map(t => UI.typeBadge(t, true))))))) : null,
+        UI.monImg(m, 56), h('small', null, `${DB.mon(m.sp).name} Lv${m.lv}`), h('div', null, DB.mon(m.sp).types.map(t => UI.typeBadge(t, true))))))) : null,
       opt.teamHidden ? h('p', { class: 'muted' }, `てもち: ${opt.teamHidden}体（くわしくは たたかって たしかめよう）`) : null);
     return UI.modal(body, { title: opt.hero ? 'しゅじんこうの のうりょく' : 'あいての のうりょく', closable: true, cls: 'wide' });
   },
@@ -140,7 +140,7 @@ const Screens = {
       const bar = (k, v) => h('div', { class: 'statrow' }, h('span', null, Eng.STAT_JP[k]), h('div', { class: 'sbar' }, h('i', { style: { width: Math.min(100, v / 1.6) + '%' } })), h('b', null, v));
       const chain = DB.evoChain(m.id);
       detail.append(
-        h('div', { class: 'dexhead' }, UI.monImg(m.id, 160)),
+        h('div', { class: 'dexhead' }, UI.monImg(m.id, 160), (dex.shiny || {})[m.id] ? h('div', { class: 'dexshiny' }, UI.monImg(m.id, 80, '', false, { shiny: true }), h('small', null, '★いろちがい')) : null),
         h('h3', null, `No.${String(m.no).padStart(3, '0')} ${m.name}`, m.legendary ? h('span', { class: 'legtag' }, 'でんせつ') : null),
         h('div', { class: 'dtypes' }, m.types.map(t => UI.typeBadge(t)), h('span', { class: 'rar' }, 'レア度 ', UI.stars(m.rarity))),
         h('p', { class: 'ddesc' }, m.desc),
@@ -166,7 +166,7 @@ const Screens = {
     dex.hof.slice().reverse().forEach((r, i) => {
       const hero = DB.heroMap[r.hero];
       body.appendChild(h('div', { class: 'hofrow' }, h('b', null, `#${dex.hof.length - i}`), h('span', null, r.date), hero ? h('img', { src: Sprites.portraitURL(hero), class: 'hofp' }) : null,
-        r.party.map(p => DB.mon(p.sp) ? h('div', { class: 'hofm' }, UI.monImg(p.sp, 48), h('small', null, `${DB.mon(p.sp).name} Lv${p.lv}`)) : null)));
+        r.party.map(p => DB.mon(p.sp) ? h('div', { class: 'hofm' }, UI.monImg(p, 48), h('small', null, `${DB.mon(p.sp).name} Lv${p.lv}`)) : null)));
     });
     UI.modal(body, { title: 'でんどういり', closable: true, cls: 'wide' });
   },
@@ -207,8 +207,9 @@ const Screens = {
     const held = mon.held ? DB.item(mon.held) : null;
     box.append(
       h('div', { class: 'mdleft' },
-        UI.monImg(mon.sp, 144),
-        h('h3', null, sp.name, h('small', null, ' Lv', mon.lv)),
+        UI.monImg(mon, 144),
+        h('h3', null, sp.name, mon.shiny ? h('span', { class: 'shinymark', title: 'いろちがい：のうりょくが すこし たかく、ほんらい おぼえない わざも おぼえる' }, '★') : null, h('small', null, ' Lv', mon.lv)),
+        mon.shiny ? h('div', { class: 'shinynote' }, '★ いろちがい：のうりょく UP・ほかの タイプの わざも おぼえる') : null,
         h('div', null, sp.types.map(t => UI.typeBadge(t)), mon.status ? UI.statusBadge(mon.status) : null, mon.fileus ? h('span', { class: 'fbadge big', title: 'ファイルス感染中：経験値1.2倍' }, 'ファイルス') : null),
         UI.hpBar(mon.hp, st.hp, true), h('div', { class: 'hpnum' }, `HP ${mon.hp} / ${st.hp}`),
         h('div', { class: 'expbar' }, h('span', null, 'EXP'), h('div', { class: 'track' }, h('i', { style: { width: (mon.exp / need * 100) + '%' } })), h('small', null, `${mon.exp}/${need}`)),
@@ -261,7 +262,7 @@ const Screens = {
               draw();
             },
           }, h('div', { class: 'flab' }, lab),
-            mon ? [UI.monImg(mon.sp, 72), h('div', { class: 'fname' }, DB.mon(mon.sp).name), h('div', { class: 'flv' }, 'Lv' + mon.lv), UI.hpBar(mon.hp, Eng.maxHp(mon)), UI.moveStrip(mon)] : h('div', { class: 'fempty' }, 'あき'));
+            mon ? [UI.monImg(mon, 72), h('div', { class: 'fname' }, DB.mon(mon.sp).name), h('div', { class: 'flv' }, 'Lv' + mon.lv), UI.hpBar(mon.hp, Eng.maxHp(mon)), UI.moveStrip(mon)] : h('div', { class: 'fempty' }, 'あき'));
           form.appendChild(card);
         });
         body.appendChild(h('div', { class: 'formwrap' }, h('div', { class: 'enemyhint' }, '▲ 相手がわ（正面の 相手を こうげき）'), form));
@@ -353,7 +354,7 @@ const Screens = {
       const draw = () => {
         body.innerHTML = '';
         body.append(h('div', { class: 'nurse' }, h('div', { class: 'nurseicon' }, '✚'), h('p', null, healed ? 'おまちどうさま！ あなたの ファイモンは げんきに なりましたよ！' : 'ファイモンセンターへ ようこそ！ ファイモンを かいふく しますか？')),
-          h('div', { class: 'cparty' }, run.party.slice().sort((a, b) => a.slot - b.slot).map(p => h('div', { class: 'cmon' + (p.hp <= 0 ? ' fainted' : '') }, UI.monImg(p.sp, 64), h('small', null, DB.mon(p.sp).name), UI.hpBar(p.hp, Eng.maxHp(p)), p.fileus ? h('span', { class: 'fbadge' }, 'ファイルス') : null))),
+          h('div', { class: 'cparty' }, run.party.slice().sort((a, b) => a.slot - b.slot).map(p => h('div', { class: 'cmon' + (p.hp <= 0 ? ' fainted' : '') }, UI.monImg(p, 64), h('small', null, DB.mon(p.sp).name), UI.hpBar(p.hp, Eng.maxHp(p)), p.fileus ? h('span', { class: 'fbadge' }, 'ファイルス') : null))),
           h('div', { class: 'cbtns' },
             h('button', {
               class: 'btn primary', disabled: healed, onclick: async () => {

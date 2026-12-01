@@ -15,6 +15,7 @@ const Eng = {
       def: Math.floor(b.def * 2 * L / 100) + 5,
       spd: Math.floor(b.spd * 2 * L / 100) + 5,
     };
+    if (mon.shiny) { const k = DB.bal.shinyStatMult ?? 1.12; for (const x in s) s[x] = Math.floor(s[x] * k); } // 色違いボーナス
     if (mon.own) { const k = DB.bal.ownStatMult ?? 1.25; for (const x in s) s[x] = Math.floor(s[x] * k); } // トレーナーボーナス
     const it = mon.held && DB.item(mon.held);
     if (it && it.effect.statMult) for (const k in it.effect.statMult) s[k] = Math.floor(s[k] * it.effect.statMult[k]);
@@ -33,10 +34,24 @@ const Eng = {
   },
 
   // ---------- 個体生成 ----------
+  // 色違いは本来覚えられない技（ほかのタイプの技）も候補に入る
+  learnPool(mon) {
+    const sp = DB.mon(mon.sp);
+    const base = sp.learnset.map(id => DB.move(id)).filter(m => m && m.id !== 'miss');
+    if (!mon.shiny) return base;
+    if (!mon.xpool) {
+      const own = new Set(sp.learnset);
+      const others = DB.data.moves.filter(m => m.id !== 'miss' && !own.has(m.id));
+      mon.xpool = U.shuffle(others).slice(0, DB.bal.shinyExtraMoves ?? 14).map(m => m.id);
+    }
+    return base.concat(mon.xpool.map(id => DB.move(id)).filter(Boolean));
+  },
+  isExtraMove(mon, id) { return !!(mon.shiny && !DB.mon(mon.sp).learnset.includes(id)); },
+  rollShiny(bonus = 1) { return Math.random() < (DB.bal.shinyRate ?? 1 / 128) * bonus; },
   learnWeight(tier, lv) { return (Eng.LEARN_W[tier] || 1) * (1 + lv * .025 * tier); },
-  genMoves(spId, lv, missCount) {
+  genMoves(spId, lv, missCount, mon) {
     const sp = DB.mon(spId);
-    const pool = sp.learnset.map(id => DB.move(id)).filter(m => m && m.id !== 'miss');
+    const pool = mon ? Eng.learnPool(mon) : sp.learnset.map(id => DB.move(id)).filter(m => m && m.id !== 'miss');
     const n = 6 - missCount;
     const chosen = [];
     let avail = pool.slice();
@@ -54,7 +69,8 @@ const Eng = {
     lv = U.clamp(Math.round(lv), 1, 100);
     const sp = DB.mon(spId);
     const mon = { uid: U.uid(), sp: spId, lv, exp: 0, hp: 1, moves: null, held: null, status: null, fileus: false };
-    mon.moves = Eng.genMoves(spId, lv, opt.miss != null ? opt.miss : 2);
+    if (opt.shiny) mon.shiny = true;
+    mon.moves = Eng.genMoves(spId, lv, opt.miss != null ? opt.miss : 2, mon);
     mon.hp = Eng.maxHp(mon);
     if (opt.held) mon.held = opt.held;
     return mon;
@@ -78,9 +94,9 @@ const Eng = {
 
   // ---------- わざ習得 ----------
   randomLearn(mon) {
-    const sp = DB.mon(mon.sp);
-    let pool = sp.learnset.map(id => DB.move(id)).filter(m => m && m.id !== 'miss' && !mon.moves.includes(m.id));
-    if (!pool.length) pool = sp.learnset.map(id => DB.move(id)).filter(m => m && m.id !== 'miss');
+    const all = Eng.learnPool(mon);
+    let pool = all.filter(m => !mon.moves.includes(m.id));
+    if (!pool.length) pool = all;
     if (!pool.length) return null;
     const m = U.weighted(pool, x => Eng.learnWeight(x.tier, mon.lv) * (x.kind === 'attack' ? 1 : .5));
     const needMiss = Math.random() < (m.missRisk || 0);
@@ -132,7 +148,7 @@ const Eng = {
     const sp = U.weighted(cand, m => Eng.RAR_W[m.rarity] * (1 + rb * (m.rarity - 1)) * (single(m) ? (stage === 1 ? .25 : .7) : 1));
     const id = Eng.normalizeSpecies(sp.id, lv, true);
     const L = lv + (opt.lvBonus || 0) - (single(sp) && stage === 1 ? 1 : 0);
-    return Eng.createMon(id, Math.max(2, L), { miss: U.ri(2, 4) });
+    return Eng.createMon(id, Math.max(2, L), { miss: U.ri(2, 4), shiny: Eng.rollShiny(opt.shinyBonus || 1) });
   },
   teamFromList(list, lv, miss, spread = 0) {
     return list.map((id, i) => {
@@ -140,8 +156,23 @@ const Eng = {
       return Eng.createMon(Eng.normalizeSpecies(id, L), L, { miss });
     });
   },
-  genCommonTrainer(stage, progress, strong) {
+  genCommonTrainer(stage, progress, strong, org) {
     const d = DB.data;
+    // ステージ2〜3では 悪の組織の したっぱ が出てくる
+    if (org && org.grunts && org.grunts.length && (stage === 2 || stage === 3) && Math.random() < (d.balance.gruntRate ?? .3)) {
+      const g = U.pick(org.grunts);
+      const st = d.stages[stage - 1];
+      const lv = Math.round(st.lv[0] + (st.lv[1] - st.lv[0]) * progress) + (strong ? 2 : 0);
+      const pool = d.monsters.filter(m => !m.legendary && !DB.prevo[m.id] && m.types.some(t => org.types.includes(t)));
+      const team = [];
+      for (let i = 0, n = U.ri(2, 3); i < n; i++) {
+        const sp = U.weighted(pool, m => Eng.RAR_W[m.rarity]); const L = Math.max(2, lv + U.ri(-2, 0));
+        team.push(Eng.createMon(Eng.normalizeSpecies(sp.id, L), L, { miss: DB.bal.missCountTrainer }));
+      }
+      return { name: 'したっぱ', title: `${org.org}`, gender: g.gender, type: org.types[0], portrait: g.portrait, role: 'exec',
+        intro: U.pick([`${org.org}の じゃまを する きか！`, 'ボスの めいれいだ！ ここは とおさないよ！', 'こどもは おうちに かえりな！']),
+        lose: U.pick(['ちっ… かんぶに ほうこくだ！', 'うそでしょ… したっぱとはいえ まけるなんて…', 'おぼえてろよ！']), team, effects: [] };
+    }
     const cls = U.pick(d.trainerClasses);
     const st = d.stages[stage - 1];
     const lv = Math.round(st.lv[0] + (st.lv[1] - st.lv[0]) * progress) + (strong ? 2 : 0);

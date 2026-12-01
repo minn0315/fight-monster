@@ -297,6 +297,7 @@ const Sound = (() => {
     whoosh: () => noiseHit(seBus, now(), .3, .2, 900, 5000, .1),
     pop: () => { const t = now(); const g = out(seBus, .08, t, .002, .08, .05, .1); const o = osc('sine', 500, t, t + .14, g); o.frequency.exponentialRampToValueAtTime(1400, t + .08); },
     step: () => noiseHit(seBus, now(), .04, .12, 300, 1800, 0),
+    shiny: () => { const t = now(); [88, 95, 100, 95, 100, 107].forEach((n, i) => INST.bell(seBus, t + i * .06, mtof(n), .25, .05)); },
     itemget: () => jingle([[79, 1], [84, 1], [88, 1], [91, 3, 4]], 'brass', 320, .09),
   };
   function se(key) {

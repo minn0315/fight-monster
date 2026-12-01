@@ -23,12 +23,12 @@ const Battle = (() => {
   function slotEl(b) {
     const sp = DB.mon(b.mon.sp);
     const plate = h('div', { class: 'plate' },
-      h('div', { class: 'pname' }, h('span', { class: 'nm' }, sp.name), h('span', { class: 'lv' }, 'Lv' + b.mon.lv)),
+      h('div', { class: 'pname' }, h('span', { class: 'nm' }, sp.name, b.mon.shiny ? h('span', { class: 'shinymark', title: 'いろちがい' }, '★') : null), h('span', { class: 'lv' }, 'Lv' + b.mon.lv)),
       h('div', { class: 'ptypes' }, sp.types.map(t => UI.typeBadge(t, true)), h('span', { class: 'pst' }), b.mon.fileus ? h('span', { class: 'fbadge' }, 'FV') : null),
       UI.hpBar(b.hp, b.maxHp),
       b.side === 0 ? h('div', { class: 'hpnum' }, `${Math.ceil(b.hp)}/${b.maxHp}`) : null,
       UI.moveStrip(b.mon));
-    const img = UI.monImg(b.mon.sp, b.mult > 1 ? 192 : 128, 'bspr', b.side === 0);
+    const img = UI.monImg(b.mon, b.mult > 1 ? 192 : 128, 'bspr', b.side === 0, { back: b.side === 0 });
     const wrap = h('div', { class: 'spritewrap' }, h('div', { class: 'shadow' }), img, h('div', { class: 'mvlabel' }));
     const el = h('div', { class: 'bslot s' + b.slot + (b.side === 0 ? ' mine' : ' foe') + (sp.legendary ? ' legend' : '') }, b.side === 1 ? [plate, wrap] : [wrap, plate]);
     el.addEventListener('mouseenter', () => showTip(b, el));
@@ -588,7 +588,7 @@ const Battle = (() => {
     for (const b of field(0)) applyStartStages(b, 0);
     for (const b of field(1)) applyStartStages(b, 1);
     // 図鑑 seen
-    const dex = Save.dex(); cfg.enemies.forEach(m => dex.seen[m.sp] = 1); Save.saveDex(dex);
+    const dex = Save.dex(); dex.shiny = dex.shiny || {}; cfg.enemies.forEach(m => { dex.seen[m.sp] = 1; if (m.shiny) dex.shiny[m.sp] = 1; }); Save.saveDex(dex);
 
     // DOM
     const theme = DB.data.stages[run.stage - 1].theme;
@@ -631,7 +631,7 @@ const Battle = (() => {
     let trImg = null;
     if (S.trainer) { trImg = h('img', { class: 'itrainer', src: Sprites.trainerURL(S.trainer) }); layer.appendChild(trImg); }
     fieldEl.appendChild(layer);
-    const show = (b, cls) => { b.el.classList.add('shown', cls); Sound.cry && Sound.cry(DB.mon(b.mon.sp)); };
+    const show = (b, cls) => { b.el.classList.add('shown', cls); Sound.cry && Sound.cry(DB.mon(b.mon.sp)); if (b.mon.shiny) setTimeout(() => { FX.sparkle && FX.sparkle(b.img); Sound.se('shiny'); }, cls === 'pop-in' ? 420 : 1000); };
     const names = side => field(side).map(b => DB.mon(b.mon.sp).name).join('と ');
     await UI.bsleep(450);
     if (cfg.kind === 'wild' || cfg.kind === 'legend') {
@@ -639,6 +639,7 @@ const Battle = (() => {
       if (cfg.kind === 'legend') { UI.flash('#fff'); UI.shake(fieldEl); }
       await UI.bsleep(900);
       if (cfg.kind === 'wild') await msg(`あっ！ やせいの ${names(1)}が とびだしてきた！`, 900);
+      if (field(1).some(b => b.mon.shiny)) await msg('…！？ きらきら ひかっている！ いろちがいだ！', 900);
       else await msg(`${names(1)}が たちはだかる！`, 1000);
     } else {
       await msg(`${S.trainer.title}の ${S.trainer.name}が しょうぶを しかけてきた！`, 900);

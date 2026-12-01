@@ -424,5 +424,11 @@ const FX = (() => {
     flash(b, '#fff', 46); burst(b, { n: 14, color: ['#fff', '#ffe36b', '#ffd6ec'], shape: 'sparkle', speed: 5, size: 7, glow: true });
     if (typeof Sound !== 'undefined') Sound.se('pop');
   }
-  return { attach, play, toss, LIST, CARRIERS: Object.keys(CAR), IMPACTS: Object.keys(IMP), dim };
+  // 色違い登場のきらめき
+  function sparkle(el) {
+    if (!cvs || !field || !el) return;
+    const c = center(el);
+    for (let i = 0; i < 3; i++) setTimeout(() => burst({ x: c.x + (Math.random() - .5) * 70, y: c.y + (Math.random() - .5) * 60 }, { n: 8, color: ['#fff', '#fff6a8', '#bfe9ff'], shape: 'sparkle', speed: 3, size: 9, glow: true }), i * 140);
+  }
+  return { attach, play, toss, sparkle, LIST, CARRIERS: Object.keys(CAR), IMPACTS: Object.keys(IMP), dim };
 })();

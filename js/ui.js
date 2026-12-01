@@ -59,9 +59,15 @@ const UI = {
     return h('span', { class: 'tbadge' + (small ? ' sm' : ''), style: { background: ty.color } }, ty.name);
   },
   statusBadge(s) { return s ? h('span', { class: 'sbadge', style: { background: Eng.STATUS_COL[s] } }, Eng.STATUS_JP[s]) : null; },
-  monImg(spId, size = 96, cls = '', flip) {
-    const sp = DB.mon(spId);
-    return h('img', { class: 'mimg ' + cls, src: Sprites.monURL(sp, flip), width: size, height: size, draggable: 'false', alt: sp ? sp.name : '' });
+  // spId には種族ID または 個体（{sp, shiny}）を渡せる。o.back で背面（味方側）
+  monImg(spId, size = 96, cls = '', flip, o = {}) {
+    const ind = spId && typeof spId === 'object' ? spId : null;
+    const sp = DB.mon(ind ? ind.sp : spId);
+    const shiny = !!(o.shiny ?? (ind && ind.shiny));
+    const real = !!(sp && sp.sprite && sp.sprite.image);
+    const back = !!(o.back && real && sp.sprite.back);
+    const el = h('img', { class: 'mimg ' + cls + (real ? ' hd' : '') + (shiny ? ' shiny' : '') + (shiny && !real ? ' shue' : ''), src: Sprites.monURL(sp, back ? false : flip, { shiny, back }), width: size, height: size, draggable: 'false', alt: sp ? sp.name : '' });
+    return el;
   },
   hpBar(cur, max, wide) {
     const p = max > 0 ? U.clamp(cur / max, 0, 1) : 0;

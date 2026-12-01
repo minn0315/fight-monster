@@ -384,10 +384,16 @@ const Sprites = (() => {
 
   return {
     N, P,
-    monURL(sp, flip) {
+    monURL(sp, flip, o = {}) {
       if (!sp) return '';
       const s = sp.sprite || {};
-      if (s.image) return s.image;
+      if (s.image) {
+        if (o.back && o.shiny && s.shinyBack) return s.shinyBack;
+        if (o.back && s.back) return s.back;
+        if (o.shiny && s.shiny) return s.shiny;
+        return s.image;
+      }
+      if (o.shiny) flip = !!flip; // 自動生成絵の色違いは色相をずらして表現（CSS）
       const k = [sp.id, s.seed, s.plan, s.size, sp.types.join('/'), sp.legendary ? 1 : 0, s.style || '', flip ? 'f' : ''].join(':');
       if (!cache[k]) {
         let cvs = (s.style !== 'retro' && typeof MonArt !== 'undefined') ? MonArt.gen(sp) : genMonster(sp);
@@ -402,11 +408,28 @@ const Sprites = (() => {
       if (!person) return '';
       const pp = person.portrait || {};
       if (!back && pp.full) return pp.full;
+      if (back && pp.back) return pp.back;
       const k = Sprites.personKey(person, back ? 'back' : 'front');
       if (!cache[k]) cache[k] = PersonArt.body(person, back).toDataURL();
       return cache[k];
     },
     walker(person) {
+      const pp = (person && person.portrait) || {};
+      if (pp.walk) { // 支給の歩行シート（3行：下/上/左 × 3コマ）
+        const [C0, H0] = pp.walkCell || [64, 88];
+        const CW = Math.round(C0 * .7), CH = Math.round(H0 * .7);
+        const el = h('div', { class: 'walker2 hdwalk' });
+        const sp = h('div', { class: 'wsheet', style: { backgroundImage: `url(${pp.walk})`, width: CW + 'px', height: CH + 'px', marginLeft: (-CW / 2) + 'px', backgroundSize: `${CW * 3}px ${CH * 3}px` } });
+        el.appendChild(sp);
+        let dir = 'down', walking = false, frame = 0;
+        const rows = { down: 0, up: 1, left: 2, right: 2 };
+        const draw = () => { const f = walking ? [1, 0, 2, 0][frame % 4] : 0; sp.style.backgroundPosition = `${-f * CW}px ${-rows[dir] * CH}px`; sp.style.transform = dir === 'right' ? 'scaleX(-1)' : ''; };
+        const tick = setInterval(() => { if (!el.isConnected && frame > 4) { clearInterval(tick); return; } frame++; if (walking) draw(); }, 140);
+        el.setDir = d => { dir = d; draw(); };
+        el.setWalk = w => { walking = w; frame = 0; draw(); };
+        draw();
+        return el;
+      }
       const k = Sprites.personKey(person, 'mini');
       if (!cache[k]) cache[k] = PersonArt.mini(person);
       const { sheet, W, H } = cache[k];
@@ -435,9 +458,10 @@ const Sprites = (() => {
       }
       return cache[k];
     },
-    PROF: { id: 'prof', role: 'prof', name: 'はかせ', gender: 'm', type: 'psychic', portrait: { seed: 777 } },
-    professorURL() { return Sprites.portraitURL(Sprites.PROF); },
-    professorFull() { return Sprites.trainerURL(Sprites.PROF); },
+    PROF: { id: 'prof', role: 'prof', name: 'はかせ', gender: 'f', type: 'psychic', portrait: { seed: 777, full: 'img/people/prof_full.webp', back: 'img/people/prof_back.webp', image: 'img/people/prof_face.webp', walk: 'img/people/prof_walk.webp' } },
+    get prof() { const p = DB.data.professor; return p && p.portrait ? p : Sprites.PROF; },
+    professorURL() { return Sprites.portraitURL(Sprites.prof); },
+    professorFull() { return Sprites.trainerURL(Sprites.prof); },
     icon,
     clear() { for (const k in cache) delete cache[k]; },
   };

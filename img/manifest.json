@@ -1,0 +1,1175 @@
+{
+ "monsters": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154,
+  155,
+  156,
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  166,
+  167,
+  168,
+  169,
+  170,
+  171,
+  172,
+  173,
+  174,
+  175,
+  176,
+  177,
+  178,
+  179,
+  180,
+  181,
+  182,
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196,
+  197,
+  198,
+  199,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  210,
+  211,
+  212,
+  213,
+  214,
+  215,
+  216,
+  217,
+  218,
+  219,
+  220,
+  221,
+  222,
+  223,
+  224,
+  225,
+  226,
+  227,
+  228,
+  229,
+  230,
+  231,
+  232,
+  233,
+  234,
+  235,
+  236,
+  237,
+  238,
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248,
+  249,
+  250,
+  251,
+  252,
+  253,
+  254,
+  255,
+  256,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266,
+  267,
+  268,
+  269,
+  270,
+  271,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280,
+  281,
+  282,
+  283,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294,
+  295,
+  296,
+  297,
+  298,
+  299,
+  300
+ ],
+ "people": {
+  "hero_normal": {
+   "full": "img/people/hero_normal_full.webp",
+   "back": "img/people/hero_normal_back.webp",
+   "face": "img/people/hero_normal_face.webp",
+   "walk": "img/people/hero_normal_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_fire": {
+   "full": "img/people/hero_fire_full.webp",
+   "back": "img/people/hero_fire_back.webp",
+   "face": "img/people/hero_fire_face.webp",
+   "walk": "img/people/hero_fire_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_water": {
+   "full": "img/people/hero_water_full.webp",
+   "back": "img/people/hero_water_back.webp",
+   "face": "img/people/hero_water_face.webp",
+   "walk": "img/people/hero_water_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_electric": {
+   "full": "img/people/hero_electric_full.webp",
+   "back": "img/people/hero_electric_back.webp",
+   "face": "img/people/hero_electric_face.webp",
+   "walk": "img/people/hero_electric_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_grass": {
+   "full": "img/people/hero_grass_full.webp",
+   "back": "img/people/hero_grass_back.webp",
+   "face": "img/people/hero_grass_face.webp",
+   "walk": "img/people/hero_grass_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_ice": {
+   "full": "img/people/hero_ice_full.webp",
+   "back": "img/people/hero_ice_back.webp",
+   "face": "img/people/hero_ice_face.webp",
+   "walk": "img/people/hero_ice_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_fighting": {
+   "full": "img/people/hero_fighting_full.webp",
+   "back": "img/people/hero_fighting_back.webp",
+   "face": "img/people/hero_fighting_face.webp",
+   "walk": "img/people/hero_fighting_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_poison": {
+   "full": "img/people/hero_poison_full.webp",
+   "back": "img/people/hero_poison_back.webp",
+   "face": "img/people/hero_poison_face.webp",
+   "walk": "img/people/hero_poison_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_ground": {
+   "full": "img/people/hero_ground_full.webp",
+   "back": "img/people/hero_ground_back.webp",
+   "face": "img/people/hero_ground_face.webp",
+   "walk": "img/people/hero_ground_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_flying": {
+   "full": "img/people/hero_flying_full.webp",
+   "back": "img/people/hero_flying_back.webp",
+   "face": "img/people/hero_flying_face.webp",
+   "walk": "img/people/hero_flying_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_psychic": {
+   "full": "img/people/hero_psychic_full.webp",
+   "back": "img/people/hero_psychic_back.webp",
+   "face": "img/people/hero_psychic_face.webp",
+   "walk": "img/people/hero_psychic_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_bug": {
+   "full": "img/people/hero_bug_full.webp",
+   "back": "img/people/hero_bug_back.webp",
+   "face": "img/people/hero_bug_face.webp",
+   "walk": "img/people/hero_bug_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_rock": {
+   "full": "img/people/hero_rock_full.webp",
+   "back": "img/people/hero_rock_back.webp",
+   "face": "img/people/hero_rock_face.webp",
+   "walk": "img/people/hero_rock_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_ghost": {
+   "full": "img/people/hero_ghost_full.webp",
+   "back": "img/people/hero_ghost_back.webp",
+   "face": "img/people/hero_ghost_face.webp",
+   "walk": "img/people/hero_ghost_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_dragon": {
+   "full": "img/people/hero_dragon_full.webp",
+   "back": "img/people/hero_dragon_back.webp",
+   "face": "img/people/hero_dragon_face.webp",
+   "walk": "img/people/hero_dragon_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_dark": {
+   "full": "img/people/hero_dark_full.webp",
+   "back": "img/people/hero_dark_back.webp",
+   "face": "img/people/hero_dark_face.webp",
+   "walk": "img/people/hero_dark_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_steel": {
+   "full": "img/people/hero_steel_full.webp",
+   "back": "img/people/hero_steel_back.webp",
+   "face": "img/people/hero_steel_face.webp",
+   "walk": "img/people/hero_steel_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "hero_fairy": {
+   "full": "img/people/hero_fairy_full.webp",
+   "back": "img/people/hero_fairy_back.webp",
+   "face": "img/people/hero_fairy_face.webp",
+   "walk": "img/people/hero_fairy_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_normal": {
+   "full": "img/people/gym_normal_full.webp",
+   "back": "img/people/gym_normal_back.webp",
+   "face": "img/people/gym_normal_face.webp",
+   "walk": "img/people/gym_normal_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_fire": {
+   "full": "img/people/gym_fire_full.webp",
+   "back": "img/people/gym_fire_back.webp",
+   "face": "img/people/gym_fire_face.webp",
+   "walk": "img/people/gym_fire_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_water": {
+   "full": "img/people/gym_water_full.webp",
+   "back": "img/people/gym_water_back.webp",
+   "face": "img/people/gym_water_face.webp",
+   "walk": "img/people/gym_water_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_electric": {
+   "full": "img/people/gym_electric_full.webp",
+   "back": "img/people/gym_electric_back.webp",
+   "face": "img/people/gym_electric_face.webp",
+   "walk": "img/people/gym_electric_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_grass": {
+   "full": "img/people/gym_grass_full.webp",
+   "back": "img/people/gym_grass_back.webp",
+   "face": "img/people/gym_grass_face.webp",
+   "walk": "img/people/gym_grass_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_ice": {
+   "full": "img/people/gym_ice_full.webp",
+   "back": "img/people/gym_ice_back.webp",
+   "face": "img/people/gym_ice_face.webp",
+   "walk": "img/people/gym_ice_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_fighting": {
+   "full": "img/people/gym_fighting_full.webp",
+   "back": "img/people/gym_fighting_back.webp",
+   "face": "img/people/gym_fighting_face.webp",
+   "walk": "img/people/gym_fighting_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_poison": {
+   "full": "img/people/gym_poison_full.webp",
+   "back": "img/people/gym_poison_back.webp",
+   "face": "img/people/gym_poison_face.webp",
+   "walk": "img/people/gym_poison_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_ground": {
+   "full": "img/people/gym_ground_full.webp",
+   "back": "img/people/gym_ground_back.webp",
+   "face": "img/people/gym_ground_face.webp",
+   "walk": "img/people/gym_ground_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_flying": {
+   "full": "img/people/gym_flying_full.webp",
+   "back": "img/people/gym_flying_back.webp",
+   "face": "img/people/gym_flying_face.webp",
+   "walk": "img/people/gym_flying_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_psychic": {
+   "full": "img/people/gym_psychic_full.webp",
+   "back": "img/people/gym_psychic_back.webp",
+   "face": "img/people/gym_psychic_face.webp",
+   "walk": "img/people/gym_psychic_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_bug": {
+   "full": "img/people/gym_bug_full.webp",
+   "back": "img/people/gym_bug_back.webp",
+   "face": "img/people/gym_bug_face.webp",
+   "walk": "img/people/gym_bug_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_rock": {
+   "full": "img/people/gym_rock_full.webp",
+   "back": "img/people/gym_rock_back.webp",
+   "face": "img/people/gym_rock_face.webp",
+   "walk": "img/people/gym_rock_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_ghost": {
+   "full": "img/people/gym_ghost_full.webp",
+   "back": "img/people/gym_ghost_back.webp",
+   "face": "img/people/gym_ghost_face.webp",
+   "walk": "img/people/gym_ghost_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_dragon": {
+   "full": "img/people/gym_dragon_full.webp",
+   "back": "img/people/gym_dragon_back.webp",
+   "face": "img/people/gym_dragon_face.webp",
+   "walk": "img/people/gym_dragon_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_dark": {
+   "full": "img/people/gym_dark_full.webp",
+   "back": "img/people/gym_dark_back.webp",
+   "face": "img/people/gym_dark_face.webp",
+   "walk": "img/people/gym_dark_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_steel": {
+   "full": "img/people/gym_steel_full.webp",
+   "back": "img/people/gym_steel_back.webp",
+   "face": "img/people/gym_steel_face.webp",
+   "walk": "img/people/gym_steel_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gym_fairy": {
+   "full": "img/people/gym_fairy_full.webp",
+   "back": "img/people/gym_fairy_back.webp",
+   "face": "img/people/gym_fairy_face.webp",
+   "walk": "img/people/gym_fairy_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_normal": {
+   "full": "img/people/elite_normal_full.webp",
+   "back": "img/people/elite_normal_back.webp",
+   "face": "img/people/elite_normal_face.webp",
+   "walk": "img/people/elite_normal_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_fire": {
+   "full": "img/people/elite_fire_full.webp",
+   "back": "img/people/elite_fire_back.webp",
+   "face": "img/people/elite_fire_face.webp",
+   "walk": "img/people/elite_fire_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_water": {
+   "full": "img/people/elite_water_full.webp",
+   "back": "img/people/elite_water_back.webp",
+   "face": "img/people/elite_water_face.webp",
+   "walk": "img/people/elite_water_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_electric": {
+   "full": "img/people/elite_electric_full.webp",
+   "back": "img/people/elite_electric_back.webp",
+   "face": "img/people/elite_electric_face.webp",
+   "walk": "img/people/elite_electric_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_grass": {
+   "full": "img/people/elite_grass_full.webp",
+   "back": "img/people/elite_grass_back.webp",
+   "face": "img/people/elite_grass_face.webp",
+   "walk": "img/people/elite_grass_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_ice": {
+   "full": "img/people/elite_ice_full.webp",
+   "back": "img/people/elite_ice_back.webp",
+   "face": "img/people/elite_ice_face.webp",
+   "walk": "img/people/elite_ice_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_fighting": {
+   "full": "img/people/elite_fighting_full.webp",
+   "back": "img/people/elite_fighting_back.webp",
+   "face": "img/people/elite_fighting_face.webp",
+   "walk": "img/people/elite_fighting_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_poison": {
+   "full": "img/people/elite_poison_full.webp",
+   "back": "img/people/elite_poison_back.webp",
+   "face": "img/people/elite_poison_face.webp",
+   "walk": "img/people/elite_poison_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_ground": {
+   "full": "img/people/elite_ground_full.webp",
+   "back": "img/people/elite_ground_back.webp",
+   "face": "img/people/elite_ground_face.webp",
+   "walk": "img/people/elite_ground_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_flying": {
+   "full": "img/people/elite_flying_full.webp",
+   "back": "img/people/elite_flying_back.webp",
+   "face": "img/people/elite_flying_face.webp",
+   "walk": "img/people/elite_flying_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_psychic": {
+   "full": "img/people/elite_psychic_full.webp",
+   "back": "img/people/elite_psychic_back.webp",
+   "face": "img/people/elite_psychic_face.webp",
+   "walk": "img/people/elite_psychic_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_bug": {
+   "full": "img/people/elite_bug_full.webp",
+   "back": "img/people/elite_bug_back.webp",
+   "face": "img/people/elite_bug_face.webp",
+   "walk": "img/people/elite_bug_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_rock": {
+   "full": "img/people/elite_rock_full.webp",
+   "back": "img/people/elite_rock_back.webp",
+   "face": "img/people/elite_rock_face.webp",
+   "walk": "img/people/elite_rock_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_ghost": {
+   "full": "img/people/elite_ghost_full.webp",
+   "back": "img/people/elite_ghost_back.webp",
+   "face": "img/people/elite_ghost_face.webp",
+   "walk": "img/people/elite_ghost_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_dragon": {
+   "full": "img/people/elite_dragon_full.webp",
+   "back": "img/people/elite_dragon_back.webp",
+   "face": "img/people/elite_dragon_face.webp",
+   "walk": "img/people/elite_dragon_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_dark": {
+   "full": "img/people/elite_dark_full.webp",
+   "back": "img/people/elite_dark_back.webp",
+   "face": "img/people/elite_dark_face.webp",
+   "walk": "img/people/elite_dark_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_steel": {
+   "full": "img/people/elite_steel_full.webp",
+   "back": "img/people/elite_steel_back.webp",
+   "face": "img/people/elite_steel_face.webp",
+   "walk": "img/people/elite_steel_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "elite_fairy": {
+   "full": "img/people/elite_fairy_full.webp",
+   "back": "img/people/elite_fairy_back.webp",
+   "face": "img/people/elite_fairy_face.webp",
+   "walk": "img/people/elite_fairy_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_psychic": {
+   "full": "img/people/champ_psychic_full.webp",
+   "back": "img/people/champ_psychic_back.webp",
+   "face": "img/people/champ_psychic_face.webp",
+   "walk": "img/people/champ_psychic_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_rock": {
+   "full": "img/people/champ_rock_full.webp",
+   "back": "img/people/champ_rock_back.webp",
+   "face": "img/people/champ_rock_face.webp",
+   "walk": "img/people/champ_rock_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_ghost": {
+   "full": "img/people/champ_ghost_full.webp",
+   "back": "img/people/champ_ghost_back.webp",
+   "face": "img/people/champ_ghost_face.webp",
+   "walk": "img/people/champ_ghost_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_dragon": {
+   "full": "img/people/champ_dragon_full.webp",
+   "back": "img/people/champ_dragon_back.webp",
+   "face": "img/people/champ_dragon_face.webp",
+   "walk": "img/people/champ_dragon_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_dark": {
+   "full": "img/people/champ_dark_full.webp",
+   "back": "img/people/champ_dark_back.webp",
+   "face": "img/people/champ_dark_face.webp",
+   "walk": "img/people/champ_dark_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_steel": {
+   "full": "img/people/champ_steel_full.webp",
+   "back": "img/people/champ_steel_back.webp",
+   "face": "img/people/champ_steel_face.webp",
+   "walk": "img/people/champ_steel_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_fairy": {
+   "full": "img/people/champ_fairy_full.webp",
+   "back": "img/people/champ_fairy_back.webp",
+   "face": "img/people/champ_fairy_face.webp",
+   "walk": "img/people/champ_fairy_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_normal": {
+   "full": "img/people/champ_normal_full.webp",
+   "back": "img/people/champ_normal_back.webp",
+   "face": "img/people/champ_normal_face.webp",
+   "walk": "img/people/champ_normal_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_fire": {
+   "full": "img/people/champ_fire_full.webp",
+   "back": "img/people/champ_fire_back.webp",
+   "face": "img/people/champ_fire_face.webp",
+   "walk": "img/people/champ_fire_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_water": {
+   "full": "img/people/champ_water_full.webp",
+   "back": "img/people/champ_water_back.webp",
+   "face": "img/people/champ_water_face.webp",
+   "walk": "img/people/champ_water_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_electric": {
+   "full": "img/people/champ_electric_full.webp",
+   "back": "img/people/champ_electric_back.webp",
+   "face": "img/people/champ_electric_face.webp",
+   "walk": "img/people/champ_electric_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_grass": {
+   "full": "img/people/champ_grass_full.webp",
+   "back": "img/people/champ_grass_back.webp",
+   "face": "img/people/champ_grass_face.webp",
+   "walk": "img/people/champ_grass_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_ice": {
+   "full": "img/people/champ_ice_full.webp",
+   "back": "img/people/champ_ice_back.webp",
+   "face": "img/people/champ_ice_face.webp",
+   "walk": "img/people/champ_ice_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_fighting": {
+   "full": "img/people/champ_fighting_full.webp",
+   "back": "img/people/champ_fighting_back.webp",
+   "face": "img/people/champ_fighting_face.webp",
+   "walk": "img/people/champ_fighting_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_poison": {
+   "full": "img/people/champ_poison_full.webp",
+   "back": "img/people/champ_poison_back.webp",
+   "face": "img/people/champ_poison_face.webp",
+   "walk": "img/people/champ_poison_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_ground": {
+   "full": "img/people/champ_ground_full.webp",
+   "back": "img/people/champ_ground_back.webp",
+   "face": "img/people/champ_ground_face.webp",
+   "walk": "img/people/champ_ground_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_flying": {
+   "full": "img/people/champ_flying_full.webp",
+   "back": "img/people/champ_flying_back.webp",
+   "face": "img/people/champ_flying_face.webp",
+   "walk": "img/people/champ_flying_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "champ_bug": {
+   "full": "img/people/champ_bug_full.webp",
+   "back": "img/people/champ_bug_back.webp",
+   "face": "img/people/champ_bug_face.webp",
+   "walk": "img/people/champ_bug_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "evilboss1": {
+   "full": "img/people/evilboss1_full.webp",
+   "back": "img/people/evilboss1_back.webp",
+   "face": "img/people/evilboss1_face.webp",
+   "walk": "img/people/evilboss1_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "冷徹な総帥"
+  },
+  "evilboss2": {
+   "full": "img/people/evilboss2_full.webp",
+   "back": "img/people/evilboss2_back.webp",
+   "face": "img/people/evilboss2_face.webp",
+   "walk": "img/people/evilboss2_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "女帝"
+  },
+  "evilboss3": {
+   "full": "img/people/evilboss3_full.webp",
+   "back": "img/people/evilboss3_back.webp",
+   "face": "img/people/evilboss3_face.webp",
+   "walk": "img/people/evilboss3_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "武闘派の首領"
+  },
+  "evilboss4": {
+   "full": "img/people/evilboss4_full.webp",
+   "back": "img/people/evilboss4_back.webp",
+   "face": "img/people/evilboss4_face.webp",
+   "walk": "img/people/evilboss4_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "技術至上主義者"
+  },
+  "evilexec1": {
+   "full": "img/people/evilexec1_full.webp",
+   "back": "img/people/evilexec1_back.webp",
+   "face": "img/people/evilexec1_face.webp",
+   "walk": "img/people/evilexec1_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "作戦参謀"
+  },
+  "evilexec2": {
+   "full": "img/people/evilexec2_full.webp",
+   "back": "img/people/evilexec2_back.webp",
+   "face": "img/people/evilexec2_face.webp",
+   "walk": "img/people/evilexec2_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "潜入工作員"
+  },
+  "evilexec3": {
+   "full": "img/people/evilexec3_full.webp",
+   "back": "img/people/evilexec3_back.webp",
+   "face": "img/people/evilexec3_face.webp",
+   "walk": "img/people/evilexec3_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "怪力の護衛"
+  },
+  "evilexec4": {
+   "full": "img/people/evilexec4_full.webp",
+   "back": "img/people/evilexec4_back.webp",
+   "face": "img/people/evilexec4_face.webp",
+   "walk": "img/people/evilexec4_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "生体研究者"
+  },
+  "evilexec5": {
+   "full": "img/people/evilexec5_full.webp",
+   "back": "img/people/evilexec5_back.webp",
+   "face": "img/people/evilexec5_face.webp",
+   "walk": "img/people/evilexec5_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "通信解析担当"
+  },
+  "evilexec6": {
+   "full": "img/people/evilexec6_full.webp",
+   "back": "img/people/evilexec6_back.webp",
+   "face": "img/people/evilexec6_face.webp",
+   "walk": "img/people/evilexec6_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "交渉と資金担当"
+  },
+  "evilexec7": {
+   "full": "img/people/evilexec7_full.webp",
+   "back": "img/people/evilexec7_back.webp",
+   "face": "img/people/evilexec7_face.webp",
+   "walk": "img/people/evilexec7_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "現場部隊長"
+  },
+  "evilexec8": {
+   "full": "img/people/evilexec8_full.webp",
+   "back": "img/people/evilexec8_back.webp",
+   "face": "img/people/evilexec8_face.webp",
+   "walk": "img/people/evilexec8_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "儀式の執行者"
+  },
+  "grunt1": {
+   "full": "img/people/grunt1_full.webp",
+   "back": "img/people/grunt1_back.webp",
+   "face": "img/people/grunt1_face.webp",
+   "walk": "img/people/grunt1_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "男性"
+  },
+  "grunt2": {
+   "full": "img/people/grunt2_full.webp",
+   "back": "img/people/grunt2_back.webp",
+   "face": "img/people/grunt2_face.webp",
+   "walk": "img/people/grunt2_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "女性"
+  },
+  "prof": {
+   "full": "img/people/prof_full.webp",
+   "back": "img/people/prof_back.webp",
+   "face": "img/people/prof_face.webp",
+   "walk": "img/people/prof_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  }
+ }
+}

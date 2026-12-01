@@ -46,8 +46,11 @@ const Game = {
     UI.setScreen(h('div', { class: 'labbg' }, h('img', { class: 'profbig', src: Sprites.professorFull() })), 'scr-lab');
     await Game.prof(d.story.intro);
     // 御三家
-    const starters = d.monsters.filter(m => m.starter || (m.evo && !DB.prevo[m.id] && DB.evoChain(m.id).length === 3));
+    const starters = d.monsters.filter(m => m.starter).length >= 3 ? d.monsters.filter(m => m.starter) : d.monsters.filter(m => m.starter || (m.evo && !DB.prevo[m.id] && DB.evoChain(m.id).length === 3));
     const picks = []; const usedT = new Set();
+    const ht = (DB.heroMap[run.hero] || {}).type; // 主人公のタイプの御三家は必ず候補に入る
+    const own = starters.find(m => m.starter && m.types[0] === ht);
+    if (own) { picks.push(own.id); usedT.add(ht); }
     for (const m of U.shuffle(starters)) { if (!usedT.has(m.types[0])) { picks.push(m.id); usedT.add(m.types[0]); } if (picks.length === 3) break; }
     run.starter = await Screens.pickStarter(picks);
     const mon = Eng.createMon(run.starter, DB.bal.starterLevel || 6, { miss: 0 });
@@ -108,7 +111,7 @@ const Game = {
       h('div', { class: 'hparty' }, [0, 1, 2].map(slot => {
         const p = run.party.find(x => x.slot === slot);
         return h('button', { class: 'hmon' + (p && p.hp <= 0 ? ' fainted' : ''), onclick: () => Screens.party('view').then(() => Game.refreshHud()) },
-          p ? [UI.monImg(p.sp, 40), h('div', { class: 'hinfo' }, h('small', null, 'Lv' + p.lv), UI.hpBar(p.hp, Eng.maxHp(p)))] : h('small', { class: 'muted' }, 'あき'));
+          p ? [UI.monImg(p, 40), h('div', { class: 'hinfo' }, h('small', null, 'Lv' + p.lv), UI.hpBar(p.hp, Eng.maxHp(p)))] : h('small', { class: 'muted' }, 'あき'));
       })),
       h('div', { class: 'hmoney' }, '¥', run.money),
       h('div', { class: 'hbtns' },
@@ -133,7 +136,7 @@ const Game = {
     const run = Game.run, d = DB.data;
     const org = d.evilOrgs.find(o => o.id === run.orgId) || d.evilOrgs[0];
     if (kind === 'gym') return d.gymLeaders.find(x => x.id === run.gymId);
-    if (kind === 'evilExec') return org.exec;
+    if (kind === 'evilExec') return (run.stage >= 3 && org.exec2) || org.exec;
     if (kind === 'evilBoss') return org.boss;
     if (kind === 'elite') { const ei = d.stages[run.stage - 1].bosses.slice(0, idx).filter(b => b.kind === 'elite').length; return d.eliteFour.find(x => x.id === run.eliteIds[ei]); }
     if (kind === 'champ') return d.champions.find(x => x.id === run.champId);
@@ -221,7 +224,7 @@ const Game = {
   },
   async trainerBattle(prog, strong) {
     const run = Game.run;
-    const t = Eng.genCommonTrainer(run.stage, prog, strong);
+    const t = Eng.genCommonTrainer(run.stage, prog, strong, DB.data.evilOrgs.find(o => o.id === run.orgId));
     t.portraitUrl = Sprites.portraitURL(t);
     UI.setScreen(h('div', { class: 'vsscr' }, h('img', { class: 'vsp', src: Sprites.trainerURL(t) }), h('div', { class: 'vsname' }, h('small', null, t.title), t.name)), 'scr-vs');
     await UI.dialog([t.intro], { name: `${t.title} ${t.name}`, portrait: t.portraitUrl });
@@ -244,14 +247,14 @@ const Game = {
     let t = null, bgm = 'boss', res;
     if (b.kind === 'legend') {
       await Game.say(d.story.legendIntro || []);
-      const mon = Eng.createMon(run.legendId, b.lv, { miss: 0 });
+      const mon = Eng.createMon(run.legendId, b.lv, { miss: 0, shiny: Eng.rollShiny(2) });
       UI.flash('#fff');
       res = await Game.battle({ kind: 'legend', enemies: [mon], canCatch: true, canRun: false, bgm: 'legend', hpMult: DB.bal.legendHpMult || 3, actions: DB.bal.legendActions || 2 });
       if (!res) return false;
       return true;
     }
     if (b.kind === 'gym') { t = Game.mkBoss(d.gymLeaders.find(x => x.id === run.gymId), b.lv, missB); }
-    else if (b.kind === 'evilExec') { const second = run.stage >= 3; t = Game.mkBoss(org.exec, b.lv, missB, 'exec', second ? 'intro2' : 'intro', second ? 'lose2' : 'lose'); }
+    else if (b.kind === 'evilExec') { const second = run.stage >= 3; t = (second && org.exec2) ? Game.mkBoss(org.exec2, b.lv, missB, 'exec') : Game.mkBoss(org.exec, b.lv, missB, 'exec', second ? 'intro2' : 'intro', second ? 'lose2' : 'lose'); }
     else if (b.kind === 'evilBoss') { t = Game.mkBoss(org.boss, b.lv, missB, 'boss'); }
     else if (b.kind === 'elite') {
       const ei = st.bosses.slice(0, node.bossIdx).filter(x => x.kind === 'elite').length;
@@ -325,7 +328,7 @@ const Game = {
     items.filter(id => DB.item(id)).forEach(id => Game.giveItem(id));
     // 表示
     const body = h('div', { class: 'reward' },
-      h('div', { class: 'rexp' }, gains.map(({ p, g }) => h('div', { class: 'rrow' }, UI.monImg(p.sp, 48), h('span', null, DB.mon(p.sp).name), h('b', null, `+${g} EXP`), p.fileus ? h('span', { class: 'fbadge' }, 'FV') : null))),
+      h('div', { class: 'rexp' }, gains.map(({ p, g }) => h('div', { class: 'rrow' }, UI.monImg(p, 48), h('span', null, DB.mon(p.sp).name), h('b', null, `+${g} EXP`), p.fileus ? h('span', { class: 'fbadge' }, 'FV') : null))),
       money ? h('div', { class: 'rmoney' }, `¥${money} を てにいれた！`) : null,
       items.length ? h('div', { class: 'ritems' }, items.map(id => h('div', null, `${DB.item(id).name} を もらった！`))) : null);
     await new Promise(r => { const m = UI.modal(body, { title: 'しょうり！' }); body.appendChild(h('button', { class: 'btn primary', onclick: () => m.close() }, 'OK')); m.onclose = r; });
@@ -355,7 +358,7 @@ const Game = {
   },
   levelUpModal(p, before, after) {
     return new Promise(r => {
-      const body = h('div', { class: 'lvup' }, UI.monImg(p.sp, 96, 'bob'), h('h3', null, `${DB.mon(p.sp).name}は Lv${p.lv}に あがった！`),
+      const body = h('div', { class: 'lvup' }, UI.monImg(p, 96, 'bob'), h('h3', null, `${DB.mon(p.sp).name}は Lv${p.lv}に あがった！`),
         h('table', { class: 'sttable' }, ['hp', 'atk', 'def', 'spd'].map((k, i) => { const v = h('td', null, before[k]); setTimeout(() => UI.countTo(v, before[k], after[k], 600), 300 + i * 120); return h('tr', { class: 'rowin', style: { animationDelay: (i * 90) + 'ms' } }, h('td', null, Eng.STAT_JP[k]), v, h('td', { class: 'up' }, `+${after[k] - before[k]}`)); })),
         h('div', { class: 'lvsparkle' }));
       const m = UI.modal(body, { title: 'レベルアップ！' });
@@ -374,8 +377,8 @@ const Game = {
       m.onclose = () => resolve();
       const draw = () => {
         body.innerHTML = '';
-        body.append(h('div', { class: 'lhead' }, UI.monImg(p.sp, 72),
-          h('div', null, h('p', null, `${sp.name}は あたらしく`), UI.moveCard(learn.move, null, { cls: 'new' }), learn.needMiss ? h('div', { class: 'plusmiss' }, '＋ ', UI.moveCard('miss', null)) : null,
+        body.append(h('div', { class: 'lhead' }, UI.monImg(p, 72),
+          h('div', null, h('p', null, `${sp.name}は あたらしく`), UI.moveCard(learn.move, null, { cls: 'new' }), Eng.isExtraMove(p, learn.move) ? h('div', { class: 'xmove' }, '★ いろちがいの ちからで ほんらい おぼえない わざを ひらめいた！') : null, learn.needMiss ? h('div', { class: 'plusmiss' }, '＋ ', UI.moveCard('miss', null)) : null,
             h('p', null, learn.needMiss ? 'を おぼえようとしている！（つよい わざなので「ミス」も いっしょに おぼえる ひつようが ある）' : 'を おぼえようとしている！'))));
         const prompt = step === 0 ? `「${mv.name}」を いれる スロット（1〜6）を えらんでね` : '「ミス」を いれる スロットを えらんでね（べつの スロット）';
         body.appendChild(h('div', { class: 'lprompt' }, prompt));
@@ -412,7 +415,7 @@ const Game = {
     if (!sp.evo || !DB.mon(sp.evo.to) || p.lv < sp.evo.level) return;
     const to = DB.mon(sp.evo.to);
     const ok = await new Promise(resolve => {
-      const imgA = UI.monImg(p.sp, 160), imgB = UI.monImg(to.id, 160, 'evoB');
+      const imgA = UI.monImg(p, 160), imgB = UI.monImg(to.id, 160, 'evoB', false, { shiny: p.shiny });
       const stage = h('div', { class: 'evostage' }, imgA, imgB);
       const txt = h('p', null, `おや…？ ${sp.name}の ようすが…！`);
       const btns = h('div', { class: 'lbtns' });
@@ -464,7 +467,7 @@ const Game = {
     const pick = await new Promise(resolve => {
       const body = h('div', { class: 'release' }, h('p', null, 'てもちが いっぱいです！ にがす ファイモンを 1体 えらんでください。'),
         h('div', { class: 'relrow' }, all.map(p => h('button', { class: 'relcard' + (p === mon ? ' new' : ''), onclick: () => resolve(p) },
-          p === mon ? h('span', { class: 'newtag' }, 'NEW') : null, UI.monImg(p.sp, 80), h('b', null, DB.mon(p.sp).name), h('small', null, 'Lv' + p.lv), UI.moveStrip(p)))),
+          p === mon ? h('span', { class: 'newtag' }, 'NEW') : null, UI.monImg(p, 80), h('b', null, DB.mon(p.sp).name), h('small', null, 'Lv' + p.lv), UI.moveStrip(p)))),
         h('button', { class: 'btn sm', onclick: () => Screens.monDetailPopup(mon) }, 'あたらしい ファイモンを くわしく みる'));
       const m = UI.modal(body, { title: 'てもちが いっぱい', cls: 'wide' });
       const orig = resolve; resolve = v => { m.close(); orig(v); };
@@ -535,7 +538,7 @@ const Game = {
     Save.clearRun();
     const el = h('div', { class: 'gameover' }, h('h1', null, 'GAME OVER'), h('p', null, (DB.data.story.gameover || ['めのまえが まっしろに なった…'])[0]),
       h('div', { class: 'goinfo' }, h('div', null, `とうたつ: STAGE ${run.stage} ${DB.data.stages[run.stage - 1].name}`), h('div', null, `バトル ${run.stats.battles}かい ・ つかまえた ${run.stats.caught}ひき`)),
-      h('div', { class: 'goparty' }, run.party.map(p => h('div', null, UI.monImg(p.sp, 64, 'gray'), h('small', null, `${DB.mon(p.sp).name} Lv${p.lv}`)))),
+      h('div', { class: 'goparty' }, run.party.map(p => h('div', null, UI.monImg(p, 64, 'gray'), h('small', null, `${DB.mon(p.sp).name} Lv${p.lv}`)))),
       h('button', { class: 'btn primary big', onclick: () => { Game.run = null; Screens.title(); } }, 'タイトルへ'));
     UI.setScreen(el, 'scr-gameover');
   },
@@ -549,12 +552,12 @@ const Game = {
     dex.hof.push({ date: new Date().toLocaleDateString('ja-JP'), hero: run.hero, party: run.party.map(p => ({ sp: p.sp, lv: p.lv })) });
     Save.saveDex(dex);
     Save.clearRun();
-    UI.setScreen(h('div', { class: 'ending' }, h('div', { class: 'confetti' }), h('h1', null, 'でんどういり'), h('div', { class: 'hofparty' }, run.party.map(p => h('div', { class: 'hofmon' }, UI.monImg(p.sp, 128, 'bob'), h('b', null, DB.mon(p.sp).name), h('small', null, 'Lv' + p.lv))))), 'scr-ending');
+    UI.setScreen(h('div', { class: 'ending' }, h('div', { class: 'confetti' }), h('h1', null, 'でんどういり'), h('div', { class: 'hofparty' }, run.party.map(p => h('div', { class: 'hofmon' }, UI.monImg(p, 128, 'bob'), h('b', null, DB.mon(p.sp).name), h('small', null, 'Lv' + p.lv))))), 'scr-ending');
     Sound.se('fanfare');
     await UI.sleep(1200);
     await Game.say(DB.data.story.ending || []);
     const el = h('div', { class: 'ending' }, h('div', { class: 'confetti' }), h('h1', null, 'CONGRATULATIONS!'),
-      h('div', { class: 'hofparty' }, run.party.map(p => h('div', { class: 'hofmon' }, UI.monImg(p.sp, 128, 'bob'), h('b', null, DB.mon(p.sp).name), h('small', null, 'Lv' + p.lv), newly.includes(p.sp) ? h('span', { class: 'newtag' }, 'ずかん とうろく！') : null))),
+      h('div', { class: 'hofparty' }, run.party.map(p => h('div', { class: 'hofmon' }, UI.monImg(p, 128, 'bob'), h('b', null, DB.mon(p.sp).name), h('small', null, 'Lv' + p.lv), newly.includes(p.sp) ? h('span', { class: 'newtag' }, 'ずかん とうろく！') : null))),
       h('p', null, `クリアタイム ${Math.round((Date.now() - run.stats.start) / 60000)}ふん ・ バトル ${run.stats.battles}かい ・ つかまえた ${run.stats.caught}ひき`),
       h('div', { class: 'credits' }, h('b', null, 'ファイトモンスター'), h('div', null, 'Game Design / Program / Pixel Art / Music: Fight Monster Project'), h('div', null, 'Thank you for playing!')),
       h('button', { class: 'btn primary big', onclick: () => { Game.run = null; Screens.title(); } }, 'タイトルへ'));

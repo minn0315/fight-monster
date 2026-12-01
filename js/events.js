@@ -41,7 +41,7 @@ const Events = {
       const run = Game.run;
       const mon = Eng.pickWild(run.stage, prog, { rareBoost: .6 }); mon.lv = Math.max(2, mon.lv - 1); mon.hp = Eng.maxHp(mon);
       const sp = DB.mon(mon.sp);
-      UI.setScreen(h('div', { class: 'eventscr' }, UI.monImg(mon.sp, 140, 'bob'), h('h2', null, 'まいごの ファイモン')), 'scr-event');
+      UI.setScreen(h('div', { class: 'eventscr' }, UI.monImg(mon, 140, 'bob'), h('h2', null, 'まいごの ファイモン')), 'scr-event');
       const v = await UI.choose(`まいごの ${sp.name}（Lv${mon.lv}）が さみしそうに こちらを みている。なかまに する？`, [{ label: 'なかまに する', value: 1 }, { label: 'くわしく みる', value: 2 }, { label: 'そっと しておく', value: 0, cls: 'cancel' }], { cls: 'wide' });
       if (v === 2) { await new Promise(r => { const m = Screens.monDetailPopup(mon); m.onclose = r; }); return Events.list.find(e => e.id === 'lostjoin').run(mon); }
       if (v === 1) { run.stats.caught++; await Game.addMon(mon); }

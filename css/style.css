@@ -649,3 +649,18 @@ img { -webkit-user-drag: none; user-drag: none; pointer-events: auto; }
 @keyframes wildin { 0% { transform: translateX(-420px); filter: brightness(0); } 60% { transform: none; filter: brightness(0); } 100% { filter: none; } }
 .bslot.legend-in { animation: legin 1.4s ease-out both; }
 @keyframes legin { 0% { transform: scale(.3) translateY(-60px); filter: brightness(0) drop-shadow(0 0 20px #fff); opacity: 0; } 50% { opacity: 1; filter: brightness(0) drop-shadow(0 0 20px #fff); } 100% { filter: none; } }
+
+/* ===== 支給画像（高解像度ドット絵） ===== */
+img[src^="img/"], img.hd { image-rendering: auto !important; object-fit: contain; }
+.vsp, .profbig, .itrainer, .ihero, .tcard img, .herocard img, .hhero img, .bossrow img, .dportrait, .pportrait { object-fit: contain; }
+.hdwalk { width: 45px; height: 55px; }
+.hdwalk .wsheet { position: absolute; left: 50%; bottom: 0; background-repeat: no-repeat; transform-origin: 50% 100%; }
+/* 色違い */
+.shinymark { color: #ffb400; margin-left: 3px; text-shadow: 0 0 4px #fff, 0 1px 0 #a66; font-size: .95em; animation: shinytw 1.6s ease-in-out infinite; display: inline-block; }
+@keyframes shinytw { 50% { transform: scale(1.25) rotate(15deg); filter: brightness(1.4); } }
+.shinynote { background: linear-gradient(90deg, #fff6c7, #ffe3f3); border: 2px solid #f3c64b; border-radius: 8px; padding: 3px 8px; font-size: 12px; margin: 4px 0; }
+.xmove { color: #b8860b; font-weight: bold; margin: 6px 0; animation: shinytw 1.6s ease-in-out infinite; }
+img.mimg.shue { filter: hue-rotate(150deg) saturate(1.3); }
+.dexshiny { position: absolute; right: 6px; bottom: 4px; text-align: center; background: #fff9; border-radius: 10px; padding: 2px 4px; }
+.dexshiny small { display: block; color: #b8860b; font-weight: bold; }
+.dexhead { position: relative; }
