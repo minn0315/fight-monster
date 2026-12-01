@@ -37602,6 +37602,48 @@ window.FM_DATA = {
    }
   },
   {
+   "id": "spray_atk",
+   "name": "へなへなスプレー",
+   "cat": "battle",
+   "price": 400,
+   "desc": "戦闘中、相手全員のこうげきを1段階下げる。",
+   "shop": true,
+   "rarity": 2,
+   "effect": {
+    "foeStats": {
+     "atk": -1
+    }
+   }
+  },
+  {
+   "id": "spray_def",
+   "name": "もろもろパウダー",
+   "cat": "battle",
+   "price": 400,
+   "desc": "戦闘中、相手全員のぼうぎょを1段階下げる。",
+   "shop": true,
+   "rarity": 2,
+   "effect": {
+    "foeStats": {
+     "def": -1
+    }
+   }
+  },
+  {
+   "id": "spray_spd",
+   "name": "のろのろミスト",
+   "cat": "battle",
+   "price": 400,
+   "desc": "戦闘中、相手全員のすばやさを1段階下げる。",
+   "shop": true,
+   "rarity": 2,
+   "effect": {
+    "foeStats": {
+     "spd": -1
+    }
+   }
+  },
+  {
    "id": "dice_fix",
    "name": "きめうちダイス",
    "cat": "battle",

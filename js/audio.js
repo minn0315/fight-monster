@@ -297,7 +297,13 @@ const Sound = (() => {
     whoosh: () => noiseHit(seBus, now(), .3, .2, 900, 5000, .1),
     pop: () => { const t = now(); const g = out(seBus, .08, t, .002, .08, .05, .1); const o = osc('sine', 500, t, t + .14, g); o.frequency.exponentialRampToValueAtTime(1400, t + .08); },
     step: () => noiseHit(seBus, now(), .04, .12, 300, 1800, 0),
-    shiny: () => { const t = now(); [88, 95, 100, 95, 100, 107].forEach((n, i) => INST.bell(seBus, t + i * .06, mtof(n), .25, .05)); },
+    // 「きらりん☆」：高い3音の上昇＋きらきらトリル＋余韻
+    shiny: () => {
+      const t = now();
+      [[88, 0], [95, .08], [100, .16]].forEach(([n, d]) => { INST.bell(seBus, t + d, mtof(n), .6, .11); INST.bell(seBus, t + d, mtof(n + 12), .4, .04); });
+      for (let i = 0; i < 10; i++) INST.bell(seBus, t + .3 + i * .042, mtof(100 + [0, 4, 7, 12, 7][i % 5]), .3, .05 * (1 - i / 12));
+      noiseHit(seBus, t + .28, .5, .05, 6000, 12000, .3);
+    },
     itemget: () => jingle([[79, 1], [84, 1], [88, 1], [91, 3, 4]], 'brass', 320, .09),
   };
   function se(key) {

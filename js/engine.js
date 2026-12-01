@@ -192,6 +192,34 @@ const Eng = {
     };
   },
 
+  // ---------- 相手トレーナーの持ち物 ----------
+  // 性格（タイプ）・格・ステージで中身が変わり、毎回ランダムに組み直される
+  TR_STYLE: { normal: 'heal', water: 'heal', grass: 'heal', fairy: 'heal', bug: 'heal', fire: 'atk', fighting: 'atk', dragon: 'atk', ice: 'atk',
+    rock: 'def', steel: 'def', ground: 'def', electric: 'spd', flying: 'spd', poison: 'trick', dark: 'trick', ghost: 'trick', psychic: 'trick' },
+  genTrainerBag(tr, rank, stage) {
+    const has = id => !!DB.item(id);
+    const bag = {};
+    const add = id => { if (has(id)) bag[id] = (bag[id] || 0) + 1; };
+    const N = { common: stage <= 1 ? U.pick([0, 0, 1, 1]) : U.pick([0, 1, 1, 2]), gym: stage <= 1 ? 1 : 2, evilExec: U.ri(2, 3), evilBoss: 3, elite: 3, champ: 4 }[rank] ?? 1;
+    const healId = () => stage <= 1 ? 'potion' : stage <= 2 ? U.pick(['potion', 'potion2']) : stage <= 3 ? 'potion2' : U.pick(['potion2', 'potion3']);
+    const style = Eng.TR_STYLE[tr.type] || 'heal';
+    const styleItem = {
+      heal: () => U.pick([healId(), 'potion_all', healId()]),
+      atk: () => U.pick(['xatk', 'xatk', 'xspd']),
+      def: () => U.pick(['xdef', 'xdef', healId()]),
+      spd: () => U.pick(['xspd', 'xspd', 'xatk']),
+      trick: () => U.pick(['spray_atk', 'spray_def', 'spray_spd']),
+    }[style];
+    for (let i = 0; i < N; i++) {
+      const r = Math.random();
+      if (r < .45) add(healId());
+      else if (r < .85) add(styleItem());
+      else if (rank === 'champ' || rank === 'elite' || rank === 'evilBoss') add(U.pick(['xall', 'fullheal', 'potion3']));
+      else add(U.pick(['fullheal', 'xatk', 'xdef', 'xspd', 'spray_atk', 'spray_spd']));
+    }
+    return bag;
+  },
+
   // ---------- アビリティ効果 ----------
   effList(src) { return (src && src.ability && src.ability.effects) || []; },
   sumEff(list, k, field, init, op = 'mul', filter) {

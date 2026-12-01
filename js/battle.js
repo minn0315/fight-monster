@@ -477,6 +477,7 @@ const Battle = (() => {
     const hm = Eng.sumEff(S.pEff, 'healItemMult', 'mult', 1);
     if (it.cat === 'battle') {
       if (e.stats) { for (const b of field(0).filter(alive)) await changeStage(b, e.stats); }
+      if (e.foeStats) { for (const b of field(1).filter(alive)) await changeStage(b, e.foeStats); }
       if (e.chooseDice) { S.itemChoose = true; UI.toast('このターン サイコロの目を えらべる！'); }
       if (e.reroll) { S.itemReroll = true; UI.toast('このターン サイコロを ふりなおせる！'); }
     } else {
@@ -497,6 +498,76 @@ const Battle = (() => {
     run.bag[id]--; if (run.bag[id] <= 0) delete run.bag[id];
     await msg(`${it.name}を つかった！`, 500);
     return true;
+  }
+
+  // ---------- 色違いのきらきら演出（わざエフェクトOFFでも表示） ----------
+  function shinyFx(b) {
+    const wrap = b.img && b.img.parentElement; if (!wrap) return;
+    const fx = h('div', { class: 'shinyfx' });
+    for (let i = 0; i < 12; i++) {
+      const a = i / 12 * Math.PI * 2, r = 46 + Math.random() * 30;
+      fx.appendChild(h('i', { style: { left: `calc(50% + ${Math.cos(a) * r}px)`, top: `calc(50% + ${Math.sin(a) * r * .7}px)`, animationDelay: (i % 4) * 90 + Math.random() * 60 + 'ms', '--s': (.6 + Math.random() * .8).toFixed(2) } }));
+    }
+    wrap.appendChild(fx);
+    b.img.classList.remove('shinyflash'); void b.img.offsetWidth; b.img.classList.add('shinyflash');
+    if (FX.sparkle) FX.sparkle(b.img);
+    Sound.se('shiny');
+    setTimeout(() => fx.remove(), 1700);
+  }
+
+  // ---------- 相手トレーナーの道具 ----------
+  function renderEBag() {
+    if (!S.eBagEl) return;
+    const n = Object.values(S.eBag).reduce((a, b) => a + b, 0);
+    S.eBagEl.textContent = n ? `どうぐ ×${n}` : '';
+  }
+  function decideEnemyItem() {
+    const bag = S.eBag, has = id => bag[id] > 0;
+    const foes = field(1).filter(alive), mine = field(0).filter(alive);
+    if (!foes.length) return null;
+    const style = Eng.TR_STYLE[S.trainer.type] || 'heal';
+    // 回復：性格で使い始める HP が変わる（回復好きは早め、攻め好きはギリギリ）
+    const th = { heal: .5, def: .4, trick: .35, spd: .3, atk: .28 }[style] + (Math.random() - .5) * .12;
+    const low = foes.filter(b => b.hp / b.maxHp < th).sort((a, b) => a.hp / a.maxHp - b.hp / b.maxHp);
+    if (low.length) {
+      if (low.length >= 2 && has('potion_all')) return { id: 'potion_all' };
+      for (const id of ['potion3', 'potion2', 'potion']) if (has(id)) return { id, t: low[0] };
+    }
+    // 状態異常の回復
+    const sick = foes.find(b => b.mon.status);
+    if (sick && has('fullheal') && Math.random() < .7) return { id: 'fullheal', t: sick };
+    // 序盤はバフ・デバフ（タイミングは毎回ゆらぐ）
+    const early = S.turn <= 1 + U.ri(0, 2);
+    if (early && Math.random() < .75) {
+      const buffs = ['xall', 'xatk', 'xdef', 'xspd'].filter(has);
+      const debuffs = ['spray_atk', 'spray_def', 'spray_spd'].filter(has).filter(id => mine.some(b => b.stages[id.slice(6)] > -3));
+      const prefDebuff = style === 'trick' ? .75 : .35;
+      if (debuffs.length && (Math.random() < prefDebuff || !buffs.length)) return { id: U.pick(debuffs) };
+      if (buffs.length) {
+        const id = U.pick(buffs); const st = DB.item(id).effect.stats || {};
+        if (foes.some(b => Object.keys(st).some(k => b.stages[k] < 3))) return { id };
+      }
+    }
+    return null;
+  }
+  async function enemyItem() {
+    if (!S.trainer || S.enemyItemTurn === S.turn) return;
+    const d = decideEnemyItem();
+    if (!d) return;
+    S.enemyItemTurn = S.turn;
+    const it = DB.item(d.id), e = it.effect;
+    S.eBag[d.id]--; if (S.eBag[d.id] <= 0) delete S.eBag[d.id];
+    renderEBag();
+    const card = S.root.querySelector('.tcard');
+    if (card) { card.classList.remove('useitem'); void card.offsetWidth; card.classList.add('useitem'); }
+    Sound.se('itemget');
+    await msg(`${S.trainer.name}は ${it.name}を つかった！`, 650);
+    const hm = Eng.sumEff(S.eEff, 'healItemMult', 'mult', 1);
+    if (e.all && e.pct) { for (const b of field(1).filter(alive)) await heal(b, Math.floor(b.maxHp * e.pct * hm)); Sound.se('heal'); }
+    else if (e.pct && d.t) { await heal(d.t, Math.floor(d.t.maxHp * e.pct * hm)); Sound.se('heal'); await msg(`${nameOf(d.t)}の HPが かいふくした！`, 450); }
+    if (e.cure && d.t) { if (e.cure.includes(d.t.mon.status)) { d.t.mon.status = null; refresh(d.t); await msg(`${nameOf(d.t)}は げんきに なった！`, 450); } if (e.clearDebuff) { for (const k in d.t.stages) if (d.t.stages[k] < 0) d.t.stages[k] = 0; refresh(d.t); } }
+    if (e.stats) for (const b of field(1).filter(alive)) await changeStage(b, e.stats);
+    if (e.foeStats) for (const b of field(0).filter(alive)) await changeStage(b, e.foeStats);
   }
 
   async function tryCatch() {
@@ -577,6 +648,7 @@ const Battle = (() => {
       hpMult: cfg.hpMult || 1, slots: [[null, null, null], [null, null, null]], bench: [], enemyAll: cfg.enemies.slice(),
       rerollLeft: Eng.sumEff(Eng.effList(hero), 'reroll', 'n', 0, 'add'), chooseLeft: Eng.sumEff(Eng.effList(hero), 'chooseDice', 'n', 0, 'add'),
       itemChoose: false, itemReroll: false,
+      eBag: cfg.trainer ? (cfg.trainer.bag || Eng.genTrainerBag(cfg.trainer, cfg.kind === 'boss' ? (cfg.bossKind || 'gym') : 'common', run.stage)) : {},
     };
     // 配置
     run.party.forEach(mon => { const b = mkBattler(mon, 0, mon.slot ?? 0); S.slots[0][b.slot] = b; });
@@ -611,7 +683,7 @@ const Battle = (() => {
     const top = [];
     if (S.trainer) {
       S.benchEl = h('div', { class: 'benchballs' });
-      top.push(h('div', { class: 'tcard', onclick: () => Screens.personInfo(S.trainer, { teamHidden: S.enemyAll.length }) }, h('img', { src: S.trainer.portraitUrl }), h('div', null, h('small', null, S.trainer.title), h('b', null, S.trainer.name), S.benchEl),
+      top.push(h('div', { class: 'tcard', onclick: () => Screens.personInfo(S.trainer, { teamHidden: S.enemyAll.length }) }, h('img', { src: S.trainer.portraitUrl }), h('div', null, h('small', null, S.trainer.title), h('b', null, S.trainer.name), S.benchEl, S.eBagEl = h('div', { class: 'ebag' })),
         S.trainer.ability ? h('div', { class: 'tabil', title: S.trainer.ability.desc }, '★', S.trainer.ability.name) : null));
     }
     const heroCard = h('div', { class: 'hcard', onclick: () => Screens.personInfo(hero, { hero: true, team: Game.run.party }) }, h('img', { src: Sprites.portraitURL(hero) }), h('div', null, h('b', null, hero.name), h('small', null, '★' + hero.ability.name)));
@@ -619,7 +691,7 @@ const Battle = (() => {
     root.classList.add('intro');
     UI.setScreen(root, 'scr-battle', 'battle');
     FX.attach(root.querySelector('.bfield'));
-    refreshBench();
+    refreshBench(); renderEBag();
     Sound.playBgm(cfg.bgm || 'battle');
     await UI.sleep(560);
 
@@ -631,7 +703,7 @@ const Battle = (() => {
     let trImg = null;
     if (S.trainer) { trImg = h('img', { class: 'itrainer', src: Sprites.trainerURL(S.trainer) }); layer.appendChild(trImg); }
     fieldEl.appendChild(layer);
-    const show = (b, cls) => { b.el.classList.add('shown', cls); Sound.cry && Sound.cry(DB.mon(b.mon.sp)); if (b.mon.shiny) setTimeout(() => { FX.sparkle && FX.sparkle(b.img); Sound.se('shiny'); }, cls === 'pop-in' ? 420 : 1000); };
+    const show = (b, cls) => { b.el.classList.add('shown', cls); Sound.cry && Sound.cry(DB.mon(b.mon.sp)); if (b.mon.shiny) setTimeout(() => shinyFx(b), cls === 'pop-in' ? 420 : 1000); };
     const names = side => field(side).map(b => DB.mon(b.mon.sp).name).join('と ');
     await UI.bsleep(450);
     if (cfg.kind === 'wild' || cfg.kind === 'legend') {
@@ -688,6 +760,7 @@ const Battle = (() => {
       if (!skipPlayer) pRoll = await playerRoll();
       const eRoll = await rollDie(S.eDie); highlightRoll(1, eRoll);
       await UI.bsleep(250);
+      await enemyItem();
       await runSides(pRoll, eRoll);
       result = checkEnd();
       if (result) break;
