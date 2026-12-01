@@ -159,6 +159,17 @@ const Eng = {
   // トレーナーの「ミス」の数：ステージが進むほど・格が上がるほど減る（後半の強敵はミスなし）
   trainerMiss(stage, strong) { return Math.max(0, [2, 2, 1, 1, 0][Math.min(4, stage)] - (strong ? 1 : 0)); },
   bossMiss(kind, stage) { return { gym: stage <= 1 ? 1 : 0, evilExec: stage <= 2 ? 1 : 0, evilBoss: 0, elite: 0, champ: 0 }[kind] ?? 0; },
+  // 一般トレーナーの名前：毎回ランダム。同じ冒険の中では なるべく同じ名前を使わない
+  freshName(gender) {
+    const d = DB.data, list = d.trainerNames[gender] || d.trainerNames.m;
+    const run = typeof Game !== 'undefined' && Game.run;
+    const used = run ? (run.usedNames = run.usedNames || []) : [];
+    let cand = list.filter(n => !used.includes(n));
+    if (!cand.length) { used.length = 0; cand = list.slice(); }
+    const n = U.pick(cand);
+    used.push(n);
+    return n;
+  },
   genCommonTrainer(stage, progress, strong, org) {
     const d = DB.data;
     // ステージ2〜3では 悪の組織の したっぱ が出てくる
@@ -188,9 +199,8 @@ const Eng = {
       const L = Math.max(2, lv + U.ri(-2, 0));
       team.push(Eng.createMon(Eng.normalizeSpecies(sp.id, L), L, { miss: Eng.trainerMiss(stage, strong) }));
     }
-    const name = U.pick(d.trainerNames[cls.gender] || d.trainerNames.m);
     return {
-      name, title: cls.title, gender: cls.gender, type: types[0], portrait: { seed: U.ri(1, 1e9) },
+      name: Eng.freshName(cls.gender), title: cls.title, gender: cls.gender, type: types[0], portrait: cls.portrait && cls.portrait.full ? cls.portrait : { seed: U.ri(1, 1e9) },
       intro: U.pick(d.trainerLines.intro), lose: U.pick(d.trainerLines.lose), team, effects: [],
     };
   },

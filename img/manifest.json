@@ -1170,6 +1170,556 @@
     64,
     88
    ]
+  },
+  "trainer01": {
+   "full": "img/people/trainer01_full.webp",
+   "back": "img/people/trainer01_back.webp",
+   "face": "img/people/trainer01_face.webp",
+   "walk": "img/people/trainer01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "旅立ちの青年"
+  },
+  "trainer02": {
+   "full": "img/people/trainer02_full.webp",
+   "back": "img/people/trainer02_back.webp",
+   "face": "img/people/trainer02_face.webp",
+   "walk": "img/people/trainer02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "野外調査員"
+  },
+  "trainer03": {
+   "full": "img/people/trainer03_full.webp",
+   "back": "img/people/trainer03_back.webp",
+   "face": "img/people/trainer03_face.webp",
+   "walk": "img/people/trainer03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "山道の登山家"
+  },
+  "trainer04": {
+   "full": "img/people/trainer04_full.webp",
+   "back": "img/people/trainer04_back.webp",
+   "face": "img/people/trainer04_face.webp",
+   "walk": "img/people/trainer04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "海辺のライフセーバー"
+  },
+  "trainer05": {
+   "full": "img/people/trainer05_full.webp",
+   "back": "img/people/trainer05_back.webp",
+   "face": "img/people/trainer05_face.webp",
+   "walk": "img/people/trainer05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "森の園芸家"
+  },
+  "trainer06": {
+   "full": "img/people/trainer06_full.webp",
+   "back": "img/people/trainer06_back.webp",
+   "face": "img/people/trainer06_face.webp",
+   "walk": "img/people/trainer06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "街角の配達員"
+  },
+  "trainer07": {
+   "full": "img/people/trainer07_full.webp",
+   "back": "img/people/trainer07_back.webp",
+   "face": "img/people/trainer07_face.webp",
+   "walk": "img/people/trainer07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "道場の空手家"
+  },
+  "trainer08": {
+   "full": "img/people/trainer08_full.webp",
+   "back": "img/people/trainer08_back.webp",
+   "face": "img/people/trainer08_face.webp",
+   "walk": "img/people/trainer08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "湖畔の釣り人"
+  },
+  "trainer09": {
+   "full": "img/people/trainer09_full.webp",
+   "back": "img/people/trainer09_back.webp",
+   "face": "img/people/trainer09_face.webp",
+   "walk": "img/people/trainer09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "星見の学生"
+  },
+  "trainer10": {
+   "full": "img/people/trainer10_full.webp",
+   "back": "img/people/trainer10_back.webp",
+   "face": "img/people/trainer10_face.webp",
+   "walk": "img/people/trainer10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "虫の観察家"
+  },
+  "trainer11": {
+   "full": "img/people/trainer11_full.webp",
+   "back": "img/people/trainer11_back.webp",
+   "face": "img/people/trainer11_face.webp",
+   "walk": "img/people/trainer11_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "採掘作業員"
+  },
+  "trainer12": {
+   "full": "img/people/trainer12_full.webp",
+   "back": "img/people/trainer12_back.webp",
+   "face": "img/people/trainer12_face.webp",
+   "walk": "img/people/trainer12_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "陶芸職人"
+  },
+  "trainer13": {
+   "full": "img/people/trainer13_full.webp",
+   "back": "img/people/trainer13_back.webp",
+   "face": "img/people/trainer13_face.webp",
+   "walk": "img/people/trainer13_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "夜勤の駅員"
+  },
+  "trainer14": {
+   "full": "img/people/trainer14_full.webp",
+   "back": "img/people/trainer14_back.webp",
+   "face": "img/people/trainer14_face.webp",
+   "walk": "img/people/trainer14_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "風を読む航海士"
+  },
+  "trainer15": {
+   "full": "img/people/trainer15_full.webp",
+   "back": "img/people/trainer15_back.webp",
+   "face": "img/people/trainer15_face.webp",
+   "walk": "img/people/trainer15_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "古書店の店員"
+  },
+  "trainer16": {
+   "full": "img/people/trainer16_full.webp",
+   "back": "img/people/trainer16_back.webp",
+   "face": "img/people/trainer16_face.webp",
+   "walk": "img/people/trainer16_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "牧場の世話係"
+  },
+  "trainer17": {
+   "full": "img/people/trainer17_full.webp",
+   "back": "img/people/trainer17_back.webp",
+   "face": "img/people/trainer17_face.webp",
+   "walk": "img/people/trainer17_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "工房の整備士"
+  },
+  "trainer18": {
+   "full": "img/people/trainer18_full.webp",
+   "back": "img/people/trainer18_back.webp",
+   "face": "img/people/trainer18_face.webp",
+   "walk": "img/people/trainer18_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "茶屋の給仕"
+  },
+  "trainer19": {
+   "full": "img/people/trainer19_full.webp",
+   "back": "img/people/trainer19_back.webp",
+   "face": "img/people/trainer19_face.webp",
+   "walk": "img/people/trainer19_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "屋台の料理人"
+  },
+  "trainer20": {
+   "full": "img/people/trainer20_full.webp",
+   "back": "img/people/trainer20_back.webp",
+   "face": "img/people/trainer20_face.webp",
+   "walk": "img/people/trainer20_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "花屋の店主"
+  },
+  "trainer21": {
+   "full": "img/people/trainer21_full.webp",
+   "back": "img/people/trainer21_back.webp",
+   "face": "img/people/trainer21_face.webp",
+   "walk": "img/people/trainer21_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "ストリートダンサー"
+  },
+  "trainer22": {
+   "full": "img/people/trainer22_full.webp",
+   "back": "img/people/trainer22_back.webp",
+   "face": "img/people/trainer22_face.webp",
+   "walk": "img/people/trainer22_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "祭りの踊り手"
+  },
+  "trainer23": {
+   "full": "img/people/trainer23_full.webp",
+   "back": "img/people/trainer23_back.webp",
+   "face": "img/people/trainer23_face.webp",
+   "walk": "img/people/trainer23_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "町の音楽家"
+  },
+  "trainer24": {
+   "full": "img/people/trainer24_full.webp",
+   "back": "img/people/trainer24_back.webp",
+   "face": "img/people/trainer24_face.webp",
+   "walk": "img/people/trainer24_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "劇場の役者"
+  },
+  "trainer25": {
+   "full": "img/people/trainer25_full.webp",
+   "back": "img/people/trainer25_back.webp",
+   "face": "img/people/trainer25_face.webp",
+   "walk": "img/people/trainer25_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "陸上ランナー"
+  },
+  "trainer26": {
+   "full": "img/people/trainer26_full.webp",
+   "back": "img/people/trainer26_back.webp",
+   "face": "img/people/trainer26_face.webp",
+   "walk": "img/people/trainer26_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "スケート愛好家"
+  },
+  "trainer27": {
+   "full": "img/people/trainer27_full.webp",
+   "back": "img/people/trainer27_back.webp",
+   "face": "img/people/trainer27_face.webp",
+   "walk": "img/people/trainer27_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "球技チームの主将"
+  },
+  "trainer28": {
+   "full": "img/people/trainer28_full.webp",
+   "back": "img/people/trainer28_back.webp",
+   "face": "img/people/trainer28_face.webp",
+   "walk": "img/people/trainer28_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "弓道の稽古人"
+  },
+  "trainer29": {
+   "full": "img/people/trainer29_full.webp",
+   "back": "img/people/trainer29_back.webp",
+   "face": "img/people/trainer29_face.webp",
+   "walk": "img/people/trainer29_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "砂漠の案内人"
+  },
+  "trainer30": {
+   "full": "img/people/trainer30_full.webp",
+   "back": "img/people/trainer30_back.webp",
+   "face": "img/people/trainer30_face.webp",
+   "walk": "img/people/trainer30_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "雪国の旅人"
+  },
+  "trainer31": {
+   "full": "img/people/trainer31_full.webp",
+   "back": "img/people/trainer31_back.webp",
+   "face": "img/people/trainer31_face.webp",
+   "walk": "img/people/trainer31_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "湿原の研究員"
+  },
+  "trainer32": {
+   "full": "img/people/trainer32_full.webp",
+   "back": "img/people/trainer32_back.webp",
+   "face": "img/people/trainer32_face.webp",
+   "walk": "img/people/trainer32_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "洞窟探検家"
+  },
+  "trainer33": {
+   "full": "img/people/trainer33_full.webp",
+   "back": "img/people/trainer33_back.webp",
+   "face": "img/people/trainer33_face.webp",
+   "walk": "img/people/trainer33_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "遺跡の考古学者"
+  },
+  "trainer34": {
+   "full": "img/people/trainer34_full.webp",
+   "back": "img/people/trainer34_back.webp",
+   "face": "img/people/trainer34_face.webp",
+   "walk": "img/people/trainer34_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "博物館の学芸員"
+  },
+  "trainer35": {
+   "full": "img/people/trainer35_full.webp",
+   "back": "img/people/trainer35_back.webp",
+   "face": "img/people/trainer35_face.webp",
+   "walk": "img/people/trainer35_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "温室の管理人"
+  },
+  "trainer36": {
+   "full": "img/people/trainer36_full.webp",
+   "back": "img/people/trainer36_back.webp",
+   "face": "img/people/trainer36_face.webp",
+   "walk": "img/people/trainer36_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "養蜂家"
+  },
+  "trainer37": {
+   "full": "img/people/trainer37_full.webp",
+   "back": "img/people/trainer37_back.webp",
+   "face": "img/people/trainer37_face.webp",
+   "walk": "img/people/trainer37_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "パン職人"
+  },
+  "trainer38": {
+   "full": "img/people/trainer38_full.webp",
+   "back": "img/people/trainer38_back.webp",
+   "face": "img/people/trainer38_face.webp",
+   "walk": "img/people/trainer38_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "仕立て職人"
+  },
+  "trainer39": {
+   "full": "img/people/trainer39_full.webp",
+   "back": "img/people/trainer39_back.webp",
+   "face": "img/people/trainer39_face.webp",
+   "walk": "img/people/trainer39_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "染め物職人"
+  },
+  "trainer40": {
+   "full": "img/people/trainer40_full.webp",
+   "back": "img/people/trainer40_back.webp",
+   "face": "img/people/trainer40_face.webp",
+   "walk": "img/people/trainer40_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "港の荷役係"
+  },
+  "trainer41": {
+   "full": "img/people/trainer41_full.webp",
+   "back": "img/people/trainer41_back.webp",
+   "face": "img/people/trainer41_face.webp",
+   "walk": "img/people/trainer41_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "航空整備員"
+  },
+  "trainer42": {
+   "full": "img/people/trainer42_full.webp",
+   "back": "img/people/trainer42_back.webp",
+   "face": "img/people/trainer42_face.webp",
+   "walk": "img/people/trainer42_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "気象観測員"
+  },
+  "trainer43": {
+   "full": "img/people/trainer43_full.webp",
+   "back": "img/people/trainer43_back.webp",
+   "face": "img/people/trainer43_face.webp",
+   "walk": "img/people/trainer43_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "海洋調査員"
+  },
+  "trainer44": {
+   "full": "img/people/trainer44_full.webp",
+   "back": "img/people/trainer44_back.webp",
+   "face": "img/people/trainer44_face.webp",
+   "walk": "img/people/trainer44_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "救護スタッフ"
+  },
+  "trainer45": {
+   "full": "img/people/trainer45_full.webp",
+   "back": "img/people/trainer45_back.webp",
+   "face": "img/people/trainer45_face.webp",
+   "walk": "img/people/trainer45_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "図書館の司書"
+  },
+  "trainer46": {
+   "full": "img/people/trainer46_full.webp",
+   "back": "img/people/trainer46_back.webp",
+   "face": "img/people/trainer46_face.webp",
+   "walk": "img/people/trainer46_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "温泉宿の番頭"
+  },
+  "trainer47": {
+   "full": "img/people/trainer47_full.webp",
+   "back": "img/people/trainer47_back.webp",
+   "face": "img/people/trainer47_face.webp",
+   "walk": "img/people/trainer47_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "都市の写真家"
+  },
+  "trainer48": {
+   "full": "img/people/trainer48_full.webp",
+   "back": "img/people/trainer48_back.webp",
+   "face": "img/people/trainer48_face.webp",
+   "walk": "img/people/trainer48_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "広場のマジシャン"
+  },
+  "trainer49": {
+   "full": "img/people/trainer49_full.webp",
+   "back": "img/people/trainer49_back.webp",
+   "face": "img/people/trainer49_face.webp",
+   "walk": "img/people/trainer49_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "島の木工職人"
+  },
+  "trainer50": {
+   "full": "img/people/trainer50_full.webp",
+   "back": "img/people/trainer50_back.webp",
+   "face": "img/people/trainer50_face.webp",
+   "walk": "img/people/trainer50_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ],
+   "label": "旅のベテラン"
   }
  }
 }
