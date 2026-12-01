@@ -27,14 +27,14 @@ const Events = {
       else if (n === 2) { const p = U.pick(run.party.filter(p => p.hp > 0)); if (p) { p.hp = Math.max(1, Math.floor(p.hp * .6)); } await Game.say(['2の目… いしが おちてきた！ ファイモンが すこし けがを した…']); }
       else if (n <= 4) { const it = U.weighted(DB.data.items.filter(i => i.shop && i.rarity <= 2), x => 1); Game.giveItem(it.id); Sound.se('catch'); await Game.say([`${n}の目！ ほこらから ${it.name}が でてきた！`]); }
       else if (n === 5) { const it = Events.rareItem(4); Game.giveItem(it.id); Sound.se('catch'); await Game.say([`5の目！ ほこらが ひかり、${it.name}を さずかった！`]); }
-      else { Game.giveItem('candy'); run.party.forEach(p => { p.hp = Eng.maxHp(p); p.status = null; }); Sound.se('fanfare'); await Game.say(['6の目！ だいきち！ ファイモンが ぜんかいふくし、ふしぎなアメを さずかった！']); }
+      else { Game.giveItem('candy'); run.party.forEach(p => { p.hp = Eng.maxHp(p); p.status = null; }); Sound.se('fanfare'); await Game.say(['6の目！ だいきち！ ファイモンが ぜんかいふくし、' + DB.item('candy').name + 'を さずかった！']); }
       return true;
     } },
     { id: 'berry', w: 10, async run() {
       const run = Game.run;
-      const v = await Events.scene('きのみの なる木', 'あまい においの する きのみが たくさん なっている。', [{ label: 'みんなで たべる（HP 35%かいふく）', value: 'eat' }, { label: 'もちかえる（いいきずぐすり を てにいれる）', value: 'take' }]);
+      const v = await Events.scene('きのみの なる木', 'あまい においの する きのみが たくさん なっている。', [{ label: 'みんなで たべる（HP 35%かいふく）', value: 'eat' }, { label: `もちかえる（${DB.item('potion2').name} を てにいれる）`, value: 'take' }]);
       if (v === 'eat') { run.party.forEach(p => { if (p.hp > 0) p.hp = Math.min(Eng.maxHp(p), p.hp + Math.floor(Eng.maxHp(p) * .35)); }); Sound.se('heal'); await Game.say(['ファイモンたちは おいしそうに きのみを たべた！']); }
-      else if (v === 'take') { Game.giveItem('potion2'); await Game.say(['いいきずぐすりを てにいれた！']); }
+      else if (v === 'take') { Game.giveItem('potion2'); await Game.say([`${DB.item('potion2').name}を てにいれた！`]); }
       return true;
     } },
     { id: 'lost', w: 8, async run(prog) {

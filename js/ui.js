@@ -22,6 +22,11 @@ const UI = {
       const b = e.target.closest('button');
       if (b && !b.disabled && !b.dataset.nosnd) Sound.se(b.classList.contains('cancel') ? 'cancel' : 'select');
     }, true);
+    // 長押しメニュー・ドラッグ・ダブルタップ選択の抑止
+    document.addEventListener('contextmenu', e => { if (!e.target.closest('input,textarea')) e.preventDefault(); });
+    document.addEventListener('selectstart', e => { if (!e.target.closest || !e.target.closest('input,textarea')) e.preventDefault(); });
+    document.addEventListener('dragstart', e => e.preventDefault());
+    document.addEventListener('dblclick', e => { if (window.getSelection) window.getSelection().removeAllRanges(); });
     // キーボード: スペース/Enter でバトルのメインボタン
     document.addEventListener('keydown', e => {
       if (![' ', 'Enter'].includes(e.key) || $('.dlayer') || $('.mlayer')) return;
@@ -31,10 +36,21 @@ const UI = {
     UI.applyFx();
   },
   applyFx() { document.body.classList.toggle('crt', !!Settings.v.crt); },
-  setScreen(el, cls = '') {
-    UI.screen.innerHTML = ''; UI.screen.className = cls;
-    UI.screen.appendChild(el);
-    UI.screen.scrollTop = 0;
+  setScreen(el, cls = '', trans) {
+    const swap = () => {
+      UI.screen.innerHTML = ''; UI.screen.className = cls;
+      UI.screen.appendChild(el);
+      UI.screen.scrollTop = 0;
+      el.classList.add('scr-in');
+    };
+    if (!trans) { swap(); return; }
+    // 画面切り替え演出（覆う → 中身を差し替え → 開く）
+    const cover = h('div', { class: 'trans t-' + trans });
+    if (trans === 'battle') for (let i = 0; i < 8; i++) cover.appendChild(h('i', { style: { animationDelay: (i * 35) + 'ms', top: (i * 12.5) + '%' } }));
+    UI.stage.appendChild(cover);
+    if (trans === 'battle') Sound.se('whoosh');
+    setTimeout(swap, trans === 'battle' ? 520 : 260);
+    setTimeout(() => cover.remove(), trans === 'battle' ? 1150 : 620);
   },
   sleep(ms) { return new Promise(r => setTimeout(r, ms)); },
   bsleep(ms) { return new Promise(r => setTimeout(r, ms / (Settings.v.battleSpeed || 1))); },
@@ -43,20 +59,32 @@ const UI = {
     return h('span', { class: 'tbadge' + (small ? ' sm' : ''), style: { background: ty.color } }, ty.name);
   },
   statusBadge(s) { return s ? h('span', { class: 'sbadge', style: { background: Eng.STATUS_COL[s] } }, Eng.STATUS_JP[s]) : null; },
-  monImg(spId, size = 96, cls = '') {
+  monImg(spId, size = 96, cls = '', flip) {
     const sp = DB.mon(spId);
-    return h('img', { class: 'mimg ' + cls, src: Sprites.monURL(sp), width: size, height: size, draggable: 'false', alt: sp ? sp.name : '' });
+    return h('img', { class: 'mimg ' + cls, src: Sprites.monURL(sp, flip), width: size, height: size, draggable: 'false', alt: sp ? sp.name : '' });
   },
   hpBar(cur, max, wide) {
     const p = max > 0 ? U.clamp(cur / max, 0, 1) : 0;
     const col = p > .5 ? 'g' : p > .2 ? 'y' : 'r';
-    return h('div', { class: 'hpbar' + (wide ? ' wide' : '') }, h('span', { class: 'lbl' }, 'HP'), h('div', { class: 'track' }, h('div', { class: 'fill ' + col, style: { width: (p * 100) + '%' } })));
+    return h('div', { class: 'hpbar' + (wide ? ' wide' : '') }, h('span', { class: 'lbl' }, 'HP'), h('div', { class: 'track' }, h('div', { class: 'lag', style: { width: (p * 100) + '%' } }), h('div', { class: 'fill ' + col, style: { width: (p * 100) + '%' } })));
   },
   setHp(bar, cur, max) {
     const p = max > 0 ? U.clamp(cur / max, 0, 1) : 0;
     const f = bar.querySelector('.fill');
+    const lag = bar.querySelector('.lag');
+    if (lag) { const prev = parseFloat(lag.style.width) || 0; lag.classList.toggle('heal', p * 100 > prev); lag.style.width = (p * 100) + '%'; }
     f.style.width = (p * 100) + '%';
     f.className = 'fill ' + (p > .5 ? 'g' : p > .2 ? 'y' : 'r');
+  },
+  countTo(el, from, to, ms = 500, fmt = v => v) {
+    const t0 = performance.now();
+    const step = t => { const f = Math.min(1, (t - t0) / ms); el.textContent = fmt(Math.round(from + (to - from) * (1 - Math.pow(1 - f, 3)))); if (f < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  },
+  banner(text, cls = '') {
+    const b = h('div', { class: 'banner ' + cls }, h('span', null, text));
+    (UI.screen.querySelector('.bfield') || UI.stage).appendChild(b);
+    setTimeout(() => b.remove(), 1300 / (Settings.v.battleSpeed || 1));
   },
   stars(n) { return '★'.repeat(n) + '☆'.repeat(Math.max(0, 5 - n)); },
 

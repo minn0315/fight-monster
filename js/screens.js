@@ -27,14 +27,15 @@ const Screens = {
     const regCount = Object.keys(dex.reg).length;
     const pool = DB.data.monsters.filter(m => !m.legendary);
     const parade = h('div', { class: 'parade' });
-    U.shuffle(pool).slice(0, 7).forEach((m, i) => {
-      const im = UI.monImg(m.id, 96, 'pmon');
-      im.style.animationDelay = (i * .35) + 's';
-      parade.appendChild(im);
+    U.shuffle(pool).slice(0, 9).forEach((m, i) => {
+      const im = UI.monImg(m.id, 96, 'pmon', true);
+      const w = h('div', { class: 'walker', style: { animationDelay: (-i * 2.6) + 's' } }, im);
+      im.style.animationDelay = (i * .17) + 's';
+      parade.appendChild(w);
     });
     const has = Save.hasRun();
     const el = h('div', { class: 'title' },
-      h('div', { class: 'sky' }, h('div', { class: 'cloud c1' }), h('div', { class: 'cloud c2' }), h('div', { class: 'cloud c3' })),
+      h('div', { class: 'sky' }, h('div', { class: 'sun' }), h('div', { class: 'cloud c1' }), h('div', { class: 'cloud c2' }), h('div', { class: 'cloud c3' }), h('div', { class: 'hill h1' }), h('div', { class: 'hill h2' })),
       h('div', { class: 'logo' },
         h('div', { class: 'logo-sub' }, 'ローグライク・ダイスバトル'),
         h('div', { class: 'logo-main' }, h('span', { class: 'l1' }, 'ファイト'), h('span', { class: 'l2' }, 'モンスター')),
@@ -47,7 +48,7 @@ const Screens = {
         h('button', { class: 'btn', onclick: () => Screens.settings() }, 'せってい'),
         h('button', { class: 'btn', onclick: () => Screens.help() }, 'あそびかた'),
         h('button', { class: 'btn', onclick: () => Screens.credits() }, 'クレジット')),
-      h('div', { class: 'tfoot' }, `クリア回数 ${dex.clears} ・ 挑戦回数 ${dex.runs}`, h('span', null, `v${DB.data.version || 1}  © Fight Monster Project`)));
+      h('div', { class: 'tfoot' }, `クリア回数 ${dex.clears} ・ 挑戦回数 ${dex.runs}`, h('span', null, "Ver.1.1  © Fight Monster Project")));
     UI.setScreen(el, 'scr-title');
   },
 

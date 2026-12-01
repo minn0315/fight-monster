@@ -77,7 +77,7 @@ const Game = {
     const st = DB.data.stages[n - 1];
     Sound.playBgm('map' + n);
     const card = h('div', { class: 'stagecard th-' + st.theme }, h('div', { class: 'sc-no' }, `STAGE ${n}`), h('div', { class: 'sc-name' }, st.name), h('div', { class: 'sc-sub' }, st.sub));
-    UI.setScreen(card, 'scr-stagecard');
+    UI.setScreen(card, 'scr-stagecard', 'wipe');
     await UI.sleep(1800);
     const lines = (DB.data.story.stage || {})[String(n)];
     if (lines && lines.length) await Game.say(lines);
@@ -92,8 +92,8 @@ const Game = {
     const st = DB.data.stages[run.stage - 1];
     const hud = h('div', { class: 'hud' });
     Game.hudEl = hud;
-    const scr = h('div', { class: 'mapscr' }, hud, MapGen.render(run, n => Game.enterNode(n)));
-    UI.setScreen(scr, 'scr-map');
+    const scr = h('div', { class: 'mapscr' }, hud, MapGen.render(run, n => Game.enterNode(n)), MapGen.ambient(st.theme));
+    UI.setScreen(scr, 'scr-map', Game._mapFade ? 'fade' : null); Game._mapFade = true;
     Game.refreshHud();
   },
   refreshHud() {
@@ -356,7 +356,8 @@ const Game = {
   levelUpModal(p, before, after) {
     return new Promise(r => {
       const body = h('div', { class: 'lvup' }, UI.monImg(p.sp, 96, 'bob'), h('h3', null, `${DB.mon(p.sp).name}は Lv${p.lv}に あがった！`),
-        h('table', { class: 'sttable' }, ['hp', 'atk', 'def', 'spd'].map(k => h('tr', null, h('td', null, Eng.STAT_JP[k]), h('td', null, after[k]), h('td', { class: 'up' }, `+${after[k] - before[k]}`)))));
+        h('table', { class: 'sttable' }, ['hp', 'atk', 'def', 'spd'].map((k, i) => { const v = h('td', null, before[k]); setTimeout(() => UI.countTo(v, before[k], after[k], 600), 300 + i * 120); return h('tr', { class: 'rowin', style: { animationDelay: (i * 90) + 'ms' } }, h('td', null, Eng.STAT_JP[k]), v, h('td', { class: 'up' }, `+${after[k] - before[k]}`)); })),
+        h('div', { class: 'lvsparkle' }));
       const m = UI.modal(body, { title: 'レベルアップ！' });
       body.appendChild(h('button', { class: 'btn primary', onclick: () => m.close() }, 'OK'));
       m.onclose = r;
@@ -415,7 +416,7 @@ const Game = {
       const stage = h('div', { class: 'evostage' }, imgA, imgB);
       const txt = h('p', null, `おや…？ ${sp.name}の ようすが…！`);
       const btns = h('div', { class: 'lbtns' });
-      const body = h('div', { class: 'evolve' }, stage, txt, btns,
+      const body = h('div', { class: 'evolve' }, h('div', { class: 'rays' }), stage, txt, btns,
         h('small', { class: 'muted' }, '進化すると つよくなるが、レベルアップに ひつような けいけんちが ふえる。'));
       const m = UI.modal(body, { title: 'しんか' });
       Sound.se('evolve');
@@ -424,7 +425,13 @@ const Game = {
           class: 'btn primary', onclick: async () => {
             btns.innerHTML = '';
             stage.classList.add('evolving'); Sound.se('evolve');
-            await UI.sleep(2600);
+            body.classList.add('evobg');
+            // だんだん速くなる点滅
+            const [ia, ib] = stage.querySelectorAll('img');
+            let gap = 420, flip = false;
+            const t0 = Date.now();
+            while (Date.now() - t0 < 3000) { flip = !flip; ia.style.opacity = flip ? 0 : 1; ib.style.opacity = flip ? 1 : 0; await UI.sleep(gap); gap = Math.max(50, gap * .8); }
+            ia.style.opacity = ''; ib.style.opacity = '';
             stage.classList.remove('evolving'); stage.classList.add('done');
             UI.flash('#fff'); Sound.se('fanfare');
             txt.textContent = `おめでとう！ ${sp.name}は ${to.name}に しんかした！`;

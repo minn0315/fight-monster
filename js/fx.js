@@ -70,6 +70,25 @@ const FX = (() => {
       case 'fist': ctx.beginPath(); ctx.arc(0, 0, s, 0, 7); ctx.fill(); ctx.strokeStyle = '#2b2433'; ctx.lineWidth = 3; ctx.stroke(); ctx.beginPath(); for (let i = -1; i <= 1; i++) { ctx.moveTo(i * s * .35, -s * .7); ctx.lineTo(i * s * .35, -s * .1); } ctx.stroke(); break;
       case 'die': { ctx.fillStyle = '#fff'; ctx.fillRect(-s, -s, s * 2, s * 2); ctx.strokeStyle = '#2b2433'; ctx.lineWidth = 2; ctx.strokeRect(-s, -s, s * 2, s * 2); ctx.fillStyle = p.color2 || '#e8434a'; const n = p.n || 1, d = s * .5; const P = { 1: [[0, 0]], 2: [[-d, -d], [d, d]], 3: [[-d, -d], [0, 0], [d, d]], 4: [[-d, -d], [d, -d], [-d, d], [d, d]], 5: [[-d, -d], [d, -d], [0, 0], [-d, d], [d, d]], 6: [[-d, -d], [d, -d], [-d, 0], [d, 0], [-d, d], [d, d]] }[n]; P.forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x, y, s * .17, 0, 7); ctx.fill(); }); break; }
       case 'text': ctx.font = `bold ${s}px DotGothic16, sans-serif`; ctx.textAlign = 'center'; ctx.fillText(p.text, 0, s / 3); break;
+      case 'flame': ctx.beginPath(); ctx.moveTo(0, -s * 1.4); ctx.quadraticCurveTo(s, -s * .2, s * .7, s * .5); ctx.arc(0, s * .4, s * .7, 0, Math.PI); ctx.quadraticCurveTo(-s, -s * .2, 0, -s * 1.4); ctx.fill();
+        ctx.fillStyle = p.color2 || '#fff6b0'; ctx.beginPath(); ctx.arc(0, s * .35, s * .38, 0, 7); ctx.fill(); break;
+      case 'crystal': ctx.beginPath(); ctx.moveTo(0, -s); ctx.lineTo(s * .5, 0); ctx.lineTo(0, s); ctx.lineTo(-s * .5, 0); ctx.closePath(); ctx.fill();
+        ctx.fillStyle = '#ffffffaa'; ctx.beginPath(); ctx.moveTo(0, -s); ctx.lineTo(-s * .5, 0); ctx.lineTo(0, 0); ctx.fill(); break;
+      case 'feather': ctx.beginPath(); ctx.ellipse(0, 0, s, s * .3, 0, 0, 7); ctx.fill(); ctx.strokeStyle = '#0003'; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(-s * 1.2, 0); ctx.lineTo(s, 0); ctx.stroke();
+        for (let i = -2; i <= 2; i++) { ctx.beginPath(); ctx.moveTo(i * s * .3, 0); ctx.lineTo(i * s * .3 - s * .2, -s * .28); ctx.stroke(); } break;
+      case 'rockchip': ctx.beginPath(); ctx.moveTo(-s, -s * .3); ctx.lineTo(-s * .3, -s); ctx.lineTo(s * .7, -s * .6); ctx.lineTo(s, s * .3); ctx.lineTo(s * .2, s); ctx.lineTo(-s * .8, s * .6); ctx.closePath(); ctx.fill();
+        ctx.fillStyle = '#ffffff44'; ctx.beginPath(); ctx.moveTo(-s, -s * .3); ctx.lineTo(-s * .3, -s); ctx.lineTo(0, 0); ctx.fill(); ctx.strokeStyle = '#0005'; ctx.lineWidth = 1.5; ctx.stroke(); break;
+      case 'wisp': ctx.beginPath(); ctx.arc(0, 0, s * .7, 0, Math.PI, true); ctx.quadraticCurveTo(-s * .4, s * 1.2, 0, s * 1.6); ctx.quadraticCurveTo(s * .4, s * 1.2, s * .7, 0); ctx.fill();
+        ctx.fillStyle = '#fff'; ctx.fillRect(-s * .35, -s * .2, s * .2, s * .25); ctx.fillRect(s * .15, -s * .2, s * .2, s * .25); break;
+      case 'scale': ctx.beginPath(); ctx.arc(0, 0, s, Math.PI, 0); ctx.lineTo(0, s * .8); ctx.closePath(); ctx.fill(); ctx.strokeStyle = '#fff8'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(0, 0, s * .6, Math.PI, 0); ctx.stroke(); break;
+      case 'crescent': ctx.beginPath(); ctx.arc(0, 0, s, .5, Math.PI * 2 - .5); ctx.arc(s * .45, 0, s * .75, Math.PI * 2 - .9, .9, true); ctx.closePath(); ctx.fill(); break;
+      case 'gear': ctx.beginPath(); for (let i = 0; i < 16; i++) { const r = i % 2 ? s : s * .72; const an = i * Math.PI / 8; ctx.lineTo(Math.cos(an) * r, Math.sin(an) * r); } ctx.closePath(); ctx.fill();
+        ctx.fillStyle = '#2b2433'; ctx.beginPath(); ctx.arc(0, 0, s * .3, 0, 7); ctx.fill(); break;
+      case 'heart': ctx.beginPath(); ctx.moveTo(0, s * .9); ctx.bezierCurveTo(-s * 1.3, -s * .1, -s * .5, -s * 1.1, 0, -s * .35); ctx.bezierCurveTo(s * .5, -s * 1.1, s * 1.3, -s * .1, 0, s * .9); ctx.fill(); break;
+      case 'sparkle': ctx.beginPath(); for (let i = 0; i < 8; i++) { const r = i % 2 ? s * .18 : s; const an = i * Math.PI / 4; ctx.lineTo(Math.cos(an) * r, Math.sin(an) * r); } ctx.fill(); break;
+      case 'spark': ctx.lineWidth = Math.max(2, s / 4); ctx.beginPath(); ctx.moveTo(-s, 0); ctx.lineTo(-s * .2, -s * .3); ctx.lineTo(s * .2, s * .3); ctx.lineTo(s, 0); ctx.stroke(); break;
+      case 'petal': ctx.beginPath(); ctx.ellipse(0, 0, s, s * .5, 0, 0, 7); ctx.fill(); ctx.fillStyle = '#ffffff66'; ctx.beginPath(); ctx.ellipse(-s * .3, -s * .1, s * .4, s * .18, 0, 0, 7); ctx.fill(); break;
+      case 'smoke': ctx.beginPath(); ctx.arc(0, 0, s, 0, 7); ctx.arc(s * .7, s * .2, s * .7, 0, 7); ctx.arc(-s * .6, s * .3, s * .6, 0, 7); ctx.fill(); break;
     }
     ctx.restore();
   }
@@ -235,14 +254,166 @@ const FX = (() => {
   };
   const LIST = Object.keys(T);
 
+  // ================= わざごとの個別エフェクト（fxs 仕様から組み立て） =================
+  const C3 = s => s.c && s.c.length ? s.c : ['#fff', '#ffd23f', '#e8434a'];
+  const col = s => pick(C3(s));
+  function pathPos(a, b, f, path, i, n) {
+    let x = a.x + (b.x - a.x) * f, y = a.y + (b.y - a.y) * f;
+    const nx = -(b.y - a.y), ny = (b.x - a.x), L = Math.hypot(nx, ny) || 1;
+    let off = 0;
+    if (path === 'arc') y -= Math.sin(f * Math.PI) * 70;
+    else if (path === 'zig') off = ((Math.floor(f * 6) % 2) ? 1 : -1) * 16 * Math.sin(f * Math.PI);
+    else if (path === 'wave') off = Math.sin(f * 14 + i) * 14;
+    else if (path === 'loop') { off = Math.sin(f * Math.PI * 2) * 40; y -= Math.sin(f * Math.PI) * 30; }
+    if (n > 1) off += (i - (n - 1) / 2) * 10 * Math.sin(f * Math.PI);
+    return { x: x + nx / L * off, y: y + ny / L * off };
+  }
+  function trailP(p, s) { if (s.tr && Math.random() < .75) add({ x: p.x + R(-3, 3), y: p.y + R(-3, 3), shape: 'circle', size: p.size * .45, grow: -.08, max: 280, color: col(s), glow: s.glow }); }
+  async function projSpec(a, b, s, count, delayStep = 70, shape) {
+    const dur = s.dur || 320;
+    for (let i = 0; i < count; i++) {
+      add({ x: a.x, y: a.y, shape: shape || s.sh, color: col(s), color2: C3(s)[2], size: s.sz, max: dur, delay: i * delayStep, glow: s.glow, vr: s.spin || 0, fade: false,
+        follow: p => { const q = pathPos(a, b, Math.min(1, p.life / dur), s.path, i, count); p.x = q.x; p.y = q.y; trailP(p, s); } });
+    }
+    await wait(dur + (count - 1) * delayStep);
+  }
+  const CAR = {
+    none: async () => { await wait(60); },
+    proj: (u, ts, s) => each(ts, t => projSpec(u, t, s, Math.min(3, Math.max(1, s.n - 1)))),
+    volley: (u, ts, s) => each(ts, t => projSpec(u, t, s, Math.max(3, s.n), 55)),
+    spiral: (u, ts, s) => each(ts, async t => {
+      const dur = (s.dur || 320) + 80;
+      for (let k = 0; k < 2; k++) add({ x: u.x, y: u.y, shape: s.sh, color: C3(s)[k], size: s.sz * .8, max: dur, glow: true, fade: false,
+        follow: p => { const f = Math.min(1, p.life / dur); const an = f * 18 + k * Math.PI; p.x = u.x + (t.x - u.x) * f + Math.cos(an) * 16; p.y = u.y + (t.y - u.y) * f + Math.sin(an) * 16; trailP(p, s); } });
+      await wait(dur);
+    }),
+    beam: async (u, ts, s) => {
+      ts.forEach(t => { add({ x: u.x, y: u.y, x2: t.x, y2: t.y, shape: 'beam', size: s.sz * 1.7, grow: -.25, color: C3(s)[0], max: 460, glow: true });
+        for (let i = 0; i < 10; i++) add({ shape: s.sh, size: s.sz * .5, color: col(s), max: 300, delay: i * 25, glow: true, follow: p => { const f = p.life / p.max; p.x = u.x + (t.x - u.x) * f; p.y = u.y + (t.y - u.y) * f + Math.sin(f * 20 + i) * 6; } }); });
+      await wait(200);
+    },
+    pillar: async (u, ts, s) => {
+      ts.forEach(t => { add({ x: t.x, y: t.y - 120, x2: t.x, y2: t.y + 40, shape: 'beam', size: 4, grow: 2.2, color: C3(s)[0], max: 420, glow: true, alpha: .8 });
+        for (let i = 0; i < s.n * 3; i++) add({ x: t.x + R(-22, 22), y: t.y + 40, vy: R(-7, -4), shape: s.sh, size: R(s.sz * .4, s.sz * .8), color: col(s), max: 450, delay: R(0, 150), glow: s.glow, vr: s.spin }); });
+      await wait(260);
+    },
+    rain: async (u, ts, s) => {
+      ts.forEach(t => { for (let i = 0; i < s.n * 3; i++) add({ x: t.x + R(-50, 50), y: t.y - R(90, 160), vy: R(6, 9), vx: R(-1, 1), shape: s.sh, size: R(s.sz * .5, s.sz), color: col(s), max: R(260, 380), delay: R(0, 220), glow: s.glow, vr: s.spin, rot: R(0, 6) }); });
+      await wait(380);
+    },
+    rise: async (u, ts, s) => {
+      ts.forEach(t => { for (let i = 0; i < s.n * 4; i++) add({ x: t.x + R(-40, 40), y: t.y + R(20, 50), vy: R(-4.5, -2), shape: s.sh, size: R(s.sz * .5, s.sz), grow: -.08, color: col(s), color2: C3(s)[2], glow: s.glow, max: R(380, 600), delay: R(0, 220) }); });
+      await wait(360);
+    },
+    sweep: async (u, ts, s) => {
+      ts.forEach(t => { for (let i = 0; i < 4; i++) add({ x: t.x - 100, y: t.y + 24 - i * 14, vx: 7, shape: 'arc', size: 22, color: col(s), lw: 6, max: 420, delay: i * 70 });
+        for (let i = 0; i < s.n * 2; i++) add({ x: t.x - 90, y: t.y + R(-30, 30), vx: R(5, 8), shape: s.sh, size: s.sz * .6, color: col(s), max: 420, delay: R(0, 200) }); });
+      await wait(380);
+    },
+    orbit: async (u, ts, s) => {
+      ts.forEach(t => { for (let i = 0; i < s.n * 3; i++) { const r0 = R(25, 70), a0 = R(0, 6), dir = s.spin >= 0 ? 1 : -1; add({ shape: s.sh, size: R(s.sz * .5, s.sz * .9), color: col(s), max: 560, delay: R(0, 150), glow: s.glow, follow: p => { const f = p.life / p.max; const an = a0 + f * 9 * dir; const r = r0 * (1 - f * .75); p.x = t.x + Math.cos(an) * r; p.y = t.y + Math.sin(an) * r * .6; p.rot = an; } }); } });
+      await wait(460);
+    },
+    converge: async (u, ts, s) => {
+      ts.forEach(t => { for (let i = 0; i < s.n * 3; i++) { const a0 = R(0, 6), r0 = R(70, 110); add({ shape: s.sh, size: s.sz * .7, color: col(s), max: 380, delay: i * 15, glow: s.glow, follow: p => { const f = p.life / p.max; p.x = t.x + Math.cos(a0 + f * 2) * r0 * (1 - f); p.y = t.y + Math.sin(a0 + f * 2) * r0 * (1 - f) * .7; } }); } });
+      await wait(400);
+    },
+    twinkle: async (u, ts, s) => {
+      ts.forEach(t => { for (let i = 0; i < s.n * 4; i++) add({ x: t.x + R(-55, 55), y: t.y + R(-55, 40), shape: s.sh, size: 2, grow: s.sz / 26, color: col(s), max: 420, delay: R(0, 260), glow: true, vr: .1 }); });
+      await wait(400);
+    },
+    ripple: async (u, ts, s) => { ts.forEach(t => { for (let i = 0; i < 4; i++) add({ x: t.x, y: t.y, shape: 'ring', size: 4, grow: 2.4, color: col(s), lw: 4, max: 420, delay: i * 90, glow: true }); }); await wait(380); },
+    bolt: async (u, ts, s) => {
+      ts.forEach(t => { for (let k = 0; k < 2 + (s.big || 0); k++) { const pts = []; let x = t.x + R(-30, 30); for (let y = -10; y < t.y; y += 20) { pts.push([x, y]); x += R(-18, 18); } pts.push([t.x, t.y]); add({ shape: 'bolt', pts, color: C3(s)[0], lw: 5 + s.sz / 3, max: 260, glow: true, delay: k * 80 }); } });
+      await wait(220);
+    },
+    ground: async (u, ts, s) => {
+      UI.shake(field); setTimeout(() => UI.shake(field), 220 / spd());
+      ts.forEach(t => { for (let i = 0; i < s.n * 4; i++) add({ x: t.x + R(-60, 60), y: t.y + 50, vy: R(-7, -3), vx: R(-1.5, 1.5), ay: .35, shape: s.sh, size: R(s.sz * .5, s.sz), color: col(s), max: 700, delay: R(0, 200), vr: .2 }); });
+      await wait(380);
+    },
+    slashes: async (u, ts, s) => {
+      const n = Math.min(4, Math.max(1, s.n - 1));
+      ts.forEach(t => { for (let i = 0; i < n; i++) { const rot = (s.spin >= 0 ? 1 : -1) * (.6 + i * .25); add({ x: t.x + (i - (n - 1) / 2) * 12, y: t.y, shape: 'line', size: 4, grow: 2.6 + s.sz / 10, rot, color: i % 2 ? C3(s)[0] : '#fff', lw: 4 + s.sz / 4, max: 260, delay: i * 60, glow: true }); } });
+      await wait(160 + n * 60);
+    },
+    fist: async (u, ts, s) => { ts.forEach(t => add({ x: t.x - 50, y: t.y + 24, shape: 'fist', size: s.sz + 4, grow: .5, color: C3(s)[0] === '#ffffff' ? '#ffe0c0' : '#ffe0c0', max: 230, vx: 3.6, vy: -1.6, fade: false })); await wait(210); },
+    kick: async (u, ts, s) => { ts.forEach(t => { for (let i = 0; i < 6; i++) add({ x: t.x - 80 + i * 7, y: t.y + 34 - i * 7, shape: 'line', size: 18, color: col(s), lw: 4, rot: -.6, max: 220, delay: i * 22, vx: 5, vy: -5, glow: s.glow }); }); await wait(190); },
+    bite: async (u, ts, s) => { ts.forEach(t => { add({ x: t.x, y: t.y - 44, shape: 'arc', size: 28, rot: Math.PI / 2, color: '#fff', lw: 8, max: 220, vy: 2.8, fade: false }); add({ x: t.x, y: t.y + 44, shape: 'arc', size: 28, rot: -Math.PI / 2, color: '#fff', lw: 8, max: 220, vy: -2.8, fade: false }); }); await wait(210); },
+    dice: async (u, ts, s, o) => { await each(ts, t => proj(u, t, { shape: 'die', color: '#fff', size: 9, spin: .5, arc: 70, dur: 380 })); ts.forEach(t => add({ x: t.x, y: t.y - 30, shape: 'die', n: o.roll || 6, size: 14, vy: -1.2, max: 700, color2: C3(s)[0] })); },
+    drain: async (u, ts, s) => {
+      await wait(60);
+      ts.forEach(t => { for (let i = 0; i < 10; i++) { const ox = R(-15, 15), oy = R(-15, 15); add({ shape: s.sh, size: s.sz * .5, color: '#7ef08a', glow: true, max: 480, delay: 120 + i * 35, follow: p => { const f = p.life / p.max; p.x = t.x + ox + (u.x - t.x - ox) * f; p.y = t.y + oy + (u.y - t.y - oy) * f - Math.sin(f * Math.PI) * 34; } }); } });
+    },
+    up: async (u, ts, s) => { ts.forEach(t => { for (let i = 0; i < s.n * 3; i++) add({ x: t.x + R(-38, 38), y: t.y + R(10, 40), vy: R(-3, -1.5), shape: pick(['arrow', 'plus', s.sh]), size: R(6, 11), color: col(s), max: 600, delay: R(0, 220), glow: true }); add({ x: t.x, y: t.y, shape: 'ring', size: 6, grow: 2, color: C3(s)[0], lw: 3, max: 380, glow: true }); }); await wait(360); },
+    down: async (u, ts, s) => { ts.forEach(t => { for (let i = 0; i < s.n * 2 + 2; i++) add({ x: t.x + R(-38, 38), y: t.y - 44, vy: 3, rot: Math.PI, shape: 'arrow', size: 8, color: pick(['#6fa8ff', '#b0d0ff', C3(s)[0]]), max: 520, delay: i * 45 }); }); await wait(320); },
+    mist: async (u, ts, s) => { ts.forEach(t => { for (let i = 0; i < 14; i++) add({ x: t.x + R(-40, 40), y: t.y + R(-20, 40), vx: R(-.6, .6), vy: R(-1.2, -.3), shape: 'smoke', size: R(6, 11), grow: .12, color: col(s), alpha: .5, max: 620, delay: R(0, 150) }); }); await wait(350); },
+  };
+  const IMP = {
+    burst: (t, s) => burst(t, { n: 10 + s.sz, color: C3(s), shape: s.ish, speed: 6, size: s.sz * .7, glow: s.glow, spin: true }),
+    ring: (t, s) => { ring(t, C3(s)[0], { lw: 5, grow: 2.6, glow: s.glow }); ring(t, '#fff', { lw: 2, grow: 3.4 }); },
+    stars: (t, s) => burst(t, { n: 10, color: ['#fff', '#ffe36b', C3(s)[0]], shape: 'sparkle', speed: 6, size: 9, glow: true }),
+    cross: (t, s) => { add({ x: t.x, y: t.y, shape: 'line', size: 4, grow: 3, rot: .8, color: '#fff', lw: 6, max: 260, glow: true }); add({ x: t.x, y: t.y, shape: 'line', size: 4, grow: 3, rot: -.8, color: C3(s)[0], lw: 6, max: 260, glow: true, delay: 40 }); },
+    splash: (t, s) => burst(t, { n: 16, color: C3(s), shape: 'drop', speed: 6, grav: .3, size: 6, max: 650 }),
+    shatter: (t, s) => burst(t, { n: 14, color: C3(s), shape: 'shard', speed: 7, size: 8, spin: true, grav: .15, max: 650 }),
+    implode: (t, s) => { for (let i = 0; i < 12; i++) { const a0 = R(0, 6); add({ shape: 'circle', size: 4, color: col(s), glow: true, max: 260, follow: p => { const f = p.life / p.max; p.x = t.x + Math.cos(a0) * 70 * (1 - f); p.y = t.y + Math.sin(a0) * 70 * (1 - f); } }); } setTimeout(() => flash(t, C3(s)[0], 50), 240 / spd()); },
+    explode: (t, s) => { flash(t, '#fff', 80); ring(t, '#ffe15a', { lw: 7, grow: 3.6 }); burst(t, { n: 26, color: ['#ffe15a', '#ff8a3a', '#fff', C3(s)[0]], speed: 9, size: 9, grow: -.1, glow: true }); burst(t, { n: 8, color: '#8888', shape: 'smoke', speed: 2.5, size: 10, grow: .15, max: 800 }); },
+    spiral: (t, s) => { for (let i = 0; i < 14; i++) { const a0 = i / 14 * Math.PI * 2; add({ shape: s.ish, size: s.sz * .5, color: col(s), max: 520, glow: s.glow, follow: p => { const f = p.life / p.max; const an = a0 + f * 5; p.x = t.x + Math.cos(an) * f * 80; p.y = t.y + Math.sin(an) * f * 55; } }); } },
+    shock: (t, s) => { for (let i = 0; i < 12; i++) { const an = i / 12 * Math.PI * 2; add({ x: t.x, y: t.y, vx: Math.cos(an) * 7, vy: Math.sin(an) * 7, shape: 'spark', rot: an, size: 9, color: C3(s)[0], max: 300, glow: true, drag: .88 }); } },
+    petals: (t, s) => { for (let i = 0; i < 12; i++) add({ x: t.x + R(-40, 40), y: t.y - R(20, 50), vy: R(.6, 1.6), vx: R(-1, 1), shape: 'petal', size: R(4, 7), color: col(s), max: 800, vr: .15, rot: R(0, 6) }); },
+    sparks: (t, s) => burst(t, { n: 14, color: ['#fff', C3(s)[0]], shape: 'line', speed: 8, size: 7, lw: 2, glow: true }),
+  };
+  // ---- 演出用DOM（カットイン・暗転） ----
+  function dim(on, color) {
+    if (!field) return;
+    let d = field.querySelector('.fxdim');
+    if (!d) { d = document.createElement('div'); d.className = 'fxdim'; field.appendChild(d); }
+    d.style.background = color || 'radial-gradient(circle, #0000 30%, #000a)';
+    d.classList.toggle('on', on);
+  }
+  async function cutin(img, name, colors, side) {
+    if (!field || !img) return;
+    const c = document.createElement('div');
+    c.className = 'cutin' + (side === 1 ? ' foe' : '');
+    c.style.setProperty('--c1', colors[0]); c.style.setProperty('--c2', colors[1] || '#fff');
+    c.innerHTML = `<div class="cbar"><img src="${img.src}"><span>${U.esc(name)}</span></div>`;
+    field.appendChild(c);
+    if (typeof Sound !== 'undefined') Sound.se('cutin');
+    await wait(900);
+    c.classList.add('out'); await wait(200); c.remove();
+  }
+  async function playSpec(s, userEl, targetEls, opt) {
+    const u = center(userEl), ts = targetEls.filter(Boolean).map(t => center(t));
+    if (s.big >= 2) await cutin(userEl, opt.moveName || '', C3(s), opt.side);
+    if (s.big >= 1) dim(true);
+    // 予備動作
+    if (s.pre && s.pre !== 'none' && userEl) {
+      userEl.classList.remove('pre-' + s.pre); void userEl.offsetWidth; userEl.classList.add('pre-' + s.pre);
+      userEl.style.animationDuration = (420 / spd()) + 'ms';
+      if (s.pre === 'charge') for (let i = 0; i < 12; i++) { const a0 = R(0, 6); add({ shape: 'circle', size: 3, color: col(s), glow: true, max: 380, delay: i * 18, follow: p => { const f = p.life / p.max; p.x = u.x + Math.cos(a0) * 60 * (1 - f); p.y = u.y + Math.sin(a0) * 60 * (1 - f); } }); }
+      if (s.pre === 'glow') ring(u, C3(s)[0], { lw: 4, glow: true, grow: 2 });
+      await wait(380);
+      userEl.classList.remove('pre-' + s.pre); userEl.style.animationDuration = '';
+    }
+    const car = CAR[s.car] || CAR.proj;
+    await car(u, ts, s, opt);
+    // 着弾
+    ts.forEach(t => { if (s.fl) flash(t, '#fff', 30 + s.sz * 2); (s.imp || ['burst']).forEach(k => (IMP[k] || IMP.burst)(t, s)); });
+    if (s.shk >= 1) UI.shake(field);
+    if (s.shk >= 2 && field.parentElement) { field.classList.remove('punch'); void field.offsetWidth; field.classList.add('punch'); }
+    await wait(120 + (s.shk || 0) * 40);
+    if (s.big >= 1) setTimeout(() => dim(false), 250 / spd());
+  }
+
   async function play(name, user, targets, opt = {}) {
     if (!Settings.v.fx || !cvs || !field) return;
-    const fn = T[name] || T.hit;
     try {
+      if (opt.spec) return await playSpec(opt.spec, user, targets, opt);
+      const fn = T[name] || T.hit;
       const u = center(user, 0);
       const ts = targets.filter(Boolean).map(t => center(t, 0));
       await fn(u, ts, opt.color || '#fff', opt);
     } catch (e) { console.warn('fx', e); }
   }
-  return { attach, play, LIST };
+  return { attach, play, LIST, CARRIERS: Object.keys(CAR), IMPACTS: Object.keys(IMP), dim };
 })();

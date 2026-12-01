@@ -116,17 +116,36 @@ const MapGen = {
       const can = avail.includes(n.id);
       const cls = ['mnode', 't-' + n.type, can ? 'avail' : '', n.done ? 'done' : '', run.pos === n.id ? 'here' : '', n.strong ? 'strong' : ''].join(' ');
       const b = h('button', {
-        class: cls, style: { left: x + 'px', top: y + 'px' }, title: label, disabled: !can,
-        onclick: () => { if (can) onSelect(n); },
+        class: cls, style: { left: x + 'px', top: y + 'px', animationDelay: (Math.random() * -1.2) + 's' }, title: label, disabled: !can,
+        onclick: () => {
+          if (!can || moving) return; moving = true;
+          token.style.left = x + 'px'; token.style.top = (y - 34) + 'px';
+          token.classList.remove('walk'); void token.offsetWidth; token.classList.add('walk');
+          b.classList.add('chosen');
+          [0, 170, 340].forEach(d => setTimeout(() => Sound.se('step'), d));
+          setTimeout(() => onSelect(n), 620);
+        },
       }, h('img', { src: Sprites.icon(icon) }), n.type === 'boss' ? h('span', { class: 'blabel' }, label) : null);
       inner.appendChild(b);
       if (can) focusY = Math.min(focusY, y);
     });
+    // 主人公コマ
+    let moving = false;
+    const hero = DB.heroMap[run.hero];
+    const cur = run.pos ? m.nodes[run.pos] : null;
+    const [tx0, ty0] = cur ? pos(cur) : [70, H - 40];
+    const token = h('div', { class: 'mtoken', style: { left: tx0 + 'px', top: (ty0 - 34) + 'px' } }, h('img', { src: Sprites.portraitURL(hero) }));
+    inner.appendChild(token);
     wrap.appendChild(inner);
     setTimeout(() => { wrap.scrollTop = Math.max(0, focusY - 300); }, 0);
     return wrap;
   },
 
+  ambient(theme) {
+    const box = h('div', { class: 'ambient am-' + theme });
+    for (let i = 0; i < 22; i++) box.appendChild(h('i', { style: { left: (Math.random() * 100) + '%', top: (Math.random() * 100) + '%', animationDelay: (-Math.random() * 12) + 's', animationDuration: (8 + Math.random() * 8) + 's' } }));
+    return box;
+  },
   drawBg(cvs, theme, seed) {
     const r = U.rng(seed);
     const c = cvs.getContext('2d'); const W = cvs.width, H = cvs.height;

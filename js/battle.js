@@ -28,7 +28,7 @@ const Battle = (() => {
       UI.hpBar(b.hp, b.maxHp),
       b.side === 0 ? h('div', { class: 'hpnum' }, `${Math.ceil(b.hp)}/${b.maxHp}`) : null,
       UI.moveStrip(b.mon));
-    const img = UI.monImg(b.mon.sp, b.mult > 1 ? 176 : 144, 'bspr');
+    const img = UI.monImg(b.mon.sp, b.mult > 1 ? 192 : 128, 'bspr', b.side === 0);
     const wrap = h('div', { class: 'spritewrap' }, h('div', { class: 'shadow' }), img, h('div', { class: 'mvlabel' }));
     const el = h('div', { class: 'bslot s' + b.slot + (b.side === 0 ? ' mine' : ' foe') + (sp.legendary ? ' legend' : '') }, b.side === 1 ? [plate, wrap] : [wrap, plate]);
     el.addEventListener('mouseenter', () => showTip(b, el));
@@ -61,7 +61,8 @@ const Battle = (() => {
   function refresh(b) {
     if (!b.el) return;
     UI.setHp(b.plate.querySelector('.hpbar'), b.hp, b.maxHp);
-    const n = b.plate.querySelector('.hpnum'); if (n) n.textContent = `${Math.max(0, Math.ceil(b.hp))}/${b.maxHp}`;
+    const n = b.plate.querySelector('.hpnum');
+    if (n) { const nv = Math.max(0, Math.ceil(b.hp)); const ov = b._shownHp ?? nv; b._shownHp = nv; if (ov !== nv) UI.countTo(n, ov, nv, 450 / (Settings.v.battleSpeed || 1), v => `${v}/${b.maxHp}`); else n.textContent = `${nv}/${b.maxHp}`; }
     const st = b.plate.querySelector('.pst'); st.innerHTML = ''; if (b.mon.status) st.appendChild(UI.statusBadge(b.mon.status));
     const stg = Object.entries(b.stages).filter(([k, v]) => v);
     stg.forEach(([k, v]) => st.appendChild(h('span', { class: 'stg ' + (v > 0 ? 'up' : 'dn') }, { atk: 'A', def: 'B', spd: 'S' }[k] + (v > 0 ? '+' : '') + v)));
@@ -130,7 +131,8 @@ const Battle = (() => {
     el.replaceChildren(...UI.dieFace(n).childNodes);
     el.classList.toggle('one', n === 1);
     el.classList.remove('rolling');
-    el.classList.add('landed'); setTimeout(() => el.classList.remove('landed'), 300);
+    el.classList.add('landed'); setTimeout(() => el.classList.remove('landed'), 600);
+    const box = el.closest('.dieBox'); if (box) { box.classList.remove('lit'); void box.offsetWidth; box.classList.add('lit'); }
     Sound.se('diceLand');
     el.dataset.n = n;
     return n;
@@ -221,7 +223,7 @@ const Battle = (() => {
     let d = dmg;
     if (d >= t.hp) {
       const he = heldEff(t);
-      if (he.sash && !t.sashUsed && t.hp >= t.maxHp) { t.sashUsed = true; d = t.hp - 1; S.pendingMsgs.push(`${nameOf(t)}は がんばりハチマキで もちこたえた！`); }
+      if (he.sash && !t.sashUsed && t.hp >= t.maxHp) { t.sashUsed = true; d = t.hp - 1; S.pendingMsgs.push(`${nameOf(t)}は ${DB.item(t.mon.held).name}で もちこたえた！`); }
       else {
         const ch = Eng.sumEff(sideEff(t.side), 'endure', 'chance', 0, 'add');
         if (ch > 0 && Math.random() < ch) { d = t.hp - 1; S.pendingMsgs.push(`${nameOf(t)}は ふしぎなちからで もちこたえた！`); }
@@ -229,7 +231,10 @@ const Battle = (() => {
     }
     t.hp = Math.max(0, t.hp - d); syncHp(t);
     Sound.se(eff > 1 ? 'super' : eff < 1 ? 'weak' : 'hit');
-    anim(t.img, 'hit', 420);
+    anim(t.img, t.side === 0 ? 'knock-down' : 'knock-up', 420);
+    if (eff > 1) UI.banner('こうかばつぐん！', 'super'); else if (eff < 1) UI.banner('いまひとつ…', 'weak');
+    if (crit) UI.banner('きゅうしょ！', 'crit');
+    await UI.bsleep(eff > 1 || crit ? 90 : 45);
     if (eff > 1 || crit) UI.shake(S.root);
     popup(t, String(d), (eff > 1 ? 'super' : eff < 1 ? 'weak' : '') + (crit ? ' crit' : ''));
     refresh(t);
@@ -271,7 +276,7 @@ const Battle = (() => {
     await msg(`${extraLabel || ''}${nameOf(b)}の ${mv.name}！`, 380);
     const fxName = mv.fx || 'hit';
     const fxColor = DB.type(mv.type).color;
-    const fxPlay = (targets, name = fxName) => FX.play(name, b.img, targets.map(t => t.img), { color: fxColor, roll: n });
+    const fxPlay = (targets, name = fxName, quick) => FX.play(name, b.img, targets.map(t => t.img), { color: fxColor, roll: n, spec: quick ? null : mv.fxs, moveName: mv.name, side: b.side });
     if (mv.kind === 'attack') {
       let targets = pickTargets(b, mv.target, foeSide);
       if (!targets.length) return;
@@ -289,7 +294,7 @@ const Battle = (() => {
           if (!targets.length) targets = pickTargets(b, mv.target === 'all' ? 'all' : 'front', foeSide);
           if (!targets.length) break;
         }
-        await fxPlay(targets, hi > 0 ? 'multi' : fxName);
+        await fxPlay(targets, hi > 0 ? 'multi' : fxName, hi > 0);
         for (const t of targets) {
           if (!alive(t)) continue;
           const d = await hitOne(b, t, mv, { roll: n, quick: hits > 1 });
@@ -335,7 +340,7 @@ const Battle = (() => {
     } else if (mv.kind === 'inflict') {
       const ts = mv.target === 'all' ? field(foeSide).filter(alive) : pickTargets(b, 'front', foeSide);
       anim(b.img, 'pulse', 300);
-      await FX.play('status', b.img, ts.map(t => t.img), { color: Eng.STATUS_COL[mv.status] || fxColor });
+      await FX.play('status', b.img, ts.map(t => t.img), { color: Eng.STATUS_COL[mv.status] || fxColor, spec: mv.fxs, moveName: mv.name, side: b.side });
       let any = false;
       for (const t of ts) any = (await tryStatus(t, mv.status, mv.chance || 1)) || any;
       if (!any) await msg('しかし うまく きまらなかった！', 450);
@@ -346,6 +351,7 @@ const Battle = (() => {
     if (t.fainting) return; t.fainting = true;
     Sound.se('faint');
     t.el.classList.add('fainting');
+    FX.play('mist', t.img, [t.img], { spec: { car: 'mist', c: ['#d8d0c0', '#ffffff', '#b8b0a0'], n: 2, sz: 8, imp: [], shk: 0, fl: 0 } });
     await UI.bsleep(450);
     refresh(t);
     await msg(`${nameOf(t)}は たおれた！`, 550);
@@ -407,6 +413,7 @@ const Battle = (() => {
     }
     S.turn++;
     S.turnEl.textContent = `ターン ${S.turn}`;
+    S.turnEl.classList.remove('bump'); void S.turnEl.offsetWidth; S.turnEl.classList.add('bump');
   }
 
   // ---------- コマンド ----------
@@ -609,8 +616,14 @@ const Battle = (() => {
     }
     const heroCard = h('div', { class: 'hcard', onclick: () => Screens.personInfo(hero, { hero: true, team: Game.run.party }) }, h('img', { src: Sprites.portraitURL(hero) }), h('div', null, h('b', null, hero.name), h('small', null, '★' + hero.ability.name)));
     root.append(h('div', { class: 'bfield' }, top, eRow, mid, pRow, heroCard), h('div', { class: 'bbottom' }, S.msgEl, S.cmdEl));
-    UI.setScreen(root, 'scr-battle');
+    root.classList.add('intro');
+    UI.setScreen(root, 'scr-battle', 'battle');
     FX.attach(root.querySelector('.bfield'));
+    await UI.sleep(650);
+    $$('.brow.foe .bslot:not(.empty)', root).forEach((e, i) => { e.style.animationDelay = (i * 120) + 'ms'; e.classList.add('drop-in'); });
+    $$('.brow.mine .bslot:not(.empty)', root).forEach((e, i) => { e.style.animationDelay = (300 + i * 120) + 'ms'; e.classList.add('pop-in'); });
+    setTimeout(() => root.classList.remove('intro'), 50);
+    Sound.se('pop');
     refreshBench();
     Sound.playBgm(cfg.bgm || 'battle');
 

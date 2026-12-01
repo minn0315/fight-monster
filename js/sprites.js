@@ -384,12 +384,16 @@ const Sprites = (() => {
 
   return {
     N, P,
-    monURL(sp) {
+    monURL(sp, flip) {
       if (!sp) return '';
       const s = sp.sprite || {};
       if (s.image) return s.image;
-      const k = [sp.id, s.seed, s.plan, s.size, sp.types.join('/'), sp.legendary ? 1 : 0].join(':');
-      if (!cache[k]) cache[k] = genMonster(sp).toDataURL();
+      const k = [sp.id, s.seed, s.plan, s.size, sp.types.join('/'), sp.legendary ? 1 : 0, s.style || '', flip ? 'f' : ''].join(':');
+      if (!cache[k]) {
+        let cvs = (s.style !== 'retro' && typeof MonArt !== 'undefined') ? MonArt.gen(sp) : genMonster(sp);
+        if (flip) { const c2 = document.createElement('canvas'); c2.width = cvs.width; c2.height = cvs.height; const x = c2.getContext('2d'); x.translate(cvs.width, 0); x.scale(-1, 1); x.drawImage(cvs, 0, 0); cvs = c2; }
+        cache[k] = cvs.toDataURL();
+      }
       return cache[k];
     },
     portraitURL(person, typeId) {

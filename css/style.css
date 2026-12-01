@@ -449,3 +449,175 @@ body.crt #stage::after { content: ''; position: absolute; inset: 0; pointer-even
 .bossrow p { margin: 2px 0 0; font-size: 13px; } .bq { width: 64px; height: 64px; border-radius: 8px; background: #2b2433; color: #ffd23f; font-size: 36px; display: flex; align-items: center; justify-content: center; }
 .vsabil { position: absolute; left: 80px; top: 280px; width: 420px; background: #fffe; border: 3px solid var(--line); border-radius: 12px; padding: 8px 12px; font-size: 15px; animation: pop .5s; }
 .vsabil b { color: #8a6d00; }
+
+/* 文字選択・長押しメニューを無効化（入力欄は除く） */
+html, body, #stage, #stage * { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+input, textarea, select { -webkit-user-select: text; user-select: text; }
+img { -webkit-user-drag: none; user-drag: none; pointer-events: auto; }
+
+/* ---- わざ演出 ---- */
+.fxdim { position: absolute; inset: 0; z-index: 6; pointer-events: none; opacity: 0; transition: opacity .25s; }
+.fxdim.on { opacity: 1; }
+.cutin { position: absolute; left: 0; right: 0; top: 150px; height: 130px; z-index: 30; pointer-events: none; overflow: hidden; }
+.cutin .cbar { position: absolute; left: 0; right: 0; top: 10px; height: 110px; background: linear-gradient(100deg, var(--c1), var(--c2)); transform: skewY(-4deg); display: flex; align-items: center; gap: 30px; padding-left: 120px;
+  box-shadow: 0 0 0 4px #fff, 0 0 0 8px #2b2433; animation: cutin .35s cubic-bezier(.2,1.4,.4,1) both; }
+.cutin .cbar::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, #fff3 0 2px, transparent 2px 40px); animation: speed .3s linear infinite; }
+.cutin img { width: 150px; height: 150px; image-rendering: pixelated; filter: drop-shadow(4px 4px 0 #0006); animation: cutimg .9s ease-out both; position: relative; }
+.cutin span { font-size: 46px; color: #fff; -webkit-text-stroke: 5px #2b2433; paint-order: stroke fill; position: relative; letter-spacing: 2px; animation: cuttxt .5s .1s both; }
+.cutin.foe .cbar { flex-direction: row-reverse; padding-left: 0; padding-right: 120px; transform: skewY(4deg); }
+.cutin.out .cbar { animation: cutout .2s ease-in forwards; }
+@keyframes cutin { from { transform: skewY(-4deg) translateX(-110%); } }
+@keyframes cutout { to { transform: skewY(-4deg) translateX(110%); opacity: 0; } }
+@keyframes cutimg { from { transform: translateX(-80px) scale(.8); } }
+@keyframes cuttxt { from { opacity: 0; transform: translateX(60px) scale(1.4); } }
+@keyframes speed { to { background-position: -40px 0; } }
+.bfield.punch { animation: punch .3s ease-out; }
+@keyframes punch { 0% { transform: scale(1.04); } 100% { transform: scale(1); } }
+.bspr.pre-jump { animation: prejump .42s ease-in-out !important; }
+.bspr.pre-spin { animation: prespin .42s ease-in-out !important; }
+.bspr.pre-charge, .bspr.pre-glow { animation: precharge .42s ease-in-out !important; }
+.bspr.pre-shake { animation: preshake .42s linear !important; }
+.bspr.pre-stretch { animation: prestretch .42s ease-in-out !important; }
+@keyframes prejump { 40% { transform: translateY(-28px) scaleY(1.08); } 70% { transform: translateY(0) scaleY(.85) scaleX(1.12); } }
+@keyframes prespin { to { transform: rotateY(360deg); } }
+@keyframes precharge { 50% { filter: brightness(1.8) drop-shadow(0 0 10px #fff); transform: scale(1.08); } }
+@keyframes preshake { 20%, 60% { transform: translateX(-4px); } 40%, 80% { transform: translateX(4px); } }
+@keyframes prestretch { 30% { transform: scale(.85, 1.15); } 60% { transform: scale(1.15, .85); } }
+
+/* ================= モーション仕上げ ================= */
+/* 画面切り替え */
+.scr-in { animation: scrin .35s ease-out; }
+@keyframes scrin { from { opacity: 0; transform: scale(1.02); } }
+.trans { position: absolute; inset: 0; z-index: 95; pointer-events: all; }
+.trans.t-fade { background: #1d1a24; animation: tfade .62s ease-in-out forwards; }
+@keyframes tfade { 0% { opacity: 0; } 40%, 55% { opacity: 1; } 100% { opacity: 0; } }
+.trans.t-wipe { background: linear-gradient(90deg, #e8434a, #ffd23f); animation: twipe .62s cubic-bezier(.7,0,.3,1) forwards; }
+@keyframes twipe { 0% { clip-path: inset(0 100% 0 0); } 42%, 55% { clip-path: inset(0 0 0 0); } 100% { clip-path: inset(0 0 0 100%); } }
+.trans.t-battle { animation: tbat 1.15s linear forwards; }
+.trans.t-battle i { position: absolute; left: 0; width: 100%; height: 12.6%; background: #1d1a24; transform: translateX(-101%); animation: tbar 1.1s cubic-bezier(.6,0,.3,1) forwards; }
+.trans.t-battle i:nth-child(even) { transform: translateX(101%); animation-name: tbar2; background: #2b2433; }
+@keyframes tbar { 0% { transform: translateX(-101%); } 40%, 55% { transform: translateX(0); } 100% { transform: translateX(101%); } }
+@keyframes tbar2 { 0% { transform: translateX(101%); } 40%, 55% { transform: translateX(0); } 100% { transform: translateX(-101%); } }
+@keyframes tbat { 0%, 30% { background: #fff0; } 35% { background: #ffff; } 40% { background: #fff0; } }
+
+/* バトル入場 */
+.battle.intro .bslot:not(.empty) { opacity: 0; }
+.bslot.drop-in { animation: dropin .55s cubic-bezier(.3,1.5,.5,1) both; }
+.bslot.pop-in { animation: popin .5s cubic-bezier(.3,1.6,.5,1) both; }
+@keyframes dropin { from { opacity: 0; transform: translateY(-60px); } }
+@keyframes popin { 0% { opacity: 0; transform: scale(.2); filter: brightness(3); } 60% { filter: brightness(1.6); } }
+.battle .hcard { animation: slidein .5s .5s cubic-bezier(.3,1.4,.5,1) both; }
+@keyframes slidein { from { opacity: 0; transform: translateX(-40px); } }
+.battle .tcard { animation: slideinr .5s .5s cubic-bezier(.3,1.4,.5,1) both; }
+@keyframes slideinr { from { opacity: 0; transform: translateX(40px); } }
+.bmid { animation: fadein .4s .7s both; }
+
+/* 待機モーション（呼吸） */
+.foe .bspr { animation: breathe 2.2s ease-in-out infinite; transform-origin: 50% 100%; }
+.mine .bspr { animation: breathe 2.2s ease-in-out infinite .6s; transform-origin: 50% 100%; }
+@keyframes breathe { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.02, .975) translateY(1px); } }
+.spritewrap .shadow { animation: shadowb 2.2s ease-in-out infinite; }
+@keyframes shadowb { 50% { transform: scaleX(1.05); } }
+.spritewrap { width: 176px; height: 124px; }
+.bspr.knock-up { animation: knockU .42s ease-out !important; }
+.bspr.knock-down { animation: knockD .42s ease-out !important; }
+@keyframes knockU { 0% { filter: brightness(4) saturate(0); transform: translate(0,-14px) rotate(-4deg); } 25% { filter: none; transform: translate(-6px,-8px) rotate(3deg); } 50% { opacity: .3; } 60% { opacity: 1; } 100% { transform: none; } }
+@keyframes knockD { 0% { filter: brightness(4) saturate(0); transform: translate(0,14px) rotate(4deg); } 25% { filter: none; transform: translate(6px,8px) rotate(-3deg); } 50% { opacity: .3; } 60% { opacity: 1; } 100% { transform: none; } }
+.bspr.lunge-up { animation: lungeU2 .26s cubic-bezier(.5,-.6,.5,1.6) !important; }
+.bspr.lunge-down { animation: lungeD2 .26s cubic-bezier(.5,-.6,.5,1.6) !important; }
+@keyframes lungeU2 { 0% { transform: none; } 30% { transform: translateY(10px) scale(.94,1.06); } 65% { transform: translateY(-38px) scale(1.1,.92); } 100% { transform: none; } }
+@keyframes lungeD2 { 0% { transform: none; } 30% { transform: translateY(-10px) scale(.94,1.06); } 65% { transform: translateY(38px) scale(1.1,.92); } 100% { transform: none; } }
+.bslot.fainted .bspr, .bslot.fainting .bspr { animation: faint2 .6s ease-in forwards !important; }
+@keyframes faint2 { 0% { transform: none; filter: none; } 30% { transform: translateY(-6px); filter: brightness(2); } 100% { transform: translateY(40px) scaleY(.4); opacity: 0; filter: grayscale(1); } }
+.bslot.acting .plate { box-shadow: 0 0 0 3px var(--yellow), 0 3px 0 #0004; }
+
+/* HPバーの残像 */
+.hpbar .track { position: relative; }
+.hpbar .lag { position: absolute; left: 0; top: 0; bottom: 0; background: #ff6a6a; transition: width .55s .35s ease-out; }
+.hpbar .lag.heal { transition: none; background: #b8ffb8; }
+.hpbar .fill { position: relative; transition: width .3s ease-out, background .3s; }
+
+/* 相性バナー */
+.banner { position: absolute; left: 50%; top: 200px; z-index: 25; pointer-events: none; transform: translateX(-50%); }
+.banner span { display: block; font-size: 34px; color: #fff; -webkit-text-stroke: 5px var(--line); paint-order: stroke fill; white-space: nowrap; animation: bannerIn 1.2s cubic-bezier(.2,1.6,.4,1) forwards; }
+.banner.super span { color: #ffd23f; font-size: 40px; } .banner.weak span { color: #b8c4d8; font-size: 26px; } .banner.crit span { color: #ff6a6f; font-size: 30px; }
+.banner.crit { top: 160px; }
+@keyframes bannerIn { 0% { transform: scale(2.4) rotate(-6deg); opacity: 0; } 18% { transform: scale(1) rotate(-3deg); opacity: 1; } 80% { opacity: 1; transform: scale(1) rotate(-3deg); } 100% { opacity: 0; transform: translateY(-20px) rotate(-3deg); } }
+.turnlbl.bump { animation: bump .4s cubic-bezier(.3,1.8,.5,1); }
+@keyframes bump { 0% { transform: scale(1.6); background: var(--red); } }
+
+/* サイコロ：転がる→着地→光る */
+.dieBox .die.rolling { animation: tumble .22s linear infinite; }
+@keyframes tumble { 0% { transform: translateY(0) rotate(0); } 25% { transform: translateY(-14px) rotate(90deg) scale(1.08); } 50% { transform: translateY(0) rotate(180deg); } 75% { transform: translateY(-8px) rotate(270deg) scale(.95); } 100% { transform: translateY(0) rotate(360deg); } }
+.die.landed { animation: dland2 .6s cubic-bezier(.3,1.8,.4,1); }
+@keyframes dland2 { 0% { transform: scale(1.7) rotate(-20deg); } 40% { transform: scale(.88) rotate(4deg); } 100% { transform: none; } }
+.dieBox.lit { animation: lit .7s ease-out; }
+@keyframes lit { 0% { box-shadow: 0 0 0 0 #ffd23f, 0 0 24px #ffd23f; } 100% { box-shadow: 0 0 0 14px #ffd23f00, 0 0 0 #ffd23f00; } }
+.mslot.hl { animation: slotpulse .8s ease-in-out infinite; }
+@keyframes slotpulse { 50% { box-shadow: 0 0 10px 2px var(--yellow); } }
+
+/* ボタン・モーダル */
+.btn:hover:not(:disabled) { transform: translateY(-2px); }
+.choices .btn { animation: rowin .3s cubic-bezier(.3,1.4,.5,1) both; }
+.choices .btn:nth-child(2) { animation-delay: .04s; } .choices .btn:nth-child(3) { animation-delay: .08s; } .choices .btn:nth-child(4) { animation-delay: .12s; } .choices .btn:nth-child(5) { animation-delay: .16s; } .choices .btn:nth-child(n+6) { animation-delay: .2s; }
+@keyframes rowin { from { opacity: 0; transform: translateY(10px); } }
+.rowin { animation: rowin .35s both; }
+.modal { animation: pop2 .3s cubic-bezier(.3,1.5,.5,1); }
+@keyframes pop2 { from { transform: scale(.85) translateY(20px); opacity: 0; } }
+
+/* マップ */
+.mnode.avail img { animation: nodebob 1.2s ease-in-out infinite; }
+@keyframes nodebob { 50% { transform: translateY(-3px); } }
+.mnode.chosen { transform: translate(-50%, -50%) scale(1.25); background: var(--yellow); }
+.mtoken { position: absolute; z-index: 4; width: 46px; height: 46px; margin-left: -23px; border-radius: 50%; background: #fff; border: 3px solid var(--line); box-shadow: 0 4px 0 #0004; overflow: hidden; transition: left .55s cubic-bezier(.5,0,.4,1), top .55s cubic-bezier(.5,0,.4,1); pointer-events: none; }
+.mtoken img { width: 100%; height: 100%; image-rendering: pixelated; background: #dfe9fb; }
+.mtoken.walk { animation: hops .55s ease-in-out; }
+@keyframes hops { 0%, 33%, 66%, 100% { margin-top: 0; } 16%, 50%, 83% { margin-top: -10px; } }
+.ambient { position: absolute; top: 64px; left: 0; right: 0; bottom: 0; pointer-events: none; overflow: hidden; z-index: 3; }
+.ambient i { position: absolute; width: 6px; height: 6px; border-radius: 2px; animation: amb 12s linear infinite; opacity: .8; }
+.am-nature i { background: #7ac74c; border-radius: 0 6px; }
+.am-city i { background: #ffe56b; width: 3px; height: 3px; box-shadow: 0 0 6px #ffe56b; animation-name: ambup; }
+.am-ruins i { background: #e9d9b0; width: 3px; height: 3px; opacity: .6; }
+.am-cave i { background: #fff2a8; width: 4px; height: 4px; box-shadow: 0 0 8px #fff2a8; animation-name: twinkle; }
+@keyframes amb { 0% { transform: translate(0, -40px) rotate(0); } 100% { transform: translate(60px, 560px) rotate(540deg); } }
+@keyframes ambup { 0% { transform: translateY(560px); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(-40px); opacity: 0; } }
+@keyframes twinkle { 0%, 100% { opacity: 0; transform: scale(.4); } 50% { opacity: 1; transform: scale(1.2); } }
+
+/* タイトル */
+.title .sun { position: absolute; right: 120px; top: 40px; width: 90px; height: 90px; border-radius: 50%; background: radial-gradient(circle, #fff8c4, #ffd23f 60%, #ffd23f00 70%); animation: sunp 4s ease-in-out infinite; }
+@keyframes sunp { 50% { transform: scale(1.08); } }
+.title .hill { position: absolute; bottom: 0; border-radius: 50% 50% 0 0; }
+.title .hill.h1 { left: -10%; width: 70%; height: 300px; background: #8fd06f; bottom: -40px; }
+.title .hill.h2 { right: -15%; width: 75%; height: 260px; background: #78c25c; bottom: -60px; }
+.logo { animation: logoin .9s cubic-bezier(.3,1.5,.5,1) both; z-index: 2; }
+@keyframes logoin { from { transform: translateY(-160px); opacity: 0; } }
+.logo-main { position: relative; display: inline-block; }
+.logo-main::after { content: ''; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 40%, #fff9 50%, transparent 60%); background-size: 250% 100%; animation: shine 3.5s 1s ease-in-out infinite; mix-blend-mode: overlay; pointer-events: none; }
+@keyframes shine { 0% { background-position: 150% 0; } 40%, 100% { background-position: -100% 0; } }
+.parade { position: absolute; top: 258px; left: 0; right: 0; height: 110px; overflow: hidden; display: block; }
+.walker { position: absolute; left: 0; top: 0; animation: walk 23s linear infinite; }
+@keyframes walk { from { transform: translateX(-120px); } to { transform: translateX(1000px); } }
+.walker .pmon { animation: hop .5s ease-in-out infinite; }
+.tmenu { z-index: 2; }
+.tmenu .btn { animation: rowin .4s both; }
+.tmenu .btn:nth-child(1) { animation-delay: .5s; } .tmenu .btn:nth-child(2) { animation-delay: .58s; } .tmenu .btn:nth-child(3) { animation-delay: .66s; } .tmenu .btn:nth-child(4) { animation-delay: .74s; } .tmenu .btn:nth-child(5) { animation-delay: .82s; } .tmenu .btn:nth-child(6) { animation-delay: .9s; }
+.tmenu .btn.primary { animation: rowin .4s .5s both, glowp 1.6s 1s ease-in-out infinite; }
+@keyframes glowp { 50% { box-shadow: 0 4px 0 var(--line), 0 0 18px #ff6a6f; } }
+
+/* 進化 */
+.evolve { position: relative; overflow: hidden; }
+.evolve .rays { position: absolute; left: 50%; top: 90px; width: 420px; height: 420px; margin: -210px 0 0 -210px; background: repeating-conic-gradient(#ffd23f33 0 10deg, transparent 10deg 20deg); border-radius: 50%; opacity: 0; transition: opacity .6s; pointer-events: none; }
+.evolve.evobg .rays { opacity: 1; animation: spin 6s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.evostage.evolving img { animation: none !important; filter: brightness(0) invert(1) drop-shadow(0 0 8px #fff); transition: opacity .05s; }
+.evostage.done .evoB { animation: evodone .8s cubic-bezier(.3,1.6,.5,1); }
+@keyframes evodone { 0% { transform: scale(1.6); filter: brightness(3); } 100% { transform: none; } }
+.lvup { position: relative; }
+.lvsparkle { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 30% 20%, #fff 1px, transparent 2px), radial-gradient(circle at 70% 30%, #ffd23f 1.5px, transparent 2.5px), radial-gradient(circle at 50% 60%, #fff 1px, transparent 2px); animation: twinkle 1.2s ease-in-out infinite; }
+
+/* VS 画面 */
+.vsname { animation: slidein .5s .15s both; }
+
+.hhero div { white-space: nowrap; } .hhero small { font-size: 9px; }
+.hmon { width: 104px; } .hstage { min-width: 104px; }
+.ambient i { width: 7px; height: 7px; }

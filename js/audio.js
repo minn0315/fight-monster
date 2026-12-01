@@ -212,6 +212,10 @@ const Sound = (() => {
     evolve: () => jingle([[67, 1], [71, 1], [74, 1], [79, 1], [83, 1], [86, 4]], { bpm: 260, wave: 'p12', vol: .1 }),
     buff: () => tone(seGain, ctx.currentTime, 400, .25, { wave: 'p25', vol: .08, slide: 3 }),
     debuff: () => tone(seGain, ctx.currentTime, 900, .25, { wave: 'p25', vol: .08, slide: .3 }),
+    cutin: () => { const t = ctx.currentTime; noise(seGain, t, .35, { vol: .25, hp: 2500 }); tone(seGain, t, 220, .35, { wave: 'square', vol: .08, slide: 4 }); tone(seGain, t + .25, 880, .25, { wave: 'p25', vol: .08 }); },
+    whoosh: () => noise(seGain, ctx.currentTime, .25, { vol: .18, hp: 1200, lp: 6000 }),
+    pop: () => tone(seGain, ctx.currentTime, 600, .08, { wave: 'p25', vol: .08, slide: 2 }),
+    step: () => tone(seGain, ctx.currentTime, 300, .05, { wave: 'triangle', vol: .15, slide: .7 }),
     victory: () => jingle([[67, 1], [72, 1], [76, 1], [79, 2], [76, 1], [79, 4], [0, 1], [81, 1], [79, 1], [77, 1], [79, 5]], { bpm: 300 }),
     fanfare: () => jingle([[72, 2], [72, 1], [72, 1], [77, 2], [81, 2], [84, 6]], { bpm: 260, wave: 'square', vol: .1 }),
   };
