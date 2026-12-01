@@ -361,8 +361,9 @@ const Game = {
       const body = h('div', { class: 'lvup' }, UI.monImg(p, 96, 'bob'), h('h3', null, `${DB.mon(p.sp).name}は Lv${p.lv}に あがった！`),
         h('table', { class: 'sttable' }, ['hp', 'atk', 'def', 'spd'].map((k, i) => { const v = h('td', null, before[k]); setTimeout(() => UI.countTo(v, before[k], after[k], 600), 300 + i * 120); return h('tr', { class: 'rowin', style: { animationDelay: (i * 90) + 'ms' } }, h('td', null, Eng.STAT_JP[k]), v, h('td', { class: 'up' }, `+${after[k] - before[k]}`)); })),
         h('div', { class: 'lvsparkle' }));
-      const m = UI.modal(body, { title: 'レベルアップ！' });
-      body.appendChild(h('button', { class: 'btn primary', onclick: () => m.close() }, 'OK'));
+      let m = null;
+      body.appendChild(h('button', { class: 'btn primary', onclick: () => m && m.close() }, 'OK')); // 先に入れて、表示後に大きさが変わらないように
+      m = UI.modal(body, { title: 'レベルアップ！', cls: 'lvmodal' });
       m.onclose = r;
     });
   },
