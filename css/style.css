@@ -664,3 +664,12 @@ img.mimg.shue { filter: hue-rotate(150deg) saturate(1.3); }
 .dexshiny { position: absolute; right: 6px; bottom: 4px; text-align: center; background: #fff9; border-radius: 10px; padding: 2px 4px; }
 .dexshiny small { display: block; color: #b8860b; font-weight: bold; }
 .dexhead { position: relative; }
+
+/* ===== 斜め配置（トレーナーは右上と左下で向き合う／ファイモンは少し斜め） ===== */
+.itrainer { left: 74%; top: 6px; }
+.ihero { left: 25%; bottom: -10px; }
+.brow.foe { transform: translateX(30px); }
+.brow.mine { transform: translateX(-30px); }
+.brow.foe .bslot.s0 { margin-top: 22px; } .brow.foe .bslot.s1 { margin-top: 11px; }
+.brow.mine .bslot.s1 { margin-bottom: 11px; } .brow.mine .bslot.s2 { margin-bottom: 22px; }
+.brow { align-items: flex-start; } .brow.mine { align-items: flex-end; }
