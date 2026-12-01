@@ -501,7 +501,7 @@ img { -webkit-user-drag: none; user-drag: none; pointer-events: auto; }
 @keyframes tbat { 0%, 30% { background: #fff0; } 35% { background: #ffff; } 40% { background: #fff0; } }
 
 /* バトル入場 */
-.battle.intro .bslot:not(.empty) { opacity: 0; }
+.battle.intro .bslot:not(.empty):not(.shown) { opacity: 0; }
 .bslot.drop-in { animation: dropin .55s cubic-bezier(.3,1.5,.5,1) both; }
 .bslot.pop-in { animation: popin .5s cubic-bezier(.3,1.6,.5,1) both; }
 @keyframes dropin { from { opacity: 0; transform: translateY(-60px); } }
@@ -621,3 +621,31 @@ img { -webkit-user-drag: none; user-drag: none; pointer-events: auto; }
 .hhero div { white-space: nowrap; } .hhero small { font-size: 9px; }
 .hmon { width: 104px; } .hstage { min-width: 104px; }
 .ambient i { width: 7px; height: 7px; }
+
+/* 人物ドット */
+.mtoken { width: 45px; height: 55px; margin-left: -22px; margin-top: -10px; border: none; border-radius: 0; background: none; box-shadow: none; overflow: visible; }
+.mtoken::before { content: ''; position: absolute; left: 6px; bottom: -3px; width: 34px; height: 9px; border-radius: 50%; background: #0004; }
+.walker2 { position: relative; width: 45px; height: 55px; }
+.walker2 canvas { width: 45px; height: 55px; image-rendering: pixelated; position: relative; }
+.herocard .hp { width: 160px; height: 160px; background: radial-gradient(ellipse at 50% 90%, #0002 20%, transparent 21%), linear-gradient(#e6f0ff, #c8daf7); }
+.profbig { left: 340px; top: 20px; width: 280px; height: 280px; }
+.vsp { width: 320px; height: 320px; right: 90px; top: 20px; }
+.vsscr .vsname { left: 80px; top: 160px; }
+.pportrait, .dportrait, .tcard img, .hcard img, .hhero img, .bossrow img { image-rendering: pixelated; }
+
+/* 登場演出 */
+.introlayer { position: absolute; inset: 0; z-index: 9; pointer-events: none; }
+.itrainer { position: absolute; left: 50%; top: 14px; width: 200px; height: 200px; margin-left: -100px; image-rendering: pixelated; animation: trin .5s cubic-bezier(.3,1.3,.5,1) both; filter: drop-shadow(0 6px 0 #0003); }
+.ihero { position: absolute; left: 50%; bottom: -6px; width: 240px; height: 240px; margin-left: -120px; image-rendering: pixelated; animation: hrin .5s cubic-bezier(.3,1.3,.5,1) both; }
+@keyframes trin { from { transform: translateX(520px); } }
+@keyframes hrin { from { transform: translateX(-560px); } }
+.itrainer.toss, .ihero.toss { animation: tossy .35s ease-out; }
+@keyframes tossy { 40% { transform: translateY(-8px) rotate(-3deg); } }
+.itrainer.leave { animation: trout .45s ease-in forwards; }
+.ihero.leave { animation: hrout .45s ease-in forwards; }
+@keyframes trout { to { transform: translateX(560px); opacity: 0; } }
+@keyframes hrout { to { transform: translateX(-600px); opacity: 0; } }
+.bslot.wild-in { animation: wildin .9s cubic-bezier(.3,1,.5,1) both; }
+@keyframes wildin { 0% { transform: translateX(-420px); filter: brightness(0); } 60% { transform: none; filter: brightness(0); } 100% { filter: none; } }
+.bslot.legend-in { animation: legin 1.4s ease-out both; }
+@keyframes legin { 0% { transform: scale(.3) translateY(-60px); filter: brightness(0) drop-shadow(0 0 20px #fff); opacity: 0; } 50% { opacity: 1; filter: brightness(0) drop-shadow(0 0 20px #fff); } 100% { filter: none; } }

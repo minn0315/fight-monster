@@ -119,8 +119,11 @@ const MapGen = {
         class: cls, style: { left: x + 'px', top: y + 'px', animationDelay: (Math.random() * -1.2) + 's' }, title: label, disabled: !can,
         onclick: () => {
           if (!can || moving) return; moving = true;
+          const wk = token.firstChild;
+          const dx = x - parseFloat(token.style.left), dy = y - 34 - parseFloat(token.style.top);
+          wk.setDir(Math.abs(dx) > Math.abs(dy) * 1.2 ? (dx < 0 ? 'left' : 'right') : (dy < 0 ? 'up' : 'down')); wk.setWalk(true);
           token.style.left = x + 'px'; token.style.top = (y - 34) + 'px';
-          token.classList.remove('walk'); void token.offsetWidth; token.classList.add('walk');
+          setTimeout(() => { wk.setWalk(false); wk.setDir('down'); }, 600);
           b.classList.add('chosen');
           [0, 170, 340].forEach(d => setTimeout(() => Sound.se('step'), d));
           setTimeout(() => onSelect(n), 620);
@@ -134,10 +137,16 @@ const MapGen = {
     const hero = DB.heroMap[run.hero];
     const cur = run.pos ? m.nodes[run.pos] : null;
     const [tx0, ty0] = cur ? pos(cur) : [70, H - 40];
-    const token = h('div', { class: 'mtoken', style: { left: tx0 + 'px', top: (ty0 - 34) + 'px' } }, h('img', { src: Sprites.portraitURL(hero) }));
+    const token = h('div', { class: 'mtoken', style: { left: tx0 + 'px', top: (ty0 - 34) + 'px' } }, Sprites.walker(hero));
     inner.appendChild(token);
     wrap.appendChild(inner);
-    setTimeout(() => { wrap.scrollTop = Math.max(0, focusY - 300); }, 0);
+    // 画面に表示されてから現在地（なければ次に選べるマス）へスクロール
+    const focusOn = cur ? Math.min(ty0, focusY + 90) : focusY;
+    const doScroll = (tries = 0) => {
+      if (!wrap.isConnected || !wrap.clientHeight) { if (tries < 120) requestAnimationFrame(() => doScroll(tries + 1)); return; }
+      wrap.scrollTop = Math.max(0, focusOn - wrap.clientHeight * .55);
+    };
+    requestAnimationFrame(() => doScroll());
     return wrap;
   },
 

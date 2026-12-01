@@ -1,133 +1,188 @@
 'use strict';
-// ===== サウンド（WebAudio チップチューン / 差し替えファイル対応） =====
+// ===== サウンド（携帯機世代風の内蔵シンセ音源 / 差し替えファイル対応） =====
+// 金管・ストリングス・ハープ・ベル・ピアノ風の音色、ドラム、リバーブを WebAudio で合成。
+// 曲はすべてオリジナル（モチーフ展開による自動作曲）。ファイモンの鳴き声も種族ごとに合成。
 const Sound = (() => {
-  let ctx = null, master, bgmGain, seGain, comp;
-  let noiseBuf = null, pulse25 = null, pulse12 = null;
-  let cur = null; // {key, timer, el}
+  let ctx = null, master, bgmBus, seBus, comp, revIn, revOut, noiseBuf;
+  let cur = null, pendingKey = null;
   const fileCache = {};
 
+  // ---------------- 初期化 ----------------
   function init() {
     if (ctx) { if (ctx.state === 'suspended') ctx.resume(); return; }
-    const AC = window.AudioContext || window.webkitAudioContext;
-    if (!AC) return;
+    const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
     ctx = new AC();
-    comp = ctx.createDynamicsCompressor();
-    comp.threshold.value = -14; comp.ratio.value = 4;
-    master = ctx.createGain(); bgmGain = ctx.createGain(); seGain = ctx.createGain();
-    bgmGain.connect(master); seGain.connect(master); master.connect(comp); comp.connect(ctx.destination);
-    applyVolume();
-    noiseBuf = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
+    comp = ctx.createDynamicsCompressor(); comp.threshold.value = -12; comp.ratio.value = 3.5; comp.attack.value = .004; comp.release.value = .2;
+    master = ctx.createGain(); bgmBus = ctx.createGain(); seBus = ctx.createGain();
+    // リバーブ（生成インパルス）
+    const conv = ctx.createConvolver(); conv.buffer = impulse(1.9, 2.6);
+    revIn = ctx.createGain(); revOut = ctx.createGain(); revOut.gain.value = .5;
+    revIn.connect(conv); conv.connect(revOut); revOut.connect(master);
+    bgmBus.connect(master); seBus.connect(master); master.connect(comp); comp.connect(ctx.destination);
+    noiseBuf = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);
     const d = noiseBuf.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
-    pulse25 = makePulse(.25); pulse12 = makePulse(.125);
+    applyVolume();
     if (pendingKey) { const k = pendingKey; pendingKey = null; playBgm(k); }
   }
-  function makePulse(duty) {
-    const n = 32, re = new Float32Array(n), im = new Float32Array(n);
-    for (let i = 1; i < n; i++) im[i] = (2 / (i * Math.PI)) * Math.sin(i * Math.PI * duty);
-    return ctx.createPeriodicWave(re, im);
+  function impulse(sec, decay) {
+    const len = ctx.sampleRate * sec, b = ctx.createBuffer(2, len, ctx.sampleRate);
+    for (let c = 0; c < 2; c++) { const d = b.getChannelData(c); for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, decay) * (i < 200 ? i / 200 : 1); }
+    return b;
   }
   function applyVolume() {
     if (!ctx) return;
     const v = Settings.v;
-    master.gain.value = v.master;
-    bgmGain.gain.value = v.bgm * .55;
-    seGain.gain.value = v.se * .8;
+    master.gain.value = v.master; bgmBus.gain.value = v.bgm * .5; seBus.gain.value = v.se * .75;
     if (cur && cur.el) cur.el.volume = v.master * v.bgm;
   }
   const mtof = m => 440 * Math.pow(2, (m - 69) / 12);
 
-  function tone(dest, t, freq, dur, { wave = 'square', vol = .15, attack = .005, release = .05, slide = 0, pw = null } = {}) {
-    const o = ctx.createOscillator(), g = ctx.createGain();
-    if (wave === 'p25') o.setPeriodicWave(pulse25); else if (wave === 'p12') o.setPeriodicWave(pulse12); else o.type = wave;
-    o.frequency.setValueAtTime(freq, t);
-    if (slide) o.frequency.exponentialRampToValueAtTime(Math.max(20, freq * slide), t + dur);
-    g.gain.setValueAtTime(0, t);
-    g.gain.linearRampToValueAtTime(vol, t + attack);
-    g.gain.setValueAtTime(vol, t + Math.max(attack, dur - release));
-    g.gain.linearRampToValueAtTime(0, t + dur);
-    o.connect(g); g.connect(dest);
-    o.start(t); o.stop(t + dur + .02);
+  // ---------------- 音色 ----------------
+  function out(dest, vol, t, attack, dur, release, rev = .25) {
+    const g = ctx.createGain();
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + attack);
+    g.gain.setValueAtTime(vol, t + Math.max(attack, dur - release * .3)); g.gain.exponentialRampToValueAtTime(.0008, t + dur + release);
+    g.connect(dest);
+    if (rev > 0) { const s = ctx.createGain(); s.gain.value = rev; g.connect(s); s.connect(revIn); }
+    return g;
   }
-  function noise(dest, t, dur, { vol = .2, hp = 1000, lp = 12000 } = {}) {
+  function osc(type, f, t, end, dest, detune = 0) { const o = ctx.createOscillator(); o.type = type; o.frequency.setValueAtTime(f, t); o.detune.value = detune; o.connect(dest); o.start(t); o.stop(end); return o; }
+  function vibrato(o, t, rate = 5.5, depth = 7, delay = .18) { const l = ctx.createOscillator(), g = ctx.createGain(); l.frequency.value = rate; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(depth, t + delay + .15); l.connect(g); g.connect(o.detune); l.start(t); l.stop(t + 4); }
+  const INST = {
+    brass(dest, t, f, dur, vol) {
+      const g = out(dest, vol, t, .025, dur, .09, .22);
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = 2.5;
+      lp.frequency.setValueAtTime(500, t); lp.frequency.linearRampToValueAtTime(3200, t + .05); lp.frequency.exponentialRampToValueAtTime(1700, t + .25); lp.connect(g);
+      const e = t + dur + .12; const o1 = osc('sawtooth', f, t, e, lp, -7), o2 = osc('sawtooth', f, t, e, lp, 7); if (dur > .3) { vibrato(o1, t); vibrato(o2, t); }
+    },
+    lead(dest, t, f, dur, vol) {
+      const g = out(dest, vol, t, .012, dur, .07, .2);
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 3800; lp.connect(g);
+      const o = osc('square', f, t, t + dur + .1, lp); if (dur > .25) vibrato(o, t, 6, 9, .12);
+    },
+    strings(dest, t, f, dur, vol) {
+      const g = out(dest, vol, t, .09, dur, .3, .45);
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 2400; lp.connect(g);
+      const e = t + dur + .35; [-11, 0, 9].forEach(dt => vibrato(osc('sawtooth', f, t, e, lp, dt), t, 5, 4, .3));
+    },
+    harp(dest, t, f, dur, vol) {
+      const g = ctx.createGain(); g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.0008, t + .9); g.connect(dest);
+      const s = ctx.createGain(); s.gain.value = .35; g.connect(s); s.connect(revIn);
+      osc('triangle', f, t, t + 1, g); const g2 = ctx.createGain(); g2.gain.value = .3; g2.connect(g); osc('sine', f * 2, t, t + .4, g2);
+    },
+    bell(dest, t, f, dur, vol) {
+      const g = ctx.createGain(); g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.0008, t + 1.4); g.connect(dest);
+      const s = ctx.createGain(); s.gain.value = .4; g.connect(s); s.connect(revIn);
+      osc('sine', f, t, t + 1.5, g); const g2 = ctx.createGain(); g2.gain.setValueAtTime(.4, t); g2.gain.exponentialRampToValueAtTime(.001, t + .4); g2.connect(g); osc('sine', f * 2.76, t, t + .5, g2);
+    },
+    epiano(dest, t, f, dur, vol) {
+      const g = ctx.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .008); g.gain.exponentialRampToValueAtTime(vol * .35, t + .3); g.gain.exponentialRampToValueAtTime(.0008, t + dur + .4); g.connect(dest);
+      const s = ctx.createGain(); s.gain.value = .25; g.connect(s); s.connect(revIn);
+      osc('sine', f, t, t + dur + .5, g); const g2 = ctx.createGain(); g2.gain.setValueAtTime(.25, t); g2.gain.exponentialRampToValueAtTime(.001, t + .25); g2.connect(g); osc('triangle', f * 4, t, t + .3, g2);
+    },
+    pluck(dest, t, f, dur, vol) {
+      const g = ctx.createGain(); g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.0008, t + Math.min(.5, dur + .2)); g.connect(dest);
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.setValueAtTime(4000, t); lp.frequency.exponentialRampToValueAtTime(600, t + .3); lp.connect(g);
+      osc('square', f, t, t + .6, lp);
+    },
+    bass(dest, t, f, dur, vol) {
+      const g = out(dest, vol, t, .006, dur * .9, .05, 0);
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = 4; lp.frequency.setValueAtTime(1600, t); lp.frequency.exponentialRampToValueAtTime(380, t + .12); lp.connect(g);
+      osc('sawtooth', f, t, t + dur + .1, lp); osc('triangle', f / 2, t, t + dur + .1, g);
+    },
+    pad(dest, t, f, dur, vol) {
+      const g = out(dest, vol, t, .25, dur, .5, .6);
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1400; lp.connect(g);
+      osc('sawtooth', f, t, t + dur + .6, lp, -6); osc('triangle', f, t, t + dur + .6, lp, 6);
+    },
+  };
+  function noiseHit(dest, t, dur, vol, hp, lp, rev = .15) {
     const s = ctx.createBufferSource(); s.buffer = noiseBuf;
     const f1 = ctx.createBiquadFilter(); f1.type = 'highpass'; f1.frequency.value = hp;
     const f2 = ctx.createBiquadFilter(); f2.type = 'lowpass'; f2.frequency.value = lp;
-    const g = ctx.createGain();
-    g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.001, t + dur);
+    const g = ctx.createGain(); g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.0008, t + dur);
     s.connect(f1); f1.connect(f2); f2.connect(g); g.connect(dest);
-    s.start(t, Math.random() * .5); s.stop(t + dur + .02);
+    if (rev) { const r = ctx.createGain(); r.gain.value = rev; g.connect(r); r.connect(revIn); }
+    s.start(t, Math.random() * 1.5); s.stop(t + dur + .05);
   }
-  function kick(dest, t, vol = .5) {
-    const o = ctx.createOscillator(), g = ctx.createGain();
-    o.type = 'sine'; o.frequency.setValueAtTime(150, t); o.frequency.exponentialRampToValueAtTime(40, t + .12);
-    g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.001, t + .15);
-    o.connect(g); g.connect(dest); o.start(t); o.stop(t + .17);
-  }
+  const DRUM = {
+    kick(d, t, v = .9) { const o = ctx.createOscillator(), g = ctx.createGain(); o.type = 'sine'; o.frequency.setValueAtTime(150, t); o.frequency.exponentialRampToValueAtTime(42, t + .14); g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + .22); o.connect(g); g.connect(d); o.start(t); o.stop(t + .25); noiseHit(d, t, .015, v * .3, 2000, 8000, 0); },
+    snare(d, t, v = .5) { noiseHit(d, t, .17, v, 1200, 9000, .3); const o = ctx.createOscillator(), g = ctx.createGain(); o.type = 'triangle'; o.frequency.setValueAtTime(220, t); o.frequency.exponentialRampToValueAtTime(140, t + .08); g.gain.setValueAtTime(v * .7, t); g.gain.exponentialRampToValueAtTime(.001, t + .12); o.connect(g); g.connect(d); o.start(t); o.stop(t + .14); },
+    hat(d, t, v = .12) { noiseHit(d, t, .035, v, 7500, 14000, 0); },
+    ohat(d, t, v = .12) { noiseHit(d, t, .22, v, 6500, 14000, .1); },
+    crash(d, t, v = .25) { noiseHit(d, t, 1.4, v, 4000, 13000, .5); },
+    tom(d, t, v = .55, f = 110) { const o = ctx.createOscillator(), g = ctx.createGain(); o.type = 'sine'; o.frequency.setValueAtTime(f * 1.4, t); o.frequency.exponentialRampToValueAtTime(f, t + .1); g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + .45); o.connect(g); g.connect(d); const r = ctx.createGain(); r.gain.value = .3; g.connect(r); r.connect(revIn); o.start(t); o.stop(t + .5); },
+    shaker(d, t, v = .06) { noiseHit(d, t, .06, v, 5000, 11000, 0); },
+  };
 
-  // ---------- 曲定義（手続き生成） ----------
-  const MAJOR = [0, 2, 4, 5, 7, 9, 11], MINOR = [0, 2, 3, 5, 7, 8, 10], DORIAN = [0, 2, 3, 5, 7, 9, 10], HARM = [0, 2, 3, 5, 7, 8, 11];
+  // ---------------- 自動作曲（モチーフ展開） ----------------
+  const MAJ = [0, 2, 4, 5, 7, 9, 11], MIN = [0, 2, 3, 5, 7, 8, 10], HAR = [0, 2, 3, 5, 7, 8, 11], DOR = [0, 2, 3, 5, 7, 9, 10], MIX = [0, 2, 4, 5, 7, 9, 10];
+  // style: 'battle' | 'march' | 'route' | 'town' | 'mystic' | 'gentle' | 'anthem' | 'fanfare'
   const SONGS = {
-    title: { bpm: 112, root: 60, scale: MAJOR, prog: [1, 5, 6, 4], bpc: 1, lead: 'p25', bass: 'pulse8', drum: 'rock', arp: 'up16', seed: 11 },
-    map1: { bpm: 122, root: 67, scale: MAJOR, prog: [1, 4, 1, 5, 6, 4, 2, 5], bpc: 1, lead: 'p25', bass: 'walk', drum: 'light', arp: 'none', seed: 21 },
-    map2: { bpm: 128, root: 69, scale: MINOR, prog: [1, 6, 3, 7], bpc: 1, lead: 'p12', bass: 'pulse8', drum: 'rock', arp: 'up16', seed: 31 },
-    map3: { bpm: 92, root: 62, scale: DORIAN, prog: [1, 4, 1, 5], bpc: 2, lead: 'triangle', bass: 'long', drum: 'light', arp: 'up8', seed: 41 },
-    map4: { bpm: 100, root: 64, scale: MINOR, prog: [1, 6, 7, 1, 4, 6, 5, 5], bpc: 1, lead: 'p25', bass: 'long', drum: 'march', arp: 'up8', seed: 51 },
-    battle: { bpm: 156, root: 69, scale: MINOR, prog: [1, 7, 6, 7], bpc: 1, lead: 'p25', bass: 'drive', drum: 'drive', arp: 'up16', seed: 61 },
-    trainer: { bpm: 164, root: 64, scale: MINOR, prog: [1, 4, 7, 3, 6, 4, 5, 5], bpc: 1, lead: 'p12', bass: 'drive', drum: 'drive', arp: 'up16', seed: 71 },
-    boss: { bpm: 172, root: 62, scale: HARM, prog: [1, 6, 4, 5], bpc: 1, lead: 'p25', bass: 'drive', drum: 'drive', arp: 'up16', seed: 81 },
-    legend: { bpm: 140, root: 66, scale: HARM, prog: [1, 1, 6, 5], bpc: 1, lead: 'square', bass: 'drive', drum: 'march', arp: 'up16', seed: 91 },
-    champion: { bpm: 178, root: 60, scale: MINOR, prog: [1, 6, 3, 7, 4, 6, 5, 5], bpc: 1, lead: 'p25', bass: 'drive', drum: 'drive', arp: 'up16', seed: 101 },
-    center: { bpm: 96, root: 65, scale: MAJOR, prog: [1, 6, 4, 5], bpc: 1, lead: 'triangle', bass: 'walk', drum: 'none', arp: 'up8', seed: 111 },
-    shop: { bpm: 118, root: 70, scale: MAJOR, prog: [1, 4, 2, 5], bpc: 1, lead: 'p25', bass: 'walk', drum: 'light', arp: 'none', seed: 121 },
-    ending: { bpm: 104, root: 60, scale: MAJOR, prog: [1, 5, 6, 3, 4, 1, 4, 5], bpc: 1, lead: 'p25', bass: 'long', drum: 'light', arp: 'up8', seed: 131 },
-    gameover: { bpm: 70, root: 57, scale: MINOR, prog: [1, 6, 4, 5], bpc: 1, lead: 'triangle', bass: 'long', drum: 'none', arp: 'none', seed: 141 },
+    title: { bpm: 128, root: 60, sc: MAJ, prog: [1, 5, 6, 4, 1, 5, 4, 5], b: [4, 2, 5, 1, 6, 5, 4, 5], style: 'anthem', lead: 'brass', seed: 3 },
+    map1: { bpm: 126, root: 67, sc: MAJ, prog: [1, 4, 1, 5, 1, 4, 5, 1], b: [4, 5, 3, 6, 2, 5, 4, 5], style: 'route', lead: 'lead', seed: 14 },
+    map2: { bpm: 112, root: 65, sc: MIX, prog: [1, 6, 2, 5, 1, 6, 4, 5], b: [4, 4, 3, 6, 2, 5, 1, 5], style: 'town', lead: 'epiano', seed: 23 },
+    map3: { bpm: 88, root: 62, sc: DOR, prog: [1, 7, 4, 1, 1, 7, 4, 5], b: [4, 3, 7, 1, 6, 7, 4, 5], style: 'mystic', lead: 'bell', seed: 37 },
+    map4: { bpm: 100, root: 64, sc: MIN, prog: [1, 6, 3, 7, 1, 6, 4, 5], b: [4, 5, 6, 7, 4, 3, 2, 5], style: 'march', lead: 'brass', seed: 41 },
+    battle: { bpm: 166, root: 69, sc: MIN, prog: [1, 7, 6, 7, 1, 7, 6, 5], b: [4, 5, 6, 7, 4, 6, 2, 5], style: 'battle', lead: 'brass', seed: 52 },
+    trainer: { bpm: 170, root: 64, sc: MIN, prog: [1, 4, 7, 3, 6, 4, 5, 5], b: [6, 7, 1, 1, 4, 5, 6, 5], style: 'battle', lead: 'lead', seed: 63 },
+    boss: { bpm: 174, root: 62, sc: HAR, prog: [1, 6, 4, 5, 1, 6, 2, 5], b: [4, 5, 6, 5, 4, 2, 6, 5], style: 'battle', lead: 'brass', seed: 77 },
+    legend: { bpm: 142, root: 66, sc: HAR, prog: [1, 1, 6, 5, 1, 1, 4, 5], b: [6, 7, 1, 5, 4, 4, 6, 5], style: 'battle', lead: 'strings', seed: 88 },
+    champion: { bpm: 180, root: 60, sc: MIN, prog: [1, 6, 3, 7, 4, 6, 5, 5], b: [6, 4, 1, 5, 6, 7, 1, 5], style: 'battle', lead: 'brass', seed: 99 },
+    center: { bpm: 96, root: 65, sc: MAJ, prog: [1, 6, 4, 5, 1, 6, 2, 5], b: [4, 5, 3, 6, 2, 5, 1, 1], style: 'gentle', lead: 'bell', seed: 104 },
+    shop: { bpm: 118, root: 70, sc: MAJ, prog: [1, 4, 2, 5, 1, 4, 5, 1], b: [6, 2, 4, 5, 3, 6, 2, 5], style: 'town', lead: 'pluck', seed: 115 },
+    victory: { bpm: 138, root: 67, sc: MAJ, prog: [1, 4, 5, 1, 1, 4, 5, 1], b: [6, 4, 5, 1, 2, 5, 4, 1], style: 'fanfare', lead: 'brass', seed: 126 },
+    ending: { bpm: 104, root: 60, sc: MAJ, prog: [1, 5, 6, 3, 4, 1, 4, 5], b: [4, 5, 3, 6, 2, 5, 1, 1], style: 'anthem', lead: 'strings', seed: 137 },
+    gameover: { bpm: 70, root: 57, sc: MIN, prog: [1, 6, 4, 5], b: [1, 6, 4, 5], style: 'gentle', lead: 'bell', seed: 148, once: true },
   };
-  const RHY = [[4, 4, 4, 4], [2, 2, 4, 2, 2, 4], [3, 3, 2, 4, 4], [2, 2, 2, 2, 4, 4], [6, 2, 4, 4], [4, 2, 2, 8], [2, 2, 2, 2, 2, 2, 4], [8, 4, 4], [3, 3, 4, 2, 4], [4, 4, 8]];
-  function buildMelody(song) {
-    const r = U.rng(song.seed * 7919);
-    const bars = Math.max(8, song.prog.length * song.bpc);
-    const notes = []; // {step, len, deg}
-    let deg = 7 + Math.floor(r() * 3); // スケール度数（オクターブ込み）
-    const barNotes = [];
-    for (let b = 0; b < bars; b++) {
-      const half = bars / 2;
-      const chAt = x => song.prog[Math.floor(x / song.bpc) % song.prog.length];
-      if (b >= half && b < bars - 1 && chAt(b) === chAt(b - half) && r() < .8) { barNotes.push(barNotes[b - half].map(n => ({ ...n }))); continue; }
-      const chord = song.prog[Math.floor(b / song.bpc) % song.prog.length] - 1;
-      const rh = (b === bars - 1) ? U.pick([[4, 4, 8], [8, 8], [4, 4, 4, 4]], r) : U.pick(RHY, r);
-      const arr = []; let pos = 0;
-      rh.forEach((len, i) => {
-        const strong = pos % 8 === 0;
-        if (strong) {
-          const tones = [chord, chord + 2, chord + 4, chord + 7, chord + 9, chord + 11];
-          let best = tones[0], bd = 99;
-          tones.forEach(t => { const dd = Math.abs(t - deg) + r() * 2.5; if (dd < bd) { bd = dd; best = t; } });
-          deg = best;
-        } else {
-          deg += U.pick([-2, -1, -1, 1, 1, 2, 0], r);
-        }
-        deg = U.clamp(deg, 4, 14);
-        if (b === bars - 1 && i === rh.length - 1) deg = 7;
-        const rest = !strong && r() < .12;
-        arr.push({ pos, len, deg, rest });
-        pos += len;
-      });
-      barNotes.push(arr);
-    }
-    barNotes.forEach((arr, b) => arr.forEach(n => notes.push({ step: b * 16 + n.pos, len: n.len, deg: n.deg, rest: n.rest })));
-    return { bars, notes };
+  const RHY = {
+    battle: [[2, 2, 2, 2, 4, 4], [3, 3, 2, 4, 4], [2, 1, 1, 2, 2, 4, 4], [4, 2, 2, 8], [3, 3, 4, 2, 2, 2], [1, 1, 2, 2, 2, 8]],
+    route: [[2, 2, 4, 2, 2, 4], [3, 1, 2, 2, 4, 4], [4, 4, 2, 2, 4], [2, 2, 2, 2, 8], [6, 2, 4, 4]],
+    town: [[3, 3, 2, 4, 4], [2, 4, 2, 4, 4], [4, 2, 2, 6, 2], [2, 2, 4, 8]],
+    mystic: [[8, 8], [4, 4, 8], [6, 2, 8], [4, 8, 4]],
+    gentle: [[4, 4, 8], [6, 2, 8], [4, 4, 4, 4], [8, 8]],
+    anthem: [[4, 2, 2, 8], [6, 2, 4, 4], [4, 4, 4, 4], [3, 3, 2, 8]],
+    march: [[4, 2, 2, 4, 4], [6, 2, 8], [2, 2, 4, 8]],
+    fanfare: [[2, 2, 4, 8], [4, 4, 4, 4], [2, 2, 2, 2, 8]],
+  };
+  function compose(song) {
+    const r = U.rng(song.seed * 7907 + 13);
+    const rh = RHY[song.style] || RHY.route;
+    // 2小節モチーフを作り、A・Bセクションで展開
+    const motif = () => {
+      const notes = []; let pos = 0, contour = 0;
+      for (let bar = 0; bar < 2; bar++) {
+        const pat = U.pick(rh, r); pos = bar * 16;
+        pat.forEach((len, i) => { contour += U.pick([-2, -1, -1, 0, 1, 1, 2, 3], r); contour = U.clamp(contour, -3, 6); notes.push({ pos, len, step: contour, strong: pos % 8 === 0, rest: i > 0 && r() < .08 }); pos += len; });
+      }
+      return notes;
+    };
+    const mA = motif(), mB = motif();
+    const sec = (prog, m, varyEnd) => {
+      const res = [];
+      for (let ph = 0; ph < 4; ph++) {
+        const bar0 = ph * 2;
+        m.forEach((n, i) => {
+          const bar = bar0 + Math.floor(n.pos / 16);
+          const ch = prog[bar % prog.length] - 1;
+          let deg = ch + 7 + n.step;
+          if (n.strong) { const tones = [ch, ch + 2, ch + 4, ch + 7, ch + 9, ch + 11]; deg = tones.reduce((b, t) => Math.abs(t - deg) < Math.abs(b - deg) ? t : b, tones[0]); }
+          if (ph === 3 && varyEnd && i >= m.length - 2) deg = i === m.length - 1 ? 7 : 8;
+          res.push({ pos: bar * 16 + (n.pos % 16), len: n.len, deg: U.clamp(deg, 3, 16), rest: n.rest });
+        });
+      }
+      return res;
+    };
+    const A = sec(song.prog, mA, true), B = sec(song.b || song.prog, mB, true);
+    return { A, B, bars: 8 };
   }
-  const degToMidi = (song, d, oct = 0) => {
-    const sc = song.scale; const o = Math.floor(d / 7); const i = ((d % 7) + 7) % 7;
-    return song.root - 12 + o * 12 + sc[i] + oct * 12;
-  };
+  const deg2midi = (song, d, oct = 0) => { const o = Math.floor(d / 7), i = ((d % 7) + 7) % 7; return song.root - 12 + o * 12 + song.sc[i] + oct * 12; };
 
-  let pendingKey = null;
-  function stopBgm() {
+  function stopBgm(fade = .25) {
     if (!cur) return;
     if (cur.timer) clearInterval(cur.timer);
-    if (cur.el) { cur.el.pause(); }
-    if (cur.out) { const g = cur.out; try { g.gain.setTargetAtTime(0, ctx.currentTime, .05); setTimeout(() => g.disconnect(), 400); } catch (e) { } }
+    if (cur.el) cur.el.pause();
+    if (cur.bus) { const g = cur.bus; try { g.gain.setTargetAtTime(0, ctx.currentTime, fade / 3); setTimeout(() => g.disconnect(), fade * 1000 + 300); } catch (e) { } }
     cur = null;
   }
   function playBgm(key) {
@@ -137,87 +192,112 @@ const Sound = (() => {
     const file = DB.data.audio && DB.data.audio.bgm && DB.data.audio.bgm[key];
     if (file) {
       const el = fileCache[file] || (fileCache[file] = new Audio(file));
-      el.loop = true; el.currentTime = 0; el.volume = Settings.v.master * Settings.v.bgm;
-      el.play().catch(() => { });
+      el.loop = true; el.currentTime = 0; el.volume = Settings.v.master * Settings.v.bgm; el.play().catch(() => { });
       cur = { key, el }; return;
     }
-    const song = SONGS[key] || SONGS.map1;
-    if (!song._mel) song._mel = buildMelody(song);
-    const mel = song._mel;
-    const out = ctx.createGain(); out.gain.value = 1; out.connect(bgmGain);
-    const stepDur = 60 / song.bpm / 4;
-    const totalSteps = mel.bars * 16;
-    const byStep = {}; mel.notes.forEach(n => (byStep[n.step] = n));
-    let step = 0, t = ctx.currentTime + .08;
-    const loopOnce = key === 'gameover';
+    const song = SONGS[key]; if (!song) return;
+    if (!song._c) song._c = compose(song);
+    const comp = song._c;
+    const bus = ctx.createGain(); bus.gain.value = 1; bus.connect(bgmBus);
+    const sd = 60 / song.bpm / 4;            // 16分音符
+    const introSteps = song.style === 'battle' ? 32 : song.style === 'fanfare' ? 32 : 0;
+    const loopSteps = 16 * 16;                // A(8小節)+B(8小節)
+    const byA = {}, byB = {}; comp.A.forEach(n => byA[n.pos] = n); comp.B.forEach(n => byB[n.pos] = n);
+    let step = 0, t = ctx.currentTime + .1;
+    const st = song.style;
+    const L = INST[song.lead] || INST.lead;
+    const leadVol = { brass: .11, lead: .07, strings: .08, bell: .12, epiano: .13, pluck: .1 }[song.lead] || .1;
     const sched = () => {
-      while (t < ctx.currentTime + .15) {
-        const s = step % totalSteps;
-        if (loopOnce && step >= totalSteps) { clearInterval(c.timer); return; }
-        const bar = Math.floor(s / 16), inBar = s % 16;
-        const chord = song.prog[Math.floor(bar / song.bpc) % song.prog.length] - 1;
-        const n = byStep[s];
-        if (n && !n.rest) tone(out, t, mtof(degToMidi(song, n.deg, 1)), n.len * stepDur * .92, { wave: song.lead, vol: song.lead === 'triangle' ? .2 : .085 });
-        // bass
-        const bRoot = degToMidi(song, chord, -1);
-        if (song.bass === 'pulse8' && inBar % 2 === 0) tone(out, t, mtof(bRoot), stepDur * 1.8, { wave: 'triangle', vol: .22 });
-        if (song.bass === 'drive' && inBar % 2 === 0) tone(out, t, mtof(bRoot + (inBar % 8 === 6 ? 12 : 0)), stepDur * 1.7, { wave: 'triangle', vol: .25 });
-        if (song.bass === 'walk' && inBar % 4 === 0) { const w = [0, 4, 7, 4][inBar / 4]; tone(out, t, mtof(degToMidi(song, chord + (w === 4 ? 2 : w === 7 ? 4 : 0), -1)), stepDur * 3.6, { wave: 'triangle', vol: .24 }); }
-        if (song.bass === 'long' && inBar === 0) tone(out, t, mtof(bRoot), stepDur * 15, { wave: 'triangle', vol: .22, release: .3 });
-        // arp
-        if (song.arp !== 'none') {
-          const every = song.arp === 'up16' ? 1 : 2;
-          if (inBar % every === 0) {
-            const idx = (inBar / every) % 4; const d = chord + [0, 2, 4, 7][idx];
-            tone(out, t, mtof(degToMidi(song, d, 0)), stepDur * every * .7, { wave: 'p12', vol: .03 });
-          }
+      while (t < ctx.currentTime + .2) {
+        if (song.once && step >= loopSteps / 2) { clearInterval(c.timer); return; }
+        if (step < introSteps) { intro(song, bus, t, step, sd); step++; t += sd; continue; }
+        const s = (step - introSteps) % loopSteps;
+        const inB = s >= 128, ss = s % 128, bar = Math.floor(ss / 16), ib = ss % 16;
+        const prog = inB ? (song.b || song.prog) : song.prog;
+        const ch = prog[bar % prog.length] - 1;
+        const n = (inB ? byB : byA)[ss];
+        // メロディ
+        if (n && !n.rest) L(bus, t, mtof(deg2midi(song, n.deg, 1)), n.len * sd * .95, leadVol);
+        // ハーモニー（3度下を薄く）
+        if (n && !n.rest && (st === 'battle' || st === 'anthem' || st === 'fanfare') && n.len >= 4) INST.strings(bus, t, mtof(deg2midi(song, n.deg - 2, 1)), n.len * sd, .03);
+        // 和音
+        const chord = [0, 2, 4].map(k => deg2midi(song, ch + k, 0));
+        if (ib === 0) {
+          if (st === 'mystic' || st === 'gentle') chord.forEach(m => INST.pad(bus, t, mtof(m), sd * 16, .035));
+          else if (st === 'anthem' || st === 'march' || st === 'fanfare') chord.forEach(m => INST.strings(bus, t, mtof(m), sd * 15, .03));
+          else if (st === 'town') chord.forEach(m => INST.epiano(bus, t, mtof(m), sd * 3, .045));
         }
-        // drums
-        const dr = song.drum;
-        if (dr !== 'none') {
-          if (dr === 'light') { if (inBar % 8 === 0) kick(out, t, .3); if (inBar % 4 === 2) noise(out, t, .03, { vol: .05, hp: 7000 }); }
-          if (dr === 'rock') { if (inBar === 0 || inBar === 6 || inBar === 8) kick(out, t, .45); if (inBar === 4 || inBar === 12) noise(out, t, .12, { vol: .16, hp: 1500 }); if (inBar % 2 === 0) noise(out, t, .03, { vol: .05, hp: 8000 }); }
-          if (dr === 'drive') { if (inBar % 4 === 0) kick(out, t, .5); if (inBar === 4 || inBar === 12) noise(out, t, .12, { vol: .18, hp: 1500 }); noise(out, t, .02, { vol: inBar % 2 ? .03 : .06, hp: 9000 }); }
-          if (dr === 'march') { if (inBar % 8 === 0) kick(out, t, .5); if (inBar % 4 === 2 || inBar === 15) noise(out, t, .08, { vol: .12, hp: 1800 }); }
-        }
-        step++; t += stepDur;
+        if (st === 'battle' && (ib === 0 || ib === 6 || ib === 12)) chord.forEach(m => INST.brass(bus, t, mtof(m), sd * 1.5, .025));
+        if (st === 'town' && ib === 10) chord.forEach(m => INST.epiano(bus, t, mtof(m), sd * 2, .035));
+        // アルペジオ
+        if (st === 'route' && ib % 2 === 0) INST.pluck(bus, t, mtof(chord[[0, 1, 2, 1, 0, 2, 1, 2][ib / 2]] + 12), sd, .035);
+        if ((st === 'mystic' || st === 'gentle') && ib % 2 === 0) INST.harp(bus, t, mtof(chord[(ib / 2) % 3] + 12 + (ib >= 8 ? 12 : 0)), sd * 2, .045);
+        if (st === 'battle' && ib % 2 === 1) INST.pluck(bus, t, mtof(chord[(ib >> 1) % 3] + 12), sd, .02);
+        // ベース
+        const root = deg2midi(song, ch, -1);
+        if (st === 'battle') { if (ib % 2 === 0) INST.bass(bus, t, mtof(root + (ib % 4 === 2 ? 12 : 0)), sd * 1.8, .16); }
+        else if (st === 'route' || st === 'town' || st === 'fanfare') { if (ib % 4 === 0) INST.bass(bus, t, mtof(deg2midi(song, ch + [0, 4, 2, 4][ib / 4], -1)), sd * 3.6, .15); }
+        else if (st === 'march' || st === 'anthem') { if (ib % 8 === 0 || ib === 14) INST.bass(bus, t, mtof(root), sd * (ib === 14 ? 2 : 6), .15); }
+        else if (ib === 0) INST.bass(bus, t, mtof(root), sd * 14, .1);
+        // ドラム
+        const D = DRUM;
+        if (st === 'battle') { if (ib % 8 === 0 || ib === 10) D.kick(bus, t, .7); if (ib === 4 || ib === 12) D.snare(bus, t, .38); D.hat(bus, t, ib % 2 ? .05 : .09); if (bar % 4 === 3 && ib >= 12) D.snare(bus, t, .22 + (ib - 12) * .05); if (ss === 0) D.crash(bus, t, .18); }
+        else if (st === 'route') { if (ib === 0 || ib === 8) D.kick(bus, t, .5); if (ib === 4 || ib === 12) D.snare(bus, t, .22); if (ib % 2 === 0) D.shaker(bus, t, .05); }
+        else if (st === 'town') { if (ib === 0 || ib === 10) D.kick(bus, t, .4); if (ib === 4 || ib === 12) D.snare(bus, t, .12); if (ib % 4 === 2) D.ohat(bus, t, .05); }
+        else if (st === 'march' || st === 'anthem' || st === 'fanfare') { if (ib === 0) D.tom(bus, t, .45, 80); if (ib === 8) D.kick(bus, t, .45); if (ib === 4 || ib === 12) D.snare(bus, t, .2); if (ib === 14 || ib === 15) D.snare(bus, t, .1); if (ss === 0) D.crash(bus, t, .14); }
+        else if (st === 'mystic') { if (ib === 0 && bar % 2 === 0) D.tom(bus, t, .3, 70); }
+        step++; t += sd;
       }
     };
-    const c = { key, out };
+    const c = { key, bus };
     c.timer = setInterval(sched, 25); sched();
     cur = c;
   }
-
-  // ---------- 効果音 ----------
-  function jingle(notes, { wave = 'p25', vol = .12, bpm = 240 } = {}) {
-    const sd = 60 / bpm / 2; let t = ctx.currentTime + .01;
-    notes.forEach(([m, l]) => { if (m) tone(seGain, t, mtof(m), l * sd * .95, { wave, vol }); t += l * sd; });
+  function intro(song, bus, t, step, sd) {
+    // 戦闘曲：2小節の駆け上がり＋スネアロール
+    const ch = song.prog[0] - 1;
+    if (song.style === 'battle') {
+      if (step < 16) { if (step % 2 === 0) INST.brass(bus, t, mtof(deg2midi(song, ch + (step / 2) % 7, 0) + 12), sd * 1.6, .06); DRUM.snare(bus, t, .08 + step * .012); }
+      else { if (step === 16) { [0, 2, 4].forEach(k => INST.brass(bus, t, mtof(deg2midi(song, ch + k, 0)), sd * 6, .06)); DRUM.crash(bus, t, .2); DRUM.kick(bus, t, .8); }
+        if (step >= 24 && step % 2 === 0) DRUM.tom(bus, t, .4, 140 - (step - 24) * 8); if (step % 2 === 0) INST.bass(bus, t, mtof(deg2midi(song, ch, -1)), sd * 1.6, .16); }
+    } else if (song.style === 'fanfare') {
+      const fan = [[0, 0, 4], [4, 0, 4], [8, 0, 4], [12, 4, 4], [16, 7, 8], [24, 9, 2], [26, 7, 2], [28, 9, 4]];
+      fan.forEach(([p, d, l]) => { if (p === step) { INST.brass(bus, t, mtof(deg2midi(song, ch + d, 1)), sd * l, .1); INST.brass(bus, t, mtof(deg2midi(song, ch + d - 2, 1)), sd * l, .05); } });
+      if (step % 4 === 0) DRUM.snare(bus, t, .15); if (step === 16) DRUM.crash(bus, t, .2);
+    }
   }
+
+  // ---------------- 効果音 ----------------
+  const now = () => ctx.currentTime;
+  function jingle(seq, inst = 'brass', bpm = 240, vol = .1) { const sd = 60 / bpm / 2; let t = now() + .01; seq.forEach(([m, l, harm]) => { if (m) { INST[inst](seBus, t, mtof(m), l * sd * .95, vol); if (harm) INST[inst](seBus, t, mtof(m - harm), l * sd * .95, vol * .5); } t += l * sd; }); }
+  function blip(f, dur, type = 'square', vol = .07, slide) { const t = now(); const g = out(seBus, vol, t, .004, dur, .03, .12); const o = osc(type, f, t, t + dur + .05, g); if (slide) o.frequency.exponentialRampToValueAtTime(f * slide, t + dur); }
   const SE = {
-    cursor: () => tone(seGain, ctx.currentTime, 1320, .035, { wave: 'p25', vol: .06 }),
-    select: () => { const t = ctx.currentTime; tone(seGain, t, 880, .05, { wave: 'p25', vol: .08 }); tone(seGain, t + .05, 1320, .07, { wave: 'p25', vol: .08 }); },
-    cancel: () => { const t = ctx.currentTime; tone(seGain, t, 660, .05, { wave: 'p25', vol: .08 }); tone(seGain, t + .05, 440, .08, { wave: 'p25', vol: .08 }); },
-    hit: () => { const t = ctx.currentTime; noise(seGain, t, .12, { vol: .35, hp: 400 }); tone(seGain, t, 220, .1, { wave: 'square', vol: .1, slide: .4 }); },
-    super: () => { const t = ctx.currentTime; noise(seGain, t, .2, { vol: .45, hp: 300 }); tone(seGain, t, 330, .16, { wave: 'square', vol: .14, slide: .3 }); tone(seGain, t + .06, 160, .2, { wave: 'square', vol: .1, slide: .4 }); },
-    weak: () => { const t = ctx.currentTime; noise(seGain, t, .08, { vol: .18, hp: 200, lp: 2000 }); },
-    faint: () => tone(seGain, ctx.currentTime, 700, .55, { wave: 'p25', vol: .1, slide: .12 }),
-    dice: () => { const t = ctx.currentTime; for (let i = 0; i < 9; i++) noise(seGain, t + i * .06 + Math.random() * .02, .025, { vol: .25, hp: 2500 }); },
-    diceLand: () => { const t = ctx.currentTime; noise(seGain, t, .06, { vol: .35, hp: 800, lp: 5000 }); tone(seGain, t, 180, .06, { wave: 'triangle', vol: .25 }); },
-    shake: () => { const t = ctx.currentTime; tone(seGain, t, 300, .06, { wave: 'triangle', vol: .2 }); noise(seGain, t, .05, { vol: .15, hp: 1500 }); },
-    catch: () => jingle([[72, 1], [76, 1], [79, 1], [84, 3]], { bpm: 300 }),
-    levelup: () => jingle([[72, 1], [72, 1], [72, 1], [77, 3]], { bpm: 320, wave: 'square', vol: .1 }),
-    heal: () => jingle([[72, 1], [76, 1], [79, 1], [84, 1], [88, 2]], { bpm: 420, wave: 'p12', vol: .1 }),
-    buy: () => { const t = ctx.currentTime; tone(seGain, t, 1568, .06, { wave: 'p25', vol: .08 }); tone(seGain, t + .07, 2093, .15, { wave: 'p25', vol: .08 }); },
-    miss: () => tone(seGain, ctx.currentTime, 400, .3, { wave: 'triangle', vol: .25, slide: .5 }),
-    evolve: () => jingle([[67, 1], [71, 1], [74, 1], [79, 1], [83, 1], [86, 4]], { bpm: 260, wave: 'p12', vol: .1 }),
-    buff: () => tone(seGain, ctx.currentTime, 400, .25, { wave: 'p25', vol: .08, slide: 3 }),
-    debuff: () => tone(seGain, ctx.currentTime, 900, .25, { wave: 'p25', vol: .08, slide: .3 }),
-    cutin: () => { const t = ctx.currentTime; noise(seGain, t, .35, { vol: .25, hp: 2500 }); tone(seGain, t, 220, .35, { wave: 'square', vol: .08, slide: 4 }); tone(seGain, t + .25, 880, .25, { wave: 'p25', vol: .08 }); },
-    whoosh: () => noise(seGain, ctx.currentTime, .25, { vol: .18, hp: 1200, lp: 6000 }),
-    pop: () => tone(seGain, ctx.currentTime, 600, .08, { wave: 'p25', vol: .08, slide: 2 }),
-    step: () => tone(seGain, ctx.currentTime, 300, .05, { wave: 'triangle', vol: .15, slide: .7 }),
-    victory: () => jingle([[67, 1], [72, 1], [76, 1], [79, 2], [76, 1], [79, 4], [0, 1], [81, 1], [79, 1], [77, 1], [79, 5]], { bpm: 300 }),
-    fanfare: () => jingle([[72, 2], [72, 1], [72, 1], [77, 2], [81, 2], [84, 6]], { bpm: 260, wave: 'square', vol: .1 }),
+    cursor: () => blip(1760, .03, 'square', .035),
+    select: () => { blip(1318, .05, 'square', .05); setTimeout(() => blip(1975, .07, 'square', .05), 55); },
+    cancel: () => { blip(988, .05, 'square', .05); setTimeout(() => blip(659, .08, 'square', .05), 55); },
+    hit: () => { const t = now(); noiseHit(seBus, t, .14, .55, 300, 3500, .1); const g = out(seBus, .5, t, .002, .1, .05, 0); const o = osc('sine', 180, t, t + .16, g); o.frequency.exponentialRampToValueAtTime(55, t + .14); },
+    super: () => { const t = now(); noiseHit(seBus, t, .25, .7, 200, 6000, .2); noiseHit(seBus, t + .03, .1, .4, 3000, 12000, 0); const g = out(seBus, .6, t, .002, .16, .06, 0); const o = osc('sine', 220, t, t + .25, g); o.frequency.exponentialRampToValueAtTime(40, t + .22); DRUM.tom(seBus, t + .05, .4, 90); },
+    weak: () => { const t = now(); noiseHit(seBus, t, .08, .3, 200, 1500, 0); const g = out(seBus, .3, t, .002, .06, .04, 0); osc('sine', 120, t, t + .1, g); },
+    faint: () => { const t = now(); const g = out(seBus, .09, t, .01, .55, .2, .3); const lp = ctx.createBiquadFilter(); lp.frequency.value = 1800; lp.connect(g); const o = osc('square', 880, t, t + .8, lp); o.frequency.exponentialRampToValueAtTime(90, t + .6); noiseHit(seBus, t + .4, .4, .12, 300, 2000, .2); },
+    dice: () => { const t = now(); for (let i = 0; i < 10; i++) { const tt = t + i * .055 + Math.random() * .02; noiseHit(seBus, tt, .02, .3, 2500 + Math.random() * 1500, 9000, 0); const g = out(seBus, .05, tt, .001, .02, .01, 0); osc('triangle', 900 + Math.random() * 600, tt, tt + .04, g); } },
+    diceLand: () => { const t = now(); noiseHit(seBus, t, .06, .4, 600, 5000, .1); DRUM.tom(seBus, t, .25, 240); },
+    toss: () => { const t = now(); noiseHit(seBus, t, .3, .15, 1500, 7000, .1); const g = out(seBus, .05, t, .01, .3, .05, .1); const o = osc('triangle', 600, t, t + .35, g); o.frequency.exponentialRampToValueAtTime(1600, t + .3); },
+    shake: () => { const t = now(); noiseHit(seBus, t, .04, .35, 1500, 8000, 0); DRUM.tom(seBus, t + .02, .25, 180); },
+    catch: () => { SE.shake(); setTimeout(() => jingle([[72, 1], [76, 1], [79, 1], [84, 2, 4], [0, 1], [79, 1], [84, 4, 4]], 'brass', 300, .09), 200); },
+    levelup: () => jingle([[72, 1, 4], [76, 1, 4], [79, 1, 3], [84, 3, 5], [83, 1], [84, 4, 4]], 'brass', 300, .09),
+    heal: () => jingle([[76, 1], [79, 1], [84, 1], [83, 1], [79, 1], [76, 1], [79, 2], [84, 4]], 'bell', 300, .12),
+    buy: () => { blip(1568, .05, 'square', .05); setTimeout(() => INST.bell(seBus, now(), 2093, .3, .12), 70); },
+    miss: () => { const t = now(); const g = out(seBus, .12, t, .005, .3, .1, .2); const o = osc('triangle', 420, t, t + .45, g); o.frequency.exponentialRampToValueAtTime(180, t + .35); },
+    evolve: () => { const t = now(); for (let i = 0; i < 10; i++) INST.bell(seBus, t + i * .07, mtof(72 + [0, 4, 7, 12, 16, 19, 24, 19, 16, 12][i]), .2, .06); },
+    buff: () => { const t = now(); for (let i = 0; i < 4; i++) blip(523 * Math.pow(1.26, i), .06, 'square', .04); const g = out(seBus, .05, t, .01, .3, .1, .2); const o = osc('square', 400, t, t + .4, g); o.frequency.exponentialRampToValueAtTime(1600, t + .3); },
+    debuff: () => { const t = now(); const g = out(seBus, .06, t, .01, .35, .1, .2); const o = osc('square', 1400, t, t + .45, g); o.frequency.exponentialRampToValueAtTime(220, t + .35); },
+    victory: () => jingle([[67, 1], [72, 1], [76, 1], [79, 3, 4], [76, 1], [79, 4, 4]], 'brass', 280, .1),
+    fanfare: () => jingle([[72, 2, 4], [72, 1], [72, 1], [77, 2, 5], [81, 2, 4], [84, 6, 4]], 'brass', 260, .1),
+    cutin: () => { const t = now(); noiseHit(seBus, t, .4, .3, 2000, 9000, .2); INST.brass(seBus, t + .18, mtof(62), .35, .1); INST.brass(seBus, t + .18, mtof(69), .35, .08); INST.brass(seBus, t + .18, mtof(74), .35, .06); },
+    whoosh: () => noiseHit(seBus, now(), .3, .2, 900, 5000, .1),
+    pop: () => { const t = now(); const g = out(seBus, .08, t, .002, .08, .05, .1); const o = osc('sine', 500, t, t + .14, g); o.frequency.exponentialRampToValueAtTime(1400, t + .08); },
+    step: () => noiseHit(seBus, now(), .04, .12, 300, 1800, 0),
+    itemget: () => jingle([[79, 1], [84, 1], [88, 1], [91, 3, 4]], 'brass', 320, .09),
   };
   function se(key) {
     if (!ctx) return;
@@ -225,5 +305,36 @@ const Sound = (() => {
     if (file) { const a = new Audio(file); a.volume = Settings.v.master * Settings.v.se; a.play().catch(() => { }); return; }
     if (SE[key]) try { SE[key](); } catch (e) { }
   }
-  return { init, playBgm, stopBgm, se, applyVolume, get key() { return cur ? cur.key : null; } };
+
+  // ---------------- ファイモンの鳴き声（種族ごとに固有） ----------------
+  function cry(sp) {
+    if (!ctx || !sp) return;
+    const file = sp.cry; if (file) { const a = new Audio(file); a.volume = Settings.v.master * Settings.v.se; a.play().catch(() => { }); return; }
+    const r = U.rng(((sp.sprite && sp.sprite.seed) || 7) * 13 + 5);
+    const size = (sp.sprite && sp.sprite.size) || 1;
+    const t = now() + .01;
+    const base = (sp.legendary ? 140 : [0, 620, 430, 300, 220][size]) * (.75 + r() * .6);
+    const dur = (sp.legendary ? .9 : .32 + size * .12) * (.8 + r() * .4);
+    const rough = ['dark', 'rock', 'ground', 'dragon', 'steel', 'fighting'].some(x => sp.types.includes(x));
+    const g = out(seBus, .16, t, .02, dur, .12, sp.legendary ? .6 : .25);
+    // フォルマント風フィルター
+    const bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.Q.value = 2.2;
+    bp.frequency.setValueAtTime(base * (2 + r() * 2), t); bp.frequency.linearRampToValueAtTime(base * (1.2 + r() * 3), t + dur);
+    const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 4500; bp.connect(lp); lp.connect(g);
+    const dry = ctx.createGain(); dry.gain.value = .6; dry.connect(g);
+    const shape = U.pick([[1, 1.4, .9], [1.3, 1, .7], [.9, 1.2, 1.5], [1, .7, 1.1], [1.5, 1.2, .6]], r);
+    const mk = (type, mult, det) => {
+      const o = ctx.createOscillator(); o.type = type; o.detune.value = det;
+      o.frequency.setValueAtTime(base * mult * shape[0], t);
+      o.frequency.linearRampToValueAtTime(base * mult * shape[1], t + dur * .4);
+      o.frequency.exponentialRampToValueAtTime(base * mult * shape[2], t + dur);
+      const lfo = ctx.createOscillator(), lg = ctx.createGain(); lfo.frequency.value = 18 + r() * 22; lg.gain.value = 30 + r() * 80; lfo.connect(lg); lg.connect(o.detune); lfo.start(t); lfo.stop(t + dur + .2);
+      o.connect(bp); o.connect(dry); o.start(t); o.stop(t + dur + .2);
+    };
+    mk(U.pick(['sawtooth', 'square'], r), 1, 0); mk('sawtooth', r() < .5 ? 1.5 : 2, 9);
+    if (rough) noiseHit(seBus, t, dur, .12, 400, 3000, .2);
+    if (sp.legendary) { mk('sawtooth', .5, -8); DRUM.tom(seBus, t, .4, 60); }
+  }
+
+  return { init, playBgm, stopBgm, se, cry, applyVolume, get key() { return cur ? cur.key : null; } };
 })();

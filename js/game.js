@@ -43,7 +43,7 @@ const Game = {
     const cands = U.shuffle(d.heroes).slice(0, 3);
     run.hero = await Screens.pickHero(cands);
     Sound.playBgm('center');
-    UI.setScreen(h('div', { class: 'labbg' }, h('img', { class: 'profbig', src: Sprites.professorURL() })), 'scr-lab');
+    UI.setScreen(h('div', { class: 'labbg' }, h('img', { class: 'profbig', src: Sprites.professorFull() })), 'scr-lab');
     await Game.prof(d.story.intro);
     // 御三家
     const starters = d.monsters.filter(m => m.starter || (m.evo && !DB.prevo[m.id] && DB.evoChain(m.id).length === 3));
@@ -53,7 +53,7 @@ const Game = {
     const mon = Eng.createMon(run.starter, DB.bal.starterLevel || 6, { miss: 0 });
     mon.slot = 1; mon.own = true;
     run.party.push(mon);
-    UI.setScreen(h('div', { class: 'labbg' }, h('img', { class: 'profbig', src: Sprites.professorURL() }), UI.monImg(run.starter, 160, 'labmon')), 'scr-lab');
+    UI.setScreen(h('div', { class: 'labbg' }, h('img', { class: 'profbig', src: Sprites.professorFull() }), UI.monImg(run.starter, 160, 'labmon')), 'scr-lab');
     Sound.se('fanfare');
     await Game.prof(d.story.afterStarter);
     const si = DB.bal.startItems || { dice_basic: 5, potion: 3 };
@@ -223,7 +223,7 @@ const Game = {
     const run = Game.run;
     const t = Eng.genCommonTrainer(run.stage, prog, strong);
     t.portraitUrl = Sprites.portraitURL(t);
-    UI.setScreen(h('div', { class: 'vsscr' }, h('img', { class: 'vsp', src: t.portraitUrl })), 'scr-vs');
+    UI.setScreen(h('div', { class: 'vsscr' }, h('img', { class: 'vsp', src: Sprites.trainerURL(t) }), h('div', { class: 'vsname' }, h('small', null, t.title), t.name)), 'scr-vs');
     await UI.dialog([t.intro], { name: `${t.title} ${t.name}`, portrait: t.portraitUrl });
     return Game.battle({ kind: 'trainer', enemies: t.team, trainer: t, bgm: 'trainer' });
   },
@@ -259,7 +259,7 @@ const Game = {
       if (ei === 0) await Game.say(['てんくうの せいでんに ついた…！', 'ここから さきは してんのうが まちうけている。かくごを きめよう！']);
     }
     else if (b.kind === 'champ') { t = Game.mkBoss(d.champions.find(x => x.id === run.champId) || d.champions[0], b.lv, missB); bgm = 'champion'; }
-    UI.setScreen(h('div', { class: 'vsscr boss' }, h('img', { class: 'vsp', src: t.portraitUrl }), h('div', { class: 'vsname' }, h('small', null, t.title), t.name),
+    UI.setScreen(h('div', { class: 'vsscr boss' }, h('img', { class: 'vsp', src: Sprites.trainerURL(t) }), h('div', { class: 'vsname' }, h('small', null, t.title), t.name),
       t.ability ? h('div', { class: 'vsabil' }, h('b', null, '★ ', t.ability.name), h('div', null, t.ability.desc)) : null), 'scr-vs');
     Sound.playBgm(bgm);
     await UI.dialog([t.intro], { name: `${t.title} ${t.name}`, portrait: t.portraitUrl });

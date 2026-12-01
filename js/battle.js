@@ -619,18 +619,45 @@ const Battle = (() => {
     root.classList.add('intro');
     UI.setScreen(root, 'scr-battle', 'battle');
     FX.attach(root.querySelector('.bfield'));
-    await UI.sleep(650);
-    $$('.brow.foe .bslot:not(.empty)', root).forEach((e, i) => { e.style.animationDelay = (i * 120) + 'ms'; e.classList.add('drop-in'); });
-    $$('.brow.mine .bslot:not(.empty)', root).forEach((e, i) => { e.style.animationDelay = (300 + i * 120) + 'ms'; e.classList.add('pop-in'); });
-    setTimeout(() => root.classList.remove('intro'), 50);
-    Sound.se('pop');
     refreshBench();
     Sound.playBgm(cfg.bgm || 'battle');
+    await UI.sleep(560);
 
-    // 開始メッセージ
-    if (cfg.kind === 'wild') await msg(`あっ！ やせいの ${onField.map(m => DB.mon(m.sp).name).join('と ')}が とびだしてきた！`, 900);
-    else if (cfg.kind === 'legend') await msg(`${DB.mon(onField[0].sp).name}が たちはだかる！`, 900);
-    else await msg(`${S.trainer.title}の ${S.trainer.name}が しょうぶを しかけてきた！`, 900);
+    // ---------- 登場演出 ----------
+    const fieldEl = root.querySelector('.bfield');
+    const layer = h('div', { class: 'introlayer' });
+    const heroImg = h('img', { class: 'ihero', src: Sprites.trainerURL(hero, true) });
+    layer.appendChild(heroImg);
+    let trImg = null;
+    if (S.trainer) { trImg = h('img', { class: 'itrainer', src: Sprites.trainerURL(S.trainer) }); layer.appendChild(trImg); }
+    fieldEl.appendChild(layer);
+    const show = (b, cls) => { b.el.classList.add('shown', cls); Sound.cry && Sound.cry(DB.mon(b.mon.sp)); };
+    const names = side => field(side).map(b => DB.mon(b.mon.sp).name).join('と ');
+    await UI.bsleep(450);
+    if (cfg.kind === 'wild' || cfg.kind === 'legend') {
+      field(1).forEach((b, i) => setTimeout(() => show(b, cfg.kind === 'legend' ? 'legend-in' : 'wild-in'), i * 160));
+      if (cfg.kind === 'legend') { UI.flash('#fff'); UI.shake(fieldEl); }
+      await UI.bsleep(900);
+      if (cfg.kind === 'wild') await msg(`あっ！ やせいの ${names(1)}が とびだしてきた！`, 900);
+      else await msg(`${names(1)}が たちはだかる！`, 1000);
+    } else {
+      await msg(`${S.trainer.title}の ${S.trainer.name}が しょうぶを しかけてきた！`, 900);
+      trImg.classList.add('toss');
+      for (const b of field(1)) { FX.toss(trImg, b.img); await UI.bsleep(170); }
+      await UI.bsleep(300);
+      field(1).forEach(b => show(b, 'pop-in'));
+      trImg.classList.add('leave');
+      await msg(`${S.trainer.name}は ${names(1)}を くりだした！`, 750);
+    }
+    await msg(`ゆけっ！ ${field(0).filter(alive).map(b => DB.mon(b.mon.sp).name).join('！ ')}！`, 300);
+    heroImg.classList.add('toss');
+    for (const b of field(0)) { FX.toss(heroImg, b.img); await UI.bsleep(150); }
+    await UI.bsleep(320);
+    field(0).forEach(b => show(b, 'pop-in'));
+    heroImg.classList.add('leave');
+    await UI.bsleep(600);
+    root.classList.remove('intro');
+    layer.remove();
     if (S.pEff.some(e => e.k === 'startStage' || e.k === 'enemyStartStage')) await msg(`${hero.name}の とくせい「${hero.ability.name}」が はつどう！`, 600);
     if (S.eEff.some(e => e.k === 'startStage' || e.k === 'enemyStartStage')) await msg(`${S.trainer.name}の とくせい「${S.trainer.ability.name}」が はつどう！`, 600);
     [...field(0), ...field(1)].forEach(refresh);
@@ -671,8 +698,7 @@ const Battle = (() => {
     // 後処理
     for (const b of field(0)) { syncHp(b); if (b.mon.status === 'sleep' || b.mon.status === 'freeze') b.mon.status = null; b.mon.sleepT = 0; }
     if (result === 'win') {
-      Sound.stopBgm();
-      Sound.se('victory');
+      Sound.playBgm('victory');
       if (S.kind === 'wild') await msg('やせいの ファイモンとの しょうぶに かった！', 900);
       else if (S.kind === 'legend') await msg('でんせつの ファイモンを しずめた！', 900);
       else await msg(`${S.trainer.name}との しょうぶに かった！`, 900);

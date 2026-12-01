@@ -175,7 +175,7 @@ const Screens = {
   pickHero(candidates) {
     return new Promise(resolve => {
       const cards = candidates.map(hr => h('button', { class: 'herocard', onclick: () => resolve(hr.id) },
-        h('img', { class: 'hp', src: Sprites.portraitURL(hr) }),
+        h('img', { class: 'hp', src: Sprites.trainerURL(hr) }),
         h('div', { class: 'hname' }, hr.name), UI.typeBadge(hr.type),
         h('div', { class: 'habil' }, h('b', null, '★ ', hr.ability.name), h('p', null, hr.ability.desc))));
       const el = h('div', { class: 'pickscr' }, h('h2', null, 'あなたは だれ？'), h('p', { class: 'muted' }, '18人の なかから ランダムに えらばれた 3人。それぞれ タイプに あった とくせいを もっている。'), h('div', { class: 'herorow' }, cards));

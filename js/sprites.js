@@ -396,19 +396,48 @@ const Sprites = (() => {
       }
       return cache[k];
     },
+    // 人物（全身・背面）
+    personKey(p, extra) { const pp = p.portrait || {}; return ['ps', pp.seed, p.id || '', p.role || '', p.gender, p.type, p.title || '', extra].join('|'); },
+    trainerURL(person, back) {
+      if (!person) return '';
+      const pp = person.portrait || {};
+      if (!back && pp.full) return pp.full;
+      const k = Sprites.personKey(person, back ? 'back' : 'front');
+      if (!cache[k]) cache[k] = PersonArt.body(person, back).toDataURL();
+      return cache[k];
+    },
+    walker(person) {
+      const k = Sprites.personKey(person, 'mini');
+      if (!cache[k]) cache[k] = PersonArt.mini(person);
+      const { sheet, W, H } = cache[k];
+      const el = h('div', { class: 'walker2' });
+      const cv = document.createElement('canvas'); cv.width = W; cv.height = H; el.appendChild(cv);
+      const ctx = cv.getContext('2d');
+      let dir = 'down', walking = false, frame = 0;
+      const rows = { down: 0, up: 1, left: 2, right: 2 };
+      const draw = () => { ctx.clearRect(0, 0, W, H); const f = walking ? [1, 0, 2, 0][frame % 4] : 0; ctx.drawImage(sheet, f * W, rows[dir] * H, W, H, 0, 0, W, H); cv.style.transform = dir === 'right' ? 'scaleX(-1)' : ''; };
+      const tick = setInterval(() => { if (!el.isConnected && frame > 4) { clearInterval(tick); return; } frame++; if (walking || frame % 8 === 0) draw(); }, 140);
+      el.setDir = d => { dir = d; draw(); };
+      el.setWalk = w => { walking = w; frame = 0; draw(); };
+      draw();
+      return el;
+    },
     portraitURL(person, typeId) {
       if (!person) return '';
       const p = person.portrait || {};
       if (p.image) return p.image;
-      const k = 'p:' + (p.seed || 1) + (typeId || person.type) + person.gender + (p.style || '');
-      if (!cache[k]) cache[k] = genPortrait(p.seed || 1, typeId || person.type || 'normal', person.gender || 'm', p).toDataURL();
+      const k = Sprites.personKey(person, 'face');
+      if (!cache[k]) {
+        const full = PersonArt.body(person, false);
+        const c = document.createElement('canvas'); c.width = 40; c.height = 40;
+        c.getContext('2d').drawImage(full, 20, 0, 40, 40, 0, 0, 40, 40);
+        cache[k] = c.toDataURL();
+      }
       return cache[k];
     },
-    professorURL() {
-      const k = 'prof';
-      if (!cache[k]) cache[k] = genPortrait(777, 'psychic', 'm', { style: 'prof', hair: '#E8E8E8', coat: '#F4F4F4', shirt: '#4A78C8', skin: '#F6CFA9', glasses: true }).toDataURL();
-      return cache[k];
-    },
+    PROF: { id: 'prof', role: 'prof', name: 'はかせ', gender: 'm', type: 'psychic', portrait: { seed: 777 } },
+    professorURL() { return Sprites.portraitURL(Sprites.PROF); },
+    professorFull() { return Sprites.trainerURL(Sprites.PROF); },
     icon,
     clear() { for (const k in cache) delete cache[k]; },
   };

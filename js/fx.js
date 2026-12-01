@@ -415,5 +415,14 @@ const FX = (() => {
       await fn(u, ts, opt.color || '#fff', opt);
     } catch (e) { console.warn('fx', e); }
   }
-  return { attach, play, LIST, CARRIERS: Object.keys(CAR), IMPACTS: Object.keys(IMP), dim };
+  // サイコロを投げてファイモンを繰り出す
+  async function toss(fromEl, toEl) {
+    if (!cvs || !field || !fromEl || !toEl) return;
+    const a = center(fromEl, -40), b = center(toEl);
+    if (typeof Sound !== 'undefined') Sound.se('toss');
+    await proj(a, b, { shape: 'die', color: '#fff', size: 8, spin: .7, arc: 90, dur: 430 });
+    flash(b, '#fff', 46); burst(b, { n: 14, color: ['#fff', '#ffe36b', '#ffd6ec'], shape: 'sparkle', speed: 5, size: 7, glow: true });
+    if (typeof Sound !== 'undefined') Sound.se('pop');
+  }
+  return { attach, play, toss, LIST, CARRIERS: Object.keys(CAR), IMPACTS: Object.keys(IMP), dim };
 })();
