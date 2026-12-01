@@ -156,6 +156,9 @@ const Eng = {
       return Eng.createMon(Eng.normalizeSpecies(id, L), L, { miss });
     });
   },
+  // トレーナーの「ミス」の数：ステージが進むほど・格が上がるほど減る（後半の強敵はミスなし）
+  trainerMiss(stage, strong) { return Math.max(0, [2, 2, 1, 1, 0][Math.min(4, stage)] - (strong ? 1 : 0)); },
+  bossMiss(kind, stage) { return { gym: stage <= 1 ? 1 : 0, evilExec: stage <= 2 ? 1 : 0, evilBoss: 0, elite: 0, champ: 0 }[kind] ?? 0; },
   genCommonTrainer(stage, progress, strong, org) {
     const d = DB.data;
     // ステージ2〜3では 悪の組織の したっぱ が出てくる
@@ -167,7 +170,7 @@ const Eng = {
       const team = [];
       for (let i = 0, n = U.ri(2, 3); i < n; i++) {
         const sp = U.weighted(pool, m => Eng.RAR_W[m.rarity]); const L = Math.max(2, lv + U.ri(-2, 0));
-        team.push(Eng.createMon(Eng.normalizeSpecies(sp.id, L), L, { miss: DB.bal.missCountTrainer }));
+        team.push(Eng.createMon(Eng.normalizeSpecies(sp.id, L), L, { miss: Eng.trainerMiss(stage, strong) }));
       }
       return { name: 'したっぱ', title: `${org.org}`, gender: g.gender, type: org.types[0], portrait: g.portrait, role: 'exec',
         intro: U.pick([`${org.org}の じゃまを する きか！`, 'ボスの めいれいだ！ ここは とおさないよ！', 'こどもは おうちに かえりな！']),
@@ -183,7 +186,7 @@ const Eng = {
     for (let i = 0; i < n; i++) {
       const sp = U.weighted(pool.length ? pool : d.monsters.filter(m => !m.legendary), m => Eng.RAR_W[m.rarity]);
       const L = Math.max(2, lv + U.ri(-2, 0));
-      team.push(Eng.createMon(Eng.normalizeSpecies(sp.id, L), L, { miss: DB.bal.missCountTrainer }));
+      team.push(Eng.createMon(Eng.normalizeSpecies(sp.id, L), L, { miss: Eng.trainerMiss(stage, strong) }));
     }
     const name = U.pick(d.trainerNames[cls.gender] || d.trainerNames.m);
     return {

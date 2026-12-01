@@ -6,6 +6,15 @@ const Game = {
 
   init() {
     DB.load(); Settings.load(); UI.init();
+    // 画面の向きが変わったら、作り直せる画面は描き直す
+    UI.onLayoutChange = () => {
+      const c = UI.screen.className;
+      if (document.querySelector('.mlayer')) return;
+      if (c === 'scr-map' && Game.run) Game.showMap();
+      else if (c === 'scr-title') Screens.title();
+      else if (c === 'scr-tower' && Game.run) Tower.lobby();
+      else if (c === 'scr-rank') Screens.ranking();
+    };
     Screens.title();
   },
   vars() {
@@ -68,8 +77,9 @@ const Game = {
     if (!r) { UI.toast('データが ありません'); return; }
     // データ整合性チェック
     r.party = r.party.filter(p => DB.mon(p.sp)); r.party.forEach(p => p.own = true);
-    if (!r.party.length || !r.map) { UI.toast('データが こわれています'); Save.clearRun(); return; }
+    if (!r.party.length || (!r.map && !r.tower)) { UI.toast('データが こわれています'); Save.clearRun(); return; }
     Game.run = r; Game.busy = false;
+    if (r.tower) { Tower.lobby(); return; }
     Game.showMap();
   },
   async startStage(n) {
@@ -243,7 +253,7 @@ const Game = {
     const st = d.stages[run.stage - 1];
     const b = st.bosses[node.bossIdx];
     const org = d.evilOrgs.find(o => o.id === run.orgId) || d.evilOrgs[0];
-    const missB = DB.bal.missCountBoss ?? 1;
+    const missB = Eng.bossMiss(b.kind, run.stage);
     let t = null, bgm = 'boss', res;
     if (b.kind === 'legend') {
       await Game.say(d.story.legendIntro || []);
@@ -280,7 +290,7 @@ const Game = {
     const run = Game.run;
     run.stats.battles++;
     const res = await Battle.start(cfg);
-    if (res.result === 'lose') { await Game.gameOver(); return false; }
+    if (res.result === 'lose') { if (run.tower) await Tower.finish(false); else await Game.gameOver(); return false; }
     if (res.result === 'ran') return true;
     // トレーナーの負けセリフ
     if (cfg.trainer) {
@@ -336,7 +346,8 @@ const Game = {
     for (const { p, g } of gains) await Game.addExp(p, g);
     // 戦闘後回復とくせい
     const ab = Eng.sumEff(he, 'afterBattleHeal', 'pct', 0, 'add') + (DB.bal.postBattleRegen ?? .15);
-    if (ab > 0) run.party.forEach(p => { p.hp = Math.min(Eng.maxHp(p), p.hp + Math.max(1, Math.floor(Eng.maxHp(p) * ab))); });
+    if (ab > 0 && !run.tower) // 無限の塔では回復しない
+      run.party.forEach(p => { p.hp = Math.min(Eng.maxHp(p), p.hp + Math.max(1, Math.floor(Eng.maxHp(p) * ab))); });
   },
 
   async addExp(p, g) {
@@ -553,6 +564,7 @@ const Game = {
     dex.hof.push({ date: new Date().toLocaleDateString('ja-JP'), hero: run.hero, party: run.party.map(p => ({ sp: p.sp, lv: p.lv })) });
     Save.saveDex(dex);
     Save.clearRun();
+    const hofSend = Online.submitHof(run); // 殿堂入りパーティを共有（無限の塔の対戦相手になる）
     UI.setScreen(h('div', { class: 'ending' }, h('div', { class: 'confetti' }), h('h1', null, 'でんどういり'), h('div', { class: 'hofparty' }, run.party.map(p => h('div', { class: 'hofmon' }, UI.monImg(p, 128, 'bob'), h('b', null, DB.mon(p.sp).name), h('small', null, 'Lv' + p.lv))))), 'scr-ending');
     Sound.se('fanfare');
     await UI.sleep(1200);
@@ -561,8 +573,12 @@ const Game = {
       h('div', { class: 'hofparty' }, run.party.map(p => h('div', { class: 'hofmon' }, UI.monImg(p, 128, 'bob'), h('b', null, DB.mon(p.sp).name), h('small', null, 'Lv' + p.lv), newly.includes(p.sp) ? h('span', { class: 'newtag' }, 'ずかん とうろく！') : null))),
       h('p', null, `クリアタイム ${Math.round((Date.now() - run.stats.start) / 60000)}ふん ・ バトル ${run.stats.battles}かい ・ つかまえた ${run.stats.caught}ひき`),
       h('div', { class: 'credits' }, h('b', null, 'ファイトモンスター'), h('div', null, 'Game Design / Program / Pixel Art / Music: Fight Monster Project'), h('div', null, 'Thank you for playing!')),
-      h('button', { class: 'btn primary big', onclick: () => { Game.run = null; Screens.title(); } }, 'タイトルへ'));
+      h('div', { class: 'endbtns' },
+        h('button', { class: 'btn primary big tower-go', onclick: () => Tower.start(run) }, '無限の塔に ちょうせん！'),
+        h('button', { class: 'btn big', onclick: () => { Game.run = null; Screens.title(); } }, 'タイトルへ')),
+      h('small', { class: 'hofsend' }, 'でんどういり パーティを とうろく ちゅう…'));
     UI.setScreen(el, 'scr-ending');
+    hofSend.then(r => { const s = el.querySelector('.hofsend'); if (s) s.textContent = r.online ? 'でんどういり パーティが みんなの 無限の塔に とうろく されました！' : 'でんどういり パーティを この端末に きろく しました'; });
   },
 };
 

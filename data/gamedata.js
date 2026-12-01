@@ -41773,6 +41773,3013 @@ window.FM_DATA = {
    }
   }
  ],
+ "towerSeeds": [
+  {
+   "id": "seed_001",
+   "name": "ほしぞらのハナ",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m229",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m268",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m043",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 2,
+   "rate": 1086
+  },
+  {
+   "id": "seed_002",
+   "name": "サイコロミキ",
+   "hero": "hero_dark",
+   "party": [
+    {
+     "sp": "m130",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m283",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m277",
+     "lv": 62,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    }
+   ],
+   "floor": 14,
+   "rate": 1854
+  },
+  {
+   "id": "seed_003",
+   "name": "みなとのコウジ",
+   "hero": "hero_poison",
+   "party": [
+    {
+     "sp": "m071",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m172",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m080",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 11,
+   "rate": 1622
+  },
+  {
+   "id": "seed_004",
+   "name": "もふもふナナ",
+   "hero": "hero_grass",
+   "party": [
+    {
+     "sp": "m064",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m034",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m026",
+     "lv": 61,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    }
+   ],
+   "floor": 11,
+   "rate": 1622
+  },
+  {
+   "id": "seed_005",
+   "name": "ねっけつナナ",
+   "hero": "hero_ghost",
+   "party": [
+    {
+     "sp": "m031",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m003",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m057",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 11,
+   "rate": 1622
+  },
+  {
+   "id": "seed_006",
+   "name": "ねっけつダイスケ",
+   "hero": "hero_ghost",
+   "party": [
+    {
+     "sp": "m093",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m259",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m182",
+     "lv": 62,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    }
+   ],
+   "floor": 16,
+   "rate": 2024
+  },
+  {
+   "id": "seed_007",
+   "name": "かぜのコウジ",
+   "hero": "hero_bug",
+   "party": [
+    {
+     "sp": "m100",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m271",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m082",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 8,
+   "rate": 1416
+  },
+  {
+   "id": "seed_008",
+   "name": "ぎんがのマサト",
+   "hero": "hero_poison",
+   "party": [
+    {
+     "sp": "m296",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m022",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m014",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 11,
+   "rate": 1622
+  },
+  {
+   "id": "seed_009",
+   "name": "ねっけつユウト",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m268",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m186",
+     "lv": 61,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m109",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 12,
+   "rate": 1696
+  },
+  {
+   "id": "seed_010",
+   "name": "こおりのマサト",
+   "hero": "hero_rock",
+   "party": [
+    {
+     "sp": "m097",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m229",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m008",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 12,
+   "rate": 1696
+  },
+  {
+   "id": "seed_011",
+   "name": "ほのおのリサ",
+   "hero": "hero_poison",
+   "party": [
+    {
+     "sp": "m055",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m106",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m290",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 22,
+   "rate": 2606
+  },
+  {
+   "id": "seed_012",
+   "name": "やみのトオル",
+   "hero": "hero_steel",
+   "party": [
+    {
+     "sp": "m211",
+     "lv": 78,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m259",
+     "lv": 81,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m174",
+     "lv": 77,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    }
+   ],
+   "floor": 55,
+   "rate": 7738
+  },
+  {
+   "id": "seed_013",
+   "name": "きんいろのユウト",
+   "hero": "hero_dark",
+   "party": [
+    {
+     "sp": "m291",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m064",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m109",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 15,
+   "rate": 1938
+  },
+  {
+   "id": "seed_014",
+   "name": "こおりのユウト",
+   "hero": "hero_fire",
+   "party": [
+    {
+     "sp": "m229",
+     "lv": 71,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m214",
+     "lv": 68,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m294",
+     "lv": 68,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 25,
+   "rate": 2938
+  },
+  {
+   "id": "seed_015",
+   "name": "もふもふエミ",
+   "hero": "hero_steel",
+   "party": [
+    {
+     "sp": "m100",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m083",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m192",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 23,
+   "rate": 2714
+  },
+  {
+   "id": "seed_016",
+   "name": "ぎんがのマユ",
+   "hero": "hero_ground",
+   "party": [
+    {
+     "sp": "m060",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m214",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m211",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 15,
+   "rate": 1938
+  },
+  {
+   "id": "seed_017",
+   "name": "さすらいのユイ",
+   "hero": "hero_steel",
+   "party": [
+    {
+     "sp": "m095",
+     "lv": 74,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m148",
+     "lv": 71,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m094",
+     "lv": 74,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 34,
+   "rate": 4094
+  },
+  {
+   "id": "seed_018",
+   "name": "かぜのハヤト",
+   "hero": "hero_flying",
+   "party": [
+    {
+     "sp": "m066",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m083",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m196",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 2,
+   "rate": 1086
+  },
+  {
+   "id": "seed_019",
+   "name": "ゆめみるエミ",
+   "hero": "hero_water",
+   "party": [
+    {
+     "sp": "m238",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m166",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m013",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 4,
+   "rate": 1184
+  },
+  {
+   "id": "seed_020",
+   "name": "かぜのリサ",
+   "hero": "hero_steel",
+   "party": [
+    {
+     "sp": "m121",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m056",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m040",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 18,
+   "rate": 2206
+  },
+  {
+   "id": "seed_021",
+   "name": "みなとのダイスケ",
+   "hero": "hero_fire",
+   "party": [
+    {
+     "sp": "m065",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m022",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m293",
+     "lv": 51,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 3,
+   "rate": 1134
+  },
+  {
+   "id": "seed_022",
+   "name": "かぜのショウ",
+   "hero": "hero_ground",
+   "party": [
+    {
+     "sp": "m012",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m168",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m076",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 3,
+   "rate": 1134
+  },
+  {
+   "id": "seed_023",
+   "name": "もふもふトオル",
+   "hero": "hero_psychic",
+   "party": [
+    {
+     "sp": "m130",
+     "lv": 51,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m280",
+     "lv": 50,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m007",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 1,
+   "rate": 1042
+  },
+  {
+   "id": "seed_024",
+   "name": "はやてのトオル",
+   "hero": "hero_poison",
+   "party": [
+    {
+     "sp": "m156",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m081",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m274",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 7,
+   "rate": 1354
+  },
+  {
+   "id": "seed_025",
+   "name": "こおりのチカ",
+   "hero": "hero_ghost",
+   "party": [
+    {
+     "sp": "m076",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m003",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m064",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 6,
+   "rate": 1294
+  },
+  {
+   "id": "seed_026",
+   "name": "みなとのチカ",
+   "hero": "hero_bug",
+   "party": [
+    {
+     "sp": "m176",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m015",
+     "lv": 66,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m007",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 28,
+   "rate": 3296
+  },
+  {
+   "id": "seed_027",
+   "name": "さすらいのケンジ",
+   "hero": "hero_rock",
+   "party": [
+    {
+     "sp": "m208",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m109",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m287",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 5,
+   "rate": 1238
+  },
+  {
+   "id": "seed_028",
+   "name": "しずかなダイスケ",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m265",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m024",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m286",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 20,
+   "rate": 2400
+  },
+  {
+   "id": "seed_029",
+   "name": "ねっけつジロウ",
+   "hero": "hero_flying",
+   "party": [
+    {
+     "sp": "m004",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m079",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m077",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 13,
+   "rate": 1774
+  },
+  {
+   "id": "seed_030",
+   "name": "さすらいのトオル",
+   "hero": "hero_dark",
+   "party": [
+    {
+     "sp": "m002",
+     "lv": 54,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m018",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m145",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 1,
+   "rate": 1042
+  },
+  {
+   "id": "seed_031",
+   "name": "さすらいのハヤト",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m288",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m294",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m030",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 4,
+   "rate": 1184
+  },
+  {
+   "id": "seed_032",
+   "name": "ゆめみるカイ",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m288",
+     "lv": 66,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m250",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m029",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 16,
+   "rate": 2024
+  },
+  {
+   "id": "seed_033",
+   "name": "ぎんがのリク",
+   "hero": "hero_fairy",
+   "party": [
+    {
+     "sp": "m093",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m063",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m164",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 13,
+   "rate": 1774
+  },
+  {
+   "id": "seed_034",
+   "name": "ゆうしゃユイ",
+   "hero": "hero_bug",
+   "party": [
+    {
+     "sp": "m294",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m217",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m046",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 1,
+   "rate": 1042
+  },
+  {
+   "id": "seed_035",
+   "name": "ぎんがのコウジ",
+   "hero": "hero_water",
+   "party": [
+    {
+     "sp": "m133",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m226",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m244",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 7,
+   "rate": 1354
+  },
+  {
+   "id": "seed_036",
+   "name": "もふもふショウ",
+   "hero": "hero_rock",
+   "party": [
+    {
+     "sp": "m005",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m066",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m154",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 13,
+   "rate": 1774
+  },
+  {
+   "id": "seed_037",
+   "name": "ねっけつヒロ",
+   "hero": "hero_water",
+   "party": [
+    {
+     "sp": "m068",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m232",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m289",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 4,
+   "rate": 1184
+  },
+  {
+   "id": "seed_038",
+   "name": "しずかなヒカリ",
+   "hero": "hero_fighting",
+   "party": [
+    {
+     "sp": "m044",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m065",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m188",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 1,
+   "rate": 1042
+  },
+  {
+   "id": "seed_039",
+   "name": "ねっけつアヤ",
+   "hero": "hero_ghost",
+   "party": [
+    {
+     "sp": "m007",
+     "lv": 82,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m127",
+     "lv": 82,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m290",
+     "lv": 79,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 60,
+   "rate": 8800
+  },
+  {
+   "id": "seed_040",
+   "name": "あかつきのマユ",
+   "hero": "hero_steel",
+   "party": [
+    {
+     "sp": "m088",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m073",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m099",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 2,
+   "rate": 1086
+  },
+  {
+   "id": "seed_041",
+   "name": "ねっけつケンジ",
+   "hero": "hero_dark",
+   "party": [
+    {
+     "sp": "m253",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m078",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m259",
+     "lv": 57,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    }
+   ],
+   "floor": 8,
+   "rate": 1416
+  },
+  {
+   "id": "seed_042",
+   "name": "ゆめみるショウ",
+   "hero": "hero_steel",
+   "party": [
+    {
+     "sp": "m081",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m027",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m035",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 4,
+   "rate": 1184
+  },
+  {
+   "id": "seed_043",
+   "name": "もふもふモモ",
+   "hero": "hero_ghost",
+   "party": [
+    {
+     "sp": "m294",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m178",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m035",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 16,
+   "rate": 2024
+  },
+  {
+   "id": "seed_044",
+   "name": "てつのノゾミ",
+   "hero": "hero_bug",
+   "party": [
+    {
+     "sp": "m154",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m064",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m099",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 16,
+   "rate": 2024
+  },
+  {
+   "id": "seed_045",
+   "name": "ねっけつモモ",
+   "hero": "hero_rock",
+   "party": [
+    {
+     "sp": "m145",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m091",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m038",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 6,
+   "rate": 1294
+  },
+  {
+   "id": "seed_046",
+   "name": "やみのヒカリ",
+   "hero": "hero_rock",
+   "party": [
+    {
+     "sp": "m069",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m031",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m247",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 2,
+   "rate": 1086
+  },
+  {
+   "id": "seed_047",
+   "name": "ぎんがのエミ",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m298",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m268",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m009",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 12,
+   "rate": 1696
+  },
+  {
+   "id": "seed_048",
+   "name": "ねっけつノゾミ",
+   "hero": "hero_electric",
+   "party": [
+    {
+     "sp": "m080",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m226",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m005",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 6,
+   "rate": 1294
+  },
+  {
+   "id": "seed_049",
+   "name": "ゆめみるノゾミ",
+   "hero": "hero_ground",
+   "party": [
+    {
+     "sp": "m022",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m194",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m065",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 2,
+   "rate": 1086
+  },
+  {
+   "id": "seed_050",
+   "name": "ほしぞらのミキ",
+   "hero": "hero_psychic",
+   "party": [
+    {
+     "sp": "m285",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m023",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m053",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 1,
+   "rate": 1042
+  },
+  {
+   "id": "seed_051",
+   "name": "しずかなマサト",
+   "hero": "hero_fire",
+   "party": [
+    {
+     "sp": "m205",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m235",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m180",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 11,
+   "rate": 1622
+  },
+  {
+   "id": "seed_052",
+   "name": "ゆめみるタロウ",
+   "hero": "hero_ground",
+   "party": [
+    {
+     "sp": "m062",
+     "lv": 66,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m030",
+     "lv": 69,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m095",
+     "lv": 69,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 24,
+   "rate": 2824
+  },
+  {
+   "id": "seed_053",
+   "name": "サイコロマサト",
+   "hero": "hero_water",
+   "party": [
+    {
+     "sp": "m087",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m044",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m064",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 8,
+   "rate": 1416
+  },
+  {
+   "id": "seed_054",
+   "name": "やみのショウ",
+   "hero": "hero_bug",
+   "party": [
+    {
+     "sp": "m062",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m109",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m035",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 6,
+   "rate": 1294
+  },
+  {
+   "id": "seed_055",
+   "name": "サイコロハヤト",
+   "hero": "hero_bug",
+   "party": [
+    {
+     "sp": "m037",
+     "lv": 79,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m200",
+     "lv": 80,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m198",
+     "lv": 82,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 48,
+   "rate": 6376
+  },
+  {
+   "id": "seed_056",
+   "name": "みなとのリク",
+   "hero": "hero_grass",
+   "party": [
+    {
+     "sp": "m024",
+     "lv": 57,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m139",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m021",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 0,
+   "rate": 1000
+  },
+  {
+   "id": "seed_057",
+   "name": "みなとのアヤ",
+   "hero": "hero_psychic",
+   "party": [
+    {
+     "sp": "m156",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m205",
+     "lv": 51,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m176",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 2,
+   "rate": 1086
+  },
+  {
+   "id": "seed_058",
+   "name": "もりのショウ",
+   "hero": "hero_electric",
+   "party": [
+    {
+     "sp": "m205",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m085",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m294",
+     "lv": 63,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    }
+   ],
+   "floor": 16,
+   "rate": 2024
+  },
+  {
+   "id": "seed_059",
+   "name": "しずかなヒロ",
+   "hero": "hero_poison",
+   "party": [
+    {
+     "sp": "m061",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m007",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m003",
+     "lv": 57,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    }
+   ],
+   "floor": 4,
+   "rate": 1184
+  },
+  {
+   "id": "seed_060",
+   "name": "こおりのサクラ",
+   "hero": "hero_ghost",
+   "party": [
+    {
+     "sp": "m002",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m162",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m244",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 10,
+   "rate": 1550
+  },
+  {
+   "id": "seed_061",
+   "name": "もりのユイ",
+   "hero": "hero_ground",
+   "party": [
+    {
+     "sp": "m235",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m217",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m112",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 8,
+   "rate": 1416
+  },
+  {
+   "id": "seed_062",
+   "name": "ほのおのリク",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m214",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m035",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m027",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 25,
+   "rate": 2938
+  },
+  {
+   "id": "seed_063",
+   "name": "ゆめみるカナ",
+   "hero": "hero_flying",
+   "party": [
+    {
+     "sp": "m019",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m250",
+     "lv": 50,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m095",
+     "lv": 51,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 0,
+   "rate": 1000
+  },
+  {
+   "id": "seed_064",
+   "name": "あかつきのハヤト",
+   "hero": "hero_fire",
+   "party": [
+    {
+     "sp": "m214",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m049",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m001",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 8,
+   "rate": 1416
+  },
+  {
+   "id": "seed_065",
+   "name": "はやてのチカ",
+   "hero": "hero_fire",
+   "party": [
+    {
+     "sp": "m259",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m011",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m054",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 1,
+   "rate": 1042
+  },
+  {
+   "id": "seed_066",
+   "name": "かぜのヒカリ",
+   "hero": "hero_steel",
+   "party": [
+    {
+     "sp": "m059",
+     "lv": 56,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m127",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m088",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 9,
+   "rate": 1482
+  },
+  {
+   "id": "seed_067",
+   "name": "もりのミキ",
+   "hero": "hero_normal",
+   "party": [
+    {
+     "sp": "m034",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m095",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m226",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 4,
+   "rate": 1184
+  },
+  {
+   "id": "seed_068",
+   "name": "きんいろのシュン",
+   "hero": "hero_normal",
+   "party": [
+    {
+     "sp": "m112",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m059",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m274",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 11,
+   "rate": 1622
+  },
+  {
+   "id": "seed_069",
+   "name": "ほしぞらのチカ",
+   "hero": "hero_fire",
+   "party": [
+    {
+     "sp": "m232",
+     "lv": 67,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m172",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m061",
+     "lv": 68,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 25,
+   "rate": 2938
+  },
+  {
+   "id": "seed_070",
+   "name": "まよなかのカナ",
+   "hero": "hero_ground",
+   "party": [
+    {
+     "sp": "m172",
+     "lv": 66,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m176",
+     "lv": 66,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m015",
+     "lv": 68,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 30,
+   "rate": 3550
+  },
+  {
+   "id": "seed_071",
+   "name": "はやてのショウ",
+   "hero": "hero_grass",
+   "party": [
+    {
+     "sp": "m045",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m020",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m007",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 18,
+   "rate": 2206
+  },
+  {
+   "id": "seed_072",
+   "name": "もりのマユ",
+   "hero": "hero_bug",
+   "party": [
+    {
+     "sp": "m090",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m162",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m008",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 10,
+   "rate": 1550
+  },
+  {
+   "id": "seed_073",
+   "name": "ゆうしゃコウジ",
+   "hero": "hero_normal",
+   "party": [
+    {
+     "sp": "m232",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m059",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m008",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 11,
+   "rate": 1622
+  },
+  {
+   "id": "seed_074",
+   "name": "ほのおのマユ",
+   "hero": "hero_ground",
+   "party": [
+    {
+     "sp": "m060",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m262",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m053",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 8,
+   "rate": 1416
+  },
+  {
+   "id": "seed_075",
+   "name": "あかつきのタロウ",
+   "hero": "hero_normal",
+   "party": [
+    {
+     "sp": "m073",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m182",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m028",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 14,
+   "rate": 1854
+  },
+  {
+   "id": "seed_076",
+   "name": "やみのハヤト",
+   "hero": "hero_flying",
+   "party": [
+    {
+     "sp": "m022",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m229",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m078",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 8,
+   "rate": 1416
+  },
+  {
+   "id": "seed_077",
+   "name": "もりのリサ",
+   "hero": "hero_dragon",
+   "party": [
+    {
+     "sp": "m200",
+     "lv": 72,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m069",
+     "lv": 71,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m238",
+     "lv": 70,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 36,
+   "rate": 4384
+  },
+  {
+   "id": "seed_078",
+   "name": "てつのカイ",
+   "hero": "hero_dark",
+   "party": [
+    {
+     "sp": "m054",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m096",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m259",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 2,
+   "rate": 1086
+  },
+  {
+   "id": "seed_079",
+   "name": "ゆうしゃヒロ",
+   "hero": "hero_electric",
+   "party": [
+    {
+     "sp": "m160",
+     "lv": 68,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m071",
+     "lv": 72,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m033",
+     "lv": 69,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 34,
+   "rate": 4094
+  },
+  {
+   "id": "seed_080",
+   "name": "ゆめみるアヤ",
+   "hero": "hero_flying",
+   "party": [
+    {
+     "sp": "m087",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m048",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m188",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 12,
+   "rate": 1696
+  },
+  {
+   "id": "seed_081",
+   "name": "しずかなアオイ",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m052",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m054",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m130",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 12,
+   "rate": 1696
+  },
+  {
+   "id": "seed_082",
+   "name": "てつのタロウ",
+   "hero": "hero_fighting",
+   "party": [
+    {
+     "sp": "m038",
+     "lv": 64,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m095",
+     "lv": 65,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m274",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 19,
+   "rate": 2302
+  },
+  {
+   "id": "seed_083",
+   "name": "さすらいのナナ",
+   "hero": "hero_fire",
+   "party": [
+    {
+     "sp": "m170",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m004",
+     "lv": 62,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m182",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 21,
+   "rate": 2502
+  },
+  {
+   "id": "seed_084",
+   "name": "ほのおのヒロ",
+   "hero": "hero_water",
+   "party": [
+    {
+     "sp": "m256",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m075",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m062",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 7,
+   "rate": 1354
+  },
+  {
+   "id": "seed_085",
+   "name": "まよなかのハヤト",
+   "hero": "hero_fighting",
+   "party": [
+    {
+     "sp": "m186",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m035",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m082",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 15,
+   "rate": 1938
+  },
+  {
+   "id": "seed_086",
+   "name": "ほしぞらのマサト",
+   "hero": "hero_fairy",
+   "party": [
+    {
+     "sp": "m039",
+     "lv": 69,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m286",
+     "lv": 68,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m053",
+     "lv": 71,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 26,
+   "rate": 3054
+  },
+  {
+   "id": "seed_087",
+   "name": "しずかなカナ",
+   "hero": "hero_fairy",
+   "party": [
+    {
+     "sp": "m214",
+     "lv": 79,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m071",
+     "lv": 78,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m259",
+     "lv": 77,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 41,
+   "rate": 5162
+  },
+  {
+   "id": "seed_088",
+   "name": "はやてのシュン",
+   "hero": "hero_fire",
+   "party": [
+    {
+     "sp": "m211",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m005",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m297",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 13,
+   "rate": 1774
+  },
+  {
+   "id": "seed_089",
+   "name": "まよなかのユウト",
+   "hero": "hero_rock",
+   "party": [
+    {
+     "sp": "m235",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m297",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m220",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 13,
+   "rate": 1774
+  },
+  {
+   "id": "seed_090",
+   "name": "きんいろのチカ",
+   "hero": "hero_ghost",
+   "party": [
+    {
+     "sp": "m156",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m247",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m015",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 8,
+   "rate": 1416
+  },
+  {
+   "id": "seed_091",
+   "name": "しずかなリク",
+   "hero": "hero_water",
+   "party": [
+    {
+     "sp": "m284",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m142",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m038",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 5,
+   "rate": 1238
+  },
+  {
+   "id": "seed_092",
+   "name": "さすらいのシュン",
+   "hero": "hero_fighting",
+   "party": [
+    {
+     "sp": "m050",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m066",
+     "lv": 51,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m048",
+     "lv": 50,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 1,
+   "rate": 1042
+  },
+  {
+   "id": "seed_093",
+   "name": "ゆめみるサクラ",
+   "hero": "hero_dragon",
+   "party": [
+    {
+     "sp": "m180",
+     "lv": 54,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m250",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m089",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 7,
+   "rate": 1354
+  },
+  {
+   "id": "seed_094",
+   "name": "かぜのアヤ",
+   "hero": "hero_ghost",
+   "party": [
+    {
+     "sp": "m065",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m099",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m124",
+     "lv": 66,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 21,
+   "rate": 2502
+  },
+  {
+   "id": "seed_095",
+   "name": "こおりのハナ",
+   "hero": "hero_grass",
+   "party": [
+    {
+     "sp": "m172",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m060",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m004",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 8,
+   "rate": 1416
+  },
+  {
+   "id": "seed_096",
+   "name": "ねっけつリサ",
+   "hero": "hero_dark",
+   "party": [
+    {
+     "sp": "m042",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m281",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m121",
+     "lv": 55,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    }
+   ],
+   "floor": 4,
+   "rate": 1184
+  },
+  {
+   "id": "seed_097",
+   "name": "やみのエミ",
+   "hero": "hero_rock",
+   "party": [
+    {
+     "sp": "m112",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m070",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m040",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 3,
+   "rate": 1134
+  },
+  {
+   "id": "seed_098",
+   "name": "ぎんがのアオイ",
+   "hero": "hero_normal",
+   "party": [
+    {
+     "sp": "m286",
+     "lv": 50,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m281",
+     "lv": 50,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m055",
+     "lv": 51,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 1,
+   "rate": 1042
+  },
+  {
+   "id": "seed_099",
+   "name": "あかつきのモモ",
+   "hero": "hero_ground",
+   "party": [
+    {
+     "sp": "m003",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m186",
+     "lv": 59,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m057",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 17,
+   "rate": 2114
+  },
+  {
+   "id": "seed_100",
+   "name": "かぜのタロウ",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m151",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m069",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m008",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 2,
+   "rate": 1086
+  }
+ ],
+ "online": {
+  "provider": "",
+  "url": "",
+  "key": ""
+ },
  "trainerClasses": [
   {
    "id": "cls_0",
@@ -42232,6 +45239,10 @@ window.FM_DATA = {
   "shinyStatMult": 1.12,
   "shinyExtraMoves": 14,
   "gruntRate": 0.3,
+  "towerLvBase": 50,
+  "towerLvStep": 2,
+  "towerHpStep": 0.04,
+  "towerItemEvery": 5,
   "starterLevel": 6,
   "ownStatMult": 1.25,
   "legendActions": 2,

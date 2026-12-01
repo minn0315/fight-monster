@@ -54,7 +54,7 @@ const Battle = (() => {
     const sc = UI.scale || 1;
     let x = (r.left - rr.left) / sc + r.width / sc / 2 - 130;
     let y = b.side === 1 ? (r.bottom - rr.top) / sc - 10 : (r.top - rr.top) / sc - 200;
-    tipEl.style.left = U.clamp(x, 4, 960 - 264) + 'px'; tipEl.style.top = U.clamp(y, 4, 600 - 210) + 'px';
+    tipEl.style.left = U.clamp(x, 4, UI.W - 264) + 'px'; tipEl.style.top = U.clamp(y, 4, UI.H - 210) + 'px';
   }
   function hideTip() { if (tipEl) { tipEl.remove(); tipEl = null; } }
 
@@ -648,7 +648,7 @@ const Battle = (() => {
       hpMult: cfg.hpMult || 1, slots: [[null, null, null], [null, null, null]], bench: [], enemyAll: cfg.enemies.slice(),
       rerollLeft: Eng.sumEff(Eng.effList(hero), 'reroll', 'n', 0, 'add'), chooseLeft: Eng.sumEff(Eng.effList(hero), 'chooseDice', 'n', 0, 'add'),
       itemChoose: false, itemReroll: false,
-      eBag: cfg.trainer ? (cfg.trainer.bag || Eng.genTrainerBag(cfg.trainer, cfg.kind === 'boss' ? (cfg.bossKind || 'gym') : 'common', run.stage)) : {},
+      eBag: cfg.trainer ? (cfg.trainer.bag || Eng.genTrainerBag(cfg.trainer, cfg.bagRank || (cfg.kind === 'boss' ? (cfg.bossKind || 'gym') : 'common'), run.stage)) : {},
     };
     // 配置
     run.party.forEach(mon => { const b = mkBattler(mon, 0, mon.slot ?? 0); S.slots[0][b.slot] = b; });

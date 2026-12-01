@@ -3,7 +3,7 @@
 // わざデータの fx に下記の名前を指定すると その演出が出る（エディタで変更可）
 const FX = (() => {
   let cvs = null, ctx = null, field = null, parts = [], raf = null, last = 0;
-  const W = 960, H = 480;
+  let W = 960, H = 480;
   const spd = () => Settings.v.battleSpeed || 1;
   const wait = ms => UI.bsleep(ms);
   const R = (a, b) => a + Math.random() * (b - a);
@@ -11,7 +11,8 @@ const FX = (() => {
 
   function attach(fieldEl) {
     field = fieldEl; parts = [];
-    cvs = document.createElement('canvas'); cvs.width = W; cvs.height = H; cvs.className = 'fxcanvas';
+    W = UI.W; H = UI.portrait ? UI.H - 200 : 480;
+    cvs = document.createElement('canvas'); cvs.width = W; cvs.height = H; cvs.className = 'fxcanvas'; cvs.style.width = W + 'px'; cvs.style.height = H + 'px';
     fieldEl.appendChild(cvs); ctx = cvs.getContext('2d');
   }
   function center(el, dy = 0) {

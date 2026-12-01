@@ -697,3 +697,146 @@ img.mimg.shue { filter: hue-rotate(150deg) saturate(1.3); }
 .ebag:empty { display: none; }
 .tcard.useitem { animation: useitem .6s ease-out !important; }
 @keyframes useitem { 0%, 100% { transform: none; } 30% { transform: translateY(-8px) scale(1.06); background: #fff3c4; } }
+
+/* ===== 無限の塔 ===== */
+.tower { position: absolute; inset: 0; background: linear-gradient(#1b1442, #3b2a7a 45%, #7a5bc2); color: #fff; overflow: hidden; }
+.tw-sky { position: absolute; inset: 0; background: radial-gradient(1px 1px at 10% 20%, #fff, transparent), radial-gradient(1.5px 1.5px at 30% 60%, #fff8, transparent), radial-gradient(1px 1px at 70% 30%, #fff, transparent), radial-gradient(2px 2px at 85% 75%, #ffe9a8, transparent), radial-gradient(1px 1px at 50% 85%, #fff9, transparent); background-size: 300px 300px; animation: twsky 40s linear infinite; opacity: .8; }
+@keyframes twsky { to { background-position: 0 300px; } }
+.tw-pillar { position: absolute; left: 50%; top: 0; bottom: 0; width: 260px; margin-left: -130px; background: repeating-linear-gradient(#ffffff10 0 60px, #ffffff05 60px 62px), linear-gradient(90deg, #0000, #ffffff14 30%, #ffffff22 50%, #ffffff14 70%, #0000); }
+.tw-head { position: relative; display: flex; align-items: baseline; gap: 14px; padding: 12px 20px; }
+.tw-head small { font-size: 16px; color: #d9ccff; } .tw-head b { font-size: 44px; text-shadow: 0 3px 0 #0006; color: #ffe36b; }
+.tw-rate, .tw-best { font-size: 15px; background: #0004; padding: 3px 10px; border-radius: 10px; }
+.tw-vs { position: relative; display: flex; align-items: center; gap: 16px; margin: 0 24px; background: #fff1; border: 2px solid #fff3; border-radius: 16px; padding: 8px 16px; }
+.tw-opp { width: 150px; height: 200px; object-fit: contain; filter: drop-shadow(0 6px 0 #0005); }
+.tw-oppinfo { display: flex; flex-direction: column; gap: 4px; } .tw-oppinfo b { font-size: 26px; } .tw-oppinfo small { color: #d9ccff; }
+.tw-oteam { display: flex; gap: 10px; } .tw-oteam div { display: flex; flex-direction: column; align-items: center; background: #0003; border-radius: 10px; padding: 2px 6px; }
+.tw-party { position: relative; display: flex; justify-content: center; gap: 12px; margin: 10px 0 4px; }
+.tw-mon { background: var(--paper); color: var(--ink, #2b2433); border: 3px solid var(--line); border-radius: 12px; padding: 4px 8px; width: 170px; display: flex; flex-direction: column; align-items: center; }
+.tw-mon.fainted { filter: grayscale(1); opacity: .6; }
+.tw-note { position: relative; text-align: center; font-size: 13px; color: #ffd6e6; }
+.tw-btns { position: relative; display: flex; justify-content: center; gap: 10px; margin-top: 10px; flex-wrap: wrap; align-items: center; }
+.tw-off { position: relative; text-align: center; font-size: 12px; color: #cbbcff; margin-top: 6px; }
+.tw-result { position: absolute; inset: 0; background: linear-gradient(#24185a, #5b3fa8); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
+.tw-result h1 { font-size: 30px; margin: 0; }
+.tw-score { display: flex; gap: 18px; } .tw-score > div { background: #fff2; border-radius: 14px; padding: 8px 22px; text-align: center; display: flex; flex-direction: column; }
+.tw-score b { font-size: 24px; } .tw-score b.big { font-size: 40px; color: #ffe36b; text-shadow: 0 3px 0 #0006; }
+.tw-new { font-size: 20px; color: #ffe36b; animation: shinytw 1.2s ease-in-out infinite; } .tw-sub { color: #d9ccff; }
+.tw-result .goparty small { color: #fff; }
+.endbtns { display: flex; gap: 12px; justify-content: center; }
+.tower-go { background: linear-gradient(#9a7bff, #5b3fd0) !important; color: #fff !important; }
+.hofsend { display: block; text-align: center; margin-top: 6px; color: #7a5b00; }
+.namebox { text-align: center; } .namebox p { margin: 4px 0 10px; }
+.nameinp { font: inherit; font-size: 20px; padding: 6px 10px; border: 3px solid var(--line); border-radius: 10px; width: 260px; text-align: center; user-select: text; -webkit-user-select: text; }
+.namebox .btn { margin-top: 12px; }
+/* ランキング */
+.rankscr { position: absolute; inset: 0; background: linear-gradient(#efe9ff, #d9ccff); padding: 10px 18px; display: flex; flex-direction: column; }
+.rk-me { background: #fff; border: 3px solid var(--line); border-radius: 12px; padding: 6px 12px; margin: 6px 0; font-weight: bold; }
+.rk-load { text-align: center; margin-top: 40px; }
+.rk-list { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 4px; padding-right: 4px; }
+.rk-row { display: flex; align-items: center; gap: 10px; background: #fffc; border: 2px solid #0002; border-radius: 10px; padding: 3px 10px; }
+.rk-row.me { background: #fff3c4; border-color: #e3b400; }
+.rk-row.top1 { background: linear-gradient(90deg, #fff3b0, #fff); } .rk-row.top2 { background: linear-gradient(90deg, #eef1f6, #fff); } .rk-row.top3 { background: linear-gradient(90deg, #f6dcc6, #fff); }
+.rk-no { width: 34px; text-align: center; font-size: 18px; } .rk-face { width: 36px; height: 36px; border-radius: 8px; background: #dfe9fb; object-fit: cover; }
+.rk-name { display: flex; flex-direction: column; width: 200px; } .rk-name small { color: #666; }
+.rk-team { display: flex; gap: 2px; flex: 1; } .rk-rate { font-size: 20px; color: #5b3fd0; min-width: 60px; text-align: right; }
+.rankscr .tw-off { color: #5b4a8a; }
+.tw-mon .hpbar { width: 150px; } .tw-mon .mimg { margin-bottom: 2px; }
+.rankscr h2 { color: #3b2a7a; text-shadow: none; }
+
+/* =====================================================================
+   スマホ縦画面（#stage.pt = 540×960）
+   ===================================================================== */
+.pt .title .logo { top: 70px; } .pt .logo-main { font-size: 64px; }
+.pt .parade { top: 330px; }
+.pt .title .sun { right: 40px; top: 30px; }
+.pt .tmenu { bottom: 54px; grid-template-columns: repeat(2, 236px); gap: 12px; }
+.pt .tmenu .btn { padding: 14px 10px; font-size: 18px; }
+.pt .tmenu .btn.big { grid-column: span 2; font-size: 24px; padding: 16px; }
+.pt .tfoot { flex-direction: column; align-items: center; gap: 2px; font-size: 12px; }
+/* 主人公・御三家の選択：縦に並べ、横長カード */
+.pt .pickscr { padding-top: 30px; overflow-y: auto; }
+.pt .pickscr h2 { font-size: 30px; } .pt .pickscr > p { padding: 0 16px; }
+.pt .herorow { flex-direction: column; align-items: center; gap: 14px; margin: 14px 0 20px; }
+.pt .herocard, .pt .startercard { width: 490px; flex-direction: row; flex-wrap: wrap; text-align: left; gap: 4px 12px; padding: 10px 14px; }
+.pt .herocard .hp { width: 140px; height: 140px; flex-shrink: 0; }
+.pt .startercard::before { height: 100%; width: 150px; }
+.pt .herocard > *:not(.hp):not(img), .pt .startercard > *:not(.mimg) { flex: 1 1 260px; }
+/* 研究所 */
+.pt .profbig { left: 130px; top: 70px; width: 280px; height: 380px; }
+.pt .labmon { left: 330px; top: 330px; }
+/* 会話・モーダル */
+.pt .dialog { left: 10px; right: 10px; bottom: 14px; min-height: 170px; padding: 14px; }
+.pt .dportrait { width: 80px; height: 80px; } .pt .dtext { font-size: 22px; }
+.pt .modal { min-width: 0; max-width: 520px; max-height: 900px; }
+.pt .modal.small, .pt .modal.wide, .pt .modal.xwide { width: 520px; }
+.pt .mbody { max-height: 820px; }
+.pt .stagecard .sc-name { font-size: 48px; }
+/* マップ：HUDを2段に */
+.pt .hud { height: 132px; flex-wrap: wrap; align-content: center; gap: 6px 8px; padding: 4px 8px; }
+.pt .hstage { min-width: 0; order: 1; } .pt .hhero { order: 2; } .pt .hmoney { order: 3; margin-left: auto; }
+.pt .hparty { order: 4; flex: 1 1 100%; gap: 6px; } .pt .hmon { flex: 1; width: auto; }
+.pt .hbtns { order: 5; flex: 1 1 100%; } .pt .hbtns .btn { flex: 1; font-size: 15px; padding: 7px 4px; }
+.pt .mapscroll { top: 132px; }
+.pt .mnode { width: 62px; height: 62px; } .pt .mnode img { width: 40px; height: 40px; }
+.pt .mnode .blabel { left: auto; right: 92px; }
+.pt .mnode.t-boss .blabel { right: auto; left: 92px; }
+/* バトル */
+.pt .bbottom { height: 200px; flex-direction: column; }
+.pt .bmsg { flex: 0 0 72px; margin: 8px 8px 0; font-size: 19px; padding: 8px 14px; }
+.pt .bcmd { width: auto; flex: 1; padding: 8px; grid-template-columns: 1.3fr 1fr; }
+.pt .bcmd .btn { font-size: 17px; }
+.pt .brow { gap: 4px; }
+.pt .brow .bslot { width: 174px; height: 232px; }
+.pt .brow.foe { transform: translateX(14px); } .pt .brow.mine { transform: translateX(-14px); }
+.pt .brow.foe .bslot.s0 { margin-top: 20px; } .pt .brow.foe .bslot.s1 { margin-top: 10px; }
+.pt .brow.mine .bslot.s1 { margin-bottom: 10px; } .pt .brow.mine .bslot.s2 { margin-bottom: 20px; }
+.pt .brow.foe .spritewrap, .pt .brow.mine .spritewrap { transform: none; }
+.pt .plate { width: 170px; padding: 3px 5px 4px; }
+.pt .pname { font-size: 13px; } .pt .pname .lv { font-size: 11px; }
+.pt .ptypes .tbadge { font-size: 9px; padding: 0 4px; }
+.pt .mstrip > * { font-size: 9px; }
+.pt .spritewrap { width: 150px; height: 118px; }
+.pt .bspr { width: 116px !important; height: 116px !important; }
+.pt .legend .bspr { width: 160px !important; height: 160px !important; }
+.pt .bmid { top: 318px; gap: 10px; }
+.pt .tcard { top: 244px; right: 6px; width: 200px; }
+.pt .hcard { top: 392px; left: 6px; width: 170px; }
+.pt .itrainer { width: 220px; height: 300px; margin-left: -110px; left: 68%; top: 0; }
+.pt .ihero { width: 260px; height: 320px; margin-left: -130px; left: 30%; bottom: -20px; }
+.pt .vsp { width: 320px !important; height: 420px !important; }
+/* 無限の塔・ランキング */
+.pt .tw-head { flex-wrap: wrap; }
+.pt .tw-vs { flex-direction: column; margin: 0 14px; }
+.pt .tw-opp { width: 180px; height: 230px; }
+.pt .tw-party { flex-wrap: wrap; padding: 0 8px; } .pt .tw-mon { width: 160px; } .pt .tw-mon .hpbar { width: 140px; }
+.pt .tw-btns .btn.big { flex: 1 1 100%; margin: 0 14px; }
+.pt .tw-score { flex-direction: column; gap: 8px; }
+.pt .rk-name { width: 130px; } .pt .rk-team .mimg { width: 28px; height: 28px; }
+.pt .endbtns { flex-direction: column; }
+/* タッチ端末：ホバー演出を抑え、押しやすく */
+.touch .btn:hover:not(:disabled) { transform: none; filter: none; }
+.touch .herocard:hover, .touch .startercard:hover { transform: none; }
+.pt .startercard > .mimg { order: -1; width: 140px; height: 140px; flex: 0 0 140px; } .pt .startercard .ball { display: none; }
+/* 縦画面バトル：高さに合わせて配置・大きめのファイモン */
+.pt .brow.foe, .pt .brow.mine { transform: none; }
+.pt .brow.foe { top: 1%; } .pt .brow.mine { bottom: 1%; }
+.pt .brow .bslot { height: 290px; }
+.pt .brow.foe .bslot.s0 { margin-top: 44px; } .pt .brow.foe .bslot.s1 { margin-top: 22px; }
+.pt .brow.mine .bslot.s1 { margin-bottom: 22px; } .pt .brow.mine .bslot.s2 { margin-bottom: 44px; }
+.pt .spritewrap { width: 170px; height: 150px; }
+.pt .bspr { width: 146px !important; height: 146px !important; }
+.pt .bmid { top: 44%; }
+.pt .tcard { top: calc(44% - 96px); }
+.pt .hcard { top: calc(44% + 66px); }
+/* 縦画面：ポップアップの中身を1列に */
+.pt .mondetail { grid-template-columns: 1fr; }
+.pt .mdright .mcards, .pt .mdright > div:last-child { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.pt .formation { gap: 4px; } .pt .fslot { width: 158px; padding: 4px 4px 6px; }
+.pt .lslots { grid-template-columns: 1fr; }
+.pt .shophead { flex-wrap: wrap; }
+.pt .seg { flex-wrap: wrap; }
+.pt .relcard { width: auto; }
+.pt .pinfo .pihead { flex-direction: column; text-align: center; }
+.pt .dexscr .dexgrid, .pt .dexgrid { grid-template-columns: repeat(6, 1fr) !important; }
+.pt .dexbody { grid-template-columns: 1fr; grid-template-rows: minmax(0, 1fr) minmax(0, 1.1fr); } .pt .dextop { flex-wrap: wrap; }
+.pt .tower { display: flex; flex-direction: column; justify-content: center; gap: 6px; }

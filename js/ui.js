@@ -10,7 +10,21 @@ const UI = {
     UI.toastBox = h('div', { id: 'toast' });
     UI.stage.append(UI.screen, UI.overlay, UI.toastBox);
     app.appendChild(UI.stage);
+    // 縦長の画面（スマホ縦持ち）では 540×960 の縦レイアウトに切り替える
+    UI.portrait = null;
     const fit = () => {
+      const pt = window.innerHeight > window.innerWidth * 1.15;
+      // 縦画面は端末の縦横比に合わせて高さを決める（上下の余白をなくす）
+      const ph = pt ? Math.round(U.clamp(540 * window.innerHeight / window.innerWidth, 860, 1200)) : 600;
+      if (pt !== UI.portrait || (pt && Math.abs(ph - UI.H) > 40)) {
+        const first = UI.portrait === null;
+        const flip = pt !== UI.portrait;
+        UI.portrait = pt; UI.W = pt ? 540 : 960; UI.H = ph;
+        UI.stage.classList.toggle('pt', pt);
+        UI.stage.style.width = UI.W + 'px'; UI.stage.style.height = UI.H + 'px';
+        document.documentElement.classList.toggle('touch', matchMedia('(pointer: coarse)').matches);
+        if (!first && flip && UI.onLayoutChange) UI.onLayoutChange();
+      }
       const s = Math.min(window.innerWidth / UI.W, window.innerHeight / UI.H);
       UI.stage.style.transform = `translate(-50%,-50%) scale(${s})`;
       UI.scale = s;

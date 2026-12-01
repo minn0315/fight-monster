@@ -80,10 +80,11 @@ const MapGen = {
     const m = run.map;
     const st = DB.data.stages[run.stage - 1];
     const total = m.rows + m.bossIds.length;
-    const GAP = 78, W = 960, H = total * GAP + 140;
-    const pos = n => n.type === 'boss' ? [W / 2, H - 70 - n.row * GAP] : [180 + n.lane * 150, H - 70 - n.row * GAP];
+    const pt = UI.portrait;
+    const GAP = pt ? 86 : 78, W = UI.W, H = total * GAP + 140;
+    const pos = n => n.type === 'boss' ? [W / 2, H - 70 - n.row * GAP] : (pt ? [62 + n.lane * 104, H - 70 - n.row * GAP] : [180 + n.lane * 150, H - 70 - n.row * GAP]);
     const wrap = h('div', { class: 'mapscroll th-' + st.theme });
-    const inner = h('div', { class: 'mapinner', style: { height: H + 'px' } });
+    const inner = h('div', { class: 'mapinner', style: { height: H + 'px', width: W + 'px' } });
     // 背景
     const bg = h('canvas', { class: 'mapbg', width: W / 4, height: Math.ceil(H / 4) });
     MapGen.drawBg(bg, st.theme, m.stage * 99 + 7);

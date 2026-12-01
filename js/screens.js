@@ -45,11 +45,33 @@ const Screens = {
         h('button', { class: 'btn primary big', onclick: () => Game.newRun() }, 'はじめから'),
         h('button', { class: 'btn big', disabled: !has, onclick: () => Game.continueRun() }, 'つづきから'),
         h('button', { class: 'btn', onclick: () => Screens.dex() }, `ずかん  ${regCount}/${DB.data.monsters.length}`),
+        h('button', { class: 'btn', onclick: () => Screens.ranking() }, '無限の塔 ランキング'),
         h('button', { class: 'btn', onclick: () => Screens.settings() }, 'せってい'),
         h('button', { class: 'btn', onclick: () => Screens.help() }, 'あそびかた'),
         h('button', { class: 'btn', onclick: () => Screens.credits() }, 'クレジット')),
       h('div', { class: 'tfoot' }, `クリア回数 ${dex.clears} ・ 挑戦回数 ${dex.runs}`, h('span', null, "Ver.1.1  © Fight Monster Project")));
     UI.setScreen(el, 'scr-title');
+  },
+
+  // ---------- 無限の塔 ランキング ----------
+  async ranking() {
+    const el = h('div', { class: 'rankscr' }, h('div', { class: 'dextop' }, h('button', { class: 'btn sm cancel', onclick: () => Screens.title() }, '◀ もどる'), h('h2', null, '無限の塔 ランキング')), h('div', { class: 'rk-load' }, 'よみこみ ちゅう…'));
+    UI.setScreen(el, 'scr-rank');
+    Sound.playBgm('title');
+    const { list, online } = await Online.ranking(50);
+    const me = Online.me(), best = Online.myBest();
+    el.querySelector('.rk-load').remove();
+    if (best) { const rk = await Online.rankOf(best.rate); el.appendChild(h('div', { class: 'rk-me' }, `あなた（${me.name || 'なし'}）：レート ${best.rate} ・ ${best.floor}かい とっぱ ・ ${rk}位`)); }
+    else el.appendChild(h('div', { class: 'rk-me' }, 'でんどういり すると 無限の塔に ちょうせん できます'));
+    el.appendChild(h('div', { class: 'rk-list' }, list.map((e, i) => {
+      const hero = DB.heroMap[e.hero];
+      return h('div', { class: 'rk-row' + (e.pid === me.pid ? ' me' : '') + (i < 3 ? ' top' + (i + 1) : '') },
+        h('b', { class: 'rk-no' }, i + 1), hero ? h('img', { class: 'rk-face', src: Sprites.portraitURL(hero) }) : null,
+        h('div', { class: 'rk-name' }, h('b', null, e.name), h('small', null, `${e.floor}かい とっぱ`)),
+        h('div', { class: 'rk-team' }, (e.party || []).filter(m => DB.mon(m.sp)).map(m => UI.monImg(m, 36))),
+        h('b', { class: 'rk-rate' }, e.rate));
+    })));
+    el.appendChild(h('div', { class: 'tw-off' }, online ? 'みんなの ランキング' : 'オフライン：この端末の きろく＋ 100くみの トレーナー'));
   },
 
   // ---------- あそびかた ----------
@@ -145,7 +167,7 @@ const Screens = {
         h('div', { class: 'dtypes' }, m.types.map(t => UI.typeBadge(t)), h('span', { class: 'rar' }, 'レア度 ', UI.stars(m.rarity))),
         h('p', { class: 'ddesc' }, m.desc),
         h('div', { class: 'stats' }, ['hp', 'atk', 'def', 'spd'].map(k => bar(k, b[k]))),
-        chain.length > 1 ? h('div', { class: 'evochain' }, chain.map((id, i) => [i ? h('span', { class: 'arr' }, `→Lv${DB.mon(chain[i - 1]).evo.level}`) : null, h('div', { class: 'evo' }, UI.monImg(id, 48, dex.reg[id] ? '' : 'sil'), h('small', null, dex.reg[id] ? DB.mon(id).name : '？？？'))])) : null,
+        chain.length > 1 ? h('div', { class: 'evochain' }, chain.map((id, i) => [i ? h('span', { class: 'arr' }, `→Lv${DB.mon(chain[i - 1]).evo.level}`) : null, h('div', { class: 'evo' }, UI.monImg(id, 48, dex.reg[id] ? '' : 'sil'), h('small', null, dex.reg[id] ? DB.mon(id).name : '？？？'))])) : '',
         h('div', { class: 'dlearn' }, h('b', null, 'おぼえる わざ: '), m.learnset.slice(0, 40).map(id => { const mv = DB.move(id); return h('span', { class: 'lchip', style: { borderColor: DB.type(mv.type).color } }, mv.name); })));
     };
     const tabs = h('div', { class: 'seg' }, [['all', 'すべて'], ['reg', 'とうろくずみ'], ['leg', 'でんせつ']].map(([k, l]) => h('button', {
