@@ -24,7 +24,8 @@ const Online = (() => {
     try {
       const r = await fetch(c.url.replace(/\/$/, '') + '/rest/v1/' + path, {
         method: opt.method || 'GET', signal: ctl.signal,
-        headers: Object.assign({ apikey: c.key, Authorization: 'Bearer ' + c.key, 'Content-Type': 'application/json' }, opt.headers || {}),
+        // 旧形式の anon キー（eyJ…）は Authorization にも入れる。新形式の publishable キー（sb_publishable_…）は apikey のみ
+        headers: Object.assign({ apikey: c.key, 'Content-Type': 'application/json' }, /^eyJ/.test(c.key) ? { Authorization: 'Bearer ' + c.key } : {}, opt.headers || {}),
         body: opt.body ? JSON.stringify(opt.body) : undefined,
       });
       if (!r.ok) throw new Error('HTTP ' + r.status);

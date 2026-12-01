@@ -44776,9 +44776,9 @@ window.FM_DATA = {
   }
  ],
  "online": {
-  "provider": "",
-  "url": "",
-  "key": ""
+  "provider": "supabase",
+  "url": "https://bmzgmfznxfvzvhojsbnr.supabase.co",
+  "key": "sb_publishable_4hkGipLP4x7uzxBokviG3w_tvAGp7Kn"
  },
  "trainerClasses": [
   {
