@@ -458,7 +458,7 @@ const Sprites = (() => {
       }
       return cache[k];
     },
-    PROF: { id: 'prof', role: 'prof', name: 'はかせ', gender: 'f', type: 'psychic', portrait: { seed: 777, full: 'img/people/prof_full.webp', back: 'img/people/prof_back.webp', image: 'img/people/prof_face.webp', walk: 'img/people/prof_walk.webp' } },
+    PROF: { id: 'prof', role: 'prof', name: 'はかせ', gender: 'f', type: 'psychic', portrait: { seed: 777, full: 'img/people/prof_full.webp?v=2', back: 'img/people/prof_back.webp?v=2', image: 'img/people/prof_face.webp?v=2', walk: 'img/people/prof_walk.webp?v=2' } },
     get prof() { const p = DB.data.professor; return p && p.portrait ? p : Sprites.PROF; },
     professorURL() { return Sprites.portraitURL(Sprites.prof); },
     professorFull() { return Sprites.trainerURL(Sprites.prof); },
