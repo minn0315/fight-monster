@@ -18,13 +18,18 @@ const UI = {
       const vw = document.documentElement.clientWidth || window.innerWidth, vh = window.innerHeight;
       if (!vw || !vh) return;
       const pt = vh > vw * 1.15;
+      // スマホ横持ち（高さが低い横長画面）：横幅を端末の比率に合わせて広げ、左右の黒帯をなくす＋文字やボタンを大きめに
+      const ml = !pt && vh < 600 && vw / vh > 1.65 && (matchMedia('(pointer: coarse)').matches || vh < 480);
       // 縦画面は端末の縦横比に合わせて高さを決める（上下の余白をなくす）
       const ph = pt ? Math.round(U.clamp(540 * vh / vw, 860, 1200)) : 600;
-      if (pt !== UI.portrait || (pt && Math.abs(ph - UI.H) > 40)) {
-        const first = UI.portrait === null;
-        const flip = pt !== UI.portrait;
-        UI.portrait = pt; UI.W = pt ? 540 : 960; UI.H = ph;
+      const pw = pt ? 540 : ml ? Math.round(U.clamp(600 * vw / vh, 960, 1400)) : 960;
+      const mode = pt ? 'pt' : ml ? 'ml' : 'pc';
+      if (mode !== UI.mode || Math.abs(ph - UI.H) > 40 || Math.abs(pw - UI.W) > 40) {
+        const first = UI.mode == null;
+        const flip = mode !== UI.mode || Math.abs(pw - UI.W) > 40;
+        UI.mode = mode; UI.portrait = pt; UI.W = pw; UI.H = ph;
         UI.stage.classList.toggle('pt', pt);
+        UI.stage.classList.toggle('ml', ml);
         UI.stage.style.width = UI.W + 'px'; UI.stage.style.height = UI.H + 'px';
         document.documentElement.classList.toggle('touch', matchMedia('(pointer: coarse)').matches);
         if (!first && flip && UI.onLayoutChange) UI.onLayoutChange();

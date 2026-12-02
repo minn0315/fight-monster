@@ -48,7 +48,7 @@ const Tower = {
     const run = Game.run;
     const r = U.rng((run.seed || 1) * 31 + floor * 7919);
     const e = Tower.pool[Math.floor(r() * Tower.pool.length)];
-    const hero = DB.heroMap[e.hero] || DB.data.heroes[0];
+    const hero = Skins.heroFor(e.hero); // その人が設定していた見た目で登場
     const L = Tower.lvAt(floor);
     const team = e.party.slice(0, 3).map(m => {
       const mon = Eng.createMon(m.sp, L, { miss: 0, shiny: !!m.shiny });

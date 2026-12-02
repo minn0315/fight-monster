@@ -14,11 +14,57 @@ const Coins = {
   },
 };
 
+// ===== ガチャキャラ（主人公の見た目）：所持・属性ごとの設定 =====
+const Skins = {
+  REFUND: { N: 50, R: 100, SR: 300, SSR: 1000, UR: 3000 },
+  load(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } },
+  owned() { return Skins.load('fm_chars', {}); },
+  equipped() { return Skins.load('fm_skins', {}); },
+  char(id) { return (DB.data.gachaChars || []).find(c => c.id === id) || null; },
+  // ガチャで手に入れる。かぶりなら コインに かえる（返り値: かぶりで もらったコイン数／0=NEW）
+  give(id) {
+    const o = Skins.owned();
+    const c = Skins.char(id);
+    if (o[id]) { o[id]++; localStorage.setItem('fm_chars', JSON.stringify(o)); return Coins.add(Skins.REFUND[c ? c.rarity : 'N'] || 50); }
+    o[id] = 1; localStorage.setItem('fm_chars', JSON.stringify(o)); return 0;
+  },
+  equip(type, id) { const e = Skins.equipped(); if (id) e[type] = id; else delete e[type]; localStorage.setItem('fm_skins', JSON.stringify(e)); Skins.apply(); },
+  // 元の主人公データを覚えておき、設定された見た目（名前・性別・絵）を上書きする
+  apply() {
+    const d = DB.data; if (!d || !d.heroes) return;
+    if (!DB.heroBase) { DB.heroBase = {}; d.heroes.forEach(h => DB.heroBase[h.id] = { name: h.name, gender: h.gender, portrait: h.portrait }); }
+    const e = Skins.equipped(), o = Skins.owned();
+    d.heroes.forEach(h => {
+      const b = DB.heroBase[h.id], c = e[h.type] && o[e[h.type]] ? Skins.char(e[h.type]) : null;
+      if (c && c.type === h.type) { h.name = c.name; h.gender = c.gender; h.portrait = c.portrait; h.skin = c.id; }
+      else { h.name = b.name; h.gender = b.gender; h.portrait = b.portrait; delete h.skin; }
+    });
+    if (typeof Sprites !== 'undefined' && Sprites.clear) Sprites.clear();
+  },
+  // ほかのプレイヤーの主人公（"hero_fire|gc_fire_03" の形で見た目も記録される）
+  heroFor(heroField) {
+    const [hid, sid] = String(heroField || '').split('|');
+    const base = DB.heroMap[hid] || DB.data.heroes[0];
+    const b = (DB.heroBase || {})[base.id] || base;
+    const c = sid ? Skins.char(sid) : null;
+    return Object.assign({}, base, { name: b.name, gender: b.gender, portrait: b.portrait }, c ? { name: c.name, gender: c.gender, portrait: c.portrait } : {});
+  },
+  heroField(run) { const hh = DB.heroMap[run.hero] || {}; return run.hero + (hh.skin ? '|' + hh.skin : ''); },
+};
+
 const Gacha = (() => {
   const RATES = [['UR', 1], ['SSR', 4], ['SR', 12], ['R', 28], ['N', 55]];
   const RANK = { N: 0, R: 1, SR: 2, SSR: 3, UR: 4 };
   const COL = { N: '#b8b8c8', R: '#6fb1ff', SR: '#c77dff', SSR: '#ffd23f', UR: 'rainbow' };
   const SYMS = ['7', 'BAR', '★', '🎲', '🍒', '◆'];
+  // レア度から そのレア度の キャラを1人えらぶ
+  const pickChar = r => { const pool = (DB.data.gachaChars || []).filter(c => c.rarity === r); return pool.length ? U.pick(pool) : null; };
+  // 以前（景品が未実装だったころ）に引いた分を キャラに 交換する
+  function migrate() {
+    const l = log(); let n = 0;
+    l.forEach(x => { if (!x.c) { const c = pickChar(x.r); if (c) { x.c = c.id; Skins.give(c.id); n++; } } });
+    if (n) { saveLog(l); UI.toast(`いままでの ガチャ ${n}かいぶんの キャラを うけとった！`, 3000); }
+  }
   const roll = () => { let r = Math.random() * 100; for (const [k, w] of RATES) { if (r < w) return k; r -= w; } return 'N'; };
   const log = () => { try { return JSON.parse(localStorage.getItem('fm_gacha') || '[]'); } catch (e) { return []; } };
   const saveLog = l => localStorage.setItem('fm_gacha', JSON.stringify(l.slice(-500)));
@@ -34,6 +80,7 @@ const Gacha = (() => {
   }
 
   function screen() {
+    migrate();
     Sound.playBgm('shop');
     const coinEl = h('b', { class: 'gc-coin' }, Coins.get());
     const hist = log();
@@ -50,8 +97,8 @@ const Gacha = (() => {
       h('div', { class: 'gc-btns' },
         h('button', { class: 'btn primary big gc-pull', disabled: Coins.get() < 1000, onclick: () => pull(1) }, '1かい', h('small', null, '1000コイン')),
         h('button', { class: 'btn primary big gc-pull gc-ten', disabled: Coins.get() < 9500, onclick: () => pull(10) }, '10れん', h('small', null, '9500コイン（おとく）'))),
-      h('div', { class: 'gc-info' }, 'はいしゅつりつ UR 1% ・ SSR 4% ・ SR 12% ・ R 28% ・ N 55%　けいひんは じゅんびちゅう（けっかは きろく されます）'),
-      h('div', { class: 'gc-hist' }, `これまで ${hist.length}かい ・ UR ${counts.UR} ・ SSR ${counts.SSR} ・ SR ${counts.SR} ・ R ${counts.R} ・ N ${counts.N}`));
+      h('div', { class: 'gc-info' }, 'はいしゅつりつ UR 1% ・ SSR 4% ・ SR 12% ・ R 28% ・ N 55%　しゅじんこうの みための キャラが でる（かぶりは コインに）'),
+      h('div', { class: 'gc-hist' }, `しょじ キャラ ${Object.keys(Skins.owned()).length} / ${(DB.data.gachaChars || []).length}　・　これまで ${hist.length}かい`, h('button', { class: 'btn sm', onclick: () => Screens.chars() }, 'キャラせってい')));
     UI.setScreen(el, 'scr-gacha', 'fade');
     let busy = false;
 
@@ -65,9 +112,10 @@ const Gacha = (() => {
       const res = [...Array(n)].map(roll);
       if (n === 10 && !res.some(r => RANK[r] >= 2)) res[9] = 'SR'; // 10連は SR以上 1つ確定
       const best = res.reduce((a, b) => RANK[b] > RANK[a] ? b : a, 'N');
-      const l = log(); res.forEach(r => l.push({ r, t: Date.now() })); saveLog(l);
+      const got = res.map(r => { const c = pickChar(r); const refund = c ? Skins.give(c.id) : 0; return { r, c, refund }; });
+      const l = log(); got.forEach(g => l.push({ r: g.r, c: g.c && g.c.id, t: Date.now() })); saveLog(l);
       await spin(best);
-      await showResult(res, best);
+      await showResult(got, best);
       busy = false;
       screen();
     }
@@ -124,13 +172,18 @@ const Gacha = (() => {
       el.appendChild(box); setTimeout(() => box.remove(), 3200);
     }
     // ---- 結果 ----
-    function showResult(res, best) {
+    function showResult(got, best) {
+      const res = got.map(g => g.r);
       return new Promise(resolve => {
         const grid = h('div', { class: 'gc-results' });
-        const body = h('div', { class: 'gc-resbody' }, grid, h('p', { class: 'gc-note' }, 'けいひんは じゅんびちゅう！ けっかは きろく されています'));
+        const body = h('div', { class: 'gc-resbody' }, grid, h('p', { class: 'gc-note' }, 'でた キャラは タイトルの「キャラせってい」で しゅじんこうの みためにできる（かぶりは コインに かわる）'));
         const m = UI.modal(body, { title: res.length === 10 ? '10れん けっか' : 'けっか', cls: 'wide' });
         res.forEach((r, i) => {
-          const card = h('div', { class: 'gc-card r-' + r }, h('div', { class: 'gc-cap' }), h('b', null, r), h('small', null, '？？？'));
+          const g = got[i], c = g.c;
+          const card = h('div', { class: 'gc-card r-' + r, onclick: () => c && Screens.personInfo(Object.assign({ title: c.title, ability: (DB.data.heroes.find(x => x.type === c.type) || {}).ability }, c), {}) },
+            c ? h('img', { class: 'gc-face', src: Sprites.portraitURL(c) }) : h('div', { class: 'gc-cap' }),
+            h('b', null, r), h('small', null, c ? c.name : '？？？'), c ? h('span', { class: 'gc-type' }, UI.typeBadge(c.type, true)) : null,
+            g.refund ? h('span', { class: 'gc-dup' }, `かぶり +${g.refund}🪙`) : h('span', { class: 'gc-new' }, 'NEW'));
           grid.appendChild(card);
           setTimeout(() => { card.classList.add('open'); Sound.se(RANK[r] >= 3 ? 'fanfare' : RANK[r] >= 2 ? 'itemget' : 'pop'); }, 250 + i * (res.length === 10 ? 220 : 0));
         });

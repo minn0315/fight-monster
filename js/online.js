@@ -40,7 +40,7 @@ const Online = (() => {
   // ---- 殿堂入り ----
   async function submitHof(run, src = 'hof') {
     const p = me();
-    const entry = { pid: p.pid, name: p.name || (DB.heroMap[run.hero] || {}).name || 'トレーナー', hero: run.hero, party: packParty(run.party), created_at: new Date().toISOString() };
+    const entry = { pid: p.pid, name: p.name || (DB.heroMap[run.hero] || {}).name || 'トレーナー', hero: Skins.heroField(run), party: packParty(run.party), created_at: new Date().toISOString() };
     const local = load(LS_HOF, []); local.push(entry); store(LS_HOF, local.slice(-50));
     if (!enabled()) return { online: false };
     try { await api('hof', { method: 'POST', body: entry, headers: { Prefer: 'return=minimal' } }); return { online: true }; }
@@ -64,7 +64,7 @@ const Online = (() => {
   async function submitScore(run, cleared) {
     const p = me();
     const rate = rateOf(cleared);
-    const entry = { pid: p.pid, name: p.name || (DB.heroMap[run.hero] || {}).name || 'トレーナー', hero: run.hero, rate, floor: cleared, party: packParty(run.party), updated_at: new Date().toISOString() };
+    const entry = { pid: p.pid, name: p.name || (DB.heroMap[run.hero] || {}).name || 'トレーナー', hero: Skins.heroField(run), rate, floor: cleared, party: packParty(run.party), updated_at: new Date().toISOString() };
     const scores = load(LS_SCORE, {});
     const prev = scores[p.pid];
     const best = !prev || prev.rate < rate;

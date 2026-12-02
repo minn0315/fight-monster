@@ -5,7 +5,7 @@ const Game = {
   busy: false,
 
   init() {
-    DB.load(); Settings.load(); UI.init();
+    DB.load(); Settings.load(); Skins.apply(); UI.init();
     // 画面の向きが変わったら、作り直せる画面は描き直す
     UI.onLayoutChange = () => {
       const c = UI.screen.className;
@@ -14,6 +14,8 @@ const Game = {
       else if (c === 'scr-title') Screens.title();
       else if (c === 'scr-tower' && Game.run) Tower.lobby();
       else if (c === 'scr-rank') Screens.ranking();
+      else if (c === 'scr-chars') Screens.chars();
+      else if (c === 'scr-gacha') Gacha.screen();
     };
     Screens.title();
   },

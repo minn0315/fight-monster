@@ -44296,6 +44296,4148 @@ window.FM_DATA = {
    "rate": 2824
   }
  ],
+ "gachaChars": [
+  {
+   "id": "gc_normal_01",
+   "type": "normal",
+   "name": "アキラ",
+   "title": "和風の人間",
+   "race": "人間",
+   "theme": "和風",
+   "gender": "m",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_normal_01_face.webp?v=4",
+    "full": "img/people/gc_normal_01_full.webp?v=4",
+    "back": "img/people/gc_normal_01_back.webp?v=4",
+    "walk": "img/people/gc_normal_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_normal_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_normal_02",
+   "type": "normal",
+   "name": "レイナ",
+   "title": "中華風の狐獣人",
+   "race": "狐獣人",
+   "theme": "中華風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_normal_02_face.webp?v=4",
+    "full": "img/people/gc_normal_02_full.webp?v=4",
+    "back": "img/people/gc_normal_02_back.webp?v=4",
+    "walk": "img/people/gc_normal_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_normal_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_normal_03",
+   "type": "normal",
+   "name": "ガクト",
+   "title": "近未来のエルフ",
+   "race": "エルフ",
+   "theme": "近未来",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_normal_03_face.webp?v=4",
+    "full": "img/people/gc_normal_03_full.webp?v=4",
+    "back": "img/people/gc_normal_03_back.webp?v=4",
+    "walk": "img/people/gc_normal_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_normal_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_normal_04",
+   "type": "normal",
+   "name": "ハヤト",
+   "title": "島国風のドワーフ",
+   "race": "ドワーフ",
+   "theme": "島国風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_normal_04_face.webp?v=4",
+    "full": "img/people/gc_normal_04_full.webp?v=4",
+    "back": "img/people/gc_normal_04_back.webp?v=4",
+    "walk": "img/people/gc_normal_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_normal_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_normal_05",
+   "type": "normal",
+   "name": "ハヅキ",
+   "title": "砂漠の民族衣装の竜人",
+   "race": "竜人",
+   "theme": "砂漠の民族衣装",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_normal_05_face.webp?v=4",
+    "full": "img/people/gc_normal_05_full.webp?v=4",
+    "back": "img/people/gc_normal_05_back.webp?v=4",
+    "walk": "img/people/gc_normal_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_normal_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_normal_06",
+   "type": "normal",
+   "name": "ナギサ",
+   "title": "北欧風の人間",
+   "race": "人間",
+   "theme": "北欧風",
+   "gender": "f",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_normal_06_face.webp?v=4",
+    "full": "img/people/gc_normal_06_full.webp?v=4",
+    "back": "img/people/gc_normal_06_back.webp?v=4",
+    "walk": "img/people/gc_normal_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_normal_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_normal_07",
+   "type": "normal",
+   "name": "ルイ",
+   "title": "古代地中海風の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "古代地中海風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_normal_07_face.webp?v=4",
+    "full": "img/people/gc_normal_07_full.webp?v=4",
+    "back": "img/people/gc_normal_07_back.webp?v=4",
+    "walk": "img/people/gc_normal_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_normal_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_normal_08",
+   "type": "normal",
+   "name": "サキ",
+   "title": "西洋冒険者の兎獣人",
+   "race": "兎獣人",
+   "theme": "西洋冒険者",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_normal_08_face.webp?v=4",
+    "full": "img/people/gc_normal_08_full.webp?v=4",
+    "back": "img/people/gc_normal_08_back.webp?v=4",
+    "walk": "img/people/gc_normal_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_normal_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_normal_09",
+   "type": "normal",
+   "name": "モモ",
+   "title": "南アジア風の鬼人",
+   "race": "鬼人",
+   "theme": "南アジア風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_normal_09_face.webp?v=4",
+    "full": "img/people/gc_normal_09_full.webp?v=4",
+    "back": "img/people/gc_normal_09_back.webp?v=4",
+    "walk": "img/people/gc_normal_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_normal_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_normal_10",
+   "type": "normal",
+   "name": "マユ",
+   "title": "韓国風の人間",
+   "race": "人間",
+   "theme": "韓国風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_normal_10_face.webp?v=4",
+    "full": "img/people/gc_normal_10_full.webp?v=4",
+    "back": "img/people/gc_normal_10_back.webp?v=4",
+    "walk": "img/people/gc_normal_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_normal_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fire_01",
+   "type": "fire",
+   "name": "テツ",
+   "title": "西洋冒険者の人間",
+   "race": "人間",
+   "theme": "西洋冒険者",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fire_01_face.webp?v=4",
+    "full": "img/people/gc_fire_01_full.webp?v=4",
+    "back": "img/people/gc_fire_01_back.webp?v=4",
+    "walk": "img/people/gc_fire_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fire_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fire_02",
+   "type": "fire",
+   "name": "ハナ",
+   "title": "南アジア風の狼獣人",
+   "race": "狼獣人",
+   "theme": "南アジア風",
+   "gender": "f",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fire_02_face.webp?v=4",
+    "full": "img/people/gc_fire_02_full.webp?v=4",
+    "back": "img/people/gc_fire_02_back.webp?v=4",
+    "walk": "img/people/gc_fire_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fire_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fire_03",
+   "type": "fire",
+   "name": "ユキ",
+   "title": "韓国風のエルフ",
+   "race": "エルフ",
+   "theme": "韓国風",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fire_03_face.webp?v=4",
+    "full": "img/people/gc_fire_03_full.webp?v=4",
+    "back": "img/people/gc_fire_03_back.webp?v=4",
+    "walk": "img/people/gc_fire_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fire_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fire_04",
+   "type": "fire",
+   "name": "ツバサ",
+   "title": "和風のドワーフ",
+   "race": "ドワーフ",
+   "theme": "和風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fire_04_face.webp?v=4",
+    "full": "img/people/gc_fire_04_full.webp?v=4",
+    "back": "img/people/gc_fire_04_back.webp?v=4",
+    "walk": "img/people/gc_fire_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fire_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fire_05",
+   "type": "fire",
+   "name": "ワカバ",
+   "title": "中華風の竜人",
+   "race": "竜人",
+   "theme": "中華風",
+   "gender": "f",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fire_05_face.webp?v=4",
+    "full": "img/people/gc_fire_05_full.webp?v=4",
+    "back": "img/people/gc_fire_05_back.webp?v=4",
+    "walk": "img/people/gc_fire_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fire_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fire_06",
+   "type": "fire",
+   "name": "チエ",
+   "title": "近未来の人間",
+   "race": "人間",
+   "theme": "近未来",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fire_06_face.webp?v=4",
+    "full": "img/people/gc_fire_06_full.webp?v=4",
+    "back": "img/people/gc_fire_06_back.webp?v=4",
+    "walk": "img/people/gc_fire_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fire_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fire_07",
+   "type": "fire",
+   "name": "キョウ",
+   "title": "島国風の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "島国風",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fire_07_face.webp?v=4",
+    "full": "img/people/gc_fire_07_full.webp?v=4",
+    "back": "img/people/gc_fire_07_back.webp?v=4",
+    "walk": "img/people/gc_fire_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fire_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fire_08",
+   "type": "fire",
+   "name": "ヘイタ",
+   "title": "砂漠の民族衣装の鹿獣人",
+   "race": "鹿獣人",
+   "theme": "砂漠の民族衣装",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fire_08_face.webp?v=4",
+    "full": "img/people/gc_fire_08_full.webp?v=4",
+    "back": "img/people/gc_fire_08_back.webp?v=4",
+    "walk": "img/people/gc_fire_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fire_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fire_09",
+   "type": "fire",
+   "name": "ヨウコ",
+   "title": "北欧風のオーク",
+   "race": "オーク",
+   "theme": "北欧風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fire_09_face.webp?v=4",
+    "full": "img/people/gc_fire_09_full.webp?v=4",
+    "back": "img/people/gc_fire_09_back.webp?v=4",
+    "walk": "img/people/gc_fire_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fire_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fire_10",
+   "type": "fire",
+   "name": "ケイ",
+   "title": "古代地中海風の両生人",
+   "race": "両生人",
+   "theme": "古代地中海風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fire_10_face.webp?v=4",
+    "full": "img/people/gc_fire_10_full.webp?v=4",
+    "back": "img/people/gc_fire_10_back.webp?v=4",
+    "walk": "img/people/gc_fire_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fire_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_water_01",
+   "type": "water",
+   "name": "フミヤ",
+   "title": "砂漠の民族衣装の人間",
+   "race": "人間",
+   "theme": "砂漠の民族衣装",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_water_01_face.webp?v=4",
+    "full": "img/people/gc_water_01_full.webp?v=4",
+    "back": "img/people/gc_water_01_back.webp?v=4",
+    "walk": "img/people/gc_water_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_water_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_water_02",
+   "type": "water",
+   "name": "カスミ",
+   "title": "北欧風の猫獣人",
+   "race": "猫獣人",
+   "theme": "北欧風",
+   "gender": "f",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_water_02_face.webp?v=4",
+    "full": "img/people/gc_water_02_full.webp?v=4",
+    "back": "img/people/gc_water_02_back.webp?v=4",
+    "walk": "img/people/gc_water_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_water_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_water_03",
+   "type": "water",
+   "name": "ミオ",
+   "title": "古代地中海風のエルフ",
+   "race": "エルフ",
+   "theme": "古代地中海風",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_water_03_face.webp?v=4",
+    "full": "img/people/gc_water_03_full.webp?v=4",
+    "back": "img/people/gc_water_03_back.webp?v=4",
+    "walk": "img/people/gc_water_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_water_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_water_04",
+   "type": "water",
+   "name": "タクミ",
+   "title": "西洋冒険者のドワーフ",
+   "race": "ドワーフ",
+   "theme": "西洋冒険者",
+   "gender": "m",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_water_04_face.webp?v=4",
+    "full": "img/people/gc_water_04_full.webp?v=4",
+    "back": "img/people/gc_water_04_back.webp?v=4",
+    "walk": "img/people/gc_water_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_water_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_water_05",
+   "type": "water",
+   "name": "ハジメ",
+   "title": "南アジア風の竜人",
+   "race": "竜人",
+   "theme": "南アジア風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_water_05_face.webp?v=4",
+    "full": "img/people/gc_water_05_full.webp?v=4",
+    "back": "img/people/gc_water_05_back.webp?v=4",
+    "walk": "img/people/gc_water_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_water_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_water_06",
+   "type": "water",
+   "name": "ユイ",
+   "title": "韓国風の人間",
+   "race": "人間",
+   "theme": "韓国風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_water_06_face.webp?v=4",
+    "full": "img/people/gc_water_06_full.webp?v=4",
+    "back": "img/people/gc_water_06_back.webp?v=4",
+    "walk": "img/people/gc_water_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_water_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_water_07",
+   "type": "water",
+   "name": "マサト",
+   "title": "和風の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "和風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_water_07_face.webp?v=4",
+    "full": "img/people/gc_water_07_full.webp?v=4",
+    "back": "img/people/gc_water_07_back.webp?v=4",
+    "walk": "img/people/gc_water_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_water_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_water_08",
+   "type": "water",
+   "name": "ヒロ",
+   "title": "中華風の兎獣人",
+   "race": "兎獣人",
+   "theme": "中華風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_water_08_face.webp?v=4",
+    "full": "img/people/gc_water_08_full.webp?v=4",
+    "back": "img/people/gc_water_08_back.webp?v=4",
+    "walk": "img/people/gc_water_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_water_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_water_09",
+   "type": "water",
+   "name": "ニナ",
+   "title": "近未来の蜥蜴人",
+   "race": "蜥蜴人",
+   "theme": "近未来",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_water_09_face.webp?v=4",
+    "full": "img/people/gc_water_09_full.webp?v=4",
+    "back": "img/people/gc_water_09_back.webp?v=4",
+    "walk": "img/people/gc_water_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_water_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_water_10",
+   "type": "water",
+   "name": "ミソラ",
+   "title": "島国風の人間",
+   "race": "人間",
+   "theme": "島国風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_water_10_face.webp?v=4",
+    "full": "img/people/gc_water_10_full.webp?v=4",
+    "back": "img/people/gc_water_10_back.webp?v=4",
+    "walk": "img/people/gc_water_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_water_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_grass_01",
+   "type": "grass",
+   "name": "ユズル",
+   "title": "南アジア風の人間",
+   "race": "人間",
+   "theme": "南アジア風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_grass_01_face.webp?v=4",
+    "full": "img/people/gc_grass_01_full.webp?v=4",
+    "back": "img/people/gc_grass_01_back.webp?v=4",
+    "walk": "img/people/gc_grass_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_grass_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_grass_02",
+   "type": "grass",
+   "name": "チヒロ",
+   "title": "韓国風の狼獣人",
+   "race": "狼獣人",
+   "theme": "韓国風",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_grass_02_face.webp?v=4",
+    "full": "img/people/gc_grass_02_full.webp?v=4",
+    "back": "img/people/gc_grass_02_back.webp?v=4",
+    "walk": "img/people/gc_grass_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_grass_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_grass_03",
+   "type": "grass",
+   "name": "クルミ",
+   "title": "和風のエルフ",
+   "race": "エルフ",
+   "theme": "和風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_grass_03_face.webp?v=4",
+    "full": "img/people/gc_grass_03_full.webp?v=4",
+    "back": "img/people/gc_grass_03_back.webp?v=4",
+    "walk": "img/people/gc_grass_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_grass_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_grass_04",
+   "type": "grass",
+   "name": "ナツミ",
+   "title": "中華風のドワーフ",
+   "race": "ドワーフ",
+   "theme": "中華風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_grass_04_face.webp?v=4",
+    "full": "img/people/gc_grass_04_full.webp?v=4",
+    "back": "img/people/gc_grass_04_back.webp?v=4",
+    "walk": "img/people/gc_grass_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_grass_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_grass_05",
+   "type": "grass",
+   "name": "タロウ",
+   "title": "近未来の竜人",
+   "race": "竜人",
+   "theme": "近未来",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_grass_05_face.webp?v=4",
+    "full": "img/people/gc_grass_05_full.webp?v=4",
+    "back": "img/people/gc_grass_05_back.webp?v=4",
+    "walk": "img/people/gc_grass_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_grass_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_grass_06",
+   "type": "grass",
+   "name": "アヤ",
+   "title": "島国風の人間",
+   "race": "人間",
+   "theme": "島国風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_grass_06_face.webp?v=4",
+    "full": "img/people/gc_grass_06_full.webp?v=4",
+    "back": "img/people/gc_grass_06_back.webp?v=4",
+    "walk": "img/people/gc_grass_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_grass_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_grass_07",
+   "type": "grass",
+   "name": "セナ",
+   "title": "砂漠の民族衣装の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "砂漠の民族衣装",
+   "gender": "f",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_grass_07_face.webp?v=4",
+    "full": "img/people/gc_grass_07_full.webp?v=4",
+    "back": "img/people/gc_grass_07_back.webp?v=4",
+    "walk": "img/people/gc_grass_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_grass_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_grass_08",
+   "type": "grass",
+   "name": "ソウタ",
+   "title": "北欧風の兎獣人",
+   "race": "兎獣人",
+   "theme": "北欧風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_grass_08_face.webp?v=4",
+    "full": "img/people/gc_grass_08_full.webp?v=4",
+    "back": "img/people/gc_grass_08_back.webp?v=4",
+    "walk": "img/people/gc_grass_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_grass_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_grass_09",
+   "type": "grass",
+   "name": "カズマ",
+   "title": "古代地中海風のオーク",
+   "race": "オーク",
+   "theme": "古代地中海風",
+   "gender": "m",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_grass_09_face.webp?v=4",
+    "full": "img/people/gc_grass_09_full.webp?v=4",
+    "back": "img/people/gc_grass_09_back.webp?v=4",
+    "walk": "img/people/gc_grass_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_grass_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_grass_10",
+   "type": "grass",
+   "name": "サヤカ",
+   "title": "西洋冒険者の人間",
+   "race": "人間",
+   "theme": "西洋冒険者",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_grass_10_face.webp?v=4",
+    "full": "img/people/gc_grass_10_full.webp?v=4",
+    "back": "img/people/gc_grass_10_back.webp?v=4",
+    "walk": "img/people/gc_grass_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_grass_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_electric_01",
+   "type": "electric",
+   "name": "タイガ",
+   "title": "中華風の人間",
+   "race": "人間",
+   "theme": "中華風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_electric_01_face.webp?v=4",
+    "full": "img/people/gc_electric_01_full.webp?v=4",
+    "back": "img/people/gc_electric_01_back.webp?v=4",
+    "walk": "img/people/gc_electric_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_electric_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_electric_02",
+   "type": "electric",
+   "name": "スバル",
+   "title": "近未来の狐獣人",
+   "race": "狐獣人",
+   "theme": "近未来",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_electric_02_face.webp?v=4",
+    "full": "img/people/gc_electric_02_full.webp?v=4",
+    "back": "img/people/gc_electric_02_back.webp?v=4",
+    "walk": "img/people/gc_electric_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_electric_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_electric_03",
+   "type": "electric",
+   "name": "フウカ",
+   "title": "島国風のエルフ",
+   "race": "エルフ",
+   "theme": "島国風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_electric_03_face.webp?v=4",
+    "full": "img/people/gc_electric_03_full.webp?v=4",
+    "back": "img/people/gc_electric_03_back.webp?v=4",
+    "walk": "img/people/gc_electric_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_electric_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_electric_04",
+   "type": "electric",
+   "name": "シュン",
+   "title": "砂漠の民族衣装のドワーフ",
+   "race": "ドワーフ",
+   "theme": "砂漠の民族衣装",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_electric_04_face.webp?v=4",
+    "full": "img/people/gc_electric_04_full.webp?v=4",
+    "back": "img/people/gc_electric_04_back.webp?v=4",
+    "walk": "img/people/gc_electric_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_electric_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_electric_05",
+   "type": "electric",
+   "name": "ユウト",
+   "title": "北欧風の竜人",
+   "race": "竜人",
+   "theme": "北欧風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_electric_05_face.webp?v=4",
+    "full": "img/people/gc_electric_05_full.webp?v=4",
+    "back": "img/people/gc_electric_05_back.webp?v=4",
+    "walk": "img/people/gc_electric_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_electric_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_electric_06",
+   "type": "electric",
+   "name": "ハルカ",
+   "title": "古代地中海風の人間",
+   "race": "人間",
+   "theme": "古代地中海風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_electric_06_face.webp?v=4",
+    "full": "img/people/gc_electric_06_full.webp?v=4",
+    "back": "img/people/gc_electric_06_back.webp?v=4",
+    "walk": "img/people/gc_electric_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_electric_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_electric_07",
+   "type": "electric",
+   "name": "ネネ",
+   "title": "西洋冒険者の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "西洋冒険者",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_electric_07_face.webp?v=4",
+    "full": "img/people/gc_electric_07_full.webp?v=4",
+    "back": "img/people/gc_electric_07_back.webp?v=4",
+    "walk": "img/people/gc_electric_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_electric_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_electric_08",
+   "type": "electric",
+   "name": "カイ",
+   "title": "南アジア風の鹿獣人",
+   "race": "鹿獣人",
+   "theme": "南アジア風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_electric_08_face.webp?v=4",
+    "full": "img/people/gc_electric_08_full.webp?v=4",
+    "back": "img/people/gc_electric_08_back.webp?v=4",
+    "walk": "img/people/gc_electric_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_electric_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_electric_09",
+   "type": "electric",
+   "name": "ユウナ",
+   "title": "韓国風の鬼人",
+   "race": "鬼人",
+   "theme": "韓国風",
+   "gender": "f",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_electric_09_face.webp?v=4",
+    "full": "img/people/gc_electric_09_full.webp?v=4",
+    "back": "img/people/gc_electric_09_back.webp?v=4",
+    "walk": "img/people/gc_electric_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_electric_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_electric_10",
+   "type": "electric",
+   "name": "ムサシ",
+   "title": "和風の両生人",
+   "race": "両生人",
+   "theme": "和風",
+   "gender": "m",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_electric_10_face.webp?v=4",
+    "full": "img/people/gc_electric_10_full.webp?v=4",
+    "back": "img/people/gc_electric_10_back.webp?v=4",
+    "walk": "img/people/gc_electric_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_electric_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ice_01",
+   "type": "ice",
+   "name": "ソノコ",
+   "title": "北欧風の人間",
+   "race": "人間",
+   "theme": "北欧風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ice_01_face.webp?v=4",
+    "full": "img/people/gc_ice_01_full.webp?v=4",
+    "back": "img/people/gc_ice_01_back.webp?v=4",
+    "walk": "img/people/gc_ice_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ice_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ice_02",
+   "type": "ice",
+   "name": "ミナト",
+   "title": "古代地中海風の猫獣人",
+   "race": "猫獣人",
+   "theme": "古代地中海風",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ice_02_face.webp?v=4",
+    "full": "img/people/gc_ice_02_full.webp?v=4",
+    "back": "img/people/gc_ice_02_back.webp?v=4",
+    "walk": "img/people/gc_ice_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ice_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ice_03",
+   "type": "ice",
+   "name": "アカネ",
+   "title": "西洋冒険者のエルフ",
+   "race": "エルフ",
+   "theme": "西洋冒険者",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ice_03_face.webp?v=4",
+    "full": "img/people/gc_ice_03_full.webp?v=4",
+    "back": "img/people/gc_ice_03_back.webp?v=4",
+    "walk": "img/people/gc_ice_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ice_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ice_04",
+   "type": "ice",
+   "name": "リン",
+   "title": "南アジア風のドワーフ",
+   "race": "ドワーフ",
+   "theme": "南アジア風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ice_04_face.webp?v=4",
+    "full": "img/people/gc_ice_04_full.webp?v=4",
+    "back": "img/people/gc_ice_04_back.webp?v=4",
+    "walk": "img/people/gc_ice_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ice_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ice_05",
+   "type": "ice",
+   "name": "ワタル",
+   "title": "韓国風の竜人",
+   "race": "竜人",
+   "theme": "韓国風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ice_05_face.webp?v=4",
+    "full": "img/people/gc_ice_05_full.webp?v=4",
+    "back": "img/people/gc_ice_05_back.webp?v=4",
+    "walk": "img/people/gc_ice_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ice_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ice_06",
+   "type": "ice",
+   "name": "トオル",
+   "title": "和風の人間",
+   "race": "人間",
+   "theme": "和風",
+   "gender": "m",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ice_06_face.webp?v=4",
+    "full": "img/people/gc_ice_06_full.webp?v=4",
+    "back": "img/people/gc_ice_06_back.webp?v=4",
+    "walk": "img/people/gc_ice_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ice_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ice_07",
+   "type": "ice",
+   "name": "マリ",
+   "title": "中華風の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "中華風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ice_07_face.webp?v=4",
+    "full": "img/people/gc_ice_07_full.webp?v=4",
+    "back": "img/people/gc_ice_07_back.webp?v=4",
+    "walk": "img/people/gc_ice_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ice_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ice_08",
+   "type": "ice",
+   "name": "ナオキ",
+   "title": "近未来の鹿獣人",
+   "race": "鹿獣人",
+   "theme": "近未来",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ice_08_face.webp?v=4",
+    "full": "img/people/gc_ice_08_full.webp?v=4",
+    "back": "img/people/gc_ice_08_back.webp?v=4",
+    "walk": "img/people/gc_ice_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ice_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ice_09",
+   "type": "ice",
+   "name": "エイタ",
+   "title": "島国風の蜥蜴人",
+   "race": "蜥蜴人",
+   "theme": "島国風",
+   "gender": "m",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ice_09_face.webp?v=4",
+    "full": "img/people/gc_ice_09_full.webp?v=4",
+    "back": "img/people/gc_ice_09_back.webp?v=4",
+    "walk": "img/people/gc_ice_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ice_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ice_10",
+   "type": "ice",
+   "name": "ホノカ",
+   "title": "砂漠の民族衣装の両生人",
+   "race": "両生人",
+   "theme": "砂漠の民族衣装",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ice_10_face.webp?v=4",
+    "full": "img/people/gc_ice_10_full.webp?v=4",
+    "back": "img/people/gc_ice_10_back.webp?v=4",
+    "walk": "img/people/gc_ice_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ice_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fighting_01",
+   "type": "fighting",
+   "name": "ツムギ",
+   "title": "近未来の人間",
+   "race": "人間",
+   "theme": "近未来",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fighting_01_face.webp?v=4",
+    "full": "img/people/gc_fighting_01_full.webp?v=4",
+    "back": "img/people/gc_fighting_01_back.webp?v=4",
+    "walk": "img/people/gc_fighting_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fighting_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fighting_02",
+   "type": "fighting",
+   "name": "シゲル",
+   "title": "島国風の狐獣人",
+   "race": "狐獣人",
+   "theme": "島国風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fighting_02_face.webp?v=4",
+    "full": "img/people/gc_fighting_02_full.webp?v=4",
+    "back": "img/people/gc_fighting_02_back.webp?v=4",
+    "walk": "img/people/gc_fighting_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fighting_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fighting_03",
+   "type": "fighting",
+   "name": "ミツル",
+   "title": "砂漠の民族衣装のエルフ",
+   "race": "エルフ",
+   "theme": "砂漠の民族衣装",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fighting_03_face.webp?v=4",
+    "full": "img/people/gc_fighting_03_full.webp?v=4",
+    "back": "img/people/gc_fighting_03_back.webp?v=4",
+    "walk": "img/people/gc_fighting_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fighting_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fighting_04",
+   "type": "fighting",
+   "name": "メイ",
+   "title": "北欧風のドワーフ",
+   "race": "ドワーフ",
+   "theme": "北欧風",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fighting_04_face.webp?v=4",
+    "full": "img/people/gc_fighting_04_full.webp?v=4",
+    "back": "img/people/gc_fighting_04_back.webp?v=4",
+    "walk": "img/people/gc_fighting_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fighting_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fighting_05",
+   "type": "fighting",
+   "name": "ケンジ",
+   "title": "古代地中海風の竜人",
+   "race": "竜人",
+   "theme": "古代地中海風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fighting_05_face.webp?v=4",
+    "full": "img/people/gc_fighting_05_full.webp?v=4",
+    "back": "img/people/gc_fighting_05_back.webp?v=4",
+    "walk": "img/people/gc_fighting_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fighting_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fighting_06",
+   "type": "fighting",
+   "name": "セイヤ",
+   "title": "西洋冒険者の人間",
+   "race": "人間",
+   "theme": "西洋冒険者",
+   "gender": "m",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fighting_06_face.webp?v=4",
+    "full": "img/people/gc_fighting_06_full.webp?v=4",
+    "back": "img/people/gc_fighting_06_back.webp?v=4",
+    "walk": "img/people/gc_fighting_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fighting_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fighting_07",
+   "type": "fighting",
+   "name": "ナナ",
+   "title": "南アジア風の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "南アジア風",
+   "gender": "f",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fighting_07_face.webp?v=4",
+    "full": "img/people/gc_fighting_07_full.webp?v=4",
+    "back": "img/people/gc_fighting_07_back.webp?v=4",
+    "walk": "img/people/gc_fighting_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fighting_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fighting_08",
+   "type": "fighting",
+   "name": "シオリ",
+   "title": "韓国風の兎獣人",
+   "race": "兎獣人",
+   "theme": "韓国風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fighting_08_face.webp?v=4",
+    "full": "img/people/gc_fighting_08_full.webp?v=4",
+    "back": "img/people/gc_fighting_08_back.webp?v=4",
+    "walk": "img/people/gc_fighting_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fighting_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fighting_09",
+   "type": "fighting",
+   "name": "ショウ",
+   "title": "和風の鬼人",
+   "race": "鬼人",
+   "theme": "和風",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fighting_09_face.webp?v=4",
+    "full": "img/people/gc_fighting_09_full.webp?v=4",
+    "back": "img/people/gc_fighting_09_back.webp?v=4",
+    "walk": "img/people/gc_fighting_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fighting_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fighting_10",
+   "type": "fighting",
+   "name": "ルナ",
+   "title": "中華風の人間",
+   "race": "人間",
+   "theme": "中華風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fighting_10_face.webp?v=4",
+    "full": "img/people/gc_fighting_10_full.webp?v=4",
+    "back": "img/people/gc_fighting_10_back.webp?v=4",
+    "walk": "img/people/gc_fighting_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fighting_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_poison_01",
+   "type": "poison",
+   "name": "ウタ",
+   "title": "韓国風の人間",
+   "race": "人間",
+   "theme": "韓国風",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_poison_01_face.webp?v=4",
+    "full": "img/people/gc_poison_01_full.webp?v=4",
+    "back": "img/people/gc_poison_01_back.webp?v=4",
+    "walk": "img/people/gc_poison_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_poison_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_poison_02",
+   "type": "poison",
+   "name": "マサキ",
+   "title": "和風の狼獣人",
+   "race": "狼獣人",
+   "theme": "和風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_poison_02_face.webp?v=4",
+    "full": "img/people/gc_poison_02_full.webp?v=4",
+    "back": "img/people/gc_poison_02_back.webp?v=4",
+    "walk": "img/people/gc_poison_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_poison_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_poison_03",
+   "type": "poison",
+   "name": "リョウ",
+   "title": "中華風のエルフ",
+   "race": "エルフ",
+   "theme": "中華風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_poison_03_face.webp?v=4",
+    "full": "img/people/gc_poison_03_full.webp?v=4",
+    "back": "img/people/gc_poison_03_back.webp?v=4",
+    "walk": "img/people/gc_poison_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_poison_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_poison_04",
+   "type": "poison",
+   "name": "サクラ",
+   "title": "近未来のドワーフ",
+   "race": "ドワーフ",
+   "theme": "近未来",
+   "gender": "f",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_poison_04_face.webp?v=4",
+    "full": "img/people/gc_poison_04_full.webp?v=4",
+    "back": "img/people/gc_poison_04_back.webp?v=4",
+    "walk": "img/people/gc_poison_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_poison_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_poison_05",
+   "type": "poison",
+   "name": "スズ",
+   "title": "島国風の竜人",
+   "race": "竜人",
+   "theme": "島国風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_poison_05_face.webp?v=4",
+    "full": "img/people/gc_poison_05_full.webp?v=4",
+    "back": "img/people/gc_poison_05_back.webp?v=4",
+    "walk": "img/people/gc_poison_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_poison_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_poison_06",
+   "type": "poison",
+   "name": "ゲン",
+   "title": "砂漠の民族衣装の人間",
+   "race": "人間",
+   "theme": "砂漠の民族衣装",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_poison_06_face.webp?v=4",
+    "full": "img/people/gc_poison_06_full.webp?v=4",
+    "back": "img/people/gc_poison_06_back.webp?v=4",
+    "walk": "img/people/gc_poison_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_poison_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_poison_07",
+   "type": "poison",
+   "name": "エミ",
+   "title": "北欧風の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "北欧風",
+   "gender": "f",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_poison_07_face.webp?v=4",
+    "full": "img/people/gc_poison_07_full.webp?v=4",
+    "back": "img/people/gc_poison_07_back.webp?v=4",
+    "walk": "img/people/gc_poison_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_poison_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_poison_08",
+   "type": "poison",
+   "name": "キョウコ",
+   "title": "古代地中海風の鹿獣人",
+   "race": "鹿獣人",
+   "theme": "古代地中海風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_poison_08_face.webp?v=4",
+    "full": "img/people/gc_poison_08_full.webp?v=4",
+    "back": "img/people/gc_poison_08_back.webp?v=4",
+    "walk": "img/people/gc_poison_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_poison_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_poison_09",
+   "type": "poison",
+   "name": "ジロウ",
+   "title": "西洋冒険者のオーク",
+   "race": "オーク",
+   "theme": "西洋冒険者",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_poison_09_face.webp?v=4",
+    "full": "img/people/gc_poison_09_full.webp?v=4",
+    "back": "img/people/gc_poison_09_back.webp?v=4",
+    "walk": "img/people/gc_poison_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_poison_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_poison_10",
+   "type": "poison",
+   "name": "ライト",
+   "title": "南アジア風の両生人",
+   "race": "両生人",
+   "theme": "南アジア風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_poison_10_face.webp?v=4",
+    "full": "img/people/gc_poison_10_full.webp?v=4",
+    "back": "img/people/gc_poison_10_back.webp?v=4",
+    "walk": "img/people/gc_poison_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_poison_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ground_01",
+   "type": "ground",
+   "name": "シズカ",
+   "title": "古代地中海風の人間",
+   "race": "人間",
+   "theme": "古代地中海風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ground_01_face.webp?v=4",
+    "full": "img/people/gc_ground_01_full.webp?v=4",
+    "back": "img/people/gc_ground_01_back.webp?v=4",
+    "walk": "img/people/gc_ground_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ground_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ground_02",
+   "type": "ground",
+   "name": "ココロ",
+   "title": "西洋冒険者の猫獣人",
+   "race": "猫獣人",
+   "theme": "西洋冒険者",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ground_02_face.webp?v=4",
+    "full": "img/people/gc_ground_02_full.webp?v=4",
+    "back": "img/people/gc_ground_02_back.webp?v=4",
+    "walk": "img/people/gc_ground_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ground_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ground_03",
+   "type": "ground",
+   "name": "ゴロウ",
+   "title": "南アジア風のエルフ",
+   "race": "エルフ",
+   "theme": "南アジア風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ground_03_face.webp?v=4",
+    "full": "img/people/gc_ground_03_full.webp?v=4",
+    "back": "img/people/gc_ground_03_back.webp?v=4",
+    "walk": "img/people/gc_ground_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ground_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ground_04",
+   "type": "ground",
+   "name": "アオイ",
+   "title": "韓国風のドワーフ",
+   "race": "ドワーフ",
+   "theme": "韓国風",
+   "gender": "f",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ground_04_face.webp?v=4",
+    "full": "img/people/gc_ground_04_full.webp?v=4",
+    "back": "img/people/gc_ground_04_back.webp?v=4",
+    "walk": "img/people/gc_ground_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ground_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ground_05",
+   "type": "ground",
+   "name": "ミドリ",
+   "title": "和風の竜人",
+   "race": "竜人",
+   "theme": "和風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ground_05_face.webp?v=4",
+    "full": "img/people/gc_ground_05_full.webp?v=4",
+    "back": "img/people/gc_ground_05_back.webp?v=4",
+    "walk": "img/people/gc_ground_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ground_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ground_06",
+   "type": "ground",
+   "name": "ノブ",
+   "title": "中華風の人間",
+   "race": "人間",
+   "theme": "中華風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ground_06_face.webp?v=4",
+    "full": "img/people/gc_ground_06_full.webp?v=4",
+    "back": "img/people/gc_ground_06_back.webp?v=4",
+    "walk": "img/people/gc_ground_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ground_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ground_07",
+   "type": "ground",
+   "name": "イツキ",
+   "title": "近未来の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "近未来",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ground_07_face.webp?v=4",
+    "full": "img/people/gc_ground_07_full.webp?v=4",
+    "back": "img/people/gc_ground_07_back.webp?v=4",
+    "walk": "img/people/gc_ground_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ground_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ground_08",
+   "type": "ground",
+   "name": "カオリ",
+   "title": "島国風の兎獣人",
+   "race": "兎獣人",
+   "theme": "島国風",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ground_08_face.webp?v=4",
+    "full": "img/people/gc_ground_08_full.webp?v=4",
+    "back": "img/people/gc_ground_08_back.webp?v=4",
+    "walk": "img/people/gc_ground_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ground_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ground_09",
+   "type": "ground",
+   "name": "アラタ",
+   "title": "砂漠の民族衣装の蜥蜴人",
+   "race": "蜥蜴人",
+   "theme": "砂漠の民族衣装",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ground_09_face.webp?v=4",
+    "full": "img/people/gc_ground_09_full.webp?v=4",
+    "back": "img/people/gc_ground_09_back.webp?v=4",
+    "walk": "img/people/gc_ground_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ground_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ground_10",
+   "type": "ground",
+   "name": "トモヤ",
+   "title": "北欧風の人間",
+   "race": "人間",
+   "theme": "北欧風",
+   "gender": "m",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ground_10_face.webp?v=4",
+    "full": "img/people/gc_ground_10_full.webp?v=4",
+    "back": "img/people/gc_ground_10_back.webp?v=4",
+    "walk": "img/people/gc_ground_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ground_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_flying_01",
+   "type": "flying",
+   "name": "アスカ",
+   "title": "島国風の人間",
+   "race": "人間",
+   "theme": "島国風",
+   "gender": "f",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_flying_01_face.webp?v=4",
+    "full": "img/people/gc_flying_01_full.webp?v=4",
+    "back": "img/people/gc_flying_01_back.webp?v=4",
+    "walk": "img/people/gc_flying_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_flying_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_flying_02",
+   "type": "flying",
+   "name": "イズミ",
+   "title": "砂漠の民族衣装の狐獣人",
+   "race": "狐獣人",
+   "theme": "砂漠の民族衣装",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_flying_02_face.webp?v=4",
+    "full": "img/people/gc_flying_02_full.webp?v=4",
+    "back": "img/people/gc_flying_02_back.webp?v=4",
+    "walk": "img/people/gc_flying_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_flying_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_flying_03",
+   "type": "flying",
+   "name": "ダイスケ",
+   "title": "北欧風のエルフ",
+   "race": "エルフ",
+   "theme": "北欧風",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_flying_03_face.webp?v=4",
+    "full": "img/people/gc_flying_03_full.webp?v=4",
+    "back": "img/people/gc_flying_03_back.webp?v=4",
+    "walk": "img/people/gc_flying_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_flying_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_flying_04",
+   "type": "flying",
+   "name": "ヒカル",
+   "title": "古代地中海風のドワーフ",
+   "race": "ドワーフ",
+   "theme": "古代地中海風",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_flying_04_face.webp?v=4",
+    "full": "img/people/gc_flying_04_full.webp?v=4",
+    "back": "img/people/gc_flying_04_back.webp?v=4",
+    "walk": "img/people/gc_flying_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_flying_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_flying_05",
+   "type": "flying",
+   "name": "ヒナ",
+   "title": "西洋冒険者の竜人",
+   "race": "竜人",
+   "theme": "西洋冒険者",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_flying_05_face.webp?v=4",
+    "full": "img/people/gc_flying_05_full.webp?v=4",
+    "back": "img/people/gc_flying_05_back.webp?v=4",
+    "walk": "img/people/gc_flying_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_flying_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_flying_06",
+   "type": "flying",
+   "name": "コウジ",
+   "title": "南アジア風の人間",
+   "race": "人間",
+   "theme": "南アジア風",
+   "gender": "m",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_flying_06_face.webp?v=4",
+    "full": "img/people/gc_flying_06_full.webp?v=4",
+    "back": "img/people/gc_flying_06_back.webp?v=4",
+    "walk": "img/people/gc_flying_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_flying_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_flying_07",
+   "type": "flying",
+   "name": "ユウキ",
+   "title": "韓国風の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "韓国風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_flying_07_face.webp?v=4",
+    "full": "img/people/gc_flying_07_full.webp?v=4",
+    "back": "img/people/gc_flying_07_back.webp?v=4",
+    "walk": "img/people/gc_flying_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_flying_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_flying_08",
+   "type": "flying",
+   "name": "リオ",
+   "title": "和風の鹿獣人",
+   "race": "鹿獣人",
+   "theme": "和風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_flying_08_face.webp?v=4",
+    "full": "img/people/gc_flying_08_full.webp?v=4",
+    "back": "img/people/gc_flying_08_back.webp?v=4",
+    "walk": "img/people/gc_flying_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_flying_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_flying_09",
+   "type": "flying",
+   "name": "ヤヨイ",
+   "title": "中華風の鬼人",
+   "race": "鬼人",
+   "theme": "中華風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_flying_09_face.webp?v=4",
+    "full": "img/people/gc_flying_09_full.webp?v=4",
+    "back": "img/people/gc_flying_09_back.webp?v=4",
+    "walk": "img/people/gc_flying_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_flying_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_flying_10",
+   "type": "flying",
+   "name": "エリ",
+   "title": "近未来の両生人",
+   "race": "両生人",
+   "theme": "近未来",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_flying_10_face.webp?v=4",
+    "full": "img/people/gc_flying_10_full.webp?v=4",
+    "back": "img/people/gc_flying_10_back.webp?v=4",
+    "walk": "img/people/gc_flying_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_flying_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_psychic_01",
+   "type": "psychic",
+   "name": "レン",
+   "title": "和風の人間",
+   "race": "人間",
+   "theme": "和風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_psychic_01_face.webp?v=4",
+    "full": "img/people/gc_psychic_01_full.webp?v=4",
+    "back": "img/people/gc_psychic_01_back.webp?v=4",
+    "walk": "img/people/gc_psychic_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_psychic_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_psychic_02",
+   "type": "psychic",
+   "name": "リサ",
+   "title": "中華風の狼獣人",
+   "race": "狼獣人",
+   "theme": "中華風",
+   "gender": "f",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_psychic_02_face.webp?v=4",
+    "full": "img/people/gc_psychic_02_full.webp?v=4",
+    "back": "img/people/gc_psychic_02_back.webp?v=4",
+    "walk": "img/people/gc_psychic_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_psychic_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_psychic_03",
+   "type": "psychic",
+   "name": "ノボル",
+   "title": "近未来のエルフ",
+   "race": "エルフ",
+   "theme": "近未来",
+   "gender": "m",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_psychic_03_face.webp?v=4",
+    "full": "img/people/gc_psychic_03_full.webp?v=4",
+    "back": "img/people/gc_psychic_03_back.webp?v=4",
+    "walk": "img/people/gc_psychic_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_psychic_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_psychic_04",
+   "type": "psychic",
+   "name": "ヤマト",
+   "title": "島国風のドワーフ",
+   "race": "ドワーフ",
+   "theme": "島国風",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_psychic_04_face.webp?v=4",
+    "full": "img/people/gc_psychic_04_full.webp?v=4",
+    "back": "img/people/gc_psychic_04_back.webp?v=4",
+    "walk": "img/people/gc_psychic_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_psychic_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_psychic_05",
+   "type": "psychic",
+   "name": "ミキ",
+   "title": "砂漠の民族衣装の竜人",
+   "race": "竜人",
+   "theme": "砂漠の民族衣装",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_psychic_05_face.webp?v=4",
+    "full": "img/people/gc_psychic_05_full.webp?v=4",
+    "back": "img/people/gc_psychic_05_back.webp?v=4",
+    "walk": "img/people/gc_psychic_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_psychic_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_psychic_06",
+   "type": "psychic",
+   "name": "コハク",
+   "title": "北欧風の人間",
+   "race": "人間",
+   "theme": "北欧風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_psychic_06_face.webp?v=4",
+    "full": "img/people/gc_psychic_06_full.webp?v=4",
+    "back": "img/people/gc_psychic_06_back.webp?v=4",
+    "walk": "img/people/gc_psychic_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_psychic_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_psychic_07",
+   "type": "psychic",
+   "name": "ヒナタ",
+   "title": "古代地中海風の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "古代地中海風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_psychic_07_face.webp?v=4",
+    "full": "img/people/gc_psychic_07_full.webp?v=4",
+    "back": "img/people/gc_psychic_07_back.webp?v=4",
+    "walk": "img/people/gc_psychic_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_psychic_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_psychic_08",
+   "type": "psychic",
+   "name": "タマキ",
+   "title": "西洋冒険者の兎獣人",
+   "race": "兎獣人",
+   "theme": "西洋冒険者",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_psychic_08_face.webp?v=4",
+    "full": "img/people/gc_psychic_08_full.webp?v=4",
+    "back": "img/people/gc_psychic_08_back.webp?v=4",
+    "walk": "img/people/gc_psychic_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_psychic_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_psychic_09",
+   "type": "psychic",
+   "name": "カナ",
+   "title": "南アジア風のオーク",
+   "race": "オーク",
+   "theme": "南アジア風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_psychic_09_face.webp?v=4",
+    "full": "img/people/gc_psychic_09_full.webp?v=4",
+    "back": "img/people/gc_psychic_09_back.webp?v=4",
+    "walk": "img/people/gc_psychic_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_psychic_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_psychic_10",
+   "type": "psychic",
+   "name": "ヨシオ",
+   "title": "韓国風の人間",
+   "race": "人間",
+   "theme": "韓国風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_psychic_10_face.webp?v=4",
+    "full": "img/people/gc_psychic_10_full.webp?v=4",
+    "back": "img/people/gc_psychic_10_back.webp?v=4",
+    "walk": "img/people/gc_psychic_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_psychic_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_bug_01",
+   "type": "bug",
+   "name": "マコト",
+   "title": "西洋冒険者の人間",
+   "race": "人間",
+   "theme": "西洋冒険者",
+   "gender": "m",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_bug_01_face.webp?v=4",
+    "full": "img/people/gc_bug_01_full.webp?v=4",
+    "back": "img/people/gc_bug_01_back.webp?v=4",
+    "walk": "img/people/gc_bug_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_bug_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_bug_02",
+   "type": "bug",
+   "name": "トワ",
+   "title": "南アジア風の猫獣人",
+   "race": "猫獣人",
+   "theme": "南アジア風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_bug_02_face.webp?v=4",
+    "full": "img/people/gc_bug_02_full.webp?v=4",
+    "back": "img/people/gc_bug_02_back.webp?v=4",
+    "walk": "img/people/gc_bug_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_bug_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_bug_03",
+   "type": "bug",
+   "name": "ナギサ",
+   "title": "韓国風のエルフ",
+   "race": "エルフ",
+   "theme": "韓国風",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_bug_03_face.webp?v=4",
+    "full": "img/people/gc_bug_03_full.webp?v=4",
+    "back": "img/people/gc_bug_03_back.webp?v=4",
+    "walk": "img/people/gc_bug_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_bug_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_bug_04",
+   "type": "bug",
+   "name": "ノブ",
+   "title": "和風のドワーフ",
+   "race": "ドワーフ",
+   "theme": "和風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_bug_04_face.webp?v=4",
+    "full": "img/people/gc_bug_04_full.webp?v=4",
+    "back": "img/people/gc_bug_04_back.webp?v=4",
+    "walk": "img/people/gc_bug_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_bug_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_bug_05",
+   "type": "bug",
+   "name": "アオイ",
+   "title": "中華風の竜人",
+   "race": "竜人",
+   "theme": "中華風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_bug_05_face.webp?v=4",
+    "full": "img/people/gc_bug_05_full.webp?v=4",
+    "back": "img/people/gc_bug_05_back.webp?v=4",
+    "walk": "img/people/gc_bug_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_bug_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_bug_06",
+   "type": "bug",
+   "name": "ノゾミ",
+   "title": "近未来の人間",
+   "race": "人間",
+   "theme": "近未来",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_bug_06_face.webp?v=4",
+    "full": "img/people/gc_bug_06_full.webp?v=4",
+    "back": "img/people/gc_bug_06_back.webp?v=4",
+    "walk": "img/people/gc_bug_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_bug_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_bug_07",
+   "type": "bug",
+   "name": "ノブ",
+   "title": "島国風の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "島国風",
+   "gender": "m",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_bug_07_face.webp?v=4",
+    "full": "img/people/gc_bug_07_full.webp?v=4",
+    "back": "img/people/gc_bug_07_back.webp?v=4",
+    "walk": "img/people/gc_bug_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_bug_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_bug_08",
+   "type": "bug",
+   "name": "シュン",
+   "title": "砂漠の民族衣装の鹿獣人",
+   "race": "鹿獣人",
+   "theme": "砂漠の民族衣装",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_bug_08_face.webp?v=4",
+    "full": "img/people/gc_bug_08_full.webp?v=4",
+    "back": "img/people/gc_bug_08_back.webp?v=4",
+    "walk": "img/people/gc_bug_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_bug_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_bug_09",
+   "type": "bug",
+   "name": "ユウナ",
+   "title": "北欧風の蜥蜴人",
+   "race": "蜥蜴人",
+   "theme": "北欧風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_bug_09_face.webp?v=4",
+    "full": "img/people/gc_bug_09_full.webp?v=4",
+    "back": "img/people/gc_bug_09_back.webp?v=4",
+    "walk": "img/people/gc_bug_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_bug_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_bug_10",
+   "type": "bug",
+   "name": "テツ",
+   "title": "古代地中海風の両生人",
+   "race": "両生人",
+   "theme": "古代地中海風",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_bug_10_face.webp?v=4",
+    "full": "img/people/gc_bug_10_full.webp?v=4",
+    "back": "img/people/gc_bug_10_back.webp?v=4",
+    "walk": "img/people/gc_bug_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_bug_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_rock_01",
+   "type": "rock",
+   "name": "リク",
+   "title": "砂漠の民族衣装の人間",
+   "race": "人間",
+   "theme": "砂漠の民族衣装",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_rock_01_face.webp?v=4",
+    "full": "img/people/gc_rock_01_full.webp?v=4",
+    "back": "img/people/gc_rock_01_back.webp?v=4",
+    "walk": "img/people/gc_rock_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_rock_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_rock_02",
+   "type": "rock",
+   "name": "チカ",
+   "title": "北欧風の狐獣人",
+   "race": "狐獣人",
+   "theme": "北欧風",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_rock_02_face.webp?v=4",
+    "full": "img/people/gc_rock_02_full.webp?v=4",
+    "back": "img/people/gc_rock_02_back.webp?v=4",
+    "walk": "img/people/gc_rock_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_rock_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_rock_03",
+   "type": "rock",
+   "name": "ヒカリ",
+   "title": "古代地中海風のエルフ",
+   "race": "エルフ",
+   "theme": "古代地中海風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_rock_03_face.webp?v=4",
+    "full": "img/people/gc_rock_03_full.webp?v=4",
+    "back": "img/people/gc_rock_03_back.webp?v=4",
+    "walk": "img/people/gc_rock_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_rock_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_rock_04",
+   "type": "rock",
+   "name": "マコト",
+   "title": "西洋冒険者のドワーフ",
+   "race": "ドワーフ",
+   "theme": "西洋冒険者",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_rock_04_face.webp?v=4",
+    "full": "img/people/gc_rock_04_full.webp?v=4",
+    "back": "img/people/gc_rock_04_back.webp?v=4",
+    "walk": "img/people/gc_rock_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_rock_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_rock_05",
+   "type": "rock",
+   "name": "コタロウ",
+   "title": "南アジア風の竜人",
+   "race": "竜人",
+   "theme": "南アジア風",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_rock_05_face.webp?v=4",
+    "full": "img/people/gc_rock_05_full.webp?v=4",
+    "back": "img/people/gc_rock_05_back.webp?v=4",
+    "walk": "img/people/gc_rock_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_rock_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_rock_06",
+   "type": "rock",
+   "name": "ツムギ",
+   "title": "韓国風の人間",
+   "race": "人間",
+   "theme": "韓国風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_rock_06_face.webp?v=4",
+    "full": "img/people/gc_rock_06_full.webp?v=4",
+    "back": "img/people/gc_rock_06_back.webp?v=4",
+    "walk": "img/people/gc_rock_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_rock_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_rock_07",
+   "type": "rock",
+   "name": "レン",
+   "title": "和風の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "和風",
+   "gender": "m",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_rock_07_face.webp?v=4",
+    "full": "img/people/gc_rock_07_full.webp?v=4",
+    "back": "img/people/gc_rock_07_back.webp?v=4",
+    "walk": "img/people/gc_rock_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_rock_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_rock_08",
+   "type": "rock",
+   "name": "カイ",
+   "title": "中華風の兎獣人",
+   "race": "兎獣人",
+   "theme": "中華風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_rock_08_face.webp?v=4",
+    "full": "img/people/gc_rock_08_full.webp?v=4",
+    "back": "img/people/gc_rock_08_back.webp?v=4",
+    "walk": "img/people/gc_rock_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_rock_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_rock_09",
+   "type": "rock",
+   "name": "ユウナ",
+   "title": "近未来の鬼人",
+   "race": "鬼人",
+   "theme": "近未来",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_rock_09_face.webp?v=4",
+    "full": "img/people/gc_rock_09_full.webp?v=4",
+    "back": "img/people/gc_rock_09_back.webp?v=4",
+    "walk": "img/people/gc_rock_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_rock_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_rock_10",
+   "type": "rock",
+   "name": "シズカ",
+   "title": "島国風の人間",
+   "race": "人間",
+   "theme": "島国風",
+   "gender": "f",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_rock_10_face.webp?v=4",
+    "full": "img/people/gc_rock_10_full.webp?v=4",
+    "back": "img/people/gc_rock_10_back.webp?v=4",
+    "walk": "img/people/gc_rock_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_rock_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ghost_01",
+   "type": "ghost",
+   "name": "フミヤ",
+   "title": "中華風の人間",
+   "race": "人間",
+   "theme": "中華風",
+   "gender": "m",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ghost_01_face.webp?v=4",
+    "full": "img/people/gc_ghost_01_full.webp?v=4",
+    "back": "img/people/gc_ghost_01_back.webp?v=4",
+    "walk": "img/people/gc_ghost_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ghost_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ghost_02",
+   "type": "ghost",
+   "name": "キョウ",
+   "title": "近未来の狼獣人",
+   "race": "狼獣人",
+   "theme": "近未来",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ghost_02_face.webp?v=4",
+    "full": "img/people/gc_ghost_02_full.webp?v=4",
+    "back": "img/people/gc_ghost_02_back.webp?v=4",
+    "walk": "img/people/gc_ghost_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ghost_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ghost_03",
+   "type": "ghost",
+   "name": "タマキ",
+   "title": "島国風のエルフ",
+   "race": "エルフ",
+   "theme": "島国風",
+   "gender": "f",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ghost_03_face.webp?v=4",
+    "full": "img/people/gc_ghost_03_full.webp?v=4",
+    "back": "img/people/gc_ghost_03_back.webp?v=4",
+    "walk": "img/people/gc_ghost_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ghost_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ghost_04",
+   "type": "ghost",
+   "name": "シゲル",
+   "title": "砂漠の民族衣装のドワーフ",
+   "race": "ドワーフ",
+   "theme": "砂漠の民族衣装",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ghost_04_face.webp?v=4",
+    "full": "img/people/gc_ghost_04_full.webp?v=4",
+    "back": "img/people/gc_ghost_04_back.webp?v=4",
+    "walk": "img/people/gc_ghost_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ghost_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ghost_05",
+   "type": "ghost",
+   "name": "マコト",
+   "title": "北欧風の竜人",
+   "race": "竜人",
+   "theme": "北欧風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ghost_05_face.webp?v=4",
+    "full": "img/people/gc_ghost_05_full.webp?v=4",
+    "back": "img/people/gc_ghost_05_back.webp?v=4",
+    "walk": "img/people/gc_ghost_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ghost_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ghost_06",
+   "type": "ghost",
+   "name": "リサ",
+   "title": "古代地中海風の人間",
+   "race": "人間",
+   "theme": "古代地中海風",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ghost_06_face.webp?v=4",
+    "full": "img/people/gc_ghost_06_full.webp?v=4",
+    "back": "img/people/gc_ghost_06_back.webp?v=4",
+    "walk": "img/people/gc_ghost_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ghost_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ghost_07",
+   "type": "ghost",
+   "name": "ヒナ",
+   "title": "西洋冒険者の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "西洋冒険者",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ghost_07_face.webp?v=4",
+    "full": "img/people/gc_ghost_07_full.webp?v=4",
+    "back": "img/people/gc_ghost_07_back.webp?v=4",
+    "walk": "img/people/gc_ghost_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ghost_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ghost_08",
+   "type": "ghost",
+   "name": "ユズル",
+   "title": "南アジア風の鹿獣人",
+   "race": "鹿獣人",
+   "theme": "南アジア風",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ghost_08_face.webp?v=4",
+    "full": "img/people/gc_ghost_08_full.webp?v=4",
+    "back": "img/people/gc_ghost_08_back.webp?v=4",
+    "walk": "img/people/gc_ghost_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ghost_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ghost_09",
+   "type": "ghost",
+   "name": "ココロ",
+   "title": "韓国風のオーク",
+   "race": "オーク",
+   "theme": "韓国風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ghost_09_face.webp?v=4",
+    "full": "img/people/gc_ghost_09_full.webp?v=4",
+    "back": "img/people/gc_ghost_09_back.webp?v=4",
+    "walk": "img/people/gc_ghost_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ghost_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_ghost_10",
+   "type": "ghost",
+   "name": "ソノコ",
+   "title": "和風の両生人",
+   "race": "両生人",
+   "theme": "和風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_ghost_10_face.webp?v=4",
+    "full": "img/people/gc_ghost_10_full.webp?v=4",
+    "back": "img/people/gc_ghost_10_back.webp?v=4",
+    "walk": "img/people/gc_ghost_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_ghost_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dragon_01",
+   "type": "dragon",
+   "name": "ゲン",
+   "title": "南アジア風の人間",
+   "race": "人間",
+   "theme": "南アジア風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dragon_01_face.webp?v=4",
+    "full": "img/people/gc_dragon_01_full.webp?v=4",
+    "back": "img/people/gc_dragon_01_back.webp?v=4",
+    "walk": "img/people/gc_dragon_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dragon_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dragon_02",
+   "type": "dragon",
+   "name": "ミツル",
+   "title": "韓国風の猫獣人",
+   "race": "猫獣人",
+   "theme": "韓国風",
+   "gender": "m",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dragon_02_face.webp?v=4",
+    "full": "img/people/gc_dragon_02_full.webp?v=4",
+    "back": "img/people/gc_dragon_02_back.webp?v=4",
+    "walk": "img/people/gc_dragon_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dragon_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dragon_03",
+   "type": "dragon",
+   "name": "シオリ",
+   "title": "和風のエルフ",
+   "race": "エルフ",
+   "theme": "和風",
+   "gender": "f",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dragon_03_face.webp?v=4",
+    "full": "img/people/gc_dragon_03_full.webp?v=4",
+    "back": "img/people/gc_dragon_03_back.webp?v=4",
+    "walk": "img/people/gc_dragon_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dragon_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dragon_04",
+   "type": "dragon",
+   "name": "イズミ",
+   "title": "中華風のドワーフ",
+   "race": "ドワーフ",
+   "theme": "中華風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dragon_04_face.webp?v=4",
+    "full": "img/people/gc_dragon_04_full.webp?v=4",
+    "back": "img/people/gc_dragon_04_back.webp?v=4",
+    "walk": "img/people/gc_dragon_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dragon_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dragon_05",
+   "type": "dragon",
+   "name": "ユウキ",
+   "title": "近未来の竜人",
+   "race": "竜人",
+   "theme": "近未来",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dragon_05_face.webp?v=4",
+    "full": "img/people/gc_dragon_05_full.webp?v=4",
+    "back": "img/people/gc_dragon_05_back.webp?v=4",
+    "walk": "img/people/gc_dragon_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dragon_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dragon_06",
+   "type": "dragon",
+   "name": "ナツミ",
+   "title": "島国風の人間",
+   "race": "人間",
+   "theme": "島国風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dragon_06_face.webp?v=4",
+    "full": "img/people/gc_dragon_06_full.webp?v=4",
+    "back": "img/people/gc_dragon_06_back.webp?v=4",
+    "walk": "img/people/gc_dragon_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dragon_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dragon_07",
+   "type": "dragon",
+   "name": "ユキ",
+   "title": "砂漠の民族衣装の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "砂漠の民族衣装",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dragon_07_face.webp?v=4",
+    "full": "img/people/gc_dragon_07_full.webp?v=4",
+    "back": "img/people/gc_dragon_07_back.webp?v=4",
+    "walk": "img/people/gc_dragon_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dragon_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dragon_08",
+   "type": "dragon",
+   "name": "ワタル",
+   "title": "北欧風の兎獣人",
+   "race": "兎獣人",
+   "theme": "北欧風",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dragon_08_face.webp?v=4",
+    "full": "img/people/gc_dragon_08_full.webp?v=4",
+    "back": "img/people/gc_dragon_08_back.webp?v=4",
+    "walk": "img/people/gc_dragon_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dragon_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dragon_09",
+   "type": "dragon",
+   "name": "ユズル",
+   "title": "古代地中海風の蜥蜴人",
+   "race": "蜥蜴人",
+   "theme": "古代地中海風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dragon_09_face.webp?v=4",
+    "full": "img/people/gc_dragon_09_full.webp?v=4",
+    "back": "img/people/gc_dragon_09_back.webp?v=4",
+    "walk": "img/people/gc_dragon_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dragon_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dragon_10",
+   "type": "dragon",
+   "name": "チカ",
+   "title": "西洋冒険者の人間",
+   "race": "人間",
+   "theme": "西洋冒険者",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dragon_10_face.webp?v=4",
+    "full": "img/people/gc_dragon_10_full.webp?v=4",
+    "back": "img/people/gc_dragon_10_back.webp?v=4",
+    "walk": "img/people/gc_dragon_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dragon_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dark_01",
+   "type": "dark",
+   "name": "アオイ",
+   "title": "北欧風の人間",
+   "race": "人間",
+   "theme": "北欧風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dark_01_face.webp?v=4",
+    "full": "img/people/gc_dark_01_full.webp?v=4",
+    "back": "img/people/gc_dark_01_back.webp?v=4",
+    "walk": "img/people/gc_dark_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dark_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dark_02",
+   "type": "dark",
+   "name": "ノブ",
+   "title": "古代地中海風の狐獣人",
+   "race": "狐獣人",
+   "theme": "古代地中海風",
+   "gender": "m",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dark_02_face.webp?v=4",
+    "full": "img/people/gc_dark_02_full.webp?v=4",
+    "back": "img/people/gc_dark_02_back.webp?v=4",
+    "walk": "img/people/gc_dark_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dark_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dark_03",
+   "type": "dark",
+   "name": "サキ",
+   "title": "西洋冒険者のエルフ",
+   "race": "エルフ",
+   "theme": "西洋冒険者",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dark_03_face.webp?v=4",
+    "full": "img/people/gc_dark_03_full.webp?v=4",
+    "back": "img/people/gc_dark_03_back.webp?v=4",
+    "walk": "img/people/gc_dark_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dark_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dark_04",
+   "type": "dark",
+   "name": "ノゾミ",
+   "title": "南アジア風のドワーフ",
+   "race": "ドワーフ",
+   "theme": "南アジア風",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dark_04_face.webp?v=4",
+    "full": "img/people/gc_dark_04_full.webp?v=4",
+    "back": "img/people/gc_dark_04_back.webp?v=4",
+    "walk": "img/people/gc_dark_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dark_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dark_05",
+   "type": "dark",
+   "name": "ユウト",
+   "title": "韓国風の竜人",
+   "race": "竜人",
+   "theme": "韓国風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dark_05_face.webp?v=4",
+    "full": "img/people/gc_dark_05_full.webp?v=4",
+    "back": "img/people/gc_dark_05_back.webp?v=4",
+    "walk": "img/people/gc_dark_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dark_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dark_06",
+   "type": "dark",
+   "name": "コウジ",
+   "title": "和風の人間",
+   "race": "人間",
+   "theme": "和風",
+   "gender": "m",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dark_06_face.webp?v=4",
+    "full": "img/people/gc_dark_06_full.webp?v=4",
+    "back": "img/people/gc_dark_06_back.webp?v=4",
+    "walk": "img/people/gc_dark_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dark_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dark_07",
+   "type": "dark",
+   "name": "ミオ",
+   "title": "中華風の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "中華風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dark_07_face.webp?v=4",
+    "full": "img/people/gc_dark_07_full.webp?v=4",
+    "back": "img/people/gc_dark_07_back.webp?v=4",
+    "walk": "img/people/gc_dark_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dark_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dark_08",
+   "type": "dark",
+   "name": "ソウタ",
+   "title": "近未来の鹿獣人",
+   "race": "鹿獣人",
+   "theme": "近未来",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dark_08_face.webp?v=4",
+    "full": "img/people/gc_dark_08_full.webp?v=4",
+    "back": "img/people/gc_dark_08_back.webp?v=4",
+    "walk": "img/people/gc_dark_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dark_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dark_09",
+   "type": "dark",
+   "name": "タクミ",
+   "title": "島国風の鬼人",
+   "race": "鬼人",
+   "theme": "島国風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dark_09_face.webp?v=4",
+    "full": "img/people/gc_dark_09_full.webp?v=4",
+    "back": "img/people/gc_dark_09_back.webp?v=4",
+    "walk": "img/people/gc_dark_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dark_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_dark_10",
+   "type": "dark",
+   "name": "テツ",
+   "title": "砂漠の民族衣装の両生人",
+   "race": "両生人",
+   "theme": "砂漠の民族衣装",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_dark_10_face.webp?v=4",
+    "full": "img/people/gc_dark_10_full.webp?v=4",
+    "back": "img/people/gc_dark_10_back.webp?v=4",
+    "walk": "img/people/gc_dark_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_dark_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_steel_01",
+   "type": "steel",
+   "name": "アスカ",
+   "title": "近未来の人間",
+   "race": "人間",
+   "theme": "近未来",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_steel_01_face.webp?v=4",
+    "full": "img/people/gc_steel_01_full.webp?v=4",
+    "back": "img/people/gc_steel_01_back.webp?v=4",
+    "walk": "img/people/gc_steel_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_steel_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_steel_02",
+   "type": "steel",
+   "name": "リョウ",
+   "title": "島国風の狼獣人",
+   "race": "狼獣人",
+   "theme": "島国風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_steel_02_face.webp?v=4",
+    "full": "img/people/gc_steel_02_full.webp?v=4",
+    "back": "img/people/gc_steel_02_back.webp?v=4",
+    "walk": "img/people/gc_steel_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_steel_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_steel_03",
+   "type": "steel",
+   "name": "カズマ",
+   "title": "砂漠の民族衣装のエルフ",
+   "race": "エルフ",
+   "theme": "砂漠の民族衣装",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_steel_03_face.webp?v=4",
+    "full": "img/people/gc_steel_03_full.webp?v=4",
+    "back": "img/people/gc_steel_03_back.webp?v=4",
+    "walk": "img/people/gc_steel_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_steel_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_steel_04",
+   "type": "steel",
+   "name": "トワ",
+   "title": "北欧風のドワーフ",
+   "race": "ドワーフ",
+   "theme": "北欧風",
+   "gender": "f",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_steel_04_face.webp?v=4",
+    "full": "img/people/gc_steel_04_full.webp?v=4",
+    "back": "img/people/gc_steel_04_back.webp?v=4",
+    "walk": "img/people/gc_steel_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_steel_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_steel_05",
+   "type": "steel",
+   "name": "ソウタ",
+   "title": "古代地中海風の竜人",
+   "race": "竜人",
+   "theme": "古代地中海風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_steel_05_face.webp?v=4",
+    "full": "img/people/gc_steel_05_full.webp?v=4",
+    "back": "img/people/gc_steel_05_back.webp?v=4",
+    "walk": "img/people/gc_steel_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_steel_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_steel_06",
+   "type": "steel",
+   "name": "ヒナタ",
+   "title": "西洋冒険者の人間",
+   "race": "人間",
+   "theme": "西洋冒険者",
+   "gender": "m",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_steel_06_face.webp?v=4",
+    "full": "img/people/gc_steel_06_full.webp?v=4",
+    "back": "img/people/gc_steel_06_back.webp?v=4",
+    "walk": "img/people/gc_steel_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_steel_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_steel_07",
+   "type": "steel",
+   "name": "マリ",
+   "title": "南アジア風の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "南アジア風",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_steel_07_face.webp?v=4",
+    "full": "img/people/gc_steel_07_full.webp?v=4",
+    "back": "img/people/gc_steel_07_back.webp?v=4",
+    "walk": "img/people/gc_steel_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_steel_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_steel_08",
+   "type": "steel",
+   "name": "サキ",
+   "title": "韓国風の兎獣人",
+   "race": "兎獣人",
+   "theme": "韓国風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_steel_08_face.webp?v=4",
+    "full": "img/people/gc_steel_08_full.webp?v=4",
+    "back": "img/people/gc_steel_08_back.webp?v=4",
+    "walk": "img/people/gc_steel_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_steel_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_steel_09",
+   "type": "steel",
+   "name": "ショウ",
+   "title": "和風のオーク",
+   "race": "オーク",
+   "theme": "和風",
+   "gender": "m",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_steel_09_face.webp?v=4",
+    "full": "img/people/gc_steel_09_full.webp?v=4",
+    "back": "img/people/gc_steel_09_back.webp?v=4",
+    "walk": "img/people/gc_steel_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_steel_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_steel_10",
+   "type": "steel",
+   "name": "マリ",
+   "title": "中華風の人間",
+   "race": "人間",
+   "theme": "中華風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_steel_10_face.webp?v=4",
+    "full": "img/people/gc_steel_10_full.webp?v=4",
+    "back": "img/people/gc_steel_10_back.webp?v=4",
+    "walk": "img/people/gc_steel_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_steel_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fairy_01",
+   "type": "fairy",
+   "name": "ココロ",
+   "title": "韓国風の人間",
+   "race": "人間",
+   "theme": "韓国風",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fairy_01_face.webp?v=4",
+    "full": "img/people/gc_fairy_01_full.webp?v=4",
+    "back": "img/people/gc_fairy_01_back.webp?v=4",
+    "walk": "img/people/gc_fairy_01_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fairy_01_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fairy_02",
+   "type": "fairy",
+   "name": "カズマ",
+   "title": "和風の猫獣人",
+   "race": "猫獣人",
+   "theme": "和風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fairy_02_face.webp?v=4",
+    "full": "img/people/gc_fairy_02_full.webp?v=4",
+    "back": "img/people/gc_fairy_02_back.webp?v=4",
+    "walk": "img/people/gc_fairy_02_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fairy_02_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fairy_03",
+   "type": "fairy",
+   "name": "アラタ",
+   "title": "中華風のエルフ",
+   "race": "エルフ",
+   "theme": "中華風",
+   "gender": "m",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fairy_03_face.webp?v=4",
+    "full": "img/people/gc_fairy_03_full.webp?v=4",
+    "back": "img/people/gc_fairy_03_back.webp?v=4",
+    "walk": "img/people/gc_fairy_03_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fairy_03_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fairy_04",
+   "type": "fairy",
+   "name": "タマキ",
+   "title": "近未来のドワーフ",
+   "race": "ドワーフ",
+   "theme": "近未来",
+   "gender": "f",
+   "rarity": "R",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fairy_04_face.webp?v=4",
+    "full": "img/people/gc_fairy_04_full.webp?v=4",
+    "back": "img/people/gc_fairy_04_back.webp?v=4",
+    "walk": "img/people/gc_fairy_04_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fairy_04_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fairy_05",
+   "type": "fairy",
+   "name": "サキ",
+   "title": "島国風の竜人",
+   "race": "竜人",
+   "theme": "島国風",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fairy_05_face.webp?v=4",
+    "full": "img/people/gc_fairy_05_full.webp?v=4",
+    "back": "img/people/gc_fairy_05_back.webp?v=4",
+    "walk": "img/people/gc_fairy_05_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fairy_05_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fairy_06",
+   "type": "fairy",
+   "name": "マサト",
+   "title": "砂漠の民族衣装の人間",
+   "race": "人間",
+   "theme": "砂漠の民族衣装",
+   "gender": "m",
+   "rarity": "UR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fairy_06_face.webp?v=4",
+    "full": "img/people/gc_fairy_06_full.webp?v=4",
+    "back": "img/people/gc_fairy_06_back.webp?v=4",
+    "walk": "img/people/gc_fairy_06_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fairy_06_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fairy_07",
+   "type": "fairy",
+   "name": "ヤヨイ",
+   "title": "北欧風の鳥獣人",
+   "race": "鳥獣人",
+   "theme": "北欧風",
+   "gender": "f",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fairy_07_face.webp?v=4",
+    "full": "img/people/gc_fairy_07_full.webp?v=4",
+    "back": "img/people/gc_fairy_07_back.webp?v=4",
+    "walk": "img/people/gc_fairy_07_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fairy_07_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fairy_08",
+   "type": "fairy",
+   "name": "ハナ",
+   "title": "古代地中海風の鹿獣人",
+   "race": "鹿獣人",
+   "theme": "古代地中海風",
+   "gender": "f",
+   "rarity": "SR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fairy_08_face.webp?v=4",
+    "full": "img/people/gc_fairy_08_full.webp?v=4",
+    "back": "img/people/gc_fairy_08_back.webp?v=4",
+    "walk": "img/people/gc_fairy_08_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fairy_08_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fairy_09",
+   "type": "fairy",
+   "name": "ユウキ",
+   "title": "西洋冒険者の蜥蜴人",
+   "race": "蜥蜴人",
+   "theme": "西洋冒険者",
+   "gender": "m",
+   "rarity": "SSR",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fairy_09_face.webp?v=4",
+    "full": "img/people/gc_fairy_09_full.webp?v=4",
+    "back": "img/people/gc_fairy_09_back.webp?v=4",
+    "walk": "img/people/gc_fairy_09_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fairy_09_foe.webp?v=4",
+    "foeFlip": false
+   }
+  },
+  {
+   "id": "gc_fairy_10",
+   "type": "fairy",
+   "name": "リョウ",
+   "title": "南アジア風の両生人",
+   "race": "両生人",
+   "theme": "南アジア風",
+   "gender": "m",
+   "rarity": "N",
+   "portrait": {
+    "seed": 0,
+    "image": "img/people/gc_fairy_10_face.webp?v=4",
+    "full": "img/people/gc_fairy_10_full.webp?v=4",
+    "back": "img/people/gc_fairy_10_back.webp?v=4",
+    "walk": "img/people/gc_fairy_10_walk.webp?v=4",
+    "walkCell": [
+     64,
+     88
+    ],
+    "foe": "img/people/gc_fairy_10_foe.webp?v=4",
+    "foeFlip": false
+   }
+  }
+ ],
  "online": {
   "provider": "supabase",
   "url": "https://bmzgmfznxfvzvhojsbnr.supabase.co",

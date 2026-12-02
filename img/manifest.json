@@ -1345,6 +1345,2166 @@
     88
    ]
   },
+  "gc_normal_01": {
+   "foe": "img/people/gc_normal_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_normal_01_full.webp",
+   "back": "img/people/gc_normal_01_back.webp",
+   "face": "img/people/gc_normal_01_face.webp",
+   "walk": "img/people/gc_normal_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_normal_02": {
+   "foe": "img/people/gc_normal_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_normal_02_full.webp",
+   "back": "img/people/gc_normal_02_back.webp",
+   "face": "img/people/gc_normal_02_face.webp",
+   "walk": "img/people/gc_normal_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_normal_03": {
+   "foe": "img/people/gc_normal_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_normal_03_full.webp",
+   "back": "img/people/gc_normal_03_back.webp",
+   "face": "img/people/gc_normal_03_face.webp",
+   "walk": "img/people/gc_normal_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_normal_04": {
+   "foe": "img/people/gc_normal_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_normal_04_full.webp",
+   "back": "img/people/gc_normal_04_back.webp",
+   "face": "img/people/gc_normal_04_face.webp",
+   "walk": "img/people/gc_normal_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_normal_05": {
+   "foe": "img/people/gc_normal_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_normal_05_full.webp",
+   "back": "img/people/gc_normal_05_back.webp",
+   "face": "img/people/gc_normal_05_face.webp",
+   "walk": "img/people/gc_normal_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_normal_06": {
+   "foe": "img/people/gc_normal_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_normal_06_full.webp",
+   "back": "img/people/gc_normal_06_back.webp",
+   "face": "img/people/gc_normal_06_face.webp",
+   "walk": "img/people/gc_normal_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_normal_07": {
+   "foe": "img/people/gc_normal_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_normal_07_full.webp",
+   "back": "img/people/gc_normal_07_back.webp",
+   "face": "img/people/gc_normal_07_face.webp",
+   "walk": "img/people/gc_normal_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_normal_08": {
+   "foe": "img/people/gc_normal_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_normal_08_full.webp",
+   "back": "img/people/gc_normal_08_back.webp",
+   "face": "img/people/gc_normal_08_face.webp",
+   "walk": "img/people/gc_normal_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_normal_09": {
+   "foe": "img/people/gc_normal_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_normal_09_full.webp",
+   "back": "img/people/gc_normal_09_back.webp",
+   "face": "img/people/gc_normal_09_face.webp",
+   "walk": "img/people/gc_normal_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_normal_10": {
+   "foe": "img/people/gc_normal_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_normal_10_full.webp",
+   "back": "img/people/gc_normal_10_back.webp",
+   "face": "img/people/gc_normal_10_face.webp",
+   "walk": "img/people/gc_normal_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fire_01": {
+   "foe": "img/people/gc_fire_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fire_01_full.webp",
+   "back": "img/people/gc_fire_01_back.webp",
+   "face": "img/people/gc_fire_01_face.webp",
+   "walk": "img/people/gc_fire_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fire_02": {
+   "foe": "img/people/gc_fire_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fire_02_full.webp",
+   "back": "img/people/gc_fire_02_back.webp",
+   "face": "img/people/gc_fire_02_face.webp",
+   "walk": "img/people/gc_fire_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fire_03": {
+   "foe": "img/people/gc_fire_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fire_03_full.webp",
+   "back": "img/people/gc_fire_03_back.webp",
+   "face": "img/people/gc_fire_03_face.webp",
+   "walk": "img/people/gc_fire_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fire_04": {
+   "foe": "img/people/gc_fire_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fire_04_full.webp",
+   "back": "img/people/gc_fire_04_back.webp",
+   "face": "img/people/gc_fire_04_face.webp",
+   "walk": "img/people/gc_fire_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fire_05": {
+   "foe": "img/people/gc_fire_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fire_05_full.webp",
+   "back": "img/people/gc_fire_05_back.webp",
+   "face": "img/people/gc_fire_05_face.webp",
+   "walk": "img/people/gc_fire_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fire_06": {
+   "foe": "img/people/gc_fire_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fire_06_full.webp",
+   "back": "img/people/gc_fire_06_back.webp",
+   "face": "img/people/gc_fire_06_face.webp",
+   "walk": "img/people/gc_fire_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fire_07": {
+   "foe": "img/people/gc_fire_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fire_07_full.webp",
+   "back": "img/people/gc_fire_07_back.webp",
+   "face": "img/people/gc_fire_07_face.webp",
+   "walk": "img/people/gc_fire_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fire_08": {
+   "foe": "img/people/gc_fire_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fire_08_full.webp",
+   "back": "img/people/gc_fire_08_back.webp",
+   "face": "img/people/gc_fire_08_face.webp",
+   "walk": "img/people/gc_fire_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fire_09": {
+   "foe": "img/people/gc_fire_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fire_09_full.webp",
+   "back": "img/people/gc_fire_09_back.webp",
+   "face": "img/people/gc_fire_09_face.webp",
+   "walk": "img/people/gc_fire_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fire_10": {
+   "foe": "img/people/gc_fire_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fire_10_full.webp",
+   "back": "img/people/gc_fire_10_back.webp",
+   "face": "img/people/gc_fire_10_face.webp",
+   "walk": "img/people/gc_fire_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_water_01": {
+   "foe": "img/people/gc_water_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_water_01_full.webp",
+   "back": "img/people/gc_water_01_back.webp",
+   "face": "img/people/gc_water_01_face.webp",
+   "walk": "img/people/gc_water_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_water_02": {
+   "foe": "img/people/gc_water_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_water_02_full.webp",
+   "back": "img/people/gc_water_02_back.webp",
+   "face": "img/people/gc_water_02_face.webp",
+   "walk": "img/people/gc_water_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_water_03": {
+   "foe": "img/people/gc_water_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_water_03_full.webp",
+   "back": "img/people/gc_water_03_back.webp",
+   "face": "img/people/gc_water_03_face.webp",
+   "walk": "img/people/gc_water_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_water_04": {
+   "foe": "img/people/gc_water_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_water_04_full.webp",
+   "back": "img/people/gc_water_04_back.webp",
+   "face": "img/people/gc_water_04_face.webp",
+   "walk": "img/people/gc_water_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_water_05": {
+   "foe": "img/people/gc_water_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_water_05_full.webp",
+   "back": "img/people/gc_water_05_back.webp",
+   "face": "img/people/gc_water_05_face.webp",
+   "walk": "img/people/gc_water_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_water_06": {
+   "foe": "img/people/gc_water_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_water_06_full.webp",
+   "back": "img/people/gc_water_06_back.webp",
+   "face": "img/people/gc_water_06_face.webp",
+   "walk": "img/people/gc_water_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_water_07": {
+   "foe": "img/people/gc_water_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_water_07_full.webp",
+   "back": "img/people/gc_water_07_back.webp",
+   "face": "img/people/gc_water_07_face.webp",
+   "walk": "img/people/gc_water_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_water_08": {
+   "foe": "img/people/gc_water_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_water_08_full.webp",
+   "back": "img/people/gc_water_08_back.webp",
+   "face": "img/people/gc_water_08_face.webp",
+   "walk": "img/people/gc_water_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_water_09": {
+   "foe": "img/people/gc_water_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_water_09_full.webp",
+   "back": "img/people/gc_water_09_back.webp",
+   "face": "img/people/gc_water_09_face.webp",
+   "walk": "img/people/gc_water_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_water_10": {
+   "foe": "img/people/gc_water_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_water_10_full.webp",
+   "back": "img/people/gc_water_10_back.webp",
+   "face": "img/people/gc_water_10_face.webp",
+   "walk": "img/people/gc_water_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_electric_01": {
+   "foe": "img/people/gc_electric_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_electric_01_full.webp",
+   "back": "img/people/gc_electric_01_back.webp",
+   "face": "img/people/gc_electric_01_face.webp",
+   "walk": "img/people/gc_electric_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_electric_02": {
+   "foe": "img/people/gc_electric_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_electric_02_full.webp",
+   "back": "img/people/gc_electric_02_back.webp",
+   "face": "img/people/gc_electric_02_face.webp",
+   "walk": "img/people/gc_electric_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_electric_03": {
+   "foe": "img/people/gc_electric_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_electric_03_full.webp",
+   "back": "img/people/gc_electric_03_back.webp",
+   "face": "img/people/gc_electric_03_face.webp",
+   "walk": "img/people/gc_electric_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_electric_04": {
+   "foe": "img/people/gc_electric_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_electric_04_full.webp",
+   "back": "img/people/gc_electric_04_back.webp",
+   "face": "img/people/gc_electric_04_face.webp",
+   "walk": "img/people/gc_electric_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_electric_05": {
+   "foe": "img/people/gc_electric_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_electric_05_full.webp",
+   "back": "img/people/gc_electric_05_back.webp",
+   "face": "img/people/gc_electric_05_face.webp",
+   "walk": "img/people/gc_electric_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_electric_06": {
+   "foe": "img/people/gc_electric_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_electric_06_full.webp",
+   "back": "img/people/gc_electric_06_back.webp",
+   "face": "img/people/gc_electric_06_face.webp",
+   "walk": "img/people/gc_electric_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_electric_07": {
+   "foe": "img/people/gc_electric_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_electric_07_full.webp",
+   "back": "img/people/gc_electric_07_back.webp",
+   "face": "img/people/gc_electric_07_face.webp",
+   "walk": "img/people/gc_electric_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_electric_08": {
+   "foe": "img/people/gc_electric_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_electric_08_full.webp",
+   "back": "img/people/gc_electric_08_back.webp",
+   "face": "img/people/gc_electric_08_face.webp",
+   "walk": "img/people/gc_electric_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_electric_09": {
+   "foe": "img/people/gc_electric_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_electric_09_full.webp",
+   "back": "img/people/gc_electric_09_back.webp",
+   "face": "img/people/gc_electric_09_face.webp",
+   "walk": "img/people/gc_electric_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_electric_10": {
+   "foe": "img/people/gc_electric_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_electric_10_full.webp",
+   "back": "img/people/gc_electric_10_back.webp",
+   "face": "img/people/gc_electric_10_face.webp",
+   "walk": "img/people/gc_electric_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_grass_01": {
+   "foe": "img/people/gc_grass_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_grass_01_full.webp",
+   "back": "img/people/gc_grass_01_back.webp",
+   "face": "img/people/gc_grass_01_face.webp",
+   "walk": "img/people/gc_grass_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_grass_02": {
+   "foe": "img/people/gc_grass_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_grass_02_full.webp",
+   "back": "img/people/gc_grass_02_back.webp",
+   "face": "img/people/gc_grass_02_face.webp",
+   "walk": "img/people/gc_grass_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_grass_03": {
+   "foe": "img/people/gc_grass_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_grass_03_full.webp",
+   "back": "img/people/gc_grass_03_back.webp",
+   "face": "img/people/gc_grass_03_face.webp",
+   "walk": "img/people/gc_grass_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_grass_04": {
+   "foe": "img/people/gc_grass_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_grass_04_full.webp",
+   "back": "img/people/gc_grass_04_back.webp",
+   "face": "img/people/gc_grass_04_face.webp",
+   "walk": "img/people/gc_grass_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_grass_05": {
+   "foe": "img/people/gc_grass_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_grass_05_full.webp",
+   "back": "img/people/gc_grass_05_back.webp",
+   "face": "img/people/gc_grass_05_face.webp",
+   "walk": "img/people/gc_grass_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_grass_06": {
+   "foe": "img/people/gc_grass_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_grass_06_full.webp",
+   "back": "img/people/gc_grass_06_back.webp",
+   "face": "img/people/gc_grass_06_face.webp",
+   "walk": "img/people/gc_grass_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_grass_07": {
+   "foe": "img/people/gc_grass_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_grass_07_full.webp",
+   "back": "img/people/gc_grass_07_back.webp",
+   "face": "img/people/gc_grass_07_face.webp",
+   "walk": "img/people/gc_grass_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_grass_08": {
+   "foe": "img/people/gc_grass_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_grass_08_full.webp",
+   "back": "img/people/gc_grass_08_back.webp",
+   "face": "img/people/gc_grass_08_face.webp",
+   "walk": "img/people/gc_grass_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_grass_09": {
+   "foe": "img/people/gc_grass_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_grass_09_full.webp",
+   "back": "img/people/gc_grass_09_back.webp",
+   "face": "img/people/gc_grass_09_face.webp",
+   "walk": "img/people/gc_grass_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_grass_10": {
+   "foe": "img/people/gc_grass_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_grass_10_full.webp",
+   "back": "img/people/gc_grass_10_back.webp",
+   "face": "img/people/gc_grass_10_face.webp",
+   "walk": "img/people/gc_grass_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ice_01": {
+   "foe": "img/people/gc_ice_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ice_01_full.webp",
+   "back": "img/people/gc_ice_01_back.webp",
+   "face": "img/people/gc_ice_01_face.webp",
+   "walk": "img/people/gc_ice_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ice_02": {
+   "foe": "img/people/gc_ice_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ice_02_full.webp",
+   "back": "img/people/gc_ice_02_back.webp",
+   "face": "img/people/gc_ice_02_face.webp",
+   "walk": "img/people/gc_ice_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ice_03": {
+   "foe": "img/people/gc_ice_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ice_03_full.webp",
+   "back": "img/people/gc_ice_03_back.webp",
+   "face": "img/people/gc_ice_03_face.webp",
+   "walk": "img/people/gc_ice_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ice_04": {
+   "foe": "img/people/gc_ice_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ice_04_full.webp",
+   "back": "img/people/gc_ice_04_back.webp",
+   "face": "img/people/gc_ice_04_face.webp",
+   "walk": "img/people/gc_ice_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ice_05": {
+   "foe": "img/people/gc_ice_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ice_05_full.webp",
+   "back": "img/people/gc_ice_05_back.webp",
+   "face": "img/people/gc_ice_05_face.webp",
+   "walk": "img/people/gc_ice_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ice_06": {
+   "foe": "img/people/gc_ice_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ice_06_full.webp",
+   "back": "img/people/gc_ice_06_back.webp",
+   "face": "img/people/gc_ice_06_face.webp",
+   "walk": "img/people/gc_ice_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ice_07": {
+   "foe": "img/people/gc_ice_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ice_07_full.webp",
+   "back": "img/people/gc_ice_07_back.webp",
+   "face": "img/people/gc_ice_07_face.webp",
+   "walk": "img/people/gc_ice_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ice_08": {
+   "foe": "img/people/gc_ice_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ice_08_full.webp",
+   "back": "img/people/gc_ice_08_back.webp",
+   "face": "img/people/gc_ice_08_face.webp",
+   "walk": "img/people/gc_ice_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ice_09": {
+   "foe": "img/people/gc_ice_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ice_09_full.webp",
+   "back": "img/people/gc_ice_09_back.webp",
+   "face": "img/people/gc_ice_09_face.webp",
+   "walk": "img/people/gc_ice_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ice_10": {
+   "foe": "img/people/gc_ice_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ice_10_full.webp",
+   "back": "img/people/gc_ice_10_back.webp",
+   "face": "img/people/gc_ice_10_face.webp",
+   "walk": "img/people/gc_ice_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fighting_01": {
+   "foe": "img/people/gc_fighting_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fighting_01_full.webp",
+   "back": "img/people/gc_fighting_01_back.webp",
+   "face": "img/people/gc_fighting_01_face.webp",
+   "walk": "img/people/gc_fighting_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fighting_02": {
+   "foe": "img/people/gc_fighting_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fighting_02_full.webp",
+   "back": "img/people/gc_fighting_02_back.webp",
+   "face": "img/people/gc_fighting_02_face.webp",
+   "walk": "img/people/gc_fighting_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fighting_03": {
+   "foe": "img/people/gc_fighting_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fighting_03_full.webp",
+   "back": "img/people/gc_fighting_03_back.webp",
+   "face": "img/people/gc_fighting_03_face.webp",
+   "walk": "img/people/gc_fighting_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fighting_04": {
+   "foe": "img/people/gc_fighting_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fighting_04_full.webp",
+   "back": "img/people/gc_fighting_04_back.webp",
+   "face": "img/people/gc_fighting_04_face.webp",
+   "walk": "img/people/gc_fighting_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fighting_05": {
+   "foe": "img/people/gc_fighting_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fighting_05_full.webp",
+   "back": "img/people/gc_fighting_05_back.webp",
+   "face": "img/people/gc_fighting_05_face.webp",
+   "walk": "img/people/gc_fighting_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fighting_06": {
+   "foe": "img/people/gc_fighting_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fighting_06_full.webp",
+   "back": "img/people/gc_fighting_06_back.webp",
+   "face": "img/people/gc_fighting_06_face.webp",
+   "walk": "img/people/gc_fighting_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fighting_07": {
+   "foe": "img/people/gc_fighting_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fighting_07_full.webp",
+   "back": "img/people/gc_fighting_07_back.webp",
+   "face": "img/people/gc_fighting_07_face.webp",
+   "walk": "img/people/gc_fighting_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fighting_08": {
+   "foe": "img/people/gc_fighting_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fighting_08_full.webp",
+   "back": "img/people/gc_fighting_08_back.webp",
+   "face": "img/people/gc_fighting_08_face.webp",
+   "walk": "img/people/gc_fighting_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fighting_09": {
+   "foe": "img/people/gc_fighting_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fighting_09_full.webp",
+   "back": "img/people/gc_fighting_09_back.webp",
+   "face": "img/people/gc_fighting_09_face.webp",
+   "walk": "img/people/gc_fighting_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fighting_10": {
+   "foe": "img/people/gc_fighting_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fighting_10_full.webp",
+   "back": "img/people/gc_fighting_10_back.webp",
+   "face": "img/people/gc_fighting_10_face.webp",
+   "walk": "img/people/gc_fighting_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_poison_01": {
+   "foe": "img/people/gc_poison_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_poison_01_full.webp",
+   "back": "img/people/gc_poison_01_back.webp",
+   "face": "img/people/gc_poison_01_face.webp",
+   "walk": "img/people/gc_poison_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_poison_02": {
+   "foe": "img/people/gc_poison_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_poison_02_full.webp",
+   "back": "img/people/gc_poison_02_back.webp",
+   "face": "img/people/gc_poison_02_face.webp",
+   "walk": "img/people/gc_poison_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_poison_03": {
+   "foe": "img/people/gc_poison_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_poison_03_full.webp",
+   "back": "img/people/gc_poison_03_back.webp",
+   "face": "img/people/gc_poison_03_face.webp",
+   "walk": "img/people/gc_poison_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_poison_04": {
+   "foe": "img/people/gc_poison_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_poison_04_full.webp",
+   "back": "img/people/gc_poison_04_back.webp",
+   "face": "img/people/gc_poison_04_face.webp",
+   "walk": "img/people/gc_poison_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_poison_05": {
+   "foe": "img/people/gc_poison_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_poison_05_full.webp",
+   "back": "img/people/gc_poison_05_back.webp",
+   "face": "img/people/gc_poison_05_face.webp",
+   "walk": "img/people/gc_poison_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_poison_06": {
+   "foe": "img/people/gc_poison_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_poison_06_full.webp",
+   "back": "img/people/gc_poison_06_back.webp",
+   "face": "img/people/gc_poison_06_face.webp",
+   "walk": "img/people/gc_poison_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_poison_07": {
+   "foe": "img/people/gc_poison_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_poison_07_full.webp",
+   "back": "img/people/gc_poison_07_back.webp",
+   "face": "img/people/gc_poison_07_face.webp",
+   "walk": "img/people/gc_poison_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_poison_08": {
+   "foe": "img/people/gc_poison_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_poison_08_full.webp",
+   "back": "img/people/gc_poison_08_back.webp",
+   "face": "img/people/gc_poison_08_face.webp",
+   "walk": "img/people/gc_poison_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_poison_09": {
+   "foe": "img/people/gc_poison_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_poison_09_full.webp",
+   "back": "img/people/gc_poison_09_back.webp",
+   "face": "img/people/gc_poison_09_face.webp",
+   "walk": "img/people/gc_poison_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_poison_10": {
+   "foe": "img/people/gc_poison_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_poison_10_full.webp",
+   "back": "img/people/gc_poison_10_back.webp",
+   "face": "img/people/gc_poison_10_face.webp",
+   "walk": "img/people/gc_poison_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ground_01": {
+   "foe": "img/people/gc_ground_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ground_01_full.webp",
+   "back": "img/people/gc_ground_01_back.webp",
+   "face": "img/people/gc_ground_01_face.webp",
+   "walk": "img/people/gc_ground_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ground_02": {
+   "foe": "img/people/gc_ground_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ground_02_full.webp",
+   "back": "img/people/gc_ground_02_back.webp",
+   "face": "img/people/gc_ground_02_face.webp",
+   "walk": "img/people/gc_ground_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ground_03": {
+   "foe": "img/people/gc_ground_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ground_03_full.webp",
+   "back": "img/people/gc_ground_03_back.webp",
+   "face": "img/people/gc_ground_03_face.webp",
+   "walk": "img/people/gc_ground_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ground_04": {
+   "foe": "img/people/gc_ground_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ground_04_full.webp",
+   "back": "img/people/gc_ground_04_back.webp",
+   "face": "img/people/gc_ground_04_face.webp",
+   "walk": "img/people/gc_ground_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ground_05": {
+   "foe": "img/people/gc_ground_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ground_05_full.webp",
+   "back": "img/people/gc_ground_05_back.webp",
+   "face": "img/people/gc_ground_05_face.webp",
+   "walk": "img/people/gc_ground_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ground_06": {
+   "foe": "img/people/gc_ground_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ground_06_full.webp",
+   "back": "img/people/gc_ground_06_back.webp",
+   "face": "img/people/gc_ground_06_face.webp",
+   "walk": "img/people/gc_ground_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ground_07": {
+   "foe": "img/people/gc_ground_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ground_07_full.webp",
+   "back": "img/people/gc_ground_07_back.webp",
+   "face": "img/people/gc_ground_07_face.webp",
+   "walk": "img/people/gc_ground_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ground_08": {
+   "foe": "img/people/gc_ground_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ground_08_full.webp",
+   "back": "img/people/gc_ground_08_back.webp",
+   "face": "img/people/gc_ground_08_face.webp",
+   "walk": "img/people/gc_ground_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ground_09": {
+   "foe": "img/people/gc_ground_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ground_09_full.webp",
+   "back": "img/people/gc_ground_09_back.webp",
+   "face": "img/people/gc_ground_09_face.webp",
+   "walk": "img/people/gc_ground_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ground_10": {
+   "foe": "img/people/gc_ground_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ground_10_full.webp",
+   "back": "img/people/gc_ground_10_back.webp",
+   "face": "img/people/gc_ground_10_face.webp",
+   "walk": "img/people/gc_ground_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_flying_01": {
+   "foe": "img/people/gc_flying_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_flying_01_full.webp",
+   "back": "img/people/gc_flying_01_back.webp",
+   "face": "img/people/gc_flying_01_face.webp",
+   "walk": "img/people/gc_flying_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_flying_02": {
+   "foe": "img/people/gc_flying_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_flying_02_full.webp",
+   "back": "img/people/gc_flying_02_back.webp",
+   "face": "img/people/gc_flying_02_face.webp",
+   "walk": "img/people/gc_flying_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_flying_03": {
+   "foe": "img/people/gc_flying_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_flying_03_full.webp",
+   "back": "img/people/gc_flying_03_back.webp",
+   "face": "img/people/gc_flying_03_face.webp",
+   "walk": "img/people/gc_flying_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_flying_04": {
+   "foe": "img/people/gc_flying_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_flying_04_full.webp",
+   "back": "img/people/gc_flying_04_back.webp",
+   "face": "img/people/gc_flying_04_face.webp",
+   "walk": "img/people/gc_flying_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_flying_05": {
+   "foe": "img/people/gc_flying_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_flying_05_full.webp",
+   "back": "img/people/gc_flying_05_back.webp",
+   "face": "img/people/gc_flying_05_face.webp",
+   "walk": "img/people/gc_flying_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_flying_06": {
+   "foe": "img/people/gc_flying_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_flying_06_full.webp",
+   "back": "img/people/gc_flying_06_back.webp",
+   "face": "img/people/gc_flying_06_face.webp",
+   "walk": "img/people/gc_flying_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_flying_07": {
+   "foe": "img/people/gc_flying_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_flying_07_full.webp",
+   "back": "img/people/gc_flying_07_back.webp",
+   "face": "img/people/gc_flying_07_face.webp",
+   "walk": "img/people/gc_flying_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_flying_08": {
+   "foe": "img/people/gc_flying_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_flying_08_full.webp",
+   "back": "img/people/gc_flying_08_back.webp",
+   "face": "img/people/gc_flying_08_face.webp",
+   "walk": "img/people/gc_flying_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_flying_09": {
+   "foe": "img/people/gc_flying_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_flying_09_full.webp",
+   "back": "img/people/gc_flying_09_back.webp",
+   "face": "img/people/gc_flying_09_face.webp",
+   "walk": "img/people/gc_flying_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_flying_10": {
+   "foe": "img/people/gc_flying_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_flying_10_full.webp",
+   "back": "img/people/gc_flying_10_back.webp",
+   "face": "img/people/gc_flying_10_face.webp",
+   "walk": "img/people/gc_flying_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_psychic_01": {
+   "foe": "img/people/gc_psychic_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_psychic_01_full.webp",
+   "back": "img/people/gc_psychic_01_back.webp",
+   "face": "img/people/gc_psychic_01_face.webp",
+   "walk": "img/people/gc_psychic_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_psychic_02": {
+   "foe": "img/people/gc_psychic_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_psychic_02_full.webp",
+   "back": "img/people/gc_psychic_02_back.webp",
+   "face": "img/people/gc_psychic_02_face.webp",
+   "walk": "img/people/gc_psychic_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_psychic_03": {
+   "foe": "img/people/gc_psychic_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_psychic_03_full.webp",
+   "back": "img/people/gc_psychic_03_back.webp",
+   "face": "img/people/gc_psychic_03_face.webp",
+   "walk": "img/people/gc_psychic_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_psychic_04": {
+   "foe": "img/people/gc_psychic_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_psychic_04_full.webp",
+   "back": "img/people/gc_psychic_04_back.webp",
+   "face": "img/people/gc_psychic_04_face.webp",
+   "walk": "img/people/gc_psychic_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_psychic_05": {
+   "foe": "img/people/gc_psychic_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_psychic_05_full.webp",
+   "back": "img/people/gc_psychic_05_back.webp",
+   "face": "img/people/gc_psychic_05_face.webp",
+   "walk": "img/people/gc_psychic_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_psychic_06": {
+   "foe": "img/people/gc_psychic_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_psychic_06_full.webp",
+   "back": "img/people/gc_psychic_06_back.webp",
+   "face": "img/people/gc_psychic_06_face.webp",
+   "walk": "img/people/gc_psychic_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_psychic_07": {
+   "foe": "img/people/gc_psychic_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_psychic_07_full.webp",
+   "back": "img/people/gc_psychic_07_back.webp",
+   "face": "img/people/gc_psychic_07_face.webp",
+   "walk": "img/people/gc_psychic_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_psychic_08": {
+   "foe": "img/people/gc_psychic_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_psychic_08_full.webp",
+   "back": "img/people/gc_psychic_08_back.webp",
+   "face": "img/people/gc_psychic_08_face.webp",
+   "walk": "img/people/gc_psychic_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_psychic_09": {
+   "foe": "img/people/gc_psychic_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_psychic_09_full.webp",
+   "back": "img/people/gc_psychic_09_back.webp",
+   "face": "img/people/gc_psychic_09_face.webp",
+   "walk": "img/people/gc_psychic_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_psychic_10": {
+   "foe": "img/people/gc_psychic_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_psychic_10_full.webp",
+   "back": "img/people/gc_psychic_10_back.webp",
+   "face": "img/people/gc_psychic_10_face.webp",
+   "walk": "img/people/gc_psychic_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_bug_01": {
+   "foe": "img/people/gc_bug_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_bug_01_full.webp",
+   "back": "img/people/gc_bug_01_back.webp",
+   "face": "img/people/gc_bug_01_face.webp",
+   "walk": "img/people/gc_bug_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_bug_02": {
+   "foe": "img/people/gc_bug_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_bug_02_full.webp",
+   "back": "img/people/gc_bug_02_back.webp",
+   "face": "img/people/gc_bug_02_face.webp",
+   "walk": "img/people/gc_bug_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_bug_03": {
+   "foe": "img/people/gc_bug_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_bug_03_full.webp",
+   "back": "img/people/gc_bug_03_back.webp",
+   "face": "img/people/gc_bug_03_face.webp",
+   "walk": "img/people/gc_bug_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_bug_04": {
+   "foe": "img/people/gc_bug_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_bug_04_full.webp",
+   "back": "img/people/gc_bug_04_back.webp",
+   "face": "img/people/gc_bug_04_face.webp",
+   "walk": "img/people/gc_bug_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_bug_05": {
+   "foe": "img/people/gc_bug_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_bug_05_full.webp",
+   "back": "img/people/gc_bug_05_back.webp",
+   "face": "img/people/gc_bug_05_face.webp",
+   "walk": "img/people/gc_bug_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_bug_06": {
+   "foe": "img/people/gc_bug_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_bug_06_full.webp",
+   "back": "img/people/gc_bug_06_back.webp",
+   "face": "img/people/gc_bug_06_face.webp",
+   "walk": "img/people/gc_bug_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_bug_07": {
+   "foe": "img/people/gc_bug_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_bug_07_full.webp",
+   "back": "img/people/gc_bug_07_back.webp",
+   "face": "img/people/gc_bug_07_face.webp",
+   "walk": "img/people/gc_bug_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_bug_08": {
+   "foe": "img/people/gc_bug_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_bug_08_full.webp",
+   "back": "img/people/gc_bug_08_back.webp",
+   "face": "img/people/gc_bug_08_face.webp",
+   "walk": "img/people/gc_bug_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_bug_09": {
+   "foe": "img/people/gc_bug_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_bug_09_full.webp",
+   "back": "img/people/gc_bug_09_back.webp",
+   "face": "img/people/gc_bug_09_face.webp",
+   "walk": "img/people/gc_bug_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_bug_10": {
+   "foe": "img/people/gc_bug_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_bug_10_full.webp",
+   "back": "img/people/gc_bug_10_back.webp",
+   "face": "img/people/gc_bug_10_face.webp",
+   "walk": "img/people/gc_bug_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_rock_01": {
+   "foe": "img/people/gc_rock_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_rock_01_full.webp",
+   "back": "img/people/gc_rock_01_back.webp",
+   "face": "img/people/gc_rock_01_face.webp",
+   "walk": "img/people/gc_rock_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_rock_02": {
+   "foe": "img/people/gc_rock_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_rock_02_full.webp",
+   "back": "img/people/gc_rock_02_back.webp",
+   "face": "img/people/gc_rock_02_face.webp",
+   "walk": "img/people/gc_rock_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_rock_03": {
+   "foe": "img/people/gc_rock_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_rock_03_full.webp",
+   "back": "img/people/gc_rock_03_back.webp",
+   "face": "img/people/gc_rock_03_face.webp",
+   "walk": "img/people/gc_rock_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_rock_04": {
+   "foe": "img/people/gc_rock_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_rock_04_full.webp",
+   "back": "img/people/gc_rock_04_back.webp",
+   "face": "img/people/gc_rock_04_face.webp",
+   "walk": "img/people/gc_rock_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_rock_05": {
+   "foe": "img/people/gc_rock_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_rock_05_full.webp",
+   "back": "img/people/gc_rock_05_back.webp",
+   "face": "img/people/gc_rock_05_face.webp",
+   "walk": "img/people/gc_rock_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_rock_06": {
+   "foe": "img/people/gc_rock_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_rock_06_full.webp",
+   "back": "img/people/gc_rock_06_back.webp",
+   "face": "img/people/gc_rock_06_face.webp",
+   "walk": "img/people/gc_rock_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_rock_07": {
+   "foe": "img/people/gc_rock_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_rock_07_full.webp",
+   "back": "img/people/gc_rock_07_back.webp",
+   "face": "img/people/gc_rock_07_face.webp",
+   "walk": "img/people/gc_rock_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_rock_08": {
+   "foe": "img/people/gc_rock_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_rock_08_full.webp",
+   "back": "img/people/gc_rock_08_back.webp",
+   "face": "img/people/gc_rock_08_face.webp",
+   "walk": "img/people/gc_rock_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_rock_09": {
+   "foe": "img/people/gc_rock_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_rock_09_full.webp",
+   "back": "img/people/gc_rock_09_back.webp",
+   "face": "img/people/gc_rock_09_face.webp",
+   "walk": "img/people/gc_rock_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_rock_10": {
+   "foe": "img/people/gc_rock_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_rock_10_full.webp",
+   "back": "img/people/gc_rock_10_back.webp",
+   "face": "img/people/gc_rock_10_face.webp",
+   "walk": "img/people/gc_rock_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ghost_01": {
+   "foe": "img/people/gc_ghost_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ghost_01_full.webp",
+   "back": "img/people/gc_ghost_01_back.webp",
+   "face": "img/people/gc_ghost_01_face.webp",
+   "walk": "img/people/gc_ghost_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ghost_02": {
+   "foe": "img/people/gc_ghost_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ghost_02_full.webp",
+   "back": "img/people/gc_ghost_02_back.webp",
+   "face": "img/people/gc_ghost_02_face.webp",
+   "walk": "img/people/gc_ghost_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ghost_03": {
+   "foe": "img/people/gc_ghost_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ghost_03_full.webp",
+   "back": "img/people/gc_ghost_03_back.webp",
+   "face": "img/people/gc_ghost_03_face.webp",
+   "walk": "img/people/gc_ghost_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ghost_04": {
+   "foe": "img/people/gc_ghost_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ghost_04_full.webp",
+   "back": "img/people/gc_ghost_04_back.webp",
+   "face": "img/people/gc_ghost_04_face.webp",
+   "walk": "img/people/gc_ghost_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ghost_05": {
+   "foe": "img/people/gc_ghost_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ghost_05_full.webp",
+   "back": "img/people/gc_ghost_05_back.webp",
+   "face": "img/people/gc_ghost_05_face.webp",
+   "walk": "img/people/gc_ghost_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ghost_06": {
+   "foe": "img/people/gc_ghost_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ghost_06_full.webp",
+   "back": "img/people/gc_ghost_06_back.webp",
+   "face": "img/people/gc_ghost_06_face.webp",
+   "walk": "img/people/gc_ghost_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ghost_07": {
+   "foe": "img/people/gc_ghost_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ghost_07_full.webp",
+   "back": "img/people/gc_ghost_07_back.webp",
+   "face": "img/people/gc_ghost_07_face.webp",
+   "walk": "img/people/gc_ghost_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ghost_08": {
+   "foe": "img/people/gc_ghost_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ghost_08_full.webp",
+   "back": "img/people/gc_ghost_08_back.webp",
+   "face": "img/people/gc_ghost_08_face.webp",
+   "walk": "img/people/gc_ghost_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ghost_09": {
+   "foe": "img/people/gc_ghost_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ghost_09_full.webp",
+   "back": "img/people/gc_ghost_09_back.webp",
+   "face": "img/people/gc_ghost_09_face.webp",
+   "walk": "img/people/gc_ghost_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_ghost_10": {
+   "foe": "img/people/gc_ghost_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_ghost_10_full.webp",
+   "back": "img/people/gc_ghost_10_back.webp",
+   "face": "img/people/gc_ghost_10_face.webp",
+   "walk": "img/people/gc_ghost_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dragon_01": {
+   "foe": "img/people/gc_dragon_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dragon_01_full.webp",
+   "back": "img/people/gc_dragon_01_back.webp",
+   "face": "img/people/gc_dragon_01_face.webp",
+   "walk": "img/people/gc_dragon_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dragon_02": {
+   "foe": "img/people/gc_dragon_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dragon_02_full.webp",
+   "back": "img/people/gc_dragon_02_back.webp",
+   "face": "img/people/gc_dragon_02_face.webp",
+   "walk": "img/people/gc_dragon_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dragon_03": {
+   "foe": "img/people/gc_dragon_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dragon_03_full.webp",
+   "back": "img/people/gc_dragon_03_back.webp",
+   "face": "img/people/gc_dragon_03_face.webp",
+   "walk": "img/people/gc_dragon_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dragon_04": {
+   "foe": "img/people/gc_dragon_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dragon_04_full.webp",
+   "back": "img/people/gc_dragon_04_back.webp",
+   "face": "img/people/gc_dragon_04_face.webp",
+   "walk": "img/people/gc_dragon_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dragon_05": {
+   "foe": "img/people/gc_dragon_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dragon_05_full.webp",
+   "back": "img/people/gc_dragon_05_back.webp",
+   "face": "img/people/gc_dragon_05_face.webp",
+   "walk": "img/people/gc_dragon_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dragon_06": {
+   "foe": "img/people/gc_dragon_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dragon_06_full.webp",
+   "back": "img/people/gc_dragon_06_back.webp",
+   "face": "img/people/gc_dragon_06_face.webp",
+   "walk": "img/people/gc_dragon_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dragon_07": {
+   "foe": "img/people/gc_dragon_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dragon_07_full.webp",
+   "back": "img/people/gc_dragon_07_back.webp",
+   "face": "img/people/gc_dragon_07_face.webp",
+   "walk": "img/people/gc_dragon_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dragon_08": {
+   "foe": "img/people/gc_dragon_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dragon_08_full.webp",
+   "back": "img/people/gc_dragon_08_back.webp",
+   "face": "img/people/gc_dragon_08_face.webp",
+   "walk": "img/people/gc_dragon_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dragon_09": {
+   "foe": "img/people/gc_dragon_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dragon_09_full.webp",
+   "back": "img/people/gc_dragon_09_back.webp",
+   "face": "img/people/gc_dragon_09_face.webp",
+   "walk": "img/people/gc_dragon_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dragon_10": {
+   "foe": "img/people/gc_dragon_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dragon_10_full.webp",
+   "back": "img/people/gc_dragon_10_back.webp",
+   "face": "img/people/gc_dragon_10_face.webp",
+   "walk": "img/people/gc_dragon_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dark_01": {
+   "foe": "img/people/gc_dark_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dark_01_full.webp",
+   "back": "img/people/gc_dark_01_back.webp",
+   "face": "img/people/gc_dark_01_face.webp",
+   "walk": "img/people/gc_dark_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dark_02": {
+   "foe": "img/people/gc_dark_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dark_02_full.webp",
+   "back": "img/people/gc_dark_02_back.webp",
+   "face": "img/people/gc_dark_02_face.webp",
+   "walk": "img/people/gc_dark_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dark_03": {
+   "foe": "img/people/gc_dark_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dark_03_full.webp",
+   "back": "img/people/gc_dark_03_back.webp",
+   "face": "img/people/gc_dark_03_face.webp",
+   "walk": "img/people/gc_dark_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dark_04": {
+   "foe": "img/people/gc_dark_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dark_04_full.webp",
+   "back": "img/people/gc_dark_04_back.webp",
+   "face": "img/people/gc_dark_04_face.webp",
+   "walk": "img/people/gc_dark_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dark_05": {
+   "foe": "img/people/gc_dark_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dark_05_full.webp",
+   "back": "img/people/gc_dark_05_back.webp",
+   "face": "img/people/gc_dark_05_face.webp",
+   "walk": "img/people/gc_dark_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dark_06": {
+   "foe": "img/people/gc_dark_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dark_06_full.webp",
+   "back": "img/people/gc_dark_06_back.webp",
+   "face": "img/people/gc_dark_06_face.webp",
+   "walk": "img/people/gc_dark_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dark_07": {
+   "foe": "img/people/gc_dark_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dark_07_full.webp",
+   "back": "img/people/gc_dark_07_back.webp",
+   "face": "img/people/gc_dark_07_face.webp",
+   "walk": "img/people/gc_dark_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dark_08": {
+   "foe": "img/people/gc_dark_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dark_08_full.webp",
+   "back": "img/people/gc_dark_08_back.webp",
+   "face": "img/people/gc_dark_08_face.webp",
+   "walk": "img/people/gc_dark_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dark_09": {
+   "foe": "img/people/gc_dark_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dark_09_full.webp",
+   "back": "img/people/gc_dark_09_back.webp",
+   "face": "img/people/gc_dark_09_face.webp",
+   "walk": "img/people/gc_dark_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_dark_10": {
+   "foe": "img/people/gc_dark_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_dark_10_full.webp",
+   "back": "img/people/gc_dark_10_back.webp",
+   "face": "img/people/gc_dark_10_face.webp",
+   "walk": "img/people/gc_dark_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_steel_01": {
+   "foe": "img/people/gc_steel_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_steel_01_full.webp",
+   "back": "img/people/gc_steel_01_back.webp",
+   "face": "img/people/gc_steel_01_face.webp",
+   "walk": "img/people/gc_steel_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_steel_02": {
+   "foe": "img/people/gc_steel_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_steel_02_full.webp",
+   "back": "img/people/gc_steel_02_back.webp",
+   "face": "img/people/gc_steel_02_face.webp",
+   "walk": "img/people/gc_steel_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_steel_03": {
+   "foe": "img/people/gc_steel_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_steel_03_full.webp",
+   "back": "img/people/gc_steel_03_back.webp",
+   "face": "img/people/gc_steel_03_face.webp",
+   "walk": "img/people/gc_steel_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_steel_04": {
+   "foe": "img/people/gc_steel_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_steel_04_full.webp",
+   "back": "img/people/gc_steel_04_back.webp",
+   "face": "img/people/gc_steel_04_face.webp",
+   "walk": "img/people/gc_steel_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_steel_05": {
+   "foe": "img/people/gc_steel_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_steel_05_full.webp",
+   "back": "img/people/gc_steel_05_back.webp",
+   "face": "img/people/gc_steel_05_face.webp",
+   "walk": "img/people/gc_steel_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_steel_06": {
+   "foe": "img/people/gc_steel_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_steel_06_full.webp",
+   "back": "img/people/gc_steel_06_back.webp",
+   "face": "img/people/gc_steel_06_face.webp",
+   "walk": "img/people/gc_steel_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_steel_07": {
+   "foe": "img/people/gc_steel_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_steel_07_full.webp",
+   "back": "img/people/gc_steel_07_back.webp",
+   "face": "img/people/gc_steel_07_face.webp",
+   "walk": "img/people/gc_steel_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_steel_08": {
+   "foe": "img/people/gc_steel_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_steel_08_full.webp",
+   "back": "img/people/gc_steel_08_back.webp",
+   "face": "img/people/gc_steel_08_face.webp",
+   "walk": "img/people/gc_steel_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_steel_09": {
+   "foe": "img/people/gc_steel_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_steel_09_full.webp",
+   "back": "img/people/gc_steel_09_back.webp",
+   "face": "img/people/gc_steel_09_face.webp",
+   "walk": "img/people/gc_steel_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_steel_10": {
+   "foe": "img/people/gc_steel_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_steel_10_full.webp",
+   "back": "img/people/gc_steel_10_back.webp",
+   "face": "img/people/gc_steel_10_face.webp",
+   "walk": "img/people/gc_steel_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fairy_01": {
+   "foe": "img/people/gc_fairy_01_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fairy_01_full.webp",
+   "back": "img/people/gc_fairy_01_back.webp",
+   "face": "img/people/gc_fairy_01_face.webp",
+   "walk": "img/people/gc_fairy_01_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fairy_02": {
+   "foe": "img/people/gc_fairy_02_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fairy_02_full.webp",
+   "back": "img/people/gc_fairy_02_back.webp",
+   "face": "img/people/gc_fairy_02_face.webp",
+   "walk": "img/people/gc_fairy_02_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fairy_03": {
+   "foe": "img/people/gc_fairy_03_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fairy_03_full.webp",
+   "back": "img/people/gc_fairy_03_back.webp",
+   "face": "img/people/gc_fairy_03_face.webp",
+   "walk": "img/people/gc_fairy_03_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fairy_04": {
+   "foe": "img/people/gc_fairy_04_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fairy_04_full.webp",
+   "back": "img/people/gc_fairy_04_back.webp",
+   "face": "img/people/gc_fairy_04_face.webp",
+   "walk": "img/people/gc_fairy_04_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fairy_05": {
+   "foe": "img/people/gc_fairy_05_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fairy_05_full.webp",
+   "back": "img/people/gc_fairy_05_back.webp",
+   "face": "img/people/gc_fairy_05_face.webp",
+   "walk": "img/people/gc_fairy_05_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fairy_06": {
+   "foe": "img/people/gc_fairy_06_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fairy_06_full.webp",
+   "back": "img/people/gc_fairy_06_back.webp",
+   "face": "img/people/gc_fairy_06_face.webp",
+   "walk": "img/people/gc_fairy_06_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fairy_07": {
+   "foe": "img/people/gc_fairy_07_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fairy_07_full.webp",
+   "back": "img/people/gc_fairy_07_back.webp",
+   "face": "img/people/gc_fairy_07_face.webp",
+   "walk": "img/people/gc_fairy_07_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fairy_08": {
+   "foe": "img/people/gc_fairy_08_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fairy_08_full.webp",
+   "back": "img/people/gc_fairy_08_back.webp",
+   "face": "img/people/gc_fairy_08_face.webp",
+   "walk": "img/people/gc_fairy_08_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fairy_09": {
+   "foe": "img/people/gc_fairy_09_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fairy_09_full.webp",
+   "back": "img/people/gc_fairy_09_back.webp",
+   "face": "img/people/gc_fairy_09_face.webp",
+   "walk": "img/people/gc_fairy_09_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
+  "gc_fairy_10": {
+   "foe": "img/people/gc_fairy_10_foe.webp",
+   "foeFlip": false,
+   "full": "img/people/gc_fairy_10_full.webp",
+   "back": "img/people/gc_fairy_10_back.webp",
+   "face": "img/people/gc_fairy_10_face.webp",
+   "walk": "img/people/gc_fairy_10_walk.webp",
+   "walkCell": [
+    64,
+    88
+   ]
+  },
   "trainer01": {
    "foe": "img/people/trainer01_foe.webp",
    "foeFlip": false,

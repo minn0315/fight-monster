@@ -47,12 +47,44 @@ const Screens = {
         h('button', { class: 'btn', onclick: () => Screens.dex() }, `ずかん  ${regCount}/${DB.data.monsters.length}`),
         h('button', { class: 'btn', onclick: () => Screens.ranking() }, '無限の塔 ランキング'),
         h('button', { class: 'btn gachabtn', onclick: () => Gacha.screen() }, 'ガチャ'),
+        h('button', { class: 'btn', onclick: () => Screens.chars() }, 'キャラせってい'),
         h('button', { class: 'btn', onclick: () => Screens.settings() }, 'せってい'),
         h('button', { class: 'btn', onclick: () => Screens.help() }, 'あそびかた'),
         h('button', { class: 'btn', onclick: () => Screens.credits() }, 'クレジット')),
       h('div', { class: 'tcoins' }, '🪙 コイン ', h('b', null, Coins.get())),
       h('div', { class: 'tfoot' }, `クリア回数 ${dex.clears} ・ 挑戦回数 ${dex.runs}`, h('span', null, "Ver.1.1  © Fight Monster Project")));
     UI.setScreen(el, 'scr-title');
+  },
+
+  // ---------- キャラせってい（タイプごとに 主人公の見た目を えらぶ） ----------
+  chars() {
+    const owned = Skins.owned(), eq = Skins.equipped();
+    const all = DB.data.gachaChars || [];
+    const grid = h('div', { class: 'ch-grid' }, DB.data.types.map(t => {
+      const hero = DB.data.heroes.find(x => x.type === t.id); if (!hero) return null;
+      const mine = all.filter(c => c.type === t.id && owned[c.id]).length;
+      return h('button', { class: 'ch-card', style: { '--tc': t.color }, onclick: () => pick(t, hero) },
+        h('img', { src: Sprites.trainerURL(hero) }), h('b', null, hero.name), UI.typeBadge(t.id, true), h('small', null, `${mine} / ${all.filter(c => c.type === t.id).length}`));
+    }));
+    const el = h('div', { class: 'chscr' }, h('div', { class: 'dextop' }, h('button', { class: 'btn sm cancel', onclick: () => Screens.title() }, '◀ もどる'), h('h2', null, 'キャラせってい'),
+      h('button', { class: 'btn sm gachabtn', onclick: () => Gacha.screen() }, 'ガチャへ')),
+      h('p', { class: 'ch-help' }, 'タイプごとに しゅじんこうの みためを えらべる（ガチャで でた キャラが つかえる）'), grid);
+    UI.setScreen(el, 'scr-chars', 'fade');
+    function pick(t, hero) {
+      const base = (DB.heroBase || {})[hero.id] || hero;
+      const list = h('div', { class: 'ch-list' });
+      const opt = (c, label, sub, rar) => {
+        const on = (eq[t.id] || null) === (c ? c.id : null);
+        const has = !c || owned[c.id];
+        return h('button', { class: 'ch-opt' + (on ? ' on' : '') + (has ? '' : ' locked') + (rar ? ' r-' + rar : ''), disabled: !has, onclick: () => { Skins.equip(t.id, c ? c.id : null); m.close(); Sound.se('select'); Screens.chars(); } },
+          has ? h('img', { src: c ? Sprites.portraitURL(c) : Sprites.portraitURL(Object.assign({}, hero, { portrait: base.portrait })) }) : h('div', { class: 'ch-q' }, '？'),
+          h('b', null, has ? label : '？？？'), h('small', null, has ? sub : 'ガチャで てにいれよう'), rar ? h('i', { class: 'ch-rar' }, rar) : null);
+      };
+      list.appendChild(opt(null, base.name, 'もとの みため'));
+      const order = { UR: 0, SSR: 1, SR: 2, R: 3, N: 4 };
+      all.filter(c => c.type === t.id).sort((a, b) => order[a.rarity] - order[b.rarity]).forEach(c => list.appendChild(opt(c, c.name, c.title, c.rarity)));
+      const m = UI.modal(list, { title: `${t.name}タイプの しゅじんこう`, closable: true, cls: 'wide' });
+    }
   },
 
   // ---------- 無限の塔 ランキング ----------
@@ -66,7 +98,7 @@ const Screens = {
     if (best) { const rk = await Online.rankOf(best.rate); el.appendChild(h('div', { class: 'rk-me' }, `あなた（${me.name || 'なし'}）：レート ${best.rate} ・ ${best.floor}かい とっぱ ・ ${rk}位`)); }
     else el.appendChild(h('div', { class: 'rk-me' }, 'でんどういり すると 無限の塔に ちょうせん できます'));
     el.appendChild(h('div', { class: 'rk-list' }, list.map((e, i) => {
-      const hero = DB.heroMap[e.hero];
+      const hero = e.hero ? Skins.heroFor(e.hero) : null;
       return h('div', { class: 'rk-row' + (e.pid === me.pid ? ' me' : '') + (i < 3 ? ' top' + (i + 1) : '') },
         h('b', { class: 'rk-no' }, i + 1), hero ? h('img', { class: 'rk-face', src: Sprites.portraitURL(hero) }) : null,
         h('div', { class: 'rk-name' }, h('b', null, e.name), h('small', null, `${e.floor}かい とっぱ`)),

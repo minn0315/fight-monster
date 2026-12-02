@@ -956,3 +956,88 @@ img.mimg.shue { filter: hue-rotate(150deg) saturate(1.3); }
 .pt .gc-card { height: 100px; }
 .pt .gc-btns { flex-direction: column; width: 90%; }
 .pt .gc-banner { font-size: 48px; }
+
+/* ===== キャラせってい ===== */
+.chscr { position: absolute; inset: 0; background: linear-gradient(#fff4d6, #ffd98a); padding: 10px 16px; display: flex; flex-direction: column; }
+.chscr .dextop { display: flex; align-items: center; gap: 12px; }
+.chscr .dextop h2 { margin: 0; }
+.ch-help { margin: 4px 0 8px; color: #6b5f7c; }
+.ch-grid { flex: 1; overflow-y: auto; display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; align-content: start; padding: 4px; }
+.ch-card { position: relative; background: #fff; border: 3px solid var(--line); border-radius: 14px; padding: 4px 4px 6px; display: flex; flex-direction: column; align-items: center; gap: 2px; cursor: pointer; font-family: var(--font); box-shadow: 0 4px 0 var(--line); overflow: hidden; }
+.ch-card::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 60%; background: var(--tc); opacity: .25; }
+.ch-card img { position: relative; width: 100%; height: 120px; object-fit: contain; }
+.ch-card b { position: relative; font-size: 14px; }
+.ch-card small { color: #8a6d00; }
+.ch-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.ch-opt { position: relative; background: #fff; border: 3px solid #ddd6e6; border-radius: 12px; padding: 6px; display: flex; flex-direction: column; align-items: center; gap: 2px; cursor: pointer; font-family: var(--font); }
+.ch-opt img { width: 72px; height: 72px; border-radius: 10px; background: #dfe9fb; object-fit: cover; }
+.ch-opt.on { border-color: var(--red); box-shadow: 0 0 0 3px #ffd23f; }
+.ch-opt.locked { opacity: .55; cursor: default; }
+.ch-opt small { color: #6b5f7c; font-size: 11px; text-align: center; }
+.ch-q { width: 72px; height: 72px; border-radius: 10px; background: #2b2433; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 34px; }
+.ch-rar { position: absolute; top: 4px; right: 4px; font-style: normal; font-size: 11px; font-weight: bold; padding: 0 5px; border-radius: 6px; background: #ccc; color: #2b2433; }
+.ch-opt.r-R .ch-rar { background: #6fb1ff; color: #fff; } .ch-opt.r-SR .ch-rar { background: #c77dff; color: #fff; }
+.ch-opt.r-SSR .ch-rar { background: #ffd23f; } .ch-opt.r-UR .ch-rar { background: linear-gradient(90deg, #ff3a8a, #ffd23f, #3ad6ff); color: #fff; }
+.ch-opt.r-UR, .ch-opt.r-SSR { border-color: #ffd23f; }
+.pt .ch-grid { grid-template-columns: repeat(3, 1fr); }
+.pt .ch-list { grid-template-columns: repeat(3, 1fr); }
+/* ガチャ結果のキャラ */
+.gc-face { width: 64px; height: 64px; border-radius: 10px; background: #fff3; border: 2px solid #fff8; object-fit: cover; }
+.gc-card { height: 150px; cursor: pointer; gap: 1px; }
+.gc-card small { font-size: 12px; }
+.gc-type .tbadge { font-size: 9px; }
+.gc-new { font-size: 11px; color: #ffd23f; font-weight: bold; animation: shinytw 1s ease-in-out infinite; }
+.gc-dup { font-size: 10px; color: #ffe9a8; }
+.gc-hist .btn { margin-left: 10px; }
+.pt .gc-card { height: 132px; }
+.pt .gc-face { width: 48px; height: 48px; }
+
+/* =====================================================================
+   スマホ横持ち（#stage.ml：高さ600・横幅は端末の比率で960〜1400）
+   画面が小さく表示されるので 文字とボタンを大きめに、横の広さを活かす
+   ===================================================================== */
+.ml .tmenu { grid-template-columns: repeat(4, 250px); bottom: 40px; }
+.ml .tmenu .btn { font-size: 20px; padding: 14px 10px; }
+.ml .tmenu .btn.big { font-size: 24px; }
+.ml .logo { top: 20px; }
+.ml .parade { top: 236px; }
+.ml .dtext { font-size: 25px; }
+.ml .dialog { min-height: 140px; }
+.ml .dname { font-size: 16px; }
+.ml .btn { font-size: 19px; }
+.ml .btn.sm { font-size: 16px; padding: 7px 14px; }
+.ml .mtitle { font-size: 22px; }
+.ml .mbody { font-size: 17px; }
+.ml .modal.small { width: 520px; } .ml .modal.wide { width: 860px; } .ml .modal.xwide { width: 1100px; }
+.ml .choices .btn { padding: 14px; }
+/* マップ */
+.ml .hud { height: 76px; gap: 14px; padding: 0 16px; }
+.ml .hstage b { font-size: 20px; }
+.ml .hmon { width: 150px; height: 62px; }
+.ml .hmon .mimg { width: 50px !important; height: 50px !important; }
+.ml .hmoney { font-size: 20px; }
+.ml .hbtns .btn { font-size: 17px; padding: 9px 16px; }
+.ml .mapscroll { top: 76px; }
+.ml .mnode { width: 66px; height: 66px; } .ml .mnode img { width: 44px; height: 44px; }
+/* バトル */
+.ml .brow { gap: 34px; }
+.ml .plate { width: 270px; }
+.ml .pname { font-size: 18px; } .ml .pname .lv { font-size: 15px; }
+.ml .bbottom { height: 132px; }
+.ml .bmsg { font-size: 25px; padding: 12px 22px; }
+.ml .bcmd { width: 560px; }
+.ml .bcmd .btn { font-size: 20px; }
+.ml .bcmd .btn small { font-size: 12px; }
+.ml .bmid { gap: 40px; }
+.ml .dieBox { font-size: 16px; }
+.ml .tcard { width: 190px; font-size: 15px; right: 14px; } .ml .hcard { width: 190px; font-size: 14px; left: 14px; }
+.ml .tcard img, .ml .hcard img { width: 52px; height: 52px; }
+/* その他の画面 */
+.ml .herocard, .ml .startercard { width: 300px; }
+.ml .herorow { gap: 40px; }
+.ml .ch-grid { grid-template-columns: repeat(9, 1fr); }
+.ml .rk-name { width: 260px; }
+.ml .gc-machine { width: 520px; }
+.ml .dexbody { grid-template-columns: 1fr 440px; }
+.ml .logo-sub { display: table; margin: 0 auto; }
+.gc-type { display: block; margin: 1px 0 2px; line-height: 1; } .gc-new, .gc-dup { display: block; line-height: 1.2; }
