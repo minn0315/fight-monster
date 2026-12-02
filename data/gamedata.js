@@ -17205,10 +17205,10 @@ window.FM_DATA = {
     "seed": 1938672330,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/001.webp?v=3",
-    "back": "img/mon/001_b.webp?v=3",
-    "shiny": "img/mon/001_s.webp?v=3",
-    "shinyBack": "img/mon/001_sb.webp?v=3"
+    "image": "img/mon/001.webp?v=4",
+    "back": "img/mon/001_b.webp?v=4",
+    "shiny": "img/mon/001_s.webp?v=4",
+    "shinyBack": "img/mon/001_sb.webp?v=4"
    },
    "expYield": 28
   },
@@ -17263,10 +17263,10 @@ window.FM_DATA = {
     "seed": 2056785069,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/002.webp?v=3",
-    "back": "img/mon/002_b.webp?v=3",
-    "shiny": "img/mon/002_s.webp?v=3",
-    "shinyBack": "img/mon/002_sb.webp?v=3"
+    "image": "img/mon/002.webp?v=4",
+    "back": "img/mon/002_b.webp?v=4",
+    "shiny": "img/mon/002_s.webp?v=4",
+    "shinyBack": "img/mon/002_sb.webp?v=4"
    },
    "expYield": 33
   },
@@ -17320,10 +17320,10 @@ window.FM_DATA = {
     "seed": 1335504871,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/003.webp?v=3",
-    "back": "img/mon/003_b.webp?v=3",
-    "shiny": "img/mon/003_s.webp?v=3",
-    "shinyBack": "img/mon/003_sb.webp?v=3"
+    "image": "img/mon/003.webp?v=4",
+    "back": "img/mon/003_b.webp?v=4",
+    "shiny": "img/mon/003_s.webp?v=4",
+    "shinyBack": "img/mon/003_sb.webp?v=4"
    },
    "expYield": 29
   },
@@ -17375,10 +17375,10 @@ window.FM_DATA = {
     "seed": 274170869,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/004.webp?v=3",
-    "back": "img/mon/004_b.webp?v=3",
-    "shiny": "img/mon/004_s.webp?v=3",
-    "shinyBack": "img/mon/004_sb.webp?v=3"
+    "image": "img/mon/004.webp?v=4",
+    "back": "img/mon/004_b.webp?v=4",
+    "shiny": "img/mon/004_s.webp?v=4",
+    "shinyBack": "img/mon/004_sb.webp?v=4"
    },
    "expYield": 31
   },
@@ -17431,10 +17431,10 @@ window.FM_DATA = {
     "seed": 525436909,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/005.webp?v=3",
-    "back": "img/mon/005_b.webp?v=3",
-    "shiny": "img/mon/005_s.webp?v=3",
-    "shinyBack": "img/mon/005_sb.webp?v=3"
+    "image": "img/mon/005.webp?v=4",
+    "back": "img/mon/005_b.webp?v=4",
+    "shiny": "img/mon/005_s.webp?v=4",
+    "shinyBack": "img/mon/005_sb.webp?v=4"
    },
    "expYield": 28
   },
@@ -17484,10 +17484,10 @@ window.FM_DATA = {
     "seed": 161222578,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/006.webp?v=3",
-    "back": "img/mon/006_b.webp?v=3",
-    "shiny": "img/mon/006_s.webp?v=3",
-    "shinyBack": "img/mon/006_sb.webp?v=3"
+    "image": "img/mon/006.webp?v=4",
+    "back": "img/mon/006_b.webp?v=4",
+    "shiny": "img/mon/006_s.webp?v=4",
+    "shinyBack": "img/mon/006_sb.webp?v=4"
    },
    "expYield": 33
   },
@@ -17538,10 +17538,10 @@ window.FM_DATA = {
     "seed": 1052779276,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/007.webp?v=3",
-    "back": "img/mon/007_b.webp?v=3",
-    "shiny": "img/mon/007_s.webp?v=3",
-    "shinyBack": "img/mon/007_sb.webp?v=3"
+    "image": "img/mon/007.webp?v=4",
+    "back": "img/mon/007_b.webp?v=4",
+    "shiny": "img/mon/007_s.webp?v=4",
+    "shinyBack": "img/mon/007_sb.webp?v=4"
    },
    "expYield": 28
   },
@@ -17590,10 +17590,10 @@ window.FM_DATA = {
     "seed": 759766571,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/008.webp?v=3",
-    "back": "img/mon/008_b.webp?v=3",
-    "shiny": "img/mon/008_s.webp?v=3",
-    "shinyBack": "img/mon/008_sb.webp?v=3"
+    "image": "img/mon/008.webp?v=4",
+    "back": "img/mon/008_b.webp?v=4",
+    "shiny": "img/mon/008_s.webp?v=4",
+    "shinyBack": "img/mon/008_sb.webp?v=4"
    },
    "expYield": 28
   },
@@ -17646,10 +17646,10 @@ window.FM_DATA = {
     "seed": 131965870,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/009.webp?v=3",
-    "back": "img/mon/009_b.webp?v=3",
-    "shiny": "img/mon/009_s.webp?v=3",
-    "shinyBack": "img/mon/009_sb.webp?v=3"
+    "image": "img/mon/009.webp?v=4",
+    "back": "img/mon/009_b.webp?v=4",
+    "shiny": "img/mon/009_s.webp?v=4",
+    "shinyBack": "img/mon/009_sb.webp?v=4"
    },
    "expYield": 26
   },
@@ -17701,10 +17701,10 @@ window.FM_DATA = {
     "seed": 1516939488,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/010.webp?v=3",
-    "back": "img/mon/010_b.webp?v=3",
-    "shiny": "img/mon/010_s.webp?v=3",
-    "shinyBack": "img/mon/010_sb.webp?v=3"
+    "image": "img/mon/010.webp?v=4",
+    "back": "img/mon/010_b.webp?v=4",
+    "shiny": "img/mon/010_s.webp?v=4",
+    "shinyBack": "img/mon/010_sb.webp?v=4"
    },
    "expYield": 32
   },
@@ -17757,10 +17757,10 @@ window.FM_DATA = {
     "seed": 2142707719,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/011.webp?v=3",
-    "back": "img/mon/011_b.webp?v=3",
-    "shiny": "img/mon/011_s.webp?v=3",
-    "shinyBack": "img/mon/011_sb.webp?v=3"
+    "image": "img/mon/011.webp?v=4",
+    "back": "img/mon/011_b.webp?v=4",
+    "shiny": "img/mon/011_s.webp?v=4",
+    "shinyBack": "img/mon/011_sb.webp?v=4"
    },
    "expYield": 29
   },
@@ -17812,10 +17812,10 @@ window.FM_DATA = {
     "seed": 764296002,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/012.webp?v=3",
-    "back": "img/mon/012_b.webp?v=3",
-    "shiny": "img/mon/012_s.webp?v=3",
-    "shinyBack": "img/mon/012_sb.webp?v=3"
+    "image": "img/mon/012.webp?v=4",
+    "back": "img/mon/012_b.webp?v=4",
+    "shiny": "img/mon/012_s.webp?v=4",
+    "shinyBack": "img/mon/012_sb.webp?v=4"
    },
    "expYield": 25
   },
@@ -17866,10 +17866,10 @@ window.FM_DATA = {
     "seed": 1294380988,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/013.webp?v=3",
-    "back": "img/mon/013_b.webp?v=3",
-    "shiny": "img/mon/013_s.webp?v=3",
-    "shinyBack": "img/mon/013_sb.webp?v=3"
+    "image": "img/mon/013.webp?v=4",
+    "back": "img/mon/013_b.webp?v=4",
+    "shiny": "img/mon/013_s.webp?v=4",
+    "shinyBack": "img/mon/013_sb.webp?v=4"
    },
    "expYield": 32
   },
@@ -17920,10 +17920,10 @@ window.FM_DATA = {
     "seed": 290460627,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/014.webp?v=3",
-    "back": "img/mon/014_b.webp?v=3",
-    "shiny": "img/mon/014_s.webp?v=3",
-    "shinyBack": "img/mon/014_sb.webp?v=3"
+    "image": "img/mon/014.webp?v=4",
+    "back": "img/mon/014_b.webp?v=4",
+    "shiny": "img/mon/014_s.webp?v=4",
+    "shinyBack": "img/mon/014_sb.webp?v=4"
    },
    "expYield": 29
   },
@@ -17975,10 +17975,10 @@ window.FM_DATA = {
     "seed": 573736973,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/015.webp?v=3",
-    "back": "img/mon/015_b.webp?v=3",
-    "shiny": "img/mon/015_s.webp?v=3",
-    "shinyBack": "img/mon/015_sb.webp?v=3"
+    "image": "img/mon/015.webp?v=4",
+    "back": "img/mon/015_b.webp?v=4",
+    "shiny": "img/mon/015_s.webp?v=4",
+    "shinyBack": "img/mon/015_sb.webp?v=4"
    },
    "expYield": 26
   },
@@ -18029,10 +18029,10 @@ window.FM_DATA = {
     "seed": 1639115842,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/016.webp?v=3",
-    "back": "img/mon/016_b.webp?v=3",
-    "shiny": "img/mon/016_s.webp?v=3",
-    "shinyBack": "img/mon/016_sb.webp?v=3"
+    "image": "img/mon/016.webp?v=4",
+    "back": "img/mon/016_b.webp?v=4",
+    "shiny": "img/mon/016_s.webp?v=4",
+    "shinyBack": "img/mon/016_sb.webp?v=4"
    },
    "expYield": 34
   },
@@ -18081,10 +18081,10 @@ window.FM_DATA = {
     "seed": 1077120181,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/017.webp?v=3",
-    "back": "img/mon/017_b.webp?v=3",
-    "shiny": "img/mon/017_s.webp?v=3",
-    "shinyBack": "img/mon/017_sb.webp?v=3"
+    "image": "img/mon/017.webp?v=4",
+    "back": "img/mon/017_b.webp?v=4",
+    "shiny": "img/mon/017_s.webp?v=4",
+    "shinyBack": "img/mon/017_sb.webp?v=4"
    },
    "expYield": 29
   },
@@ -18135,10 +18135,10 @@ window.FM_DATA = {
     "seed": 1081375137,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/018.webp?v=3",
-    "back": "img/mon/018_b.webp?v=3",
-    "shiny": "img/mon/018_s.webp?v=3",
-    "shinyBack": "img/mon/018_sb.webp?v=3"
+    "image": "img/mon/018.webp?v=4",
+    "back": "img/mon/018_b.webp?v=4",
+    "shiny": "img/mon/018_s.webp?v=4",
+    "shinyBack": "img/mon/018_sb.webp?v=4"
    },
    "expYield": 27
   },
@@ -18189,10 +18189,10 @@ window.FM_DATA = {
     "seed": 1470235995,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/019.webp?v=3",
-    "back": "img/mon/019_b.webp?v=3",
-    "shiny": "img/mon/019_s.webp?v=3",
-    "shinyBack": "img/mon/019_sb.webp?v=3"
+    "image": "img/mon/019.webp?v=4",
+    "back": "img/mon/019_b.webp?v=4",
+    "shiny": "img/mon/019_s.webp?v=4",
+    "shinyBack": "img/mon/019_sb.webp?v=4"
    },
    "expYield": 33
   },
@@ -18244,10 +18244,10 @@ window.FM_DATA = {
     "seed": 1012738068,
     "plan": "fish",
     "size": 2,
-    "image": "img/mon/020.webp?v=3",
-    "back": "img/mon/020_b.webp?v=3",
-    "shiny": "img/mon/020_s.webp?v=3",
-    "shinyBack": "img/mon/020_sb.webp?v=3"
+    "image": "img/mon/020.webp?v=4",
+    "back": "img/mon/020_b.webp?v=4",
+    "shiny": "img/mon/020_s.webp?v=4",
+    "shinyBack": "img/mon/020_sb.webp?v=4"
    },
    "expYield": 32
   },
@@ -18301,10 +18301,10 @@ window.FM_DATA = {
     "seed": 1779711998,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/021.webp?v=3",
-    "back": "img/mon/021_b.webp?v=3",
-    "shiny": "img/mon/021_s.webp?v=3",
-    "shinyBack": "img/mon/021_sb.webp?v=3"
+    "image": "img/mon/021.webp?v=4",
+    "back": "img/mon/021_b.webp?v=4",
+    "shiny": "img/mon/021_s.webp?v=4",
+    "shinyBack": "img/mon/021_sb.webp?v=4"
    },
    "expYield": 25
   },
@@ -18356,10 +18356,10 @@ window.FM_DATA = {
     "seed": 1840259319,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/022.webp?v=3",
-    "back": "img/mon/022_b.webp?v=3",
-    "shiny": "img/mon/022_s.webp?v=3",
-    "shinyBack": "img/mon/022_sb.webp?v=3"
+    "image": "img/mon/022.webp?v=4",
+    "back": "img/mon/022_b.webp?v=4",
+    "shiny": "img/mon/022_s.webp?v=4",
+    "shinyBack": "img/mon/022_sb.webp?v=4"
    },
    "expYield": 28
   },
@@ -18411,10 +18411,10 @@ window.FM_DATA = {
     "seed": 355238603,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/023.webp?v=3",
-    "back": "img/mon/023_b.webp?v=3",
-    "shiny": "img/mon/023_s.webp?v=3",
-    "shinyBack": "img/mon/023_sb.webp?v=3"
+    "image": "img/mon/023.webp?v=4",
+    "back": "img/mon/023_b.webp?v=4",
+    "shiny": "img/mon/023_s.webp?v=4",
+    "shinyBack": "img/mon/023_sb.webp?v=4"
    },
    "expYield": 25
   },
@@ -18466,10 +18466,10 @@ window.FM_DATA = {
     "seed": 1841640438,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/024.webp?v=3",
-    "back": "img/mon/024_b.webp?v=3",
-    "shiny": "img/mon/024_s.webp?v=3",
-    "shinyBack": "img/mon/024_sb.webp?v=3"
+    "image": "img/mon/024.webp?v=4",
+    "back": "img/mon/024_b.webp?v=4",
+    "shiny": "img/mon/024_s.webp?v=4",
+    "shinyBack": "img/mon/024_sb.webp?v=4"
    },
    "expYield": 31
   },
@@ -18520,10 +18520,10 @@ window.FM_DATA = {
     "seed": 1992028486,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/025.webp?v=3",
-    "back": "img/mon/025_b.webp?v=3",
-    "shiny": "img/mon/025_s.webp?v=3",
-    "shinyBack": "img/mon/025_sb.webp?v=3"
+    "image": "img/mon/025.webp?v=4",
+    "back": "img/mon/025_b.webp?v=4",
+    "shiny": "img/mon/025_s.webp?v=4",
+    "shinyBack": "img/mon/025_sb.webp?v=4"
    },
    "expYield": 26
   },
@@ -18575,10 +18575,10 @@ window.FM_DATA = {
     "seed": 260596013,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/026.webp?v=3",
-    "back": "img/mon/026_b.webp?v=3",
-    "shiny": "img/mon/026_s.webp?v=3",
-    "shinyBack": "img/mon/026_sb.webp?v=3"
+    "image": "img/mon/026.webp?v=4",
+    "back": "img/mon/026_b.webp?v=4",
+    "shiny": "img/mon/026_s.webp?v=4",
+    "shinyBack": "img/mon/026_sb.webp?v=4"
    },
    "expYield": 26
   },
@@ -18630,10 +18630,10 @@ window.FM_DATA = {
     "seed": 952375409,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/027.webp?v=3",
-    "back": "img/mon/027_b.webp?v=3",
-    "shiny": "img/mon/027_s.webp?v=3",
-    "shinyBack": "img/mon/027_sb.webp?v=3"
+    "image": "img/mon/027.webp?v=4",
+    "back": "img/mon/027_b.webp?v=4",
+    "shiny": "img/mon/027_s.webp?v=4",
+    "shinyBack": "img/mon/027_sb.webp?v=4"
    },
    "expYield": 28
   },
@@ -18683,10 +18683,10 @@ window.FM_DATA = {
     "seed": 1746460507,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/028.webp?v=3",
-    "back": "img/mon/028_b.webp?v=3",
-    "shiny": "img/mon/028_s.webp?v=3",
-    "shinyBack": "img/mon/028_sb.webp?v=3"
+    "image": "img/mon/028.webp?v=4",
+    "back": "img/mon/028_b.webp?v=4",
+    "shiny": "img/mon/028_s.webp?v=4",
+    "shinyBack": "img/mon/028_sb.webp?v=4"
    },
    "expYield": 33
   },
@@ -18740,10 +18740,10 @@ window.FM_DATA = {
     "seed": 167650307,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/029.webp?v=3",
-    "back": "img/mon/029_b.webp?v=3",
-    "shiny": "img/mon/029_s.webp?v=3",
-    "shinyBack": "img/mon/029_sb.webp?v=3"
+    "image": "img/mon/029.webp?v=4",
+    "back": "img/mon/029_b.webp?v=4",
+    "shiny": "img/mon/029_s.webp?v=4",
+    "shinyBack": "img/mon/029_sb.webp?v=4"
    },
    "expYield": 27
   },
@@ -18795,10 +18795,10 @@ window.FM_DATA = {
     "seed": 856453127,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/030.webp?v=3",
-    "back": "img/mon/030_b.webp?v=3",
-    "shiny": "img/mon/030_s.webp?v=3",
-    "shinyBack": "img/mon/030_sb.webp?v=3"
+    "image": "img/mon/030.webp?v=4",
+    "back": "img/mon/030_b.webp?v=4",
+    "shiny": "img/mon/030_s.webp?v=4",
+    "shinyBack": "img/mon/030_sb.webp?v=4"
    },
    "expYield": 31
   },
@@ -18847,10 +18847,10 @@ window.FM_DATA = {
     "seed": 1134455525,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/031.webp?v=3",
-    "back": "img/mon/031_b.webp?v=3",
-    "shiny": "img/mon/031_s.webp?v=3",
-    "shinyBack": "img/mon/031_sb.webp?v=3"
+    "image": "img/mon/031.webp?v=4",
+    "back": "img/mon/031_b.webp?v=4",
+    "shiny": "img/mon/031_s.webp?v=4",
+    "shinyBack": "img/mon/031_sb.webp?v=4"
    },
    "expYield": 24
   },
@@ -18899,10 +18899,10 @@ window.FM_DATA = {
     "seed": 2126484601,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/032.webp?v=3",
-    "back": "img/mon/032_b.webp?v=3",
-    "shiny": "img/mon/032_s.webp?v=3",
-    "shinyBack": "img/mon/032_sb.webp?v=3"
+    "image": "img/mon/032.webp?v=4",
+    "back": "img/mon/032_b.webp?v=4",
+    "shiny": "img/mon/032_s.webp?v=4",
+    "shinyBack": "img/mon/032_sb.webp?v=4"
    },
    "expYield": 31
   },
@@ -18954,10 +18954,10 @@ window.FM_DATA = {
     "seed": 658257163,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/033.webp?v=3",
-    "back": "img/mon/033_b.webp?v=3",
-    "shiny": "img/mon/033_s.webp?v=3",
-    "shinyBack": "img/mon/033_sb.webp?v=3"
+    "image": "img/mon/033.webp?v=4",
+    "back": "img/mon/033_b.webp?v=4",
+    "shiny": "img/mon/033_s.webp?v=4",
+    "shinyBack": "img/mon/033_sb.webp?v=4"
    },
    "expYield": 29
   },
@@ -19007,10 +19007,10 @@ window.FM_DATA = {
     "seed": 824443454,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/034.webp?v=3",
-    "back": "img/mon/034_b.webp?v=3",
-    "shiny": "img/mon/034_s.webp?v=3",
-    "shinyBack": "img/mon/034_sb.webp?v=3"
+    "image": "img/mon/034.webp?v=4",
+    "back": "img/mon/034_b.webp?v=4",
+    "shiny": "img/mon/034_s.webp?v=4",
+    "shinyBack": "img/mon/034_sb.webp?v=4"
    },
    "expYield": 29
   },
@@ -19061,10 +19061,10 @@ window.FM_DATA = {
     "seed": 2118826744,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/035.webp?v=3",
-    "back": "img/mon/035_b.webp?v=3",
-    "shiny": "img/mon/035_s.webp?v=3",
-    "shinyBack": "img/mon/035_sb.webp?v=3"
+    "image": "img/mon/035.webp?v=4",
+    "back": "img/mon/035_b.webp?v=4",
+    "shiny": "img/mon/035_s.webp?v=4",
+    "shinyBack": "img/mon/035_sb.webp?v=4"
    },
    "expYield": 25
   },
@@ -19115,10 +19115,10 @@ window.FM_DATA = {
     "seed": 1400473847,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/036.webp?v=3",
-    "back": "img/mon/036_b.webp?v=3",
-    "shiny": "img/mon/036_s.webp?v=3",
-    "shinyBack": "img/mon/036_sb.webp?v=3"
+    "image": "img/mon/036.webp?v=4",
+    "back": "img/mon/036_b.webp?v=4",
+    "shiny": "img/mon/036_s.webp?v=4",
+    "shinyBack": "img/mon/036_sb.webp?v=4"
    },
    "expYield": 30
   },
@@ -19170,10 +19170,10 @@ window.FM_DATA = {
     "seed": 748137885,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/037.webp?v=3",
-    "back": "img/mon/037_b.webp?v=3",
-    "shiny": "img/mon/037_s.webp?v=3",
-    "shinyBack": "img/mon/037_sb.webp?v=3"
+    "image": "img/mon/037.webp?v=4",
+    "back": "img/mon/037_b.webp?v=4",
+    "shiny": "img/mon/037_s.webp?v=4",
+    "shinyBack": "img/mon/037_sb.webp?v=4"
    },
    "expYield": 28
   },
@@ -19226,10 +19226,10 @@ window.FM_DATA = {
     "seed": 141581325,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/038.webp?v=3",
-    "back": "img/mon/038_b.webp?v=3",
-    "shiny": "img/mon/038_s.webp?v=3",
-    "shinyBack": "img/mon/038_sb.webp?v=3"
+    "image": "img/mon/038.webp?v=4",
+    "back": "img/mon/038_b.webp?v=4",
+    "shiny": "img/mon/038_s.webp?v=4",
+    "shinyBack": "img/mon/038_sb.webp?v=4"
    },
    "expYield": 28
   },
@@ -19282,10 +19282,10 @@ window.FM_DATA = {
     "seed": 1918219620,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/039.webp?v=3",
-    "back": "img/mon/039_b.webp?v=3",
-    "shiny": "img/mon/039_s.webp?v=3",
-    "shinyBack": "img/mon/039_sb.webp?v=3"
+    "image": "img/mon/039.webp?v=4",
+    "back": "img/mon/039_b.webp?v=4",
+    "shiny": "img/mon/039_s.webp?v=4",
+    "shinyBack": "img/mon/039_sb.webp?v=4"
    },
    "expYield": 33
   },
@@ -19333,10 +19333,10 @@ window.FM_DATA = {
     "seed": 609235149,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/040.webp?v=3",
-    "back": "img/mon/040_b.webp?v=3",
-    "shiny": "img/mon/040_s.webp?v=3",
-    "shinyBack": "img/mon/040_sb.webp?v=3"
+    "image": "img/mon/040.webp?v=4",
+    "back": "img/mon/040_b.webp?v=4",
+    "shiny": "img/mon/040_s.webp?v=4",
+    "shinyBack": "img/mon/040_sb.webp?v=4"
    },
    "expYield": 33
   },
@@ -19385,10 +19385,10 @@ window.FM_DATA = {
     "seed": 1289742834,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/041.webp?v=3",
-    "back": "img/mon/041_b.webp?v=3",
-    "shiny": "img/mon/041_s.webp?v=3",
-    "shinyBack": "img/mon/041_sb.webp?v=3"
+    "image": "img/mon/041.webp?v=4",
+    "back": "img/mon/041_b.webp?v=4",
+    "shiny": "img/mon/041_s.webp?v=4",
+    "shinyBack": "img/mon/041_sb.webp?v=4"
    },
    "expYield": 29
   },
@@ -19436,10 +19436,10 @@ window.FM_DATA = {
     "seed": 368012097,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/042.webp?v=3",
-    "back": "img/mon/042_b.webp?v=3",
-    "shiny": "img/mon/042_s.webp?v=3",
-    "shinyBack": "img/mon/042_sb.webp?v=3"
+    "image": "img/mon/042.webp?v=4",
+    "back": "img/mon/042_b.webp?v=4",
+    "shiny": "img/mon/042_s.webp?v=4",
+    "shinyBack": "img/mon/042_sb.webp?v=4"
    },
    "expYield": 32
   },
@@ -19491,10 +19491,10 @@ window.FM_DATA = {
     "seed": 223436324,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/043.webp?v=3",
-    "back": "img/mon/043_b.webp?v=3",
-    "shiny": "img/mon/043_s.webp?v=3",
-    "shinyBack": "img/mon/043_sb.webp?v=3"
+    "image": "img/mon/043.webp?v=4",
+    "back": "img/mon/043_b.webp?v=4",
+    "shiny": "img/mon/043_s.webp?v=4",
+    "shinyBack": "img/mon/043_sb.webp?v=4"
    },
    "expYield": 26
   },
@@ -19545,10 +19545,10 @@ window.FM_DATA = {
     "seed": 1361179959,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/044.webp?v=3",
-    "back": "img/mon/044_b.webp?v=3",
-    "shiny": "img/mon/044_s.webp?v=3",
-    "shinyBack": "img/mon/044_sb.webp?v=3"
+    "image": "img/mon/044.webp?v=4",
+    "back": "img/mon/044_b.webp?v=4",
+    "shiny": "img/mon/044_s.webp?v=4",
+    "shinyBack": "img/mon/044_sb.webp?v=4"
    },
    "expYield": 32
   },
@@ -19600,10 +19600,10 @@ window.FM_DATA = {
     "seed": 1399526742,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/045.webp?v=3",
-    "back": "img/mon/045_b.webp?v=3",
-    "shiny": "img/mon/045_s.webp?v=3",
-    "shinyBack": "img/mon/045_sb.webp?v=3"
+    "image": "img/mon/045.webp?v=4",
+    "back": "img/mon/045_b.webp?v=4",
+    "shiny": "img/mon/045_s.webp?v=4",
+    "shinyBack": "img/mon/045_sb.webp?v=4"
    },
    "expYield": 32
   },
@@ -19655,10 +19655,10 @@ window.FM_DATA = {
     "seed": 1943736192,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/046.webp?v=3",
-    "back": "img/mon/046_b.webp?v=3",
-    "shiny": "img/mon/046_s.webp?v=3",
-    "shinyBack": "img/mon/046_sb.webp?v=3"
+    "image": "img/mon/046.webp?v=4",
+    "back": "img/mon/046_b.webp?v=4",
+    "shiny": "img/mon/046_s.webp?v=4",
+    "shinyBack": "img/mon/046_sb.webp?v=4"
    },
    "expYield": 30
   },
@@ -19711,10 +19711,10 @@ window.FM_DATA = {
     "seed": 1731150247,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/047.webp?v=3",
-    "back": "img/mon/047_b.webp?v=3",
-    "shiny": "img/mon/047_s.webp?v=3",
-    "shinyBack": "img/mon/047_sb.webp?v=3"
+    "image": "img/mon/047.webp?v=4",
+    "back": "img/mon/047_b.webp?v=4",
+    "shiny": "img/mon/047_s.webp?v=4",
+    "shinyBack": "img/mon/047_sb.webp?v=4"
    },
    "expYield": 33
   },
@@ -19766,10 +19766,10 @@ window.FM_DATA = {
     "seed": 498029756,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/048.webp?v=3",
-    "back": "img/mon/048_b.webp?v=3",
-    "shiny": "img/mon/048_s.webp?v=3",
-    "shinyBack": "img/mon/048_sb.webp?v=3"
+    "image": "img/mon/048.webp?v=4",
+    "back": "img/mon/048_b.webp?v=4",
+    "shiny": "img/mon/048_s.webp?v=4",
+    "shinyBack": "img/mon/048_sb.webp?v=4"
    },
    "expYield": 31
   },
@@ -19822,10 +19822,10 @@ window.FM_DATA = {
     "seed": 930667744,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/049.webp?v=3",
-    "back": "img/mon/049_b.webp?v=3",
-    "shiny": "img/mon/049_s.webp?v=3",
-    "shinyBack": "img/mon/049_sb.webp?v=3"
+    "image": "img/mon/049.webp?v=4",
+    "back": "img/mon/049_b.webp?v=4",
+    "shiny": "img/mon/049_s.webp?v=4",
+    "shinyBack": "img/mon/049_sb.webp?v=4"
    },
    "expYield": 30
   },
@@ -19877,10 +19877,10 @@ window.FM_DATA = {
     "seed": 114603402,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/050.webp?v=3",
-    "back": "img/mon/050_b.webp?v=3",
-    "shiny": "img/mon/050_s.webp?v=3",
-    "shinyBack": "img/mon/050_sb.webp?v=3"
+    "image": "img/mon/050.webp?v=4",
+    "back": "img/mon/050_b.webp?v=4",
+    "shiny": "img/mon/050_s.webp?v=4",
+    "shinyBack": "img/mon/050_sb.webp?v=4"
    },
    "expYield": 32
   },
@@ -19932,10 +19932,10 @@ window.FM_DATA = {
     "seed": 1448420678,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/051.webp?v=3",
-    "back": "img/mon/051_b.webp?v=3",
-    "shiny": "img/mon/051_s.webp?v=3",
-    "shinyBack": "img/mon/051_sb.webp?v=3"
+    "image": "img/mon/051.webp?v=4",
+    "back": "img/mon/051_b.webp?v=4",
+    "shiny": "img/mon/051_s.webp?v=4",
+    "shinyBack": "img/mon/051_sb.webp?v=4"
    },
    "expYield": 33
   },
@@ -19984,10 +19984,10 @@ window.FM_DATA = {
     "seed": 844351981,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/052.webp?v=3",
-    "back": "img/mon/052_b.webp?v=3",
-    "shiny": "img/mon/052_s.webp?v=3",
-    "shinyBack": "img/mon/052_sb.webp?v=3"
+    "image": "img/mon/052.webp?v=4",
+    "back": "img/mon/052_b.webp?v=4",
+    "shiny": "img/mon/052_s.webp?v=4",
+    "shinyBack": "img/mon/052_sb.webp?v=4"
    },
    "expYield": 31
   },
@@ -20038,10 +20038,10 @@ window.FM_DATA = {
     "seed": 928042184,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/053.webp?v=3",
-    "back": "img/mon/053_b.webp?v=3",
-    "shiny": "img/mon/053_s.webp?v=3",
-    "shinyBack": "img/mon/053_sb.webp?v=3"
+    "image": "img/mon/053.webp?v=4",
+    "back": "img/mon/053_b.webp?v=4",
+    "shiny": "img/mon/053_s.webp?v=4",
+    "shinyBack": "img/mon/053_sb.webp?v=4"
    },
    "expYield": 27
   },
@@ -20092,10 +20092,10 @@ window.FM_DATA = {
     "seed": 696454969,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/054.webp?v=3",
-    "back": "img/mon/054_b.webp?v=3",
-    "shiny": "img/mon/054_s.webp?v=3",
-    "shinyBack": "img/mon/054_sb.webp?v=3"
+    "image": "img/mon/054.webp?v=4",
+    "back": "img/mon/054_b.webp?v=4",
+    "shiny": "img/mon/054_s.webp?v=4",
+    "shinyBack": "img/mon/054_sb.webp?v=4"
    },
    "expYield": 28
   },
@@ -20151,10 +20151,10 @@ window.FM_DATA = {
     "seed": 1319242755,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/055.webp?v=3",
-    "back": "img/mon/055_b.webp?v=3",
-    "shiny": "img/mon/055_s.webp?v=3",
-    "shinyBack": "img/mon/055_sb.webp?v=3"
+    "image": "img/mon/055.webp?v=4",
+    "back": "img/mon/055_b.webp?v=4",
+    "shiny": "img/mon/055_s.webp?v=4",
+    "shinyBack": "img/mon/055_sb.webp?v=4"
    },
    "expYield": 32
   },
@@ -20206,10 +20206,10 @@ window.FM_DATA = {
     "seed": 841882050,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/056.webp?v=3",
-    "back": "img/mon/056_b.webp?v=3",
-    "shiny": "img/mon/056_s.webp?v=3",
-    "shinyBack": "img/mon/056_sb.webp?v=3"
+    "image": "img/mon/056.webp?v=4",
+    "back": "img/mon/056_b.webp?v=4",
+    "shiny": "img/mon/056_s.webp?v=4",
+    "shinyBack": "img/mon/056_sb.webp?v=4"
    },
    "expYield": 26
   },
@@ -20261,10 +20261,10 @@ window.FM_DATA = {
     "seed": 910201224,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/057.webp?v=3",
-    "back": "img/mon/057_b.webp?v=3",
-    "shiny": "img/mon/057_s.webp?v=3",
-    "shinyBack": "img/mon/057_sb.webp?v=3"
+    "image": "img/mon/057.webp?v=4",
+    "back": "img/mon/057_b.webp?v=4",
+    "shiny": "img/mon/057_s.webp?v=4",
+    "shinyBack": "img/mon/057_sb.webp?v=4"
    },
    "expYield": 32
   },
@@ -20316,10 +20316,10 @@ window.FM_DATA = {
     "seed": 1891033476,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/058.webp?v=3",
-    "back": "img/mon/058_b.webp?v=3",
-    "shiny": "img/mon/058_s.webp?v=3",
-    "shinyBack": "img/mon/058_sb.webp?v=3"
+    "image": "img/mon/058.webp?v=4",
+    "back": "img/mon/058_b.webp?v=4",
+    "shiny": "img/mon/058_s.webp?v=4",
+    "shinyBack": "img/mon/058_sb.webp?v=4"
    },
    "expYield": 28
   },
@@ -20372,10 +20372,10 @@ window.FM_DATA = {
     "seed": 1543024160,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/059.webp?v=3",
-    "back": "img/mon/059_b.webp?v=3",
-    "shiny": "img/mon/059_s.webp?v=3",
-    "shinyBack": "img/mon/059_sb.webp?v=3"
+    "image": "img/mon/059.webp?v=4",
+    "back": "img/mon/059_b.webp?v=4",
+    "shiny": "img/mon/059_s.webp?v=4",
+    "shinyBack": "img/mon/059_sb.webp?v=4"
    },
    "expYield": 29
   },
@@ -20428,10 +20428,10 @@ window.FM_DATA = {
     "seed": 744429251,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/060.webp?v=3",
-    "back": "img/mon/060_b.webp?v=3",
-    "shiny": "img/mon/060_s.webp?v=3",
-    "shinyBack": "img/mon/060_sb.webp?v=3"
+    "image": "img/mon/060.webp?v=4",
+    "back": "img/mon/060_b.webp?v=4",
+    "shiny": "img/mon/060_s.webp?v=4",
+    "shinyBack": "img/mon/060_sb.webp?v=4"
    },
    "expYield": 32
   },
@@ -20483,10 +20483,10 @@ window.FM_DATA = {
     "seed": 1408045482,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/061.webp?v=3",
-    "back": "img/mon/061_b.webp?v=3",
-    "shiny": "img/mon/061_s.webp?v=3",
-    "shinyBack": "img/mon/061_sb.webp?v=3"
+    "image": "img/mon/061.webp?v=4",
+    "back": "img/mon/061_b.webp?v=4",
+    "shiny": "img/mon/061_s.webp?v=4",
+    "shinyBack": "img/mon/061_sb.webp?v=4"
    },
    "expYield": 30
   },
@@ -20538,10 +20538,10 @@ window.FM_DATA = {
     "seed": 114070002,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/062.webp?v=3",
-    "back": "img/mon/062_b.webp?v=3",
-    "shiny": "img/mon/062_s.webp?v=3",
-    "shinyBack": "img/mon/062_sb.webp?v=3"
+    "image": "img/mon/062.webp?v=4",
+    "back": "img/mon/062_b.webp?v=4",
+    "shiny": "img/mon/062_s.webp?v=4",
+    "shinyBack": "img/mon/062_sb.webp?v=4"
    },
    "expYield": 30
   },
@@ -20589,10 +20589,10 @@ window.FM_DATA = {
     "seed": 1542113430,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/063.webp?v=3",
-    "back": "img/mon/063_b.webp?v=3",
-    "shiny": "img/mon/063_s.webp?v=3",
-    "shinyBack": "img/mon/063_sb.webp?v=3"
+    "image": "img/mon/063.webp?v=4",
+    "back": "img/mon/063_b.webp?v=4",
+    "shiny": "img/mon/063_s.webp?v=4",
+    "shinyBack": "img/mon/063_sb.webp?v=4"
    },
    "expYield": 33
   },
@@ -20644,10 +20644,10 @@ window.FM_DATA = {
     "seed": 1706741818,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/064.webp?v=3",
-    "back": "img/mon/064_b.webp?v=3",
-    "shiny": "img/mon/064_s.webp?v=3",
-    "shinyBack": "img/mon/064_sb.webp?v=3"
+    "image": "img/mon/064.webp?v=4",
+    "back": "img/mon/064_b.webp?v=4",
+    "shiny": "img/mon/064_s.webp?v=4",
+    "shinyBack": "img/mon/064_sb.webp?v=4"
    },
    "expYield": 25
   },
@@ -20699,10 +20699,10 @@ window.FM_DATA = {
     "seed": 172750957,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/065.webp?v=3",
-    "back": "img/mon/065_b.webp?v=3",
-    "shiny": "img/mon/065_s.webp?v=3",
-    "shinyBack": "img/mon/065_sb.webp?v=3"
+    "image": "img/mon/065.webp?v=4",
+    "back": "img/mon/065_b.webp?v=4",
+    "shiny": "img/mon/065_s.webp?v=4",
+    "shinyBack": "img/mon/065_sb.webp?v=4"
    },
    "expYield": 32
   },
@@ -20752,10 +20752,10 @@ window.FM_DATA = {
     "seed": 1694646714,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/066.webp?v=3",
-    "back": "img/mon/066_b.webp?v=3",
-    "shiny": "img/mon/066_s.webp?v=3",
-    "shinyBack": "img/mon/066_sb.webp?v=3"
+    "image": "img/mon/066.webp?v=4",
+    "back": "img/mon/066_b.webp?v=4",
+    "shiny": "img/mon/066_s.webp?v=4",
+    "shinyBack": "img/mon/066_sb.webp?v=4"
    },
    "expYield": 28
   },
@@ -20810,10 +20810,10 @@ window.FM_DATA = {
     "seed": 805209369,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/067.webp?v=3",
-    "back": "img/mon/067_b.webp?v=3",
-    "shiny": "img/mon/067_s.webp?v=3",
-    "shinyBack": "img/mon/067_sb.webp?v=3"
+    "image": "img/mon/067.webp?v=4",
+    "back": "img/mon/067_b.webp?v=4",
+    "shiny": "img/mon/067_s.webp?v=4",
+    "shinyBack": "img/mon/067_sb.webp?v=4"
    },
    "expYield": 28
   },
@@ -20866,10 +20866,10 @@ window.FM_DATA = {
     "seed": 1898332211,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/068.webp?v=3",
-    "back": "img/mon/068_b.webp?v=3",
-    "shiny": "img/mon/068_s.webp?v=3",
-    "shinyBack": "img/mon/068_sb.webp?v=3"
+    "image": "img/mon/068.webp?v=4",
+    "back": "img/mon/068_b.webp?v=4",
+    "shiny": "img/mon/068_s.webp?v=4",
+    "shinyBack": "img/mon/068_sb.webp?v=4"
    },
    "expYield": 31
   },
@@ -20922,10 +20922,10 @@ window.FM_DATA = {
     "seed": 774674383,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/069.webp?v=3",
-    "back": "img/mon/069_b.webp?v=3",
-    "shiny": "img/mon/069_s.webp?v=3",
-    "shinyBack": "img/mon/069_sb.webp?v=3"
+    "image": "img/mon/069.webp?v=4",
+    "back": "img/mon/069_b.webp?v=4",
+    "shiny": "img/mon/069_s.webp?v=4",
+    "shinyBack": "img/mon/069_sb.webp?v=4"
    },
    "expYield": 33
   },
@@ -20974,10 +20974,10 @@ window.FM_DATA = {
     "seed": 1925287801,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/070.webp?v=3",
-    "back": "img/mon/070_b.webp?v=3",
-    "shiny": "img/mon/070_s.webp?v=3",
-    "shinyBack": "img/mon/070_sb.webp?v=3"
+    "image": "img/mon/070.webp?v=4",
+    "back": "img/mon/070_b.webp?v=4",
+    "shiny": "img/mon/070_s.webp?v=4",
+    "shinyBack": "img/mon/070_sb.webp?v=4"
    },
    "expYield": 33
   },
@@ -21031,10 +21031,10 @@ window.FM_DATA = {
     "seed": 603252904,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/071.webp?v=3",
-    "back": "img/mon/071_b.webp?v=3",
-    "shiny": "img/mon/071_s.webp?v=3",
-    "shinyBack": "img/mon/071_sb.webp?v=3"
+    "image": "img/mon/071.webp?v=4",
+    "back": "img/mon/071_b.webp?v=4",
+    "shiny": "img/mon/071_s.webp?v=4",
+    "shinyBack": "img/mon/071_sb.webp?v=4"
    },
    "expYield": 30
   },
@@ -21082,10 +21082,10 @@ window.FM_DATA = {
     "seed": 1919665661,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/072.webp?v=3",
-    "back": "img/mon/072_b.webp?v=3",
-    "shiny": "img/mon/072_s.webp?v=3",
-    "shinyBack": "img/mon/072_sb.webp?v=3"
+    "image": "img/mon/072.webp?v=4",
+    "back": "img/mon/072_b.webp?v=4",
+    "shiny": "img/mon/072_s.webp?v=4",
+    "shinyBack": "img/mon/072_sb.webp?v=4"
    },
    "expYield": 26
   },
@@ -21134,10 +21134,10 @@ window.FM_DATA = {
     "seed": 1393798183,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/073.webp?v=3",
-    "back": "img/mon/073_b.webp?v=3",
-    "shiny": "img/mon/073_s.webp?v=3",
-    "shinyBack": "img/mon/073_sb.webp?v=3"
+    "image": "img/mon/073.webp?v=4",
+    "back": "img/mon/073_b.webp?v=4",
+    "shiny": "img/mon/073_s.webp?v=4",
+    "shinyBack": "img/mon/073_sb.webp?v=4"
    },
    "expYield": 26
   },
@@ -21190,10 +21190,10 @@ window.FM_DATA = {
     "seed": 438517211,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/074.webp?v=3",
-    "back": "img/mon/074_b.webp?v=3",
-    "shiny": "img/mon/074_s.webp?v=3",
-    "shinyBack": "img/mon/074_sb.webp?v=3"
+    "image": "img/mon/074.webp?v=4",
+    "back": "img/mon/074_b.webp?v=4",
+    "shiny": "img/mon/074_s.webp?v=4",
+    "shinyBack": "img/mon/074_sb.webp?v=4"
    },
    "expYield": 34
   },
@@ -21245,799 +21245,16 @@ window.FM_DATA = {
     "seed": 1192842996,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/075.webp?v=3",
-    "back": "img/mon/075_b.webp?v=3",
-    "shiny": "img/mon/075_s.webp?v=3",
-    "shinyBack": "img/mon/075_sb.webp?v=3"
+    "image": "img/mon/075.webp?v=4",
+    "back": "img/mon/075_b.webp?v=4",
+    "shiny": "img/mon/075_s.webp?v=4",
+    "shinyBack": "img/mon/075_sb.webp?v=4"
    },
    "expYield": 33
-  },
-  {
-   "id": "m076",
-   "no": 76,
-   "name": "バチコウ",
-   "types": [
-    "electric"
-   ],
-   "rarity": 2,
-   "legendary": false,
-   "base": {
-    "hp": 71,
-    "atk": 82,
-    "def": 69,
-    "spd": 84
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "electric_01",
-    "electric_02",
-    "electric_03",
-    "electric_04",
-    "electric_05",
-    "electric_06",
-    "electric_07",
-    "electric_08",
-    "normal_04",
-    "normal_03",
-    "normal_05",
-    "ghost_03",
-    "ghost_07",
-    "water_08",
-    "water_01",
-    "electric_x17",
-    "electric_x04",
-    "electric_x01",
-    "electric_x02",
-    "electric_x13",
-    "bug_x04",
-    "bug_x13"
-   ],
-   "desc": "でんせんの上に すむ。ほおぶくろに でんきを ためる。",
-   "sprite": {
-    "seed": 1938989494,
-    "plan": "blob",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 31
-  },
-  {
-   "id": "m077",
-   "no": 77,
-   "name": "ツララコ",
-   "types": [
-    "ice"
-   ],
-   "rarity": 2,
-   "legendary": false,
-   "base": {
-    "hp": 76,
-    "atk": 66,
-    "def": 81,
-    "spd": 73
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "ice_01",
-    "ice_02",
-    "ice_03",
-    "ice_04",
-    "ice_05",
-    "ice_06",
-    "ice_07",
-    "ice_08",
-    "normal_03",
-    "normal_05",
-    "normal_02",
-    "flying_01",
-    "flying_02",
-    "poison_04",
-    "poison_02",
-    "ice_x17",
-    "ice_x06",
-    "ice_x07",
-    "ice_x16",
-    "ice_x13",
-    "ice_x04",
-    "ice_x02",
-    "ice_x08",
-    "steel_x05",
-    "steel_x09"
-   ],
-   "desc": "ひょうがの裂け目に すむ。いきを はくと あたりが こおりつく。",
-   "sprite": {
-    "seed": 478872092,
-    "plan": "blob",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 30
-  },
-  {
-   "id": "m078",
-   "no": 78,
-   "name": "フミガン",
-   "types": [
-    "fighting"
-   ],
-   "rarity": 2,
-   "legendary": false,
-   "base": {
-    "hp": 85,
-    "atk": 98,
-    "def": 59,
-    "spd": 67
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "fighting_01",
-    "fighting_02",
-    "fighting_03",
-    "fighting_04",
-    "fighting_05",
-    "fighting_06",
-    "fighting_07",
-    "fighting_08",
-    "normal_09",
-    "normal_01",
-    "normal_03",
-    "ice_02",
-    "ice_08",
-    "fighting_x12",
-    "fighting_x17",
-    "fighting_x14",
-    "fighting_x04",
-    "fighting_x16",
-    "fighting_x05",
-    "fighting_x13",
-    "fighting_x15",
-    "ghost_x09",
-    "ghost_x01"
-   ],
-   "desc": "がけの上に すむ。しゅぎょうの ために たびを する。",
-   "sprite": {
-    "seed": 95412605,
-    "plan": "biped",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 31
-  },
-  {
-   "id": "m079",
-   "no": 79,
-   "name": "モウドクサ",
-   "types": [
-    "poison"
-   ],
-   "rarity": 3,
-   "legendary": false,
-   "base": {
-    "hp": 80,
-    "atk": 69,
-    "def": 83,
-    "spd": 80
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "poison_01",
-    "poison_02",
-    "poison_03",
-    "poison_04",
-    "poison_05",
-    "poison_06",
-    "poison_07",
-    "normal_01",
-    "normal_06",
-    "normal_05",
-    "rock_05",
-    "rock_01",
-    "steel_02",
-    "steel_05",
-    "ground_02",
-    "ground_07",
-    "poison_x02",
-    "poison_x14",
-    "poison_x10",
-    "poison_x09",
-    "poison_x07",
-    "poison_x08",
-    "poison_x01",
-    "electric_x09",
-    "electric_x02"
-   ],
-   "desc": "ぬまちに すむ。どくガスで みを まもる。",
-   "sprite": {
-    "seed": 1967797356,
-    "plan": "blob",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 31
-  },
-  {
-   "id": "m080",
-   "no": 80,
-   "name": "サバクダ",
-   "types": [
-    "ground"
-   ],
-   "rarity": 3,
-   "legendary": false,
-   "base": {
-    "hp": 91,
-    "atk": 75,
-    "def": 84,
-    "spd": 64
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "ground_01",
-    "ground_02",
-    "ground_03",
-    "ground_04",
-    "ground_05",
-    "ground_06",
-    "ground_07",
-    "normal_03",
-    "normal_09",
-    "normal_10",
-    "psychic_03",
-    "psychic_02",
-    "ground_x11",
-    "ground_x07",
-    "ground_x06",
-    "ground_x16",
-    "ground_x15",
-    "ground_x01",
-    "ground_x05",
-    "electric_x06",
-    "electric_x16"
-   ],
-   "desc": "がけの地層に すむ。ほねを だいじに もちあるく。",
-   "sprite": {
-    "seed": 221977406,
-    "plan": "biped",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 31
-  },
-  {
-   "id": "m081",
-   "no": 81,
-   "name": "フワエイ",
-   "types": [
-    "flying"
-   ],
-   "rarity": 1,
-   "legendary": false,
-   "base": {
-    "hp": 64,
-    "atk": 70,
-    "def": 51,
-    "spd": 65
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "flying_01",
-    "flying_02",
-    "flying_03",
-    "flying_04",
-    "flying_05",
-    "flying_06",
-    "flying_07",
-    "normal_03",
-    "normal_09",
-    "normal_02",
-    "rock_01",
-    "rock_05",
-    "fire_09",
-    "fire_08",
-    "fairy_01",
-    "fairy_03",
-    "flying_x05",
-    "flying_x13",
-    "flying_x09",
-    "flying_x12",
-    "flying_x02",
-    "flying_x14",
-    "steel_x11",
-    "steel_x09"
-   ],
-   "desc": "がけの巣に すむ。はねの おとが ここちよい。",
-   "sprite": {
-    "seed": 212803584,
-    "plan": "bird",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 25
-  },
-  {
-   "id": "m082",
-   "no": 82,
-   "name": "エスパンダ",
-   "types": [
-    "psychic"
-   ],
-   "rarity": 2,
-   "legendary": false,
-   "base": {
-    "hp": 68,
-    "atk": 83,
-    "def": 71,
-    "spd": 88
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "psychic_01",
-    "psychic_02",
-    "psychic_03",
-    "psychic_04",
-    "psychic_05",
-    "psychic_06",
-    "psychic_07",
-    "psychic_08",
-    "normal_08",
-    "normal_01",
-    "normal_02",
-    "poison_04",
-    "poison_01",
-    "steel_03",
-    "steel_02",
-    "psychic_x07",
-    "psychic_x08",
-    "psychic_x10",
-    "psychic_x14",
-    "psychic_x02",
-    "psychic_x16",
-    "psychic_x03",
-    "fire_x03",
-    "fire_x10"
-   ],
-   "desc": "ほしのみえる丘に すむ。ねんりきで ものを うかせる。",
-   "sprite": {
-    "seed": 1801800477,
-    "plan": "blob",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 31
-  },
-  {
-   "id": "m083",
-   "no": 83,
-   "name": "ツノカイコ",
-   "types": [
-    "bug"
-   ],
-   "rarity": 3,
-   "legendary": false,
-   "base": {
-    "hp": 93,
-    "atk": 87,
-    "def": 75,
-    "spd": 78
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "bug_01",
-    "bug_02",
-    "bug_03",
-    "bug_04",
-    "bug_05",
-    "bug_06",
-    "bug_07",
-    "bug_08",
-    "normal_10",
-    "normal_06",
-    "normal_05",
-    "poison_06",
-    "poison_03",
-    "fairy_01",
-    "fairy_07",
-    "bug_x08",
-    "bug_x15",
-    "bug_x17",
-    "bug_x14",
-    "bug_x16",
-    "grass_x02",
-    "grass_x08"
-   ],
-   "desc": "くさむらに すむ。じゅえきを もとめて あつまる。",
-   "sprite": {
-    "seed": 1257651243,
-    "plan": "bug",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 33
-  },
-  {
-   "id": "m084",
-   "no": 84,
-   "name": "ジャリイヌ",
-   "types": [
-    "rock"
-   ],
-   "rarity": 3,
-   "legendary": false,
-   "base": {
-    "hp": 78,
-    "atk": 71,
-    "def": 116,
-    "spd": 56
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "rock_01",
-    "rock_02",
-    "rock_03",
-    "rock_04",
-    "rock_05",
-    "rock_06",
-    "rock_07",
-    "normal_08",
-    "normal_09",
-    "normal_05",
-    "ice_05",
-    "ice_01",
-    "rock_x11",
-    "rock_x09",
-    "rock_x01",
-    "rock_x05",
-    "rock_x14",
-    "rock_x03",
-    "rock_x10",
-    "rock_x02",
-    "normal_x03",
-    "normal_x07"
-   ],
-   "desc": "いわやまに すむ。いわを たべて おおきくなる。",
-   "sprite": {
-    "seed": 1401313839,
-    "plan": "biped",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 32
-  },
-  {
-   "id": "m085",
-   "no": 85,
-   "name": "オバケダコ",
-   "types": [
-    "ghost"
-   ],
-   "rarity": 2,
-   "legendary": false,
-   "base": {
-    "hp": 69,
-    "atk": 88,
-    "def": 64,
-    "spd": 77
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "ghost_01",
-    "ghost_02",
-    "ghost_03",
-    "ghost_04",
-    "ghost_05",
-    "ghost_06",
-    "ghost_07",
-    "ghost_08",
-    "normal_05",
-    "normal_06",
-    "normal_08",
-    "ground_04",
-    "ground_02",
-    "electric_01",
-    "electric_03",
-    "flying_07",
-    "flying_01",
-    "ghost_x15",
-    "ghost_x14",
-    "ghost_x03",
-    "ghost_x09",
-    "ghost_x04",
-    "ghost_x17",
-    "ghost_x05",
-    "dark_x17",
-    "dark_x12"
-   ],
-   "desc": "よるの遺跡に すむ。よるに なると すがたを あらわす。",
-   "sprite": {
-    "seed": 1304153508,
-    "plan": "blob",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 30
-  },
-  {
-   "id": "m086",
-   "no": 86,
-   "name": "リュウガメ",
-   "types": [
-    "dragon"
-   ],
-   "rarity": 3,
-   "legendary": false,
-   "base": {
-    "hp": 79,
-    "atk": 86,
-    "def": 70,
-    "spd": 88
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "dragon_01",
-    "dragon_02",
-    "dragon_03",
-    "dragon_04",
-    "dragon_05",
-    "dragon_06",
-    "dragon_07",
-    "normal_03",
-    "normal_05",
-    "normal_09",
-    "electric_08",
-    "electric_07",
-    "water_05",
-    "water_04",
-    "dragon_x09",
-    "dragon_x05",
-    "dragon_x16",
-    "dragon_x04",
-    "dragon_x10",
-    "dragon_x15",
-    "dragon_x03",
-    "flying_x16",
-    "flying_x10"
-   ],
-   "desc": "いにしえの遺跡に すむ。ほこりたかく めったに ひとに なつかない。",
-   "sprite": {
-    "seed": 1699750001,
-    "plan": "biped",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 32
-  },
-  {
-   "id": "m087",
-   "no": 87,
-   "name": "アクムジナ",
-   "types": [
-    "dark"
-   ],
-   "rarity": 3,
-   "legendary": false,
-   "base": {
-    "hp": 74,
-    "atk": 79,
-    "def": 70,
-    "spd": 90
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "dark_01",
-    "dark_02",
-    "dark_03",
-    "dark_04",
-    "dark_05",
-    "dark_06",
-    "dark_07",
-    "dark_08",
-    "normal_04",
-    "normal_09",
-    "normal_02",
-    "fire_02",
-    "fire_04",
-    "water_07",
-    "water_04",
-    "dark_x06",
-    "dark_x11",
-    "dark_x16",
-    "dark_x10",
-    "dark_x08",
-    "dark_x12",
-    "dark_x05",
-    "flying_x05",
-    "flying_x01"
-   ],
-   "desc": "よるの森に すむ。ずるがしこく わなを しかける。",
-   "sprite": {
-    "seed": 1943705060,
-    "plan": "biped",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 31
-  },
-  {
-   "id": "m088",
-   "no": 88,
-   "name": "メタルシカ",
-   "types": [
-    "steel"
-   ],
-   "rarity": 2,
-   "legendary": false,
-   "base": {
-    "hp": 67,
-    "atk": 86,
-    "def": 88,
-    "spd": 53
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "steel_01",
-    "steel_02",
-    "steel_03",
-    "steel_04",
-    "steel_05",
-    "steel_06",
-    "steel_07",
-    "normal_03",
-    "normal_06",
-    "normal_01",
-    "fighting_01",
-    "fighting_05",
-    "steel_x11",
-    "steel_x07",
-    "steel_x08",
-    "steel_x10",
-    "steel_x09",
-    "psychic_x11",
-    "psychic_x04"
-   ],
-   "desc": "てっこうざんに すむ。じしゃくに すいよせられる。",
-   "sprite": {
-    "seed": 1442856905,
-    "plan": "blob",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 29
-  },
-  {
-   "id": "m089",
-   "no": 89,
-   "name": "ベルモモ",
-   "types": [
-    "fairy"
-   ],
-   "rarity": 1,
-   "legendary": false,
-   "base": {
-    "hp": 79,
-    "atk": 54,
-    "def": 69,
-    "spd": 57
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "fairy_01",
-    "fairy_02",
-    "fairy_03",
-    "fairy_04",
-    "fairy_05",
-    "fairy_06",
-    "fairy_07",
-    "normal_05",
-    "normal_04",
-    "normal_06",
-    "ground_04",
-    "ground_05",
-    "poison_07",
-    "poison_06",
-    "fairy_x14",
-    "fairy_x13",
-    "fairy_x10",
-    "fairy_x09",
-    "fairy_x12",
-    "fairy_x11",
-    "fairy_x15",
-    "fairy_x07",
-    "dark_x08",
-    "dark_x13"
-   ],
-   "desc": "ようせいの泉に すむ。あまい かおりで ひとを いやす。",
-   "sprite": {
-    "seed": 1942426266,
-    "plan": "blob",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 26
-  },
-  {
-   "id": "m090",
-   "no": 90,
-   "name": "ヨツバネ",
-   "types": [
-    "grass",
-    "flying"
-   ],
-   "rarity": 2,
-   "legendary": false,
-   "base": {
-    "hp": 76,
-    "atk": 81,
-    "def": 67,
-    "spd": 84
-   },
-   "evo": null,
-   "stage": 1,
-   "learnset": [
-    "grass_01",
-    "grass_02",
-    "grass_03",
-    "grass_04",
-    "grass_05",
-    "grass_06",
-    "grass_07",
-    "grass_08",
-    "grass_09",
-    "flying_01",
-    "flying_02",
-    "flying_03",
-    "flying_04",
-    "flying_05",
-    "flying_06",
-    "flying_07",
-    "normal_09",
-    "normal_08",
-    "normal_06",
-    "steel_01",
-    "steel_02",
-    "rock_07",
-    "rock_02",
-    "grass_x05",
-    "grass_x09",
-    "grass_x12",
-    "grass_x02",
-    "grass_x10",
-    "grass_x07",
-    "grass_x17",
-    "flying_x07",
-    "flying_x02",
-    "flying_x08",
-    "flying_x04",
-    "flying_x03",
-    "flying_x14",
-    "ground_x08",
-    "ground_x10"
-   ],
-   "desc": "ふかい森に すむ。つちの なかで ふゆを こす。かぜを よんで そらを まう。",
-   "sprite": {
-    "seed": 727521988,
-    "plan": "quad",
-    "size": 2,
-    "image": ""
-   },
-   "expYield": 31
   },
   {
    "id": "m091",
-   "no": 91,
+   "no": 76,
    "name": "フンカモリ",
    "types": [
     "fire",
@@ -22046,10 +21263,10 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 70,
-    "atk": 84,
-    "def": 67,
-    "spd": 83
+    "hp": 75,
+    "atk": 90,
+    "def": 69,
+    "spd": 74
    },
    "evo": null,
    "stage": 1,
@@ -22070,54 +21287,54 @@ window.FM_DATA = {
     "flying_05",
     "flying_06",
     "flying_07",
-    "normal_02",
-    "normal_10",
+    "normal_03",
+    "normal_05",
     "normal_06",
-    "fairy_07",
-    "fairy_01",
-    "fire_x03",
-    "fire_x09",
-    "fire_x07",
-    "fire_x14",
-    "fire_x15",
+    "grass_02",
+    "grass_04",
+    "poison_02",
+    "poison_04",
+    "fire_x17",
+    "fire_x04",
     "fire_x01",
-    "fire_x05",
-    "fire_x11",
-    "flying_x05",
-    "flying_x11",
-    "flying_x03",
+    "fire_x02",
+    "fire_x13",
+    "flying_x08",
+    "flying_x14",
     "flying_x12",
-    "flying_x13",
-    "flying_x17",
-    "grass_x09",
-    "grass_x06"
+    "flying_x09",
+    "flying_x03",
+    "flying_x07",
+    "flying_x06",
+    "poison_x02",
+    "poison_x08"
    ],
-   "desc": "たき火のそばに すむ。たいおんは 400ど いじょう。たかい ところから えものを さがす。",
+   "desc": "たき火のそばに すむ。しっぽの ほのおは きもちで いろが かわる。たかい ところから えものを さがす。",
    "sprite": {
-    "seed": 1091918629,
+    "seed": 1938989494,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/091.webp?v=3",
-    "back": "img/mon/091_b.webp?v=3",
-    "shiny": "img/mon/091_s.webp?v=3",
-    "shinyBack": "img/mon/091_sb.webp?v=3"
+    "image": "img/mon/091.webp?v=4",
+    "back": "img/mon/091_b.webp?v=4",
+    "shiny": "img/mon/091_s.webp?v=4",
+    "shinyBack": "img/mon/091_sb.webp?v=4"
    },
-   "expYield": 30
+   "expYield": 31
   },
   {
    "id": "m092",
-   "no": 92,
+   "no": 77,
    "name": "シンカイオ",
    "types": [
     "water"
    ],
-   "rarity": 3,
+   "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 93,
-    "atk": 88,
-    "def": 82,
-    "spd": 69
+    "hp": 71,
+    "atk": 76,
+    "def": 67,
+    "spd": 58
    },
    "evo": null,
    "stage": 1,
@@ -22130,46 +21347,51 @@ window.FM_DATA = {
     "water_06",
     "water_07",
     "water_08",
+    "normal_05",
     "normal_04",
     "normal_03",
-    "normal_10",
-    "fairy_01",
-    "fairy_02",
-    "water_x12",
+    "rock_01",
+    "rock_02",
+    "dragon_04",
+    "dragon_02",
+    "water_x10",
+    "water_x15",
+    "water_x06",
+    "water_x16",
     "water_x04",
-    "water_x01",
-    "water_x13",
+    "water_x12",
     "water_x05",
-    "fighting_x02",
-    "fighting_x05"
+    "water_x11",
+    "poison_x10",
+    "poison_x07"
    ],
-   "desc": "いずみの底に すむ。ひとばんで みずうみを ひとまわり およぐ。",
+   "desc": "きよらかな川に すむ。ひとばんで みずうみを ひとまわり およぐ。",
    "sprite": {
-    "seed": 1427366743,
-    "plan": "blob",
+    "seed": 1524037658,
+    "plan": "serpent",
     "size": 2,
-    "image": "img/mon/092.webp?v=3",
-    "back": "img/mon/092_b.webp?v=3",
-    "shiny": "img/mon/092_s.webp?v=3",
-    "shinyBack": "img/mon/092_sb.webp?v=3"
+    "image": "img/mon/092.webp?v=4",
+    "back": "img/mon/092_b.webp?v=4",
+    "shiny": "img/mon/092_s.webp?v=4",
+    "shinyBack": "img/mon/092_sb.webp?v=4"
    },
-   "expYield": 33
+   "expYield": 27
   },
   {
    "id": "m093",
-   "no": 93,
+   "no": 78,
    "name": "モリノシシ",
    "types": [
     "grass",
     "ground"
    ],
-   "rarity": 1,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 70,
-    "atk": 66,
-    "def": 70,
-    "spd": 47
+    "hp": 91,
+    "atk": 83,
+    "def": 71,
+    "spd": 65
    },
    "evo": null,
    "stage": 1,
@@ -22190,54 +21412,53 @@ window.FM_DATA = {
     "ground_05",
     "ground_06",
     "ground_07",
-    "normal_10",
-    "normal_04",
-    "normal_03",
-    "bug_01",
-    "bug_07",
-    "grass_x01",
-    "grass_x14",
+    "normal_01",
+    "normal_05",
+    "normal_08",
+    "electric_02",
+    "electric_08",
     "grass_x12",
+    "grass_x02",
+    "grass_x07",
     "grass_x10",
     "grass_x09",
-    "grass_x08",
-    "grass_x03",
-    "grass_x02",
-    "ground_x11",
-    "ground_x07",
-    "ground_x10",
-    "ground_x13",
     "ground_x16",
-    "ground_x01",
-    "fire_x16",
-    "fire_x09"
+    "ground_x02",
+    "ground_x03",
+    "ground_x09",
+    "ground_x17",
+    "ground_x10",
+    "ground_x06",
+    "ground_x11",
+    "poison_x06",
+    "poison_x07"
    ],
-   "desc": "はなばたけに すむ。せなかの はっぱで ひかりを たべる。ほねを だいじに もちあるく。",
+   "desc": "はなばたけに すむ。つちの なかで ふゆを こす。ほねを だいじに もちあるく。",
    "sprite": {
-    "seed": 2102127306,
+    "seed": 95412605,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/093.webp?v=3",
-    "back": "img/mon/093_b.webp?v=3",
-    "shiny": "img/mon/093_s.webp?v=3",
-    "shinyBack": "img/mon/093_sb.webp?v=3"
+    "image": "img/mon/093.webp?v=4",
+    "back": "img/mon/093_b.webp?v=4",
+    "shiny": "img/mon/093_s.webp?v=4",
+    "shinyBack": "img/mon/093_sb.webp?v=4"
    },
-   "expYield": 25
+   "expYield": 31
   },
   {
    "id": "m094",
-   "no": 94,
+   "no": 79,
    "name": "ゴロサイ",
    "types": [
     "electric"
    ],
-   "rarity": 1,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 61,
-    "atk": 71,
-    "def": 64,
-    "spd": 76
+    "hp": 68,
+    "atk": 72,
+    "def": 71,
+    "spd": 103
    },
    "evo": null,
    "stage": 1,
@@ -22251,47 +21472,50 @@ window.FM_DATA = {
     "electric_07",
     "electric_08",
     "normal_01",
-    "normal_04",
-    "normal_02",
-    "dark_03",
-    "dark_08",
-    "fire_01",
-    "fire_05",
-    "electric_x07",
-    "electric_x05",
+    "normal_06",
+    "normal_05",
+    "rock_05",
+    "rock_01",
+    "steel_02",
+    "steel_05",
+    "ground_02",
+    "ground_07",
+    "electric_x02",
+    "electric_x09",
     "electric_x03",
-    "electric_x13",
-    "electric_x11",
-    "electric_x10",
-    "dark_x11",
-    "dark_x08"
+    "electric_x06",
+    "electric_x04",
+    "electric_x15",
+    "electric_x07",
+    "water_x12",
+    "water_x08"
    ],
-   "desc": "はつでんしょに すむ。ほおぶくろに でんきを ためる。",
+   "desc": "はつでんしょに すむ。でんぱで なかまと はなしを する。",
    "sprite": {
-    "seed": 1718846798,
-    "plan": "blob",
+    "seed": 1967797356,
+    "plan": "quad",
     "size": 2,
-    "image": "img/mon/094.webp?v=3",
-    "back": "img/mon/094_b.webp?v=3",
-    "shiny": "img/mon/094_s.webp?v=3",
-    "shinyBack": "img/mon/094_sb.webp?v=3"
+    "image": "img/mon/094.webp?v=4",
+    "back": "img/mon/094_b.webp?v=4",
+    "shiny": "img/mon/094_s.webp?v=4",
+    "shinyBack": "img/mon/094_sb.webp?v=4"
    },
-   "expYield": 27
+   "expYield": 31
   },
   {
    "id": "m095",
-   "no": 95,
+   "no": 80,
    "name": "ユキフクロ",
    "types": [
     "ice"
    ],
-   "rarity": 2,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 78,
-    "atk": 77,
-    "def": 80,
-    "spd": 74
+    "hp": 84,
+    "atk": 73,
+    "def": 74,
+    "spd": 82
    },
    "evo": null,
    "stage": 1,
@@ -22304,46 +21528,47 @@ window.FM_DATA = {
     "ice_06",
     "ice_07",
     "ice_08",
-    "normal_08",
-    "normal_02",
-    "normal_05",
-    "steel_01",
-    "steel_03",
+    "normal_03",
+    "normal_09",
+    "normal_10",
+    "psychic_03",
+    "psychic_02",
+    "ice_x07",
     "ice_x08",
-    "ice_x05",
-    "ice_x15",
-    "ice_x09",
+    "ice_x10",
+    "ice_x14",
+    "ice_x02",
     "ice_x16",
-    "ice_x12",
-    "dark_x13",
-    "dark_x12"
+    "ice_x03",
+    "fire_x03",
+    "fire_x10"
    ],
-   "desc": "こおった湖に すむ。あたたかい ばしょが にがて。",
+   "desc": "こおった湖に すむ。ゆきを まとって すがたを かくす。",
    "sprite": {
-    "seed": 674574843,
-    "plan": "floaty",
+    "seed": 221977406,
+    "plan": "blob",
     "size": 2,
-    "image": "img/mon/095.webp?v=3",
-    "back": "img/mon/095_b.webp?v=3",
-    "shiny": "img/mon/095_s.webp?v=3",
-    "shinyBack": "img/mon/095_sb.webp?v=3"
+    "image": "img/mon/095.webp?v=4",
+    "back": "img/mon/095_b.webp?v=4",
+    "shiny": "img/mon/095_s.webp?v=4",
+    "shinyBack": "img/mon/095_sb.webp?v=4"
    },
    "expYield": 31
   },
   {
    "id": "m096",
-   "no": 96,
+   "no": 81,
    "name": "ゴウリラ",
    "types": [
     "fighting"
    ],
-   "rarity": 4,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 76,
-    "atk": 119,
-    "def": 79,
-    "spd": 70
+    "hp": 88,
+    "atk": 107,
+    "def": 66,
+    "spd": 61
    },
    "evo": null,
    "stage": 1,
@@ -22356,37 +21581,38 @@ window.FM_DATA = {
     "fighting_06",
     "fighting_07",
     "fighting_08",
-    "normal_06",
-    "normal_05",
-    "normal_10",
-    "electric_08",
-    "electric_07",
-    "fighting_x10",
-    "fighting_x15",
-    "fighting_x04",
-    "fighting_x13",
-    "fighting_x01",
-    "fighting_x07",
-    "fighting_x06",
+    "normal_03",
+    "normal_09",
+    "normal_02",
+    "rock_01",
+    "rock_05",
+    "fire_09",
+    "fire_08",
+    "fairy_01",
+    "fairy_03",
     "fighting_x08",
-    "fire_x05",
-    "fire_x03"
+    "fighting_x15",
+    "fighting_x17",
+    "fighting_x14",
+    "fighting_x16",
+    "grass_x02",
+    "grass_x08"
    ],
-   "desc": "ふるい修行場に すむ。しゅぎょうの ために たびを する。",
+   "desc": "たきつぼに すむ。しゅぎょうの ために たびを する。",
    "sprite": {
-    "seed": 775272941,
+    "seed": 212803584,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/096.webp?v=3",
-    "back": "img/mon/096_b.webp?v=3",
-    "shiny": "img/mon/096_s.webp?v=3",
-    "shinyBack": "img/mon/096_sb.webp?v=3"
+    "image": "img/mon/096.webp?v=4",
+    "back": "img/mon/096_b.webp?v=4",
+    "shiny": "img/mon/096_s.webp?v=4",
+    "shinyBack": "img/mon/096_sb.webp?v=4"
    },
-   "expYield": 34
+   "expYield": 32
   },
   {
    "id": "m097",
-   "no": 97,
+   "no": 82,
    "name": "ドクサソリ",
    "types": [
     "poison"
@@ -22394,10 +21620,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 103,
-    "atk": 84,
-    "def": 94,
-    "spd": 78
+    "hp": 85,
+    "atk": 82,
+    "def": 93,
+    "spd": 91
    },
    "evo": null,
    "stage": 1,
@@ -22409,37 +21635,39 @@ window.FM_DATA = {
     "poison_05",
     "poison_06",
     "poison_07",
-    "normal_04",
-    "normal_05",
-    "normal_09",
-    "fairy_04",
-    "fairy_03",
-    "flying_05",
-    "flying_07",
+    "normal_08",
+    "normal_01",
+    "normal_02",
+    "ground_04",
+    "ground_01",
+    "steel_03",
+    "steel_02",
+    "poison_x11",
+    "poison_x09",
     "poison_x01",
-    "poison_x16",
-    "poison_x15",
-    "poison_x07",
+    "poison_x05",
+    "poison_x14",
     "poison_x03",
     "poison_x10",
-    "grass_x06",
-    "grass_x17"
+    "poison_x02",
+    "normal_x03",
+    "normal_x07"
    ],
-   "desc": "くらい下水道に すむ。くさった ものが だいこうぶつ。",
+   "desc": "ごみすてばに すむ。くさった ものが だいこうぶつ。",
    "sprite": {
-    "seed": 991101311,
-    "plan": "blob",
+    "seed": 1801800477,
+    "plan": "bug",
     "size": 2,
-    "image": "img/mon/097.webp?v=3",
-    "back": "img/mon/097_b.webp?v=3",
-    "shiny": "img/mon/097_s.webp?v=3",
-    "shinyBack": "img/mon/097_sb.webp?v=3"
+    "image": "img/mon/097.webp?v=4",
+    "back": "img/mon/097_b.webp?v=4",
+    "shiny": "img/mon/097_s.webp?v=4",
+    "shinyBack": "img/mon/097_sb.webp?v=4"
    },
-   "expYield": 36
+   "expYield": 35
   },
   {
    "id": "m098",
-   "no": 98,
+   "no": 83,
    "name": "リククジラ",
    "types": [
     "ground",
@@ -22449,9 +21677,9 @@ window.FM_DATA = {
    "legendary": false,
    "base": {
     "hp": 87,
-    "atk": 89,
-    "def": 93,
-    "spd": 66
+    "atk": 77,
+    "def": 80,
+    "spd": 77
    },
    "evo": null,
    "stage": 1,
@@ -22472,54 +21700,58 @@ window.FM_DATA = {
     "water_07",
     "water_08",
     "normal_10",
-    "normal_08",
     "normal_04",
-    "ghost_03",
-    "ghost_02",
-    "ground_x17",
-    "ground_x08",
-    "ground_x02",
-    "ground_x13",
+    "normal_02",
+    "bug_01",
+    "bug_08",
+    "fighting_08",
+    "fighting_04",
+    "dark_07",
+    "dark_05",
+    "ground_x15",
     "ground_x14",
     "ground_x03",
-    "ground_x04",
     "ground_x09",
-    "water_x02",
-    "water_x06",
-    "water_x16",
-    "water_x15",
-    "water_x01",
+    "ground_x04",
+    "ground_x17",
+    "ground_x05",
+    "water_x11",
+    "water_x09",
+    "water_x12",
+    "water_x03",
+    "water_x05",
     "water_x04",
+    "water_x10",
     "water_x13",
-    "psychic_x13",
-    "psychic_x07"
+    "ice_x13",
+    "ice_x05"
    ],
-   "desc": "あなぐらに すむ。すなを まきあげて てきを まどわす。みずを はじく つやつやの ひふ。",
+   "desc": "こうやに すむ。じしんを よちできる という。くちから すいてきを とばして えものを とる。",
    "sprite": {
-    "seed": 220746220,
-    "plan": "blob",
+    "seed": 1257651243,
+    "plan": "quad",
     "size": 2,
-    "image": "img/mon/098.webp?v=3",
-    "back": "img/mon/098_b.webp?v=3",
-    "shiny": "img/mon/098_s.webp?v=3",
-    "shinyBack": "img/mon/098_sb.webp?v=3"
+    "image": "img/mon/098.webp?v=4",
+    "back": "img/mon/098_b.webp?v=4",
+    "shiny": "img/mon/098_s.webp?v=4",
+    "shinyBack": "img/mon/098_sb.webp?v=4"
    },
-   "expYield": 34
+   "expYield": 32
   },
   {
    "id": "m099",
-   "no": 99,
+   "no": 84,
    "name": "アマツバサ",
    "types": [
     "flying"
    ],
-   "rarity": 3,
+   "rarity": 4,
    "legendary": false,
    "base": {
     "hp": 80,
-    "atk": 75,
-    "def": 64,
-    "spd": 109
+    "atk": 93,
+    "def": 61,
+    "spd": 119
    },
    "evo": null,
    "stage": 1,
@@ -22531,50 +21763,47 @@ window.FM_DATA = {
     "flying_05",
     "flying_06",
     "flying_07",
-    "normal_08",
+    "normal_10",
+    "normal_02",
     "normal_09",
-    "normal_05",
-    "rock_04",
-    "rock_07",
-    "ghost_07",
-    "ghost_02",
-    "flying_x08",
-    "flying_x17",
-    "flying_x14",
-    "flying_x03",
+    "dark_05",
+    "dark_04",
     "flying_x06",
-    "flying_x15",
-    "flying_x07",
-    "flying_x13",
-    "ground_x09",
-    "ground_x17"
+    "flying_x11",
+    "flying_x16",
+    "flying_x10",
+    "flying_x08",
+    "flying_x12",
+    "flying_x05",
+    "psychic_x05",
+    "psychic_x01"
    ],
-   "desc": "たかい空に すむ。たかい ところから えものを さがす。",
+   "desc": "がけの巣に すむ。はねの おとが ここちよい。",
    "sprite": {
-    "seed": 423437855,
+    "seed": 184883933,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/099.webp?v=3",
-    "back": "img/mon/099_b.webp?v=3",
-    "shiny": "img/mon/099_s.webp?v=3",
-    "shinyBack": "img/mon/099_sb.webp?v=3"
+    "image": "img/mon/099.webp?v=4",
+    "back": "img/mon/099_b.webp?v=4",
+    "shiny": "img/mon/099_s.webp?v=4",
+    "shinyBack": "img/mon/099_sb.webp?v=4"
    },
-   "expYield": 33
+   "expYield": 35
   },
   {
    "id": "m100",
-   "no": 100,
+   "no": 85,
    "name": "セイリュウ",
    "types": [
     "dragon"
    ],
-   "rarity": 4,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 81,
-    "atk": 125,
+    "hp": 80,
+    "atk": 87,
     "def": 75,
-    "spd": 75
+    "spd": 78
    },
    "evo": null,
    "stage": 1,
@@ -22586,37 +21815,34 @@ window.FM_DATA = {
     "dragon_05",
     "dragon_06",
     "dragon_07",
-    "normal_03",
-    "normal_10",
+    "normal_04",
     "normal_09",
-    "dark_05",
-    "dark_07",
-    "fairy_01",
-    "fairy_04",
-    "dragon_x14",
-    "dragon_x01",
+    "normal_02",
+    "psychic_07",
+    "psychic_01",
+    "dragon_x11",
+    "dragon_x07",
+    "dragon_x08",
+    "dragon_x10",
     "dragon_x09",
-    "dragon_x05",
-    "dragon_x12",
-    "dragon_x17",
-    "bug_x08",
-    "bug_x09"
+    "psychic_x11",
+    "psychic_x04"
    ],
-   "desc": "くものうえに すむ。くもを つきやぶって とぶ。",
+   "desc": "いにしえの遺跡に すむ。ほこりたかく めったに ひとに なつかない。",
    "sprite": {
-    "seed": 460635044,
-    "plan": "bird",
+    "seed": 289132806,
+    "plan": "biped",
     "size": 2,
-    "image": "img/mon/100.webp?v=3",
-    "back": "img/mon/100_b.webp?v=3",
-    "shiny": "img/mon/100_s.webp?v=3",
-    "shinyBack": "img/mon/100_sb.webp?v=3"
+    "image": "img/mon/100.webp?v=4",
+    "back": "img/mon/100_b.webp?v=4",
+    "shiny": "img/mon/100_s.webp?v=4",
+    "shinyBack": "img/mon/100_sb.webp?v=4"
    },
-   "expYield": 36
+   "expYield": 32
   },
   {
    "id": "m101",
-   "no": 101,
+   "no": 86,
    "name": "ワタチ",
    "types": [
     "normal"
@@ -22624,14 +21850,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 57,
-    "atk": 57,
-    "def": 51,
-    "spd": 55
+    "hp": 56,
+    "atk": 59,
+    "def": 54,
+    "spd": 47
    },
    "evo": {
     "to": "m102",
-    "level": 15
+    "level": 18
    },
    "stage": 1,
    "learnset": [
@@ -22643,36 +21869,39 @@ window.FM_DATA = {
     "normal_08",
     "normal_09",
     "normal_10",
-    "electric_08",
-    "electric_03",
-    "dark_07",
+    "steel_02",
+    "steel_04",
+    "dark_02",
     "dark_04",
-    "water_05",
-    "water_08",
-    "normal_x05",
-    "normal_x01",
+    "fighting_02",
+    "fighting_03",
+    "normal_x17",
+    "normal_x10",
+    "normal_x07",
+    "normal_x11",
+    "normal_x09",
     "normal_x16",
     "normal_x04",
     "normal_x08",
-    "grass_x04",
-    "grass_x02"
+    "flying_x11",
+    "flying_x03"
    ],
    "desc": "まちはずれに すむ。まるい からだで ころがって いどうする。",
    "sprite": {
-    "seed": 1617070258,
-    "plan": "quad",
+    "seed": 1699750001,
+    "plan": "biped",
     "size": 1,
-    "image": "img/mon/101.webp?v=3",
-    "back": "img/mon/101_b.webp?v=3",
-    "shiny": "img/mon/101_s.webp?v=3",
-    "shinyBack": "img/mon/101_sb.webp?v=3"
+    "image": "img/mon/101.webp?v=4",
+    "back": "img/mon/101_b.webp?v=4",
+    "shiny": "img/mon/101_s.webp?v=4",
+    "shinyBack": "img/mon/101_sb.webp?v=4"
    },
    "starter": true,
    "expYield": 22
   },
   {
    "id": "m102",
-   "no": 102,
+   "no": 87,
    "name": "ワタリオ",
    "types": [
     "normal"
@@ -22680,14 +21909,14 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 82,
-    "atk": 81,
-    "def": 71,
-    "spd": 78
+    "hp": 75,
+    "atk": 79,
+    "def": 75,
+    "spd": 62
    },
    "evo": {
     "to": "m103",
-    "level": 34
+    "level": 36
    },
    "stage": 2,
    "learnset": [
@@ -22699,44 +21928,49 @@ window.FM_DATA = {
     "normal_08",
     "normal_09",
     "normal_10",
-    "electric_08",
-    "electric_03",
-    "dark_07",
+    "steel_02",
+    "steel_04",
+    "dark_02",
     "dark_04",
-    "water_05",
-    "water_08",
-    "normal_x05",
-    "normal_x01",
+    "fighting_02",
+    "fighting_03",
+    "normal_x17",
+    "normal_x10",
+    "normal_x07",
+    "normal_x11",
+    "normal_x09",
     "normal_x16",
     "normal_x04",
     "normal_x08",
-    "grass_x04",
-    "grass_x02",
+    "flying_x11",
+    "flying_x03",
     "normal_06",
-    "fighting_03",
-    "fighting_08",
+    "rock_02",
+    "rock_07",
+    "ghost_03",
+    "ghost_07",
+    "normal_x12",
     "normal_x02",
-    "normal_x09",
-    "normal_x10",
-    "normal_x07",
-    "rock_x05",
-    "rock_x04"
+    "normal_x05",
+    "normal_x03",
+    "water_x08",
+    "water_x04"
    ],
-   "desc": "まちはずれに すむ。げんきな なきごえで なかまを よぶ。",
+   "desc": "ひとざとの近くに すむ。げんきな なきごえで なかまを よぶ。",
    "sprite": {
-    "seed": 1617070258,
-    "plan": "quad",
+    "seed": 1699750001,
+    "plan": "biped",
     "size": 2,
-    "image": "img/mon/102.webp?v=3",
-    "back": "img/mon/102_b.webp?v=3",
-    "shiny": "img/mon/102_s.webp?v=3",
-    "shinyBack": "img/mon/102_sb.webp?v=3"
+    "image": "img/mon/102.webp?v=4",
+    "back": "img/mon/102_b.webp?v=4",
+    "shiny": "img/mon/102_s.webp?v=4",
+    "shinyBack": "img/mon/102_sb.webp?v=4"
    },
-   "expYield": 31
+   "expYield": 29
   },
   {
    "id": "m103",
-   "no": 103,
+   "no": 88,
    "name": "ワタリオン",
    "types": [
     "normal"
@@ -22744,10 +21978,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 101,
-    "atk": 97,
-    "def": 89,
-    "spd": 96
+    "hp": 96,
+    "atk": 101,
+    "def": 102,
+    "spd": 81
    },
    "evo": null,
    "stage": 3,
@@ -22760,57 +21994,54 @@ window.FM_DATA = {
     "normal_08",
     "normal_09",
     "normal_10",
-    "electric_08",
-    "electric_03",
-    "dark_07",
+    "steel_02",
+    "steel_04",
+    "dark_02",
     "dark_04",
-    "water_05",
-    "water_08",
-    "normal_x05",
-    "normal_x01",
+    "fighting_02",
+    "fighting_03",
+    "normal_x17",
+    "normal_x10",
+    "normal_x07",
+    "normal_x11",
+    "normal_x09",
     "normal_x16",
     "normal_x04",
     "normal_x08",
-    "grass_x04",
-    "grass_x02",
+    "flying_x11",
+    "flying_x03",
     "normal_06",
-    "fighting_03",
-    "fighting_08",
-    "normal_x02",
-    "normal_x09",
-    "normal_x10",
-    "normal_x07",
-    "rock_x05",
-    "rock_x04",
-    "normal_07",
-    "flying_03",
-    "flying_01",
-    "ground_02",
-    "ground_03",
-    "psychic_08",
-    "psychic_03",
-    "normal_x11",
+    "rock_02",
+    "rock_07",
+    "ghost_03",
+    "ghost_07",
     "normal_x12",
-    "normal_x06",
-    "normal_x17",
-    "fairy_x16",
-    "fairy_x07"
+    "normal_x02",
+    "normal_x05",
+    "normal_x03",
+    "water_x08",
+    "water_x04",
+    "normal_07",
+    "electric_01",
+    "electric_03",
+    "grass_x10",
+    "grass_x16"
    ],
-   "desc": "ひろい野原に すむ。まるい からだで ころがって いどうする。",
+   "desc": "ひとざとの近くに すむ。なにを たべても げんき。",
    "sprite": {
-    "seed": 1617070258,
-    "plan": "quad",
+    "seed": 1699750001,
+    "plan": "biped",
     "size": 3,
-    "image": "img/mon/103.webp?v=3",
-    "back": "img/mon/103_b.webp?v=3",
-    "shiny": "img/mon/103_s.webp?v=3",
-    "shinyBack": "img/mon/103_sb.webp?v=3"
+    "image": "img/mon/103.webp?v=4",
+    "back": "img/mon/103_b.webp?v=4",
+    "shiny": "img/mon/103_s.webp?v=4",
+    "shinyBack": "img/mon/103_sb.webp?v=4"
    },
    "expYield": 38
   },
   {
    "id": "m104",
-   "no": 104,
+   "no": 89,
    "name": "ヒノエリ",
    "types": [
     "fire"
@@ -22818,14 +22049,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 50,
-    "atk": 66,
-    "def": 40,
-    "spd": 61
+    "hp": 42,
+    "atk": 58,
+    "def": 47,
+    "spd": 64
    },
    "evo": {
     "to": "m105",
-    "level": 16
+    "level": 18
    },
    "stage": 1,
    "learnset": [
@@ -22836,39 +22067,40 @@ window.FM_DATA = {
     "fire_08",
     "fire_09",
     "normal_10",
-    "normal_09",
-    "normal_02",
-    "fairy_03",
-    "fairy_06",
-    "dark_02",
-    "dark_08",
-    "fighting_03",
-    "fighting_01",
-    "fire_x17",
-    "fire_x06",
-    "fire_x11",
-    "fire_x08",
+    "normal_03",
+    "normal_08",
+    "electric_07",
+    "electric_01",
+    "dark_04",
+    "dark_01",
+    "bug_04",
+    "bug_08",
     "fire_x07",
+    "fire_x17",
+    "fire_x01",
+    "fire_x05",
+    "fire_x10",
     "fire_x04",
-    "fairy_x09",
-    "fairy_x07"
+    "fire_x06",
+    "ice_x06",
+    "ice_x03"
    ],
-   "desc": "たき火のそばに すむ。おこると からだが まっかに もえあがる。",
+   "desc": "たき火のそばに すむ。たいおんは 400ど いじょう。",
    "sprite": {
-    "seed": 1724814400,
+    "seed": 1594753200,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/104.webp?v=3",
-    "back": "img/mon/104_b.webp?v=3",
-    "shiny": "img/mon/104_s.webp?v=3",
-    "shinyBack": "img/mon/104_sb.webp?v=3"
+    "image": "img/mon/104.webp?v=4",
+    "back": "img/mon/104_b.webp?v=4",
+    "shiny": "img/mon/104_s.webp?v=4",
+    "shinyBack": "img/mon/104_sb.webp?v=4"
    },
    "starter": true,
-   "expYield": 22
+   "expYield": 21
   },
   {
    "id": "m105",
-   "no": 105,
+   "no": 90,
    "name": "カエリエ",
    "types": [
     "fire"
@@ -22876,14 +22108,14 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 71,
-    "atk": 92,
-    "def": 53,
-    "spd": 88
+    "hp": 59,
+    "atk": 83,
+    "def": 62,
+    "spd": 92
    },
    "evo": {
     "to": "m106",
-    "level": 35
+    "level": 34
    },
    "stage": 2,
    "learnset": [
@@ -22894,52 +22126,53 @@ window.FM_DATA = {
     "fire_08",
     "fire_09",
     "normal_10",
-    "normal_09",
-    "normal_02",
-    "fairy_03",
-    "fairy_06",
-    "dark_02",
-    "dark_08",
-    "fighting_03",
-    "fighting_01",
-    "fire_x17",
-    "fire_x06",
-    "fire_x11",
-    "fire_x08",
-    "fire_x07",
-    "fire_x04",
-    "fairy_x09",
-    "fairy_x07",
-    "fire_05",
-    "fire_06",
+    "normal_03",
     "normal_08",
-    "electric_02",
+    "electric_07",
     "electric_01",
-    "ghost_08",
-    "ghost_04",
-    "fire_x09",
-    "fire_x03",
+    "dark_04",
+    "dark_01",
+    "bug_04",
+    "bug_08",
+    "fire_x07",
+    "fire_x17",
+    "fire_x01",
     "fire_x05",
     "fire_x10",
+    "fire_x04",
+    "fire_x06",
+    "ice_x06",
+    "ice_x03",
+    "fire_05",
+    "fire_06",
+    "normal_09",
+    "rock_04",
+    "rock_02",
+    "dark_03",
+    "dark_08",
+    "fire_x02",
+    "fire_x09",
     "fire_x13",
-    "flying_x08",
-    "flying_x03"
+    "fire_x16",
+    "fire_x12",
+    "normal_x13",
+    "normal_x05"
    ],
-   "desc": "さばくの奥に すむ。おこると からだが まっかに もえあがる。",
+   "desc": "あたたかい岩場に すむ。たいおんは 400ど いじょう。",
    "sprite": {
-    "seed": 1724814400,
+    "seed": 1594753200,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/105.webp?v=3",
-    "back": "img/mon/105_b.webp?v=3",
-    "shiny": "img/mon/105_s.webp?v=3",
-    "shinyBack": "img/mon/105_sb.webp?v=3"
+    "image": "img/mon/105.webp?v=4",
+    "back": "img/mon/105_b.webp?v=4",
+    "shiny": "img/mon/105_s.webp?v=4",
+    "shinyBack": "img/mon/105_sb.webp?v=4"
    },
    "expYield": 30
   },
   {
    "id": "m106",
-   "no": 106,
+   "no": 91,
    "name": "ゴウエリザ",
    "types": [
     "fire"
@@ -22947,10 +22180,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 93,
-    "atk": 121,
-    "def": 71,
-    "spd": 108
+    "hp": 76,
+    "atk": 109,
+    "def": 81,
+    "spd": 116
    },
    "evo": null,
    "stage": 3,
@@ -22962,61 +22195,62 @@ window.FM_DATA = {
     "fire_08",
     "fire_09",
     "normal_10",
-    "normal_09",
-    "normal_02",
-    "fairy_03",
-    "fairy_06",
-    "dark_02",
-    "dark_08",
-    "fighting_03",
-    "fighting_01",
-    "fire_x17",
-    "fire_x06",
-    "fire_x11",
-    "fire_x08",
-    "fire_x07",
-    "fire_x04",
-    "fairy_x09",
-    "fairy_x07",
-    "fire_05",
-    "fire_06",
+    "normal_03",
     "normal_08",
-    "electric_02",
+    "electric_07",
     "electric_01",
-    "ghost_08",
-    "ghost_04",
-    "fire_x09",
-    "fire_x03",
+    "dark_04",
+    "dark_01",
+    "bug_04",
+    "bug_08",
+    "fire_x07",
+    "fire_x17",
+    "fire_x01",
     "fire_x05",
     "fire_x10",
+    "fire_x04",
+    "fire_x06",
+    "ice_x06",
+    "ice_x03",
+    "fire_05",
+    "fire_06",
+    "normal_09",
+    "rock_04",
+    "rock_02",
+    "dark_03",
+    "dark_08",
+    "fire_x02",
+    "fire_x09",
     "fire_x13",
-    "flying_x08",
-    "flying_x03",
-    "fire_07",
-    "normal_04",
-    "flying_02",
-    "flying_07",
-    "fairy_07",
-    "fire_x14",
+    "fire_x16",
     "fire_x12",
-    "ice_x08",
-    "ice_x07"
+    "normal_x13",
+    "normal_x05",
+    "fire_07",
+    "normal_05",
+    "dark_05",
+    "dark_07",
+    "steel_07",
+    "steel_04",
+    "fire_x15",
+    "fairy_x13",
+    "fairy_x08"
    ],
    "desc": "かざんのふもとに すむ。しっぽの ほのおは きもちで いろが かわる。",
    "sprite": {
-    "seed": 1724814400,
+    "seed": 1594753200,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/106.webp?v=3",
-    "back": "img/mon/106_b.webp?v=3",
-    "shiny": "img/mon/106_s.webp?v=3",
-    "shinyBack": "img/mon/106_sb.webp?v=3"
+    "image": "img/mon/106.webp?v=4",
+    "back": "img/mon/106_b.webp?v=4",
+    "shiny": "img/mon/106_s.webp?v=4",
+    "shinyBack": "img/mon/106_sb.webp?v=4"
    },
-   "expYield": 39
+   "expYield": 38
   },
   {
    "id": "m107",
-   "no": 107,
+   "no": 92,
    "name": "シェルミ",
    "types": [
     "water"
@@ -23024,14 +22258,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 52,
-    "atk": 59,
-    "def": 56,
-    "spd": 43
+    "hp": 55,
+    "atk": 50,
+    "def": 47,
+    "spd": 57
    },
    "evo": {
     "to": "m108",
-    "level": 16
+    "level": 15
    },
    "stage": 1,
    "learnset": [
@@ -23041,36 +22275,38 @@ window.FM_DATA = {
     "water_05",
     "water_07",
     "water_08",
-    "normal_09",
     "normal_04",
+    "normal_09",
     "normal_05",
-    "fire_08",
-    "fire_01",
-    "water_x16",
-    "water_x04",
-    "water_x07",
-    "water_x10",
-    "water_x06",
+    "electric_07",
+    "electric_08",
+    "ghost_02",
+    "ghost_01",
+    "water_x11",
     "water_x02",
-    "fairy_x02",
-    "fairy_x03"
+    "water_x04",
+    "water_x06",
+    "water_x17",
+    "water_x07",
+    "normal_x01",
+    "normal_x09"
    ],
-   "desc": "きよらかな川に すむ。みずを はじく つやつやの ひふ。",
+   "desc": "きよらかな川に すむ。あめの ひは とても きげんが いい。",
    "sprite": {
-    "seed": 1825007988,
+    "seed": 529311485,
     "plan": "fish",
     "size": 1,
-    "image": "img/mon/107.webp?v=3",
-    "back": "img/mon/107_b.webp?v=3",
-    "shiny": "img/mon/107_s.webp?v=3",
-    "shinyBack": "img/mon/107_sb.webp?v=3"
+    "image": "img/mon/107.webp?v=4",
+    "back": "img/mon/107_b.webp?v=4",
+    "shiny": "img/mon/107_s.webp?v=4",
+    "shinyBack": "img/mon/107_sb.webp?v=4"
    },
    "starter": true,
    "expYield": 21
   },
   {
    "id": "m108",
-   "no": 108,
+   "no": 93,
    "name": "シェルネ",
    "types": [
     "water"
@@ -23078,14 +22314,14 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 74,
-    "atk": 84,
-    "def": 78,
-    "spd": 61
+    "hp": 77,
+    "atk": 69,
+    "def": 68,
+    "spd": 77
    },
    "evo": {
     "to": "m109",
-    "level": 36
+    "level": 33
    },
    "stage": 2,
    "learnset": [
@@ -23095,44 +22331,51 @@ window.FM_DATA = {
     "water_05",
     "water_07",
     "water_08",
-    "normal_09",
     "normal_04",
+    "normal_09",
     "normal_05",
-    "fire_08",
-    "fire_01",
-    "water_x16",
-    "water_x04",
-    "water_x07",
-    "water_x10",
-    "water_x06",
+    "electric_07",
+    "electric_08",
+    "ghost_02",
+    "ghost_01",
+    "water_x11",
     "water_x02",
-    "fairy_x02",
-    "fairy_x03",
+    "water_x04",
+    "water_x06",
+    "water_x17",
+    "water_x07",
+    "normal_x01",
+    "normal_x09",
     "water_04",
-    "normal_03",
-    "fairy_02",
-    "fairy_04",
-    "water_x08",
+    "normal_08",
+    "steel_01",
+    "steel_05",
+    "ground_01",
+    "ground_02",
+    "grass_03",
+    "grass_09",
+    "water_x10",
+    "water_x03",
     "water_x13",
-    "water_x12",
-    "electric_x10",
-    "electric_x13"
+    "water_x16",
+    "dark_x11",
+    "dark_x08"
    ],
-   "desc": "いずみの底に すむ。あめの ひは とても きげんが いい。",
+   "desc": "きよらかな川に すむ。あめの ひは とても きげんが いい。",
    "sprite": {
-    "seed": 1825007988,
+    "seed": 529311485,
     "plan": "fish",
     "size": 2,
-    "image": "img/mon/108.webp?v=3",
-    "back": "img/mon/108_b.webp?v=3",
-    "shiny": "img/mon/108_s.webp?v=3",
-    "shinyBack": "img/mon/108_sb.webp?v=3"
+    "image": "img/mon/108.webp?v=4",
+    "back": "img/mon/108_b.webp?v=4",
+    "shiny": "img/mon/108_s.webp?v=4",
+    "shinyBack": "img/mon/108_sb.webp?v=4"
    },
-   "expYield": 30
+   "expYield": 29
   },
   {
    "id": "m109",
-   "no": 109,
+   "no": 94,
    "name": "シェルネイド",
    "types": [
     "water"
@@ -23140,10 +22383,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 88,
-    "atk": 105,
-    "def": 102,
-    "spd": 77
+    "hp": 98,
+    "atk": 88,
+    "def": 80,
+    "spd": 104
    },
    "evo": null,
    "stage": 3,
@@ -23154,53 +22397,62 @@ window.FM_DATA = {
     "water_05",
     "water_07",
     "water_08",
-    "normal_09",
     "normal_04",
+    "normal_09",
     "normal_05",
-    "fire_08",
-    "fire_01",
-    "water_x16",
-    "water_x04",
-    "water_x07",
-    "water_x10",
-    "water_x06",
+    "electric_07",
+    "electric_08",
+    "ghost_02",
+    "ghost_01",
+    "water_x11",
     "water_x02",
-    "fairy_x02",
-    "fairy_x03",
-    "water_04",
-    "normal_03",
-    "fairy_02",
-    "fairy_04",
-    "water_x08",
-    "water_x13",
-    "water_x12",
-    "electric_x10",
-    "electric_x13",
-    "water_06",
-    "normal_06",
-    "normal_01",
-    "normal_10",
-    "steel_03",
-    "steel_04",
+    "water_x04",
+    "water_x06",
     "water_x17",
-    "bug_x11",
-    "bug_x02"
+    "water_x07",
+    "normal_x01",
+    "normal_x09",
+    "water_04",
+    "normal_08",
+    "steel_01",
+    "steel_05",
+    "ground_01",
+    "ground_02",
+    "grass_03",
+    "grass_09",
+    "water_x10",
+    "water_x03",
+    "water_x13",
+    "water_x16",
+    "dark_x11",
+    "dark_x08",
+    "water_06",
+    "normal_02",
+    "dark_05",
+    "dark_08",
+    "water_x08",
+    "water_x05",
+    "water_x15",
+    "water_x09",
+    "water_x12",
+    "dark_x13",
+    "dark_x12"
    ],
-   "desc": "いずみの底に すむ。みずを はじく つやつやの ひふ。",
+   "desc": "みずうみに すむ。みずを はじく つやつやの ひふ。",
    "sprite": {
-    "seed": 1825007988,
+    "seed": 529311485,
     "plan": "fish",
     "size": 3,
-    "image": "img/mon/109.webp?v=3",
-    "back": "img/mon/109_b.webp?v=3",
-    "shiny": "img/mon/109_s.webp?v=3",
-    "shinyBack": "img/mon/109_sb.webp?v=3"
+    "image": "img/mon/109.webp?v=4",
+    "back": "img/mon/109_b.webp?v=4",
+    "shiny": "img/mon/109_s.webp?v=4",
+    "shinyBack": "img/mon/109_sb.webp?v=4"
    },
    "expYield": 37
   },
   {
    "id": "m110",
-   "no": 110,
+   "no": 95,
    "name": "ライミミ",
    "types": [
     "electric"
@@ -23208,14 +22460,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 47,
-    "atk": 63,
-    "def": 40,
-    "spd": 57
+    "hp": 48,
+    "atk": 45,
+    "def": 45,
+    "spd": 71
    },
    "evo": {
     "to": "m111",
-    "level": 15
+    "level": 17
    },
    "stage": 1,
    "learnset": [
@@ -23225,41 +22477,40 @@ window.FM_DATA = {
     "electric_04",
     "electric_07",
     "electric_08",
-    "normal_01",
-    "normal_10",
-    "normal_02",
-    "dragon_03",
-    "dragon_02",
-    "ground_01",
-    "ground_03",
-    "fire_02",
-    "fire_04",
-    "electric_x11",
+    "normal_09",
+    "normal_03",
+    "normal_05",
+    "steel_07",
+    "steel_04",
+    "fighting_03",
+    "fighting_08",
+    "electric_x10",
+    "electric_x05",
     "electric_x08",
-    "electric_x09",
     "electric_x04",
-    "electric_x07",
     "electric_x01",
+    "electric_x07",
+    "electric_x03",
     "electric_x17",
-    "poison_x02",
-    "poison_x08"
+    "fire_x05",
+    "fire_x03"
    ],
-   "desc": "でんせんの上に すむ。でんぱで なかまと はなしを する。",
+   "desc": "かみなり雲の下に すむ。ふれると ピリッと しびれる。",
    "sprite": {
-    "seed": 1333519427,
-    "plan": "blob",
+    "seed": 1680756517,
+    "plan": "biped",
     "size": 1,
-    "image": "img/mon/110.webp?v=3",
-    "back": "img/mon/110_b.webp?v=3",
-    "shiny": "img/mon/110_s.webp?v=3",
-    "shinyBack": "img/mon/110_sb.webp?v=3"
+    "image": "img/mon/110.webp?v=4",
+    "back": "img/mon/110_b.webp?v=4",
+    "shiny": "img/mon/110_s.webp?v=4",
+    "shinyBack": "img/mon/110_sb.webp?v=4"
    },
    "starter": true,
    "expYield": 21
   },
   {
    "id": "m111",
-   "no": 111,
+   "no": 96,
    "name": "ライラビ",
    "types": [
     "electric"
@@ -23267,14 +22518,14 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 65,
-    "atk": 92,
-    "def": 58,
-    "spd": 79
+    "hp": 68,
+    "atk": 60,
+    "def": 64,
+    "spd": 98
    },
    "evo": {
     "to": "m112",
-    "level": 33
+    "level": 30
    },
    "stage": 2,
    "learnset": [
@@ -23284,51 +22535,51 @@ window.FM_DATA = {
     "electric_04",
     "electric_07",
     "electric_08",
-    "normal_01",
-    "normal_10",
-    "normal_02",
-    "dragon_03",
-    "dragon_02",
-    "ground_01",
-    "ground_03",
-    "fire_02",
-    "fire_04",
-    "electric_x11",
-    "electric_x08",
-    "electric_x09",
-    "electric_x04",
-    "electric_x07",
-    "electric_x01",
-    "electric_x17",
-    "poison_x02",
-    "poison_x08",
-    "electric_05",
-    "normal_06",
-    "bug_07",
-    "bug_05",
-    "ground_02",
-    "electric_x06",
+    "normal_09",
+    "normal_03",
+    "normal_05",
+    "steel_07",
+    "steel_04",
+    "fighting_03",
+    "fighting_08",
     "electric_x10",
-    "electric_x16",
-    "electric_x02",
-    "bug_x10",
-    "bug_x08"
+    "electric_x05",
+    "electric_x08",
+    "electric_x04",
+    "electric_x01",
+    "electric_x07",
+    "electric_x03",
+    "electric_x17",
+    "fire_x05",
+    "fire_x03",
+    "electric_05",
+    "normal_04",
+    "normal_08",
+    "fighting_05",
+    "fighting_02",
+    "ice_07",
+    "ice_04",
+    "fairy_04",
+    "fairy_07",
+    "electric_x09",
+    "grass_x06",
+    "grass_x17"
    ],
-   "desc": "でんせんの上に すむ。ほおぶくろに でんきを ためる。",
+   "desc": "でんせんの上に すむ。ふれると ピリッと しびれる。",
    "sprite": {
-    "seed": 1333519427,
-    "plan": "blob",
+    "seed": 1680756517,
+    "plan": "biped",
     "size": 2,
-    "image": "img/mon/111.webp?v=3",
-    "back": "img/mon/111_b.webp?v=3",
-    "shiny": "img/mon/111_s.webp?v=3",
-    "shinyBack": "img/mon/111_sb.webp?v=3"
+    "image": "img/mon/111.webp?v=4",
+    "back": "img/mon/111_b.webp?v=4",
+    "shiny": "img/mon/111_s.webp?v=4",
+    "shinyBack": "img/mon/111_sb.webp?v=4"
    },
    "expYield": 29
   },
   {
    "id": "m112",
-   "no": 112,
+   "no": 97,
    "name": "ライラビオン",
    "types": [
     "electric"
@@ -23337,9 +22588,9 @@ window.FM_DATA = {
    "legendary": false,
    "base": {
     "hp": 88,
-    "atk": 111,
-    "def": 75,
-    "spd": 102
+    "atk": 84,
+    "def": 84,
+    "spd": 128
    },
    "evo": null,
    "stage": 3,
@@ -23350,61 +22601,61 @@ window.FM_DATA = {
     "electric_04",
     "electric_07",
     "electric_08",
-    "normal_01",
-    "normal_10",
-    "normal_02",
-    "dragon_03",
-    "dragon_02",
-    "ground_01",
-    "ground_03",
-    "fire_02",
-    "fire_04",
-    "electric_x11",
-    "electric_x08",
-    "electric_x09",
-    "electric_x04",
-    "electric_x07",
-    "electric_x01",
-    "electric_x17",
-    "poison_x02",
-    "poison_x08",
-    "electric_05",
-    "normal_06",
-    "bug_07",
-    "bug_05",
-    "ground_02",
-    "electric_x06",
+    "normal_09",
+    "normal_03",
+    "normal_05",
+    "steel_07",
+    "steel_04",
+    "fighting_03",
+    "fighting_08",
     "electric_x10",
-    "electric_x16",
-    "electric_x02",
-    "bug_x10",
-    "bug_x08",
-    "electric_06",
-    "normal_08",
-    "dark_07",
-    "dark_02",
     "electric_x05",
-    "electric_x15",
+    "electric_x08",
+    "electric_x04",
+    "electric_x01",
+    "electric_x07",
     "electric_x03",
-    "electric_x12",
-    "water_x11",
-    "water_x16"
+    "electric_x17",
+    "fire_x05",
+    "fire_x03",
+    "electric_05",
+    "normal_04",
+    "normal_08",
+    "fighting_05",
+    "fighting_02",
+    "ice_07",
+    "ice_04",
+    "fairy_04",
+    "fairy_07",
+    "electric_x09",
+    "grass_x06",
+    "grass_x17",
+    "electric_06",
+    "psychic_03",
+    "psychic_01",
+    "ghost_05",
+    "ghost_04",
+    "electric_x02",
+    "electric_x13",
+    "electric_x14",
+    "flying_x09",
+    "flying_x01"
    ],
-   "desc": "かみなり雲の下に すむ。かみなりの よるは おおはしゃぎ。",
+   "desc": "はつでんしょに すむ。かみなりの よるは おおはしゃぎ。",
    "sprite": {
-    "seed": 1333519427,
-    "plan": "blob",
+    "seed": 1680756517,
+    "plan": "biped",
     "size": 3,
-    "image": "img/mon/112.webp?v=3",
-    "back": "img/mon/112_b.webp?v=3",
-    "shiny": "img/mon/112_s.webp?v=3",
-    "shinyBack": "img/mon/112_sb.webp?v=3"
+    "image": "img/mon/112.webp?v=4",
+    "back": "img/mon/112_b.webp?v=4",
+    "shiny": "img/mon/112_s.webp?v=4",
+    "shinyBack": "img/mon/112_sb.webp?v=4"
    },
    "expYield": 38
   },
   {
    "id": "m113",
-   "no": 113,
+   "no": 98,
    "name": "メブパ",
    "types": [
     "grass"
@@ -23412,14 +22663,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 53,
-    "atk": 47,
-    "def": 57,
-    "spd": 60
+    "hp": 49,
+    "atk": 50,
+    "def": 59,
+    "spd": 54
    },
    "evo": {
     "to": "m114",
-    "level": 18
+    "level": 17
    },
    "stage": 1,
    "learnset": [
@@ -23431,34 +22682,37 @@ window.FM_DATA = {
     "grass_08",
     "grass_09",
     "normal_09",
-    "normal_03",
     "normal_08",
-    "psychic_03",
-    "psychic_02",
-    "grass_x01",
-    "grass_x11",
+    "normal_04",
+    "rock_05",
+    "rock_07",
+    "ghost_08",
+    "ghost_02",
     "grass_x06",
-    "grass_x08",
-    "grass_x10",
-    "fire_x04",
-    "fire_x10"
+    "grass_x17",
+    "grass_x01",
+    "grass_x04",
+    "grass_x11",
+    "grass_x05",
+    "ghost_x10",
+    "ghost_x07"
    ],
-   "desc": "こけむした林に すむ。つちの なかで ふゆを こす。",
+   "desc": "ふかい森に すむ。ねむると からだから あまい においが する。",
    "sprite": {
-    "seed": 220630104,
+    "seed": 648187537,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/113.webp?v=3",
-    "back": "img/mon/113_b.webp?v=3",
-    "shiny": "img/mon/113_s.webp?v=3",
-    "shinyBack": "img/mon/113_sb.webp?v=3"
+    "image": "img/mon/113.webp?v=4",
+    "back": "img/mon/113_b.webp?v=4",
+    "shiny": "img/mon/113_s.webp?v=4",
+    "shinyBack": "img/mon/113_sb.webp?v=4"
    },
    "starter": true,
-   "expYield": 22
+   "expYield": 21
   },
   {
    "id": "m114",
-   "no": 114,
+   "no": 99,
    "name": "モリパル",
    "types": [
     "grass"
@@ -23466,14 +22720,14 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 76,
-    "atk": 62,
-    "def": 76,
-    "spd": 80
+    "hp": 70,
+    "atk": 71,
+    "def": 81,
+    "spd": 77
    },
    "evo": {
     "to": "m115",
-    "level": 30
+    "level": 31
    },
    "stage": 2,
    "learnset": [
@@ -23485,49 +22739,46 @@ window.FM_DATA = {
     "grass_08",
     "grass_09",
     "normal_09",
-    "normal_03",
     "normal_08",
-    "psychic_03",
-    "psychic_02",
-    "grass_x01",
-    "grass_x11",
+    "normal_04",
+    "rock_05",
+    "rock_07",
+    "ghost_08",
+    "ghost_02",
     "grass_x06",
-    "grass_x08",
-    "grass_x10",
-    "fire_x04",
-    "fire_x10",
+    "grass_x17",
+    "grass_x01",
+    "grass_x04",
+    "grass_x11",
+    "grass_x05",
+    "ghost_x10",
+    "ghost_x07",
     "grass_06",
-    "normal_10",
     "normal_02",
-    "rock_04",
-    "rock_02",
-    "fighting_06",
-    "fighting_04",
-    "dragon_07",
-    "dragon_04",
+    "psychic_05",
+    "psychic_02",
+    "grass_x16",
     "grass_x03",
     "grass_x13",
-    "grass_x05",
-    "grass_x09",
-    "grass_x16",
-    "rock_x17",
-    "rock_x02"
+    "grass_x07",
+    "bug_x05",
+    "bug_x09"
    ],
-   "desc": "こけむした林に すむ。せなかの はっぱで ひかりを たべる。",
+   "desc": "ふかい森に すむ。せなかの はっぱで ひかりを たべる。",
    "sprite": {
-    "seed": 220630104,
+    "seed": 648187537,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/114.webp?v=3",
-    "back": "img/mon/114_b.webp?v=3",
-    "shiny": "img/mon/114_s.webp?v=3",
-    "shinyBack": "img/mon/114_sb.webp?v=3"
+    "image": "img/mon/114.webp?v=4",
+    "back": "img/mon/114_b.webp?v=4",
+    "shiny": "img/mon/114_s.webp?v=4",
+    "shinyBack": "img/mon/114_sb.webp?v=4"
    },
-   "expYield": 29
+   "expYield": 30
   },
   {
    "id": "m115",
-   "no": 115,
+   "no": 100,
    "name": "ジュカパル",
    "types": [
     "grass"
@@ -23535,10 +22786,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 90,
-    "atk": 80,
-    "def": 100,
-    "spd": 104
+    "hp": 86,
+    "atk": 94,
+    "def": 102,
+    "spd": 95
    },
    "evo": null,
    "stage": 3,
@@ -23551,61 +22802,58 @@ window.FM_DATA = {
     "grass_08",
     "grass_09",
     "normal_09",
-    "normal_03",
     "normal_08",
-    "psychic_03",
-    "psychic_02",
-    "grass_x01",
-    "grass_x11",
+    "normal_04",
+    "rock_05",
+    "rock_07",
+    "ghost_08",
+    "ghost_02",
     "grass_x06",
-    "grass_x08",
-    "grass_x10",
-    "fire_x04",
-    "fire_x10",
+    "grass_x17",
+    "grass_x01",
+    "grass_x04",
+    "grass_x11",
+    "grass_x05",
+    "ghost_x10",
+    "ghost_x07",
     "grass_06",
-    "normal_10",
     "normal_02",
-    "rock_04",
-    "rock_02",
-    "fighting_06",
-    "fighting_04",
-    "dragon_07",
-    "dragon_04",
+    "psychic_05",
+    "psychic_02",
+    "grass_x16",
     "grass_x03",
     "grass_x13",
-    "grass_x05",
-    "grass_x09",
-    "grass_x16",
-    "rock_x17",
-    "rock_x02",
+    "grass_x07",
+    "bug_x05",
+    "bug_x09",
     "grass_07",
-    "normal_04",
-    "normal_05",
-    "ground_02",
-    "ground_01",
-    "fighting_02",
-    "fighting_08",
-    "grass_x04",
-    "grass_x02",
-    "grass_x17",
-    "steel_x12",
-    "steel_x09"
+    "normal_10",
+    "normal_03",
+    "dark_03",
+    "dark_07",
+    "electric_07",
+    "electric_03",
+    "grass_x14",
+    "grass_x09",
+    "grass_x12",
+    "rock_x08",
+    "rock_x09"
    ],
-   "desc": "ふかい森に すむ。せなかの はっぱで ひかりを たべる。",
+   "desc": "こけむした林に すむ。せなかの はっぱで ひかりを たべる。",
    "sprite": {
-    "seed": 220630104,
+    "seed": 648187537,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/115.webp?v=3",
-    "back": "img/mon/115_b.webp?v=3",
-    "shiny": "img/mon/115_s.webp?v=3",
-    "shinyBack": "img/mon/115_sb.webp?v=3"
+    "image": "img/mon/115.webp?v=4",
+    "back": "img/mon/115_b.webp?v=4",
+    "shiny": "img/mon/115_s.webp?v=4",
+    "shinyBack": "img/mon/115_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 38
   },
   {
    "id": "m116",
-   "no": 116,
+   "no": 101,
    "name": "ユキヒョ",
    "types": [
     "ice"
@@ -23613,10 +22861,10 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 55,
-    "atk": 55,
-    "def": 52,
-    "spd": 55
+    "hp": 47,
+    "atk": 54,
+    "def": 49,
+    "spd": 57
    },
    "evo": {
     "to": "m117",
@@ -23630,42 +22878,39 @@ window.FM_DATA = {
     "ice_04",
     "ice_07",
     "ice_08",
-    "normal_02",
-    "normal_10",
+    "normal_09",
     "normal_04",
+    "normal_08",
+    "psychic_02",
+    "psychic_07",
+    "ghost_04",
+    "ghost_03",
     "fighting_02",
-    "fighting_03",
-    "poison_01",
-    "poison_03",
-    "fire_03",
-    "fire_02",
-    "ice_x03",
+    "fighting_01",
     "ice_x05",
-    "ice_x08",
-    "ice_x07",
     "ice_x01",
     "ice_x11",
     "ice_x04",
-    "ice_x09",
-    "ghost_x05",
-    "ghost_x17"
+    "ice_x08",
+    "water_x04",
+    "water_x02"
    ],
-   "desc": "こおった湖に すむ。あたたかい ばしょが にがて。",
+   "desc": "こおった湖に すむ。ゆきを まとって すがたを かくす。",
    "sprite": {
-    "seed": 1060322298,
+    "seed": 1561023253,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/116.webp?v=3",
-    "back": "img/mon/116_b.webp?v=3",
-    "shiny": "img/mon/116_s.webp?v=3",
-    "shinyBack": "img/mon/116_sb.webp?v=3"
+    "image": "img/mon/116.webp?v=4",
+    "back": "img/mon/116_b.webp?v=4",
+    "shiny": "img/mon/116_s.webp?v=4",
+    "shinyBack": "img/mon/116_sb.webp?v=4"
    },
    "starter": true,
-   "expYield": 22
+   "expYield": 21
   },
   {
    "id": "m117",
-   "no": 117,
+   "no": 102,
    "name": "ヒョウセツ",
    "types": [
     "ice"
@@ -23673,14 +22918,14 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 80,
-    "atk": 75,
-    "def": 73,
-    "spd": 80
+    "hp": 63,
+    "atk": 77,
+    "def": 67,
+    "spd": 75
    },
    "evo": {
     "to": "m118",
-    "level": 31
+    "level": 36
    },
    "stage": 2,
    "learnset": [
@@ -23690,54 +22935,51 @@ window.FM_DATA = {
     "ice_04",
     "ice_07",
     "ice_08",
-    "normal_02",
-    "normal_10",
+    "normal_09",
     "normal_04",
+    "normal_08",
+    "psychic_02",
+    "psychic_07",
+    "ghost_04",
+    "ghost_03",
     "fighting_02",
-    "fighting_03",
-    "poison_01",
-    "poison_03",
-    "fire_03",
-    "fire_02",
-    "ice_x03",
+    "fighting_01",
     "ice_x05",
-    "ice_x08",
-    "ice_x07",
     "ice_x01",
     "ice_x11",
     "ice_x04",
-    "ice_x09",
-    "ghost_x05",
-    "ghost_x17",
+    "ice_x08",
+    "water_x04",
+    "water_x02",
     "ice_05",
     "normal_05",
-    "ground_07",
-    "ground_02",
-    "ghost_04",
-    "ghost_01",
-    "bug_01",
-    "bug_07",
-    "ice_x13",
+    "normal_03",
+    "fire_09",
+    "fire_03",
+    "ghost_02",
+    "ghost_05",
+    "ice_x02",
+    "ice_x09",
     "ice_x10",
-    "ice_x12",
-    "psychic_x13",
-    "psychic_x17"
+    "ice_x07",
+    "rock_x05",
+    "rock_x04"
    ],
-   "desc": "ゆきやまに すむ。あたたかい ばしょが にがて。",
+   "desc": "つめたい洞窟に すむ。からだの けっしょうは とけない。",
    "sprite": {
-    "seed": 1060322298,
+    "seed": 1561023253,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/117.webp?v=3",
-    "back": "img/mon/117_b.webp?v=3",
-    "shiny": "img/mon/117_s.webp?v=3",
-    "shinyBack": "img/mon/117_sb.webp?v=3"
+    "image": "img/mon/117.webp?v=4",
+    "back": "img/mon/117_b.webp?v=4",
+    "shiny": "img/mon/117_s.webp?v=4",
+    "shinyBack": "img/mon/117_sb.webp?v=4"
    },
-   "expYield": 31
+   "expYield": 28
   },
   {
    "id": "m118",
-   "no": 118,
+   "no": 103,
    "name": "レイヒョウガ",
    "types": [
     "ice"
@@ -23745,10 +22987,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 95,
+    "hp": 82,
     "atk": 100,
-    "def": 91,
-    "spd": 103
+    "def": 92,
+    "spd": 105
    },
    "evo": null,
    "stage": 3,
@@ -23759,67 +23001,63 @@ window.FM_DATA = {
     "ice_04",
     "ice_07",
     "ice_08",
-    "normal_02",
-    "normal_10",
+    "normal_09",
     "normal_04",
+    "normal_08",
+    "psychic_02",
+    "psychic_07",
+    "ghost_04",
+    "ghost_03",
     "fighting_02",
-    "fighting_03",
-    "poison_01",
-    "poison_03",
-    "fire_03",
-    "fire_02",
-    "ice_x03",
+    "fighting_01",
     "ice_x05",
-    "ice_x08",
-    "ice_x07",
     "ice_x01",
     "ice_x11",
     "ice_x04",
-    "ice_x09",
-    "ghost_x05",
-    "ghost_x17",
+    "ice_x08",
+    "water_x04",
+    "water_x02",
     "ice_05",
     "normal_05",
-    "ground_07",
-    "ground_02",
-    "ghost_04",
-    "ghost_01",
-    "bug_01",
-    "bug_07",
-    "ice_x13",
-    "ice_x10",
-    "ice_x12",
-    "psychic_x13",
-    "psychic_x17",
-    "ice_06",
     "normal_03",
-    "psychic_02",
-    "psychic_04",
-    "grass_04",
-    "grass_06",
+    "fire_09",
+    "fire_03",
     "ghost_02",
-    "ghost_03",
-    "ice_x06",
+    "ghost_05",
     "ice_x02",
+    "ice_x09",
+    "ice_x10",
+    "ice_x07",
+    "rock_x05",
+    "rock_x04",
+    "ice_06",
+    "normal_10",
+    "electric_03",
+    "electric_08",
+    "dark_02",
+    "dark_07",
+    "ghost_07",
+    "ice_x12",
+    "ice_x06",
     "ice_x17",
-    "flying_x10",
-    "flying_x01"
+    "fairy_x16",
+    "fairy_x07"
    ],
    "desc": "ひょうがの裂け目に すむ。あたたかい ばしょが にがて。",
    "sprite": {
-    "seed": 1060322298,
+    "seed": 1561023253,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/118.webp?v=3",
-    "back": "img/mon/118_b.webp?v=3",
-    "shiny": "img/mon/118_s.webp?v=3",
-    "shinyBack": "img/mon/118_sb.webp?v=3"
+    "image": "img/mon/118.webp?v=4",
+    "back": "img/mon/118_b.webp?v=4",
+    "shiny": "img/mon/118_s.webp?v=4",
+    "shinyBack": "img/mon/118_sb.webp?v=4"
    },
-   "expYield": 39
+   "expYield": 38
   },
   {
    "id": "m119",
-   "no": 119,
+   "no": 104,
    "name": "ケリカン",
    "types": [
     "fighting"
@@ -23827,14 +23065,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 55,
-    "atk": 67,
-    "def": 41,
-    "spd": 43
+    "hp": 62,
+    "atk": 59,
+    "def": 53,
+    "spd": 46
    },
    "evo": {
     "to": "m120",
-    "level": 17
+    "level": 14
    },
    "stage": 1,
    "learnset": [
@@ -23843,37 +23081,38 @@ window.FM_DATA = {
     "fighting_03",
     "fighting_04",
     "fighting_08",
+    "normal_02",
+    "normal_08",
     "normal_03",
-    "normal_05",
-    "normal_01",
-    "ghost_02",
-    "ghost_07",
-    "fighting_x08",
+    "ice_07",
+    "ice_04",
+    "dark_02",
+    "dark_01",
+    "fighting_x17",
     "fighting_x06",
-    "fighting_x02",
-    "fighting_x16",
-    "fighting_x07",
     "fighting_x11",
-    "fighting_x05",
-    "bug_x02",
-    "bug_x08"
+    "fighting_x08",
+    "fighting_x07",
+    "fighting_x04",
+    "fairy_x09",
+    "fairy_x07"
    ],
-   "desc": "がけの上に すむ。しゅぎょうの ために たびを する。",
+   "desc": "がけの上に すむ。きんにくが じまん。",
    "sprite": {
-    "seed": 1232289219,
-    "plan": "blob",
+    "seed": 1684010268,
+    "plan": "biped",
     "size": 1,
-    "image": "img/mon/119.webp?v=3",
-    "back": "img/mon/119_b.webp?v=3",
-    "shiny": "img/mon/119_s.webp?v=3",
-    "shinyBack": "img/mon/119_sb.webp?v=3"
+    "image": "img/mon/119.webp?v=4",
+    "back": "img/mon/119_b.webp?v=4",
+    "shiny": "img/mon/119_s.webp?v=4",
+    "shinyBack": "img/mon/119_sb.webp?v=4"
    },
    "starter": true,
-   "expYield": 21
+   "expYield": 22
   },
   {
    "id": "m120",
-   "no": 120,
+   "no": 105,
    "name": "ケンガル",
    "types": [
     "fighting"
@@ -23881,14 +23120,14 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 77,
-    "atk": 90,
-    "def": 57,
+    "hp": 82,
+    "atk": 79,
+    "def": 76,
     "spd": 61
    },
    "evo": {
     "to": "m121",
-    "level": 31
+    "level": 34
    },
    "stage": 2,
    "learnset": [
@@ -23897,50 +23136,50 @@ window.FM_DATA = {
     "fighting_03",
     "fighting_04",
     "fighting_08",
+    "normal_02",
+    "normal_08",
     "normal_03",
-    "normal_05",
-    "normal_01",
-    "ghost_02",
-    "ghost_07",
-    "fighting_x08",
+    "ice_07",
+    "ice_04",
+    "dark_02",
+    "dark_01",
+    "fighting_x17",
     "fighting_x06",
-    "fighting_x02",
-    "fighting_x16",
-    "fighting_x07",
     "fighting_x11",
-    "fighting_x05",
-    "bug_x02",
-    "bug_x08",
+    "fighting_x08",
+    "fighting_x07",
+    "fighting_x04",
+    "fairy_x09",
+    "fairy_x07",
     "fighting_05",
     "fighting_06",
     "normal_09",
-    "normal_02",
-    "rock_03",
-    "rock_05",
-    "water_04",
-    "water_05",
-    "fighting_x03",
-    "fighting_x17",
+    "normal_06",
+    "fire_02",
+    "fire_04",
     "fighting_x09",
+    "fighting_x03",
+    "fighting_x05",
+    "fighting_x10",
     "fighting_x13",
-    "normal_x12",
-    "normal_x16"
+    "flying_x08",
+    "flying_x03"
    ],
-   "desc": "がけの上に すむ。つよい あいてを みると わくわくする。",
+   "desc": "たきつぼに すむ。しゅぎょうの ために たびを する。",
    "sprite": {
-    "seed": 1232289219,
-    "plan": "blob",
+    "seed": 1684010268,
+    "plan": "biped",
     "size": 2,
-    "image": "img/mon/120.webp?v=3",
-    "back": "img/mon/120_b.webp?v=3",
-    "shiny": "img/mon/120_s.webp?v=3",
-    "shinyBack": "img/mon/120_sb.webp?v=3"
+    "image": "img/mon/120.webp?v=4",
+    "back": "img/mon/120_b.webp?v=4",
+    "shiny": "img/mon/120_s.webp?v=4",
+    "shinyBack": "img/mon/120_sb.webp?v=4"
    },
-   "expYield": 28
+   "expYield": 30
   },
   {
    "id": "m121",
-   "no": 121,
+   "no": 106,
    "name": "ゴウガルド",
    "types": [
     "fighting"
@@ -23948,10 +23187,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 100,
-    "atk": 116,
-    "def": 74,
-    "spd": 77
+    "hp": 110,
+    "atk": 101,
+    "def": 92,
+    "spd": 79
    },
    "evo": null,
    "stage": 3,
@@ -23961,61 +23200,60 @@ window.FM_DATA = {
     "fighting_03",
     "fighting_04",
     "fighting_08",
+    "normal_02",
+    "normal_08",
     "normal_03",
-    "normal_05",
-    "normal_01",
-    "ghost_02",
-    "ghost_07",
-    "fighting_x08",
+    "ice_07",
+    "ice_04",
+    "dark_02",
+    "dark_01",
+    "fighting_x17",
     "fighting_x06",
-    "fighting_x02",
-    "fighting_x16",
-    "fighting_x07",
     "fighting_x11",
-    "fighting_x05",
-    "bug_x02",
-    "bug_x08",
+    "fighting_x08",
+    "fighting_x07",
+    "fighting_x04",
+    "fairy_x09",
+    "fairy_x07",
     "fighting_05",
     "fighting_06",
     "normal_09",
-    "normal_02",
-    "rock_03",
-    "rock_05",
-    "water_04",
-    "water_05",
-    "fighting_x03",
-    "fighting_x17",
-    "fighting_x09",
-    "fighting_x13",
-    "normal_x12",
-    "normal_x16",
-    "fighting_07",
     "normal_06",
-    "normal_10",
-    "electric_07",
-    "electric_05",
-    "ground_02",
-    "ground_07",
-    "fighting_x01",
+    "fire_02",
+    "fire_04",
+    "fighting_x09",
+    "fighting_x03",
+    "fighting_x05",
+    "fighting_x10",
+    "fighting_x13",
+    "flying_x08",
+    "flying_x03",
+    "fighting_07",
+    "normal_05",
+    "grass_06",
+    "grass_04",
+    "ground_01",
+    "ground_05",
+    "fighting_x14",
     "fighting_x12",
-    "grass_x10",
-    "grass_x12"
+    "electric_x08",
+    "electric_x07"
    ],
-   "desc": "がけの上に すむ。きんにくが じまん。",
+   "desc": "がけの上に すむ。つよい あいてを みると わくわくする。",
    "sprite": {
-    "seed": 1232289219,
-    "plan": "blob",
+    "seed": 1684010268,
+    "plan": "biped",
     "size": 3,
-    "image": "img/mon/121.webp?v=3",
-    "back": "img/mon/121_b.webp?v=3",
-    "shiny": "img/mon/121_s.webp?v=3",
-    "shinyBack": "img/mon/121_sb.webp?v=3"
+    "image": "img/mon/121.webp?v=4",
+    "back": "img/mon/121_b.webp?v=4",
+    "shiny": "img/mon/121_s.webp?v=4",
+    "shinyBack": "img/mon/121_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 38
   },
   {
    "id": "m122",
-   "no": 122,
+   "no": 107,
    "name": "ドクイモ",
    "types": [
     "poison"
@@ -24023,14 +23261,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 53,
-    "atk": 49,
-    "def": 59,
-    "spd": 52
+    "hp": 54,
+    "atk": 58,
+    "def": 52,
+    "spd": 54
    },
    "evo": {
     "to": "m123",
-    "level": 16
+    "level": 18
    },
    "stage": 1,
    "learnset": [
@@ -24039,39 +23277,38 @@ window.FM_DATA = {
     "poison_03",
     "poison_06",
     "poison_07",
-    "normal_04",
-    "normal_02",
-    "normal_03",
-    "ground_01",
-    "ground_07",
-    "bug_03",
-    "bug_08",
-    "poison_x03",
-    "poison_x17",
-    "poison_x08",
-    "poison_x10",
-    "poison_x07",
-    "poison_x01",
+    "normal_09",
+    "normal_08",
+    "normal_10",
+    "ice_02",
+    "ice_07",
+    "psychic_04",
+    "psychic_01",
+    "poison_x16",
     "poison_x04",
-    "rock_x17",
-    "rock_x03"
+    "poison_x07",
+    "poison_x10",
+    "poison_x06",
+    "poison_x02",
+    "fairy_x02",
+    "fairy_x03"
    ],
-   "desc": "ごみすてばに すむ。からだの もようは もうどくの しるし。",
+   "desc": "くらい下水道に すむ。どくガスで みを まもる。",
    "sprite": {
-    "seed": 1604083351,
-    "plan": "serpent",
+    "seed": 834114199,
+    "plan": "blob",
     "size": 1,
-    "image": "img/mon/122.webp?v=3",
-    "back": "img/mon/122_b.webp?v=3",
-    "shiny": "img/mon/122_s.webp?v=3",
-    "shinyBack": "img/mon/122_sb.webp?v=3"
+    "image": "img/mon/122.webp?v=4",
+    "back": "img/mon/122_b.webp?v=4",
+    "shiny": "img/mon/122_s.webp?v=4",
+    "shinyBack": "img/mon/122_sb.webp?v=4"
    },
    "starter": true,
-   "expYield": 21
+   "expYield": 22
   },
   {
    "id": "m123",
-   "no": 123,
+   "no": 108,
    "name": "ドクエリ",
    "types": [
     "poison"
@@ -24079,10 +23316,10 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 73,
-    "atk": 71,
-    "def": 83,
-    "spd": 70
+    "hp": 72,
+    "atk": 83,
+    "def": 73,
+    "spd": 76
    },
    "evo": {
     "to": "m124",
@@ -24095,50 +23332,48 @@ window.FM_DATA = {
     "poison_03",
     "poison_06",
     "poison_07",
-    "normal_04",
-    "normal_02",
-    "normal_03",
-    "ground_01",
-    "ground_07",
-    "bug_03",
-    "bug_08",
-    "poison_x03",
-    "poison_x17",
-    "poison_x08",
-    "poison_x10",
-    "poison_x07",
-    "poison_x01",
-    "poison_x04",
-    "rock_x17",
-    "rock_x03",
-    "poison_04",
-    "normal_05",
+    "normal_09",
     "normal_08",
-    "dark_04",
-    "dark_08",
-    "water_01",
-    "water_04",
-    "poison_x12",
+    "normal_10",
+    "ice_02",
+    "ice_07",
+    "psychic_04",
+    "psychic_01",
+    "poison_x16",
+    "poison_x04",
+    "poison_x07",
+    "poison_x10",
+    "poison_x06",
     "poison_x02",
+    "fairy_x02",
+    "fairy_x03",
+    "poison_04",
+    "normal_01",
+    "fire_01",
+    "fire_04",
+    "rock_03",
+    "rock_04",
+    "poison_x08",
     "poison_x13",
-    "fairy_x17",
-    "fairy_x11"
+    "poison_x12",
+    "grass_x10",
+    "grass_x13"
    ],
-   "desc": "ぬまちに すむ。ふれた くさが たちまち かれる。",
+   "desc": "ぬまちに すむ。からだの もようは もうどくの しるし。",
    "sprite": {
-    "seed": 1604083351,
-    "plan": "serpent",
+    "seed": 834114199,
+    "plan": "blob",
     "size": 2,
-    "image": "img/mon/123.webp?v=3",
-    "back": "img/mon/123_b.webp?v=3",
-    "shiny": "img/mon/123_s.webp?v=3",
-    "shinyBack": "img/mon/123_sb.webp?v=3"
+    "image": "img/mon/123.webp?v=4",
+    "back": "img/mon/123_b.webp?v=4",
+    "shiny": "img/mon/123_s.webp?v=4",
+    "shinyBack": "img/mon/123_sb.webp?v=4"
    },
    "expYield": 30
   },
   {
    "id": "m124",
-   "no": 124,
+   "no": 109,
    "name": "モウドクリア",
    "types": [
     "poison"
@@ -24146,10 +23381,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 99,
-    "atk": 85,
-    "def": 100,
-    "spd": 95
+    "hp": 100,
+    "atk": 105,
+    "def": 97,
+    "spd": 97
    },
    "evo": null,
    "stage": 3,
@@ -24159,60 +23394,58 @@ window.FM_DATA = {
     "poison_03",
     "poison_06",
     "poison_07",
-    "normal_04",
-    "normal_02",
-    "normal_03",
-    "ground_01",
-    "ground_07",
-    "bug_03",
-    "bug_08",
-    "poison_x03",
-    "poison_x17",
-    "poison_x08",
-    "poison_x10",
-    "poison_x07",
-    "poison_x01",
-    "poison_x04",
-    "rock_x17",
-    "rock_x03",
-    "poison_04",
-    "normal_05",
+    "normal_09",
     "normal_08",
-    "dark_04",
-    "dark_08",
-    "water_01",
-    "water_04",
-    "poison_x12",
-    "poison_x02",
-    "poison_x13",
-    "fairy_x17",
-    "fairy_x11",
-    "poison_05",
-    "fire_03",
-    "fire_05",
-    "psychic_03",
-    "psychic_08",
+    "normal_10",
+    "ice_02",
+    "ice_07",
+    "psychic_04",
+    "psychic_01",
     "poison_x16",
-    "poison_x14",
-    "poison_x11",
-    "bug_x05",
-    "bug_x01"
+    "poison_x04",
+    "poison_x07",
+    "poison_x10",
+    "poison_x06",
+    "poison_x02",
+    "fairy_x02",
+    "fairy_x03",
+    "poison_04",
+    "normal_01",
+    "fire_01",
+    "fire_04",
+    "rock_03",
+    "rock_04",
+    "poison_x08",
+    "poison_x13",
+    "poison_x12",
+    "grass_x10",
+    "grass_x13",
+    "poison_05",
+    "normal_03",
+    "normal_05",
+    "dragon_01",
+    "dragon_07",
+    "ghost_02",
+    "ghost_04",
+    "poison_x17",
+    "bug_x11",
+    "bug_x02"
    ],
-   "desc": "どくの湿地に すむ。からだの もようは もうどくの しるし。",
+   "desc": "ぬまちに すむ。どくガスで みを まもる。",
    "sprite": {
-    "seed": 1604083351,
-    "plan": "serpent",
+    "seed": 834114199,
+    "plan": "blob",
     "size": 3,
-    "image": "img/mon/124.webp?v=3",
-    "back": "img/mon/124_b.webp?v=3",
-    "shiny": "img/mon/124_s.webp?v=3",
-    "shinyBack": "img/mon/124_sb.webp?v=3"
+    "image": "img/mon/124.webp?v=4",
+    "back": "img/mon/124_b.webp?v=4",
+    "shiny": "img/mon/124_s.webp?v=4",
+    "shinyBack": "img/mon/124_sb.webp?v=4"
    },
-   "expYield": 38
+   "expYield": 40
   },
   {
    "id": "m125",
-   "no": 125,
+   "no": 110,
    "name": "スナネズ",
    "types": [
     "ground"
@@ -24220,14 +23453,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 53,
-    "atk": 62,
-    "def": 54,
-    "spd": 41
+    "hp": 60,
+    "atk": 57,
+    "def": 55,
+    "spd": 44
    },
    "evo": {
     "to": "m126",
-    "level": 18
+    "level": 16
    },
    "stage": 1,
    "learnset": [
@@ -24237,36 +23470,38 @@ window.FM_DATA = {
     "ground_04",
     "ground_07",
     "normal_10",
-    "normal_03",
-    "normal_05",
-    "rock_05",
-    "rock_01",
-    "bug_01",
-    "bug_07",
+    "normal_08",
+    "normal_09",
+    "fire_01",
+    "fire_03",
+    "dark_02",
+    "dark_07",
+    "ground_x11",
     "ground_x08",
+    "ground_x09",
     "ground_x04",
-    "ground_x03",
+    "ground_x07",
     "ground_x17",
     "ground_x01",
-    "steel_x04",
-    "steel_x07"
+    "fighting_x02",
+    "fighting_x08"
    ],
-   "desc": "こうやに すむ。じめんに もぐって ねむる。",
+   "desc": "がけの地層に すむ。じしんを よちできる という。",
    "sprite": {
-    "seed": 1281597833,
-    "plan": "blob",
+    "seed": 129243391,
+    "plan": "biped",
     "size": 1,
-    "image": "img/mon/125.webp?v=3",
-    "back": "img/mon/125_b.webp?v=3",
-    "shiny": "img/mon/125_s.webp?v=3",
-    "shinyBack": "img/mon/125_sb.webp?v=3"
+    "image": "img/mon/125.webp?v=4",
+    "back": "img/mon/125_b.webp?v=4",
+    "shiny": "img/mon/125_s.webp?v=4",
+    "shinyBack": "img/mon/125_sb.webp?v=4"
    },
    "starter": true,
-   "expYield": 21
+   "expYield": 22
   },
   {
    "id": "m126",
-   "no": 126,
+   "no": 111,
    "name": "サバネズ",
    "types": [
     "ground"
@@ -24274,14 +23509,14 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 75,
-    "atk": 84,
-    "def": 74,
-    "spd": 57
+    "hp": 84,
+    "atk": 77,
+    "def": 78,
+    "spd": 62
    },
    "evo": {
     "to": "m127",
-    "level": 32
+    "level": 35
    },
    "stage": 2,
    "learnset": [
@@ -24291,46 +23526,50 @@ window.FM_DATA = {
     "ground_04",
     "ground_07",
     "normal_10",
-    "normal_03",
-    "normal_05",
-    "rock_05",
-    "rock_01",
-    "bug_01",
-    "bug_07",
+    "normal_08",
+    "normal_09",
+    "fire_01",
+    "fire_03",
+    "dark_02",
+    "dark_07",
+    "ground_x11",
     "ground_x08",
+    "ground_x09",
     "ground_x04",
-    "ground_x03",
+    "ground_x07",
     "ground_x17",
     "ground_x01",
-    "steel_x04",
-    "steel_x07",
+    "fighting_x02",
+    "fighting_x08",
     "ground_05",
-    "normal_08",
-    "normal_04",
-    "psychic_03",
-    "psychic_01",
-    "ground_x16",
-    "ground_x12",
+    "normal_06",
+    "normal_02",
+    "electric_01",
+    "electric_08",
+    "poison_06",
+    "poison_04",
+    "ground_x06",
     "ground_x10",
+    "ground_x16",
     "ground_x02",
-    "water_x06",
-    "water_x02"
+    "bug_x10",
+    "bug_x08"
    ],
    "desc": "すなはまに すむ。じしんを よちできる という。",
    "sprite": {
-    "seed": 1281597833,
-    "plan": "blob",
+    "seed": 129243391,
+    "plan": "biped",
     "size": 2,
-    "image": "img/mon/126.webp?v=3",
-    "back": "img/mon/126_b.webp?v=3",
-    "shiny": "img/mon/126_s.webp?v=3",
-    "shinyBack": "img/mon/126_sb.webp?v=3"
+    "image": "img/mon/126.webp?v=4",
+    "back": "img/mon/126_b.webp?v=4",
+    "shiny": "img/mon/126_s.webp?v=4",
+    "shinyBack": "img/mon/126_sb.webp?v=4"
    },
-   "expYield": 29
+   "expYield": 30
   },
   {
    "id": "m127",
-   "no": 127,
+   "no": 112,
    "name": "ドサネズム",
    "types": [
     "ground"
@@ -24338,10 +23577,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 95,
-    "atk": 106,
-    "def": 99,
-    "spd": 74
+    "hp": 110,
+    "atk": 104,
+    "def": 95,
+    "spd": 79
    },
    "evo": null,
    "stage": 3,
@@ -24352,60 +23591,65 @@ window.FM_DATA = {
     "ground_04",
     "ground_07",
     "normal_10",
-    "normal_03",
-    "normal_05",
-    "rock_05",
-    "rock_01",
-    "bug_01",
-    "bug_07",
+    "normal_08",
+    "normal_09",
+    "fire_01",
+    "fire_03",
+    "dark_02",
+    "dark_07",
+    "ground_x11",
     "ground_x08",
+    "ground_x09",
     "ground_x04",
-    "ground_x03",
+    "ground_x07",
     "ground_x17",
     "ground_x01",
-    "steel_x04",
-    "steel_x07",
+    "fighting_x02",
+    "fighting_x08",
     "ground_05",
-    "normal_08",
-    "normal_04",
-    "psychic_03",
-    "psychic_01",
-    "ground_x16",
-    "ground_x12",
+    "normal_06",
+    "normal_02",
+    "electric_01",
+    "electric_08",
+    "poison_06",
+    "poison_04",
+    "ground_x06",
     "ground_x10",
+    "ground_x16",
     "ground_x02",
-    "water_x06",
-    "water_x02",
+    "bug_x10",
+    "bug_x08",
     "ground_06",
-    "normal_09",
-    "grass_09",
-    "grass_04",
-    "ghost_07",
-    "ghost_05",
-    "electric_02",
-    "electric_07",
+    "normal_05",
+    "normal_04",
+    "fairy_06",
+    "fairy_04",
+    "steel_03",
+    "steel_01",
+    "poison_07",
+    "poison_03",
     "ground_x05",
     "ground_x15",
-    "ground_x11",
-    "ground_x07",
-    "bug_x09",
-    "bug_x12"
+    "ground_x03",
+    "ground_x12",
+    "water_x11",
+    "water_x16"
    ],
-   "desc": "こうやに すむ。じめんに もぐって ねむる。",
+   "desc": "がけの地層に すむ。じしんを よちできる という。",
    "sprite": {
-    "seed": 1281597833,
-    "plan": "blob",
+    "seed": 129243391,
+    "plan": "biped",
     "size": 3,
-    "image": "img/mon/127.webp?v=3",
-    "back": "img/mon/127_b.webp?v=3",
-    "shiny": "img/mon/127_s.webp?v=3",
-    "shinyBack": "img/mon/127_sb.webp?v=3"
+    "image": "img/mon/127.webp?v=4",
+    "back": "img/mon/127_b.webp?v=4",
+    "shiny": "img/mon/127_s.webp?v=4",
+    "shinyBack": "img/mon/127_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 39
   },
   {
    "id": "m128",
-   "no": 128,
+   "no": 113,
    "name": "ソラヒナ",
    "types": [
     "flying"
@@ -24413,10 +23657,10 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 52,
-    "atk": 46,
-    "def": 37,
-    "spd": 73
+    "hp": 44,
+    "atk": 61,
+    "def": 44,
+    "spd": 57
    },
    "evo": {
     "to": "m129",
@@ -24429,38 +23673,39 @@ window.FM_DATA = {
     "flying_03",
     "flying_04",
     "flying_07",
+    "normal_09",
     "normal_03",
-    "normal_04",
-    "normal_01",
-    "ice_02",
-    "ice_01",
-    "ground_02",
-    "ground_04",
+    "normal_10",
+    "ice_04",
+    "ice_08",
+    "steel_01",
+    "steel_07",
+    "ghost_02",
+    "ghost_03",
     "flying_x01",
+    "flying_x11",
     "flying_x06",
-    "flying_x07",
-    "flying_x02",
-    "flying_x04",
     "flying_x08",
-    "fighting_x05",
-    "fighting_x02"
+    "flying_x09",
+    "fire_x04",
+    "fire_x10"
    ],
-   "desc": "がけの巣に すむ。かぜを よんで そらを まう。",
+   "desc": "がけの巣に すむ。たかい ところから えものを さがす。",
    "sprite": {
-    "seed": 856804241,
+    "seed": 1714506379,
     "plan": "bird",
     "size": 1,
-    "image": "img/mon/128.webp?v=3",
-    "back": "img/mon/128_b.webp?v=3",
-    "shiny": "img/mon/128_s.webp?v=3",
-    "shinyBack": "img/mon/128_sb.webp?v=3"
+    "image": "img/mon/128.webp?v=4",
+    "back": "img/mon/128_b.webp?v=4",
+    "shiny": "img/mon/128_s.webp?v=4",
+    "shinyBack": "img/mon/128_sb.webp?v=4"
    },
    "starter": true,
    "expYield": 21
   },
   {
    "id": "m129",
-   "no": 129,
+   "no": 114,
    "name": "カゼドリ",
    "types": [
     "flying"
@@ -24468,10 +23713,10 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 73,
-    "atk": 61,
-    "def": 51,
-    "spd": 98
+    "hp": 58,
+    "atk": 87,
+    "def": 58,
+    "spd": 81
    },
    "evo": {
     "to": "m130",
@@ -24484,53 +23729,50 @@ window.FM_DATA = {
     "flying_03",
     "flying_04",
     "flying_07",
-    "normal_03",
-    "normal_04",
-    "normal_01",
-    "ice_02",
-    "ice_01",
-    "ground_02",
-    "ground_04",
-    "flying_x01",
-    "flying_x06",
-    "flying_x07",
-    "flying_x02",
-    "flying_x04",
-    "flying_x08",
-    "fighting_x05",
-    "fighting_x02",
-    "flying_05",
     "normal_09",
-    "normal_08",
-    "normal_02",
-    "water_01",
-    "water_07",
-    "bug_07",
-    "bug_05",
-    "dark_08",
-    "dark_04",
-    "flying_x12",
-    "flying_x10",
-    "flying_x16",
+    "normal_03",
+    "normal_10",
+    "ice_04",
+    "ice_08",
+    "steel_01",
+    "steel_07",
+    "ghost_02",
+    "ghost_03",
+    "flying_x01",
+    "flying_x11",
+    "flying_x06",
+    "flying_x08",
+    "flying_x09",
+    "fire_x04",
+    "fire_x10",
+    "flying_05",
+    "normal_04",
+    "grass_03",
+    "grass_06",
+    "fairy_06",
+    "fairy_01",
+    "flying_x03",
     "flying_x13",
-    "electric_x05",
-    "electric_x11"
+    "flying_x05",
+    "flying_x16",
+    "rock_x17",
+    "rock_x02"
    ],
-   "desc": "ひろい草原の上空に すむ。わたりの きせつに なると むれを つくる。",
+   "desc": "ひろい草原の上空に すむ。たかい ところから えものを さがす。",
    "sprite": {
-    "seed": 856804241,
+    "seed": 1714506379,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/129.webp?v=3",
-    "back": "img/mon/129_b.webp?v=3",
-    "shiny": "img/mon/129_s.webp?v=3",
-    "shinyBack": "img/mon/129_sb.webp?v=3"
+    "image": "img/mon/129.webp?v=4",
+    "back": "img/mon/129_b.webp?v=4",
+    "shiny": "img/mon/129_s.webp?v=4",
+    "shinyBack": "img/mon/129_sb.webp?v=4"
    },
    "expYield": 28
   },
   {
    "id": "m130",
-   "no": 130,
+   "no": 115,
    "name": "テンヨクオウ",
    "types": [
     "flying"
@@ -24538,10 +23780,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 90,
-    "atk": 83,
-    "def": 63,
-    "spd": 131
+    "hp": 78,
+    "atk": 108,
+    "def": 77,
+    "spd": 107
    },
    "evo": null,
    "stage": 3,
@@ -24551,67 +23793,63 @@ window.FM_DATA = {
     "flying_03",
     "flying_04",
     "flying_07",
-    "normal_03",
-    "normal_04",
-    "normal_01",
-    "ice_02",
-    "ice_01",
-    "ground_02",
-    "ground_04",
-    "flying_x01",
-    "flying_x06",
-    "flying_x07",
-    "flying_x02",
-    "flying_x04",
-    "flying_x08",
-    "fighting_x05",
-    "fighting_x02",
-    "flying_05",
     "normal_09",
-    "normal_08",
-    "normal_02",
-    "water_01",
-    "water_07",
-    "bug_07",
-    "bug_05",
-    "dark_08",
-    "dark_04",
-    "flying_x12",
-    "flying_x10",
-    "flying_x16",
-    "flying_x13",
-    "electric_x05",
-    "electric_x11",
-    "flying_06",
+    "normal_03",
     "normal_10",
-    "electric_08",
-    "electric_07",
-    "dragon_02",
-    "dragon_03",
-    "fairy_04",
-    "fairy_01",
+    "ice_04",
+    "ice_08",
+    "steel_01",
+    "steel_07",
+    "ghost_02",
+    "ghost_03",
+    "flying_x01",
+    "flying_x11",
+    "flying_x06",
+    "flying_x08",
     "flying_x09",
-    "flying_x15",
-    "flying_x05",
+    "fire_x04",
+    "fire_x10",
+    "flying_05",
+    "normal_04",
+    "grass_03",
+    "grass_06",
+    "fairy_06",
+    "fairy_01",
     "flying_x03",
-    "normal_x01",
-    "normal_x02"
+    "flying_x13",
+    "flying_x05",
+    "flying_x16",
+    "rock_x17",
+    "rock_x02",
+    "flying_06",
+    "normal_02",
+    "dragon_01",
+    "dragon_02",
+    "grass_05",
+    "grass_01",
+    "fighting_03",
+    "fighting_08",
+    "flying_x04",
+    "flying_x02",
+    "flying_x17",
+    "steel_x12",
+    "steel_x09"
    ],
-   "desc": "ひろい草原の上空に すむ。かぜを よんで そらを まう。",
+   "desc": "ひろい草原の上空に すむ。はねの おとが ここちよい。",
    "sprite": {
-    "seed": 856804241,
+    "seed": 1714506379,
     "plan": "bird",
     "size": 3,
-    "image": "img/mon/130.webp?v=3",
-    "back": "img/mon/130_b.webp?v=3",
-    "shiny": "img/mon/130_s.webp?v=3",
-    "shinyBack": "img/mon/130_sb.webp?v=3"
+    "image": "img/mon/130.webp?v=4",
+    "back": "img/mon/130_b.webp?v=4",
+    "shiny": "img/mon/130_s.webp?v=4",
+    "shinyBack": "img/mon/130_sb.webp?v=4"
    },
    "expYield": 37
   },
   {
    "id": "m131",
-   "no": 131,
+   "no": 116,
    "name": "ネンイカ",
    "types": [
     "psychic"
@@ -24619,14 +23857,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 53,
-    "atk": 50,
-    "def": 38,
-    "spd": 67
+    "hp": 55,
+    "atk": 51,
+    "def": 53,
+    "spd": 55
    },
    "evo": {
     "to": "m132",
-    "level": 16
+    "level": 15
    },
    "stage": 1,
    "learnset": [
@@ -24636,38 +23874,40 @@ window.FM_DATA = {
     "psychic_04",
     "psychic_07",
     "psychic_08",
-    "normal_02",
+    "normal_04",
+    "normal_08",
     "normal_05",
-    "normal_10",
-    "ground_04",
-    "ground_03",
-    "rock_03",
-    "rock_07",
-    "psychic_x06",
+    "steel_01",
+    "steel_02",
+    "fire_09",
+    "fire_02",
     "psychic_x03",
-    "psychic_x08",
     "psychic_x05",
-    "psychic_x11",
+    "psychic_x08",
     "psychic_x07",
-    "bug_x01",
-    "bug_x11"
+    "psychic_x01",
+    "psychic_x11",
+    "psychic_x10",
+    "psychic_x16",
+    "ghost_x05",
+    "ghost_x17"
    ],
    "desc": "ふるい図書館に すむ。めを とじて めいそうを する。",
    "sprite": {
-    "seed": 540926641,
+    "seed": 203173291,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/131.webp?v=3",
-    "back": "img/mon/131_b.webp?v=3",
-    "shiny": "img/mon/131_s.webp?v=3",
-    "shinyBack": "img/mon/131_sb.webp?v=3"
+    "image": "img/mon/131.webp?v=4",
+    "back": "img/mon/131_b.webp?v=4",
+    "shiny": "img/mon/131_s.webp?v=4",
+    "shinyBack": "img/mon/131_sb.webp?v=4"
    },
    "starter": true,
    "expYield": 21
   },
   {
    "id": "m132",
-   "no": 132,
+   "no": 117,
    "name": "シンリカ",
    "types": [
     "psychic"
@@ -24676,13 +23916,13 @@ window.FM_DATA = {
    "legendary": false,
    "base": {
     "hp": 75,
-    "atk": 71,
-    "def": 50,
-    "spd": 97
+    "atk": 74,
+    "def": 71,
+    "spd": 77
    },
    "evo": {
     "to": "m133",
-    "level": 33
+    "level": 35
    },
    "stage": 2,
    "learnset": [
@@ -24692,51 +23932,51 @@ window.FM_DATA = {
     "psychic_04",
     "psychic_07",
     "psychic_08",
-    "normal_02",
+    "normal_04",
+    "normal_08",
     "normal_05",
-    "normal_10",
-    "ground_04",
-    "ground_03",
-    "rock_03",
-    "rock_07",
-    "psychic_x06",
+    "steel_01",
+    "steel_02",
+    "fire_09",
+    "fire_02",
     "psychic_x03",
-    "psychic_x08",
     "psychic_x05",
-    "psychic_x11",
+    "psychic_x08",
     "psychic_x07",
-    "bug_x01",
-    "bug_x11",
-    "psychic_05",
-    "normal_01",
-    "normal_03",
-    "ice_02",
-    "ice_08",
-    "bug_08",
-    "bug_03",
+    "psychic_x01",
+    "psychic_x11",
     "psychic_x10",
-    "psychic_x09",
-    "psychic_x17",
-    "psychic_x04",
     "psychic_x16",
-    "ice_x01",
-    "ice_x05"
+    "ghost_x05",
+    "ghost_x17",
+    "psychic_05",
+    "normal_10",
+    "normal_03",
+    "ground_02",
+    "ground_07",
+    "poison_03",
+    "poison_02",
+    "psychic_x13",
+    "psychic_x04",
+    "psychic_x12",
+    "flying_x13",
+    "flying_x17"
    ],
-   "desc": "ゆめのなかに すむ。ねんりきで ものを うかせる。",
+   "desc": "ほしのみえる丘に すむ。ねんりきで ものを うかせる。",
    "sprite": {
-    "seed": 540926641,
+    "seed": 203173291,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/132.webp?v=3",
-    "back": "img/mon/132_b.webp?v=3",
-    "shiny": "img/mon/132_s.webp?v=3",
-    "shinyBack": "img/mon/132_sb.webp?v=3"
+    "image": "img/mon/132.webp?v=4",
+    "back": "img/mon/132_b.webp?v=4",
+    "shiny": "img/mon/132_s.webp?v=4",
+    "shinyBack": "img/mon/132_sb.webp?v=4"
    },
-   "expYield": 29
+   "expYield": 30
   },
   {
    "id": "m133",
-   "no": 133,
+   "no": 118,
    "name": "ラセンリカ",
    "types": [
     "psychic"
@@ -24744,10 +23984,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 92,
-    "atk": 88,
-    "def": 65,
-    "spd": 125
+    "hp": 95,
+    "atk": 93,
+    "def": 90,
+    "spd": 99
    },
    "evo": null,
    "stage": 3,
@@ -24758,58 +23998,62 @@ window.FM_DATA = {
     "psychic_04",
     "psychic_07",
     "psychic_08",
-    "normal_02",
+    "normal_04",
+    "normal_08",
     "normal_05",
-    "normal_10",
-    "ground_04",
-    "ground_03",
-    "rock_03",
-    "rock_07",
-    "psychic_x06",
+    "steel_01",
+    "steel_02",
+    "fire_09",
+    "fire_02",
     "psychic_x03",
-    "psychic_x08",
     "psychic_x05",
-    "psychic_x11",
+    "psychic_x08",
     "psychic_x07",
-    "bug_x01",
-    "bug_x11",
-    "psychic_05",
-    "normal_01",
-    "normal_03",
-    "ice_02",
-    "ice_08",
-    "bug_08",
-    "bug_03",
+    "psychic_x01",
+    "psychic_x11",
     "psychic_x10",
-    "psychic_x09",
-    "psychic_x17",
-    "psychic_x04",
     "psychic_x16",
-    "ice_x01",
-    "ice_x05",
+    "ghost_x05",
+    "ghost_x17",
+    "psychic_05",
+    "normal_10",
+    "normal_03",
+    "ground_02",
+    "ground_07",
+    "poison_03",
+    "poison_02",
+    "psychic_x13",
+    "psychic_x04",
+    "psychic_x12",
+    "flying_x13",
+    "flying_x17",
     "psychic_06",
-    "normal_06",
-    "rock_02",
-    "rock_01",
+    "normal_09",
+    "electric_07",
+    "electric_01",
+    "ghost_07",
+    "ghost_03",
+    "psychic_x06",
     "psychic_x02",
-    "electric_x07",
-    "electric_x17"
+    "psychic_x17",
+    "ground_x10",
+    "ground_x01"
    ],
-   "desc": "ゆめのなかに すむ。ねんりきで ものを うかせる。",
+   "desc": "ほしのみえる丘に すむ。ねんりきで ものを うかせる。",
    "sprite": {
-    "seed": 540926641,
+    "seed": 203173291,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/133.webp?v=3",
-    "back": "img/mon/133_b.webp?v=3",
-    "shiny": "img/mon/133_s.webp?v=3",
-    "shinyBack": "img/mon/133_sb.webp?v=3"
+    "image": "img/mon/133.webp?v=4",
+    "back": "img/mon/133_b.webp?v=4",
+    "shiny": "img/mon/133_s.webp?v=4",
+    "shinyBack": "img/mon/133_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 38
   },
   {
    "id": "m134",
-   "no": 134,
+   "no": 119,
    "name": "ツノコロ",
    "types": [
     "bug"
@@ -24817,14 +24061,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 55,
-    "atk": 50,
-    "def": 49,
-    "spd": 65
+    "hp": 45,
+    "atk": 56,
+    "def": 56,
+    "spd": 60
    },
    "evo": {
     "to": "m135",
-    "level": 18
+    "level": 16
    },
    "stage": 1,
    "learnset": [
@@ -24834,40 +24078,39 @@ window.FM_DATA = {
     "bug_04",
     "bug_07",
     "bug_08",
-    "normal_09",
-    "normal_03",
-    "normal_08",
-    "electric_02",
-    "electric_04",
-    "flying_02",
-    "flying_01",
+    "normal_05",
+    "normal_04",
+    "normal_02",
+    "rock_03",
+    "rock_05",
+    "water_07",
+    "water_05",
     "bug_x08",
-    "bug_x04",
-    "bug_x01",
-    "bug_x10",
-    "bug_x05",
-    "bug_x02",
-    "bug_x17",
     "bug_x06",
-    "ice_x03",
-    "ice_x08"
+    "bug_x02",
+    "bug_x11",
+    "bug_x07",
+    "bug_x17",
+    "bug_x01",
+    "psychic_x02",
+    "psychic_x08"
    ],
-   "desc": "はなばたけに すむ。ちいさな はねで すばやく とぶ。",
+   "desc": "じゅえきのでる木に すむ。じゅえきを もとめて あつまる。",
    "sprite": {
-    "seed": 507377041,
+    "seed": 1216323621,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/134.webp?v=3",
-    "back": "img/mon/134_b.webp?v=3",
-    "shiny": "img/mon/134_s.webp?v=3",
-    "shinyBack": "img/mon/134_sb.webp?v=3"
+    "image": "img/mon/134.webp?v=4",
+    "back": "img/mon/134_b.webp?v=4",
+    "shiny": "img/mon/134_s.webp?v=4",
+    "shinyBack": "img/mon/134_sb.webp?v=4"
    },
    "starter": true,
    "expYield": 22
   },
   {
    "id": "m135",
-   "no": 135,
+   "no": 120,
    "name": "カブトノ",
    "types": [
     "bug"
@@ -24875,14 +24118,14 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 77,
-    "atk": 73,
-    "def": 67,
-    "spd": 92
+    "hp": 61,
+    "atk": 78,
+    "def": 78,
+    "spd": 81
    },
    "evo": {
     "to": "m136",
-    "level": 36
+    "level": 32
    },
    "stage": 2,
    "learnset": [
@@ -24892,52 +24135,50 @@ window.FM_DATA = {
     "bug_04",
     "bug_07",
     "bug_08",
-    "normal_09",
-    "normal_03",
-    "normal_08",
-    "electric_02",
-    "electric_04",
-    "flying_02",
-    "flying_01",
-    "bug_x08",
-    "bug_x04",
-    "bug_x01",
-    "bug_x10",
-    "bug_x05",
-    "bug_x02",
-    "bug_x17",
-    "bug_x06",
-    "ice_x03",
-    "ice_x08",
-    "bug_05",
+    "normal_05",
+    "normal_04",
     "normal_02",
-    "normal_01",
-    "grass_02",
-    "grass_01",
-    "ice_04",
-    "ice_01",
-    "bug_x07",
-    "bug_x03",
+    "rock_03",
+    "rock_05",
+    "water_07",
+    "water_05",
+    "bug_x08",
+    "bug_x06",
+    "bug_x02",
     "bug_x11",
+    "bug_x07",
+    "bug_x17",
+    "bug_x01",
+    "psychic_x02",
+    "psychic_x08",
+    "bug_05",
+    "normal_06",
+    "normal_10",
+    "normal_03",
+    "dark_07",
+    "dark_05",
+    "bug_x03",
+    "bug_x09",
     "bug_x16",
-    "fairy_x09",
-    "fairy_x05"
+    "bug_x13",
+    "normal_x12",
+    "normal_x16"
    ],
-   "desc": "もりの奥に すむ。なんども だっぴを くりかえす。",
+   "desc": "はなばたけに すむ。かたい からで みを まもる。",
    "sprite": {
-    "seed": 507377041,
+    "seed": 1216323621,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/135.webp?v=3",
-    "back": "img/mon/135_b.webp?v=3",
-    "shiny": "img/mon/135_s.webp?v=3",
-    "shinyBack": "img/mon/135_sb.webp?v=3"
+    "image": "img/mon/135.webp?v=4",
+    "back": "img/mon/135_b.webp?v=4",
+    "shiny": "img/mon/135_s.webp?v=4",
+    "shinyBack": "img/mon/135_sb.webp?v=4"
    },
-   "expYield": 31
+   "expYield": 30
   },
   {
    "id": "m136",
-   "no": 136,
+   "no": 121,
    "name": "オウカブト",
    "types": [
     "bug"
@@ -24945,10 +24186,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 98,
-    "atk": 88,
-    "def": 89,
-    "spd": 122
+    "hp": 78,
+    "atk": 99,
+    "def": 105,
+    "spd": 110
    },
    "evo": null,
    "stage": 3,
@@ -24959,66 +24200,59 @@ window.FM_DATA = {
     "bug_04",
     "bug_07",
     "bug_08",
-    "normal_09",
-    "normal_03",
-    "normal_08",
-    "electric_02",
-    "electric_04",
-    "flying_02",
-    "flying_01",
-    "bug_x08",
-    "bug_x04",
-    "bug_x01",
-    "bug_x10",
-    "bug_x05",
-    "bug_x02",
-    "bug_x17",
-    "bug_x06",
-    "ice_x03",
-    "ice_x08",
-    "bug_05",
-    "normal_02",
-    "normal_01",
-    "grass_02",
-    "grass_01",
-    "ice_04",
-    "ice_01",
-    "bug_x07",
-    "bug_x03",
-    "bug_x11",
-    "bug_x16",
-    "fairy_x09",
-    "fairy_x05",
-    "bug_06",
-    "normal_10",
+    "normal_05",
     "normal_04",
-    "dark_01",
+    "normal_02",
+    "rock_03",
+    "rock_05",
+    "water_07",
+    "water_05",
+    "bug_x08",
+    "bug_x06",
+    "bug_x02",
+    "bug_x11",
+    "bug_x07",
+    "bug_x17",
+    "bug_x01",
+    "psychic_x02",
+    "psychic_x08",
+    "bug_05",
+    "normal_06",
+    "normal_10",
+    "normal_03",
+    "dark_07",
     "dark_05",
-    "flying_07",
-    "flying_05",
-    "fire_04",
-    "fire_08",
-    "bug_x12",
-    "bug_x15",
+    "bug_x03",
+    "bug_x09",
+    "bug_x16",
     "bug_x13",
-    "ground_x09",
-    "ground_x12"
+    "normal_x12",
+    "normal_x16",
+    "bug_06",
+    "normal_09",
+    "poison_02",
+    "poison_01",
+    "rock_02",
+    "rock_07",
+    "bug_x12",
+    "grass_x10",
+    "grass_x12"
    ],
-   "desc": "じゅえきのでる木に すむ。ちいさな はねで すばやく とぶ。",
+   "desc": "はなばたけに すむ。じゅえきを もとめて あつまる。",
    "sprite": {
-    "seed": 507377041,
+    "seed": 1216323621,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/136.webp?v=3",
-    "back": "img/mon/136_b.webp?v=3",
-    "shiny": "img/mon/136_s.webp?v=3",
-    "shinyBack": "img/mon/136_sb.webp?v=3"
+    "image": "img/mon/136.webp?v=4",
+    "back": "img/mon/136_b.webp?v=4",
+    "shiny": "img/mon/136_s.webp?v=4",
+    "shinyBack": "img/mon/136_sb.webp?v=4"
    },
-   "expYield": 40
+   "expYield": 39
   },
   {
    "id": "m137",
-   "no": 137,
+   "no": 122,
    "name": "イワウリ",
    "types": [
     "rock"
@@ -25026,9 +24260,9 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 45,
-    "atk": 59,
-    "def": 69,
+    "hp": 57,
+    "atk": 48,
+    "def": 67,
     "spd": 35
    },
    "evo": {
@@ -25042,41 +24276,39 @@ window.FM_DATA = {
     "rock_03",
     "rock_05",
     "rock_07",
-    "normal_05",
-    "normal_08",
-    "normal_10",
-    "ground_03",
-    "ground_02",
-    "ice_01",
-    "ice_02",
-    "bug_07",
-    "bug_01",
+    "normal_03",
+    "normal_09",
+    "normal_01",
+    "psychic_08",
+    "psychic_02",
+    "flying_03",
+    "flying_04",
+    "rock_x03",
+    "rock_x17",
     "rock_x08",
-    "rock_x06",
-    "rock_x02",
-    "rock_x04",
-    "rock_x07",
-    "rock_x05",
     "rock_x10",
-    "dark_x08",
-    "dark_x11"
+    "rock_x07",
+    "rock_x01",
+    "rock_x04",
+    "bug_x03",
+    "bug_x11"
    ],
-   "desc": "どうくつに すむ。いわを たべて おおきくなる。",
+   "desc": "いせきに すむ。いわを たべて おおきくなる。",
    "sprite": {
-    "seed": 529190369,
+    "seed": 1261012783,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/137.webp?v=3",
-    "back": "img/mon/137_b.webp?v=3",
-    "shiny": "img/mon/137_s.webp?v=3",
-    "shinyBack": "img/mon/137_sb.webp?v=3"
+    "image": "img/mon/137.webp?v=4",
+    "back": "img/mon/137_b.webp?v=4",
+    "shiny": "img/mon/137_s.webp?v=4",
+    "shinyBack": "img/mon/137_sb.webp?v=4"
    },
    "starter": true,
    "expYield": 21
   },
   {
    "id": "m138",
-   "no": 138,
+   "no": 123,
    "name": "ガンボア",
    "types": [
     "rock"
@@ -25084,14 +24316,14 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 59,
-    "atk": 83,
-    "def": 91,
-    "spd": 47
+    "hp": 75,
+    "atk": 66,
+    "def": 92,
+    "spd": 48
    },
    "evo": {
     "to": "m139",
-    "level": 34
+    "level": 32
    },
    "stage": 2,
    "learnset": [
@@ -25100,56 +24332,48 @@ window.FM_DATA = {
     "rock_03",
     "rock_05",
     "rock_07",
-    "normal_05",
-    "normal_08",
-    "normal_10",
-    "ground_03",
-    "ground_02",
-    "ice_01",
-    "ice_02",
-    "bug_07",
-    "bug_01",
-    "rock_x08",
-    "rock_x06",
-    "rock_x02",
-    "rock_x04",
-    "rock_x07",
-    "rock_x05",
-    "rock_x10",
-    "dark_x08",
-    "dark_x11",
-    "rock_04",
-    "normal_02",
+    "normal_03",
     "normal_09",
-    "normal_04",
-    "psychic_03",
+    "normal_01",
+    "psychic_08",
     "psychic_02",
-    "flying_07",
+    "flying_03",
     "flying_04",
-    "ghost_07",
-    "ghost_02",
+    "rock_x03",
+    "rock_x17",
+    "rock_x08",
+    "rock_x10",
+    "rock_x07",
+    "rock_x01",
+    "rock_x04",
+    "bug_x03",
+    "bug_x11",
+    "rock_04",
+    "normal_05",
+    "normal_02",
+    "poison_01",
+    "poison_06",
+    "rock_x12",
+    "rock_x02",
     "rock_x13",
-    "rock_x11",
-    "rock_x09",
-    "rock_x16",
-    "ghost_x16",
-    "ghost_x07"
+    "fairy_x17",
+    "fairy_x11"
    ],
-   "desc": "いせきに すむ。なんぜんねんも ねむっていた。",
+   "desc": "いわやまに すむ。ぶつかると いしの かけらが とびちる。",
    "sprite": {
-    "seed": 529190369,
+    "seed": 1261012783,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/138.webp?v=3",
-    "back": "img/mon/138_b.webp?v=3",
-    "shiny": "img/mon/138_s.webp?v=3",
-    "shinyBack": "img/mon/138_sb.webp?v=3"
+    "image": "img/mon/138.webp?v=4",
+    "back": "img/mon/138_b.webp?v=4",
+    "shiny": "img/mon/138_s.webp?v=4",
+    "shinyBack": "img/mon/138_sb.webp?v=4"
    },
    "expYield": 28
   },
   {
    "id": "m139",
-   "no": 139,
+   "no": 124,
    "name": "ゴウガンボア",
    "types": [
     "rock"
@@ -25157,10 +24381,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 76,
-    "atk": 103,
-    "def": 127,
-    "spd": 61
+    "hp": 105,
+    "atk": 86,
+    "def": 116,
+    "spd": 63
    },
    "evo": null,
    "stage": 3,
@@ -25170,6 +24394,878 @@ window.FM_DATA = {
     "rock_03",
     "rock_05",
     "rock_07",
+    "normal_03",
+    "normal_09",
+    "normal_01",
+    "psychic_08",
+    "psychic_02",
+    "flying_03",
+    "flying_04",
+    "rock_x03",
+    "rock_x17",
+    "rock_x08",
+    "rock_x10",
+    "rock_x07",
+    "rock_x01",
+    "rock_x04",
+    "bug_x03",
+    "bug_x11",
+    "rock_04",
+    "normal_05",
+    "normal_02",
+    "poison_01",
+    "poison_06",
+    "rock_x12",
+    "rock_x02",
+    "rock_x13",
+    "fairy_x17",
+    "fairy_x11",
+    "rock_06",
+    "normal_08",
+    "flying_01",
+    "fighting_01",
+    "fighting_04",
+    "ground_03",
+    "ground_05",
+    "rock_x16",
+    "rock_x14",
+    "rock_x11",
+    "psychic_x05",
+    "psychic_x01"
+   ],
+   "desc": "がけに すむ。いわを たべて おおきくなる。",
+   "sprite": {
+    "seed": 1261012783,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/mon/139.webp?v=4",
+    "back": "img/mon/139_b.webp?v=4",
+    "shiny": "img/mon/139_s.webp?v=4",
+    "shinyBack": "img/mon/139_sb.webp?v=4"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "m140",
+   "no": 125,
+   "name": "ヨルバネ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 40,
+    "atk": 62,
+    "def": 48,
+    "spd": 55
+   },
+   "evo": {
+    "to": "m141",
+    "level": 15
+   },
+   "stage": 1,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_03",
+    "normal_09",
+    "normal_08",
+    "dragon_01",
+    "dragon_02",
+    "poison_03",
+    "poison_01",
+    "ghost_x08",
+    "ghost_x04",
+    "ghost_x11",
+    "ghost_x03",
+    "ghost_x17",
+    "fire_x08",
+    "fire_x04"
+   ],
+   "desc": "きりの深い森に すむ。うしろに たっていても きづかない。",
+   "sprite": {
+    "seed": 905051946,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/mon/140.webp?v=4",
+    "back": "img/mon/140_b.webp?v=4",
+    "shiny": "img/mon/140_s.webp?v=4",
+    "shinyBack": "img/mon/140_sb.webp?v=4"
+   },
+   "starter": true,
+   "expYield": 20
+  },
+  {
+   "id": "m141",
+   "no": 126,
+   "name": "ユウバット",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 56,
+    "atk": 82,
+    "def": 68,
+    "spd": 77
+   },
+   "evo": {
+    "to": "m142",
+    "level": 30
+   },
+   "stage": 2,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_03",
+    "normal_09",
+    "normal_08",
+    "dragon_01",
+    "dragon_02",
+    "poison_03",
+    "poison_01",
+    "ghost_x08",
+    "ghost_x04",
+    "ghost_x11",
+    "ghost_x03",
+    "ghost_x17",
+    "fire_x08",
+    "fire_x04",
+    "ghost_05",
+    "normal_10",
+    "normal_04",
+    "grass_09",
+    "grass_04",
+    "rock_07",
+    "rock_05",
+    "electric_02",
+    "electric_07",
+    "ghost_x01",
+    "ghost_x16",
+    "ghost_x12",
+    "ghost_x10",
+    "ghost_x02",
+    "ghost_x06",
+    "water_x08",
+    "water_x03"
+   ],
+   "desc": "はいおくに すむ。よるに なると すがたを あらわす。",
+   "sprite": {
+    "seed": 905051946,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/mon/141.webp?v=4",
+    "back": "img/mon/141_b.webp?v=4",
+    "shiny": "img/mon/141_s.webp?v=4",
+    "shinyBack": "img/mon/141_sb.webp?v=4"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "m142",
+   "no": 127,
+   "name": "ヨミバサラ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 75,
+    "atk": 108,
+    "def": 86,
+    "spd": 94
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_03",
+    "normal_09",
+    "normal_08",
+    "dragon_01",
+    "dragon_02",
+    "poison_03",
+    "poison_01",
+    "ghost_x08",
+    "ghost_x04",
+    "ghost_x11",
+    "ghost_x03",
+    "ghost_x17",
+    "fire_x08",
+    "fire_x04",
+    "ghost_05",
+    "normal_10",
+    "normal_04",
+    "grass_09",
+    "grass_04",
+    "rock_07",
+    "rock_05",
+    "electric_02",
+    "electric_07",
+    "ghost_x01",
+    "ghost_x16",
+    "ghost_x12",
+    "ghost_x10",
+    "ghost_x02",
+    "ghost_x06",
+    "water_x08",
+    "water_x03",
+    "ghost_06",
+    "normal_01",
+    "fairy_02",
+    "fairy_06",
+    "water_02",
+    "water_04",
+    "ghost_x07",
+    "ghost_x09",
+    "fighting_x01",
+    "fighting_x06"
+   ],
+   "desc": "ぼちに すむ。うしろに たっていても きづかない。",
+   "sprite": {
+    "seed": 905051946,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/mon/142.webp?v=4",
+    "back": "img/mon/142_b.webp?v=4",
+    "shiny": "img/mon/142_s.webp?v=4",
+    "shinyBack": "img/mon/142_sb.webp?v=4"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "m143",
+   "no": 128,
+   "name": "タツリュ",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 61,
+    "atk": 54,
+    "def": 55,
+    "spd": 49
+   },
+   "evo": {
+    "to": "m144",
+    "level": 18
+   },
+   "stage": 1,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_07",
+    "normal_10",
+    "normal_05",
+    "normal_04",
+    "steel_07",
+    "steel_01",
+    "fire_09",
+    "fire_08",
+    "dragon_x11",
+    "dragon_x02",
+    "dragon_x04",
+    "dragon_x07",
+    "dragon_x17",
+    "dragon_x05",
+    "dragon_x10",
+    "dragon_x01",
+    "grass_x16",
+    "grass_x10"
+   ],
+   "desc": "しんぴの湖に すむ。うろこは どんな やいばも とおさない。",
+   "sprite": {
+    "seed": 1654215321,
+    "plan": "quad",
+    "size": 1,
+    "image": "img/mon/143.webp?v=4",
+    "back": "img/mon/143_b.webp?v=4",
+    "shiny": "img/mon/143_s.webp?v=4",
+    "shinyBack": "img/mon/143_sb.webp?v=4"
+   },
+   "starter": true,
+   "expYield": 22
+  },
+  {
+   "id": "m144",
+   "no": 129,
+   "name": "リュウラン",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 87,
+    "atk": 73,
+    "def": 77,
+    "spd": 65
+   },
+   "evo": {
+    "to": "m145",
+    "level": 31
+   },
+   "stage": 2,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_07",
+    "normal_10",
+    "normal_05",
+    "normal_04",
+    "steel_07",
+    "steel_01",
+    "fire_09",
+    "fire_08",
+    "dragon_x11",
+    "dragon_x02",
+    "dragon_x04",
+    "dragon_x07",
+    "dragon_x17",
+    "dragon_x05",
+    "dragon_x10",
+    "dragon_x01",
+    "grass_x16",
+    "grass_x10",
+    "dragon_04",
+    "dragon_05",
+    "normal_09",
+    "normal_08",
+    "electric_08",
+    "electric_07",
+    "ghost_02",
+    "ghost_07",
+    "fairy_03",
+    "fairy_04",
+    "dragon_x13",
+    "dragon_x03",
+    "dragon_x06",
+    "dragon_x08",
+    "rock_x02",
+    "rock_x05"
+   ],
+   "desc": "しんぴの湖に すむ。でんせつに うたわれる りゅうの すえ。",
+   "sprite": {
+    "seed": 1654215321,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/mon/144.webp?v=4",
+    "back": "img/mon/144_b.webp?v=4",
+    "shiny": "img/mon/144_s.webp?v=4",
+    "shinyBack": "img/mon/144_sb.webp?v=4"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "m145",
+   "no": 130,
+   "name": "テンリュウガ",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 104,
+    "atk": 99,
+    "def": 101,
+    "spd": 85
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_07",
+    "normal_10",
+    "normal_05",
+    "normal_04",
+    "steel_07",
+    "steel_01",
+    "fire_09",
+    "fire_08",
+    "dragon_x11",
+    "dragon_x02",
+    "dragon_x04",
+    "dragon_x07",
+    "dragon_x17",
+    "dragon_x05",
+    "dragon_x10",
+    "dragon_x01",
+    "grass_x16",
+    "grass_x10",
+    "dragon_04",
+    "dragon_05",
+    "normal_09",
+    "normal_08",
+    "electric_08",
+    "electric_07",
+    "ghost_02",
+    "ghost_07",
+    "fairy_03",
+    "fairy_04",
+    "dragon_x13",
+    "dragon_x03",
+    "dragon_x06",
+    "dragon_x08",
+    "rock_x02",
+    "rock_x05",
+    "dragon_06",
+    "normal_01",
+    "ghost_05",
+    "bug_04",
+    "bug_01",
+    "dragon_x16",
+    "dragon_x14",
+    "electric_x08",
+    "electric_x05"
+   ],
+   "desc": "いにしえの遺跡に すむ。でんせつに うたわれる りゅうの すえ。",
+   "sprite": {
+    "seed": 1654215321,
+    "plan": "quad",
+    "size": 3,
+    "image": "img/mon/145.webp?v=4",
+    "back": "img/mon/145_b.webp?v=4",
+    "shiny": "img/mon/145_s.webp?v=4",
+    "shinyBack": "img/mon/145_sb.webp?v=4"
+   },
+   "expYield": 39
+  },
+  {
+   "id": "m146",
+   "no": 131,
+   "name": "ヤミカラ",
+   "types": [
+    "dark"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 48,
+    "atk": 59,
+    "def": 43,
+    "spd": 62
+   },
+   "evo": {
+    "to": "m147",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_02",
+    "normal_08",
+    "normal_09",
+    "ice_03",
+    "ice_08",
+    "fire_09",
+    "fire_08",
+    "dark_x07",
+    "dark_x06",
+    "dark_x01",
+    "dark_x08",
+    "dark_x17",
+    "dark_x02",
+    "dark_x05",
+    "dark_x11",
+    "poison_x07",
+    "poison_x04"
+   ],
+   "desc": "すてられた倉庫に すむ。ずるがしこく わなを しかける。",
+   "sprite": {
+    "seed": 802879639,
+    "plan": "bird",
+    "size": 1,
+    "image": "img/mon/146.webp?v=4",
+    "back": "img/mon/146_b.webp?v=4",
+    "shiny": "img/mon/146_s.webp?v=4",
+    "shinyBack": "img/mon/146_sb.webp?v=4"
+   },
+   "starter": true,
+   "expYield": 21
+  },
+  {
+   "id": "m147",
+   "no": 132,
+   "name": "ヨルカラ",
+   "types": [
+    "dark"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 65,
+    "atk": 83,
+    "def": 58,
+    "spd": 90
+   },
+   "evo": {
+    "to": "m148",
+    "level": 33
+   },
+   "stage": 2,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_02",
+    "normal_08",
+    "normal_09",
+    "ice_03",
+    "ice_08",
+    "fire_09",
+    "fire_08",
+    "dark_x07",
+    "dark_x06",
+    "dark_x01",
+    "dark_x08",
+    "dark_x17",
+    "dark_x02",
+    "dark_x05",
+    "dark_x11",
+    "poison_x07",
+    "poison_x04",
+    "dark_05",
+    "normal_06",
+    "fairy_06",
+    "fairy_03",
+    "dark_x13",
+    "dark_x09",
+    "dark_x10",
+    "fire_x04",
+    "fire_x09"
+   ],
+   "desc": "すてられた倉庫に すむ。ひとの ものを こっそり もちさる。",
+   "sprite": {
+    "seed": 802879639,
+    "plan": "bird",
+    "size": 2,
+    "image": "img/mon/147.webp?v=4",
+    "back": "img/mon/147_b.webp?v=4",
+    "shiny": "img/mon/147_s.webp?v=4",
+    "shinyBack": "img/mon/147_sb.webp?v=4"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "m148",
+   "no": 133,
+   "name": "メイカラド",
+   "types": [
+    "dark"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 83,
+    "atk": 106,
+    "def": 80,
+    "spd": 109
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_02",
+    "normal_08",
+    "normal_09",
+    "ice_03",
+    "ice_08",
+    "fire_09",
+    "fire_08",
+    "dark_x07",
+    "dark_x06",
+    "dark_x01",
+    "dark_x08",
+    "dark_x17",
+    "dark_x02",
+    "dark_x05",
+    "dark_x11",
+    "poison_x07",
+    "poison_x04",
+    "dark_05",
+    "normal_06",
+    "fairy_06",
+    "fairy_03",
+    "dark_x13",
+    "dark_x09",
+    "dark_x10",
+    "fire_x04",
+    "fire_x09",
+    "dark_06",
+    "normal_04",
+    "normal_01",
+    "steel_02",
+    "steel_04",
+    "flying_02",
+    "flying_03",
+    "dark_x14",
+    "dark_x16",
+    "dark_x03",
+    "dragon_x08",
+    "dragon_x04"
+   ],
+   "desc": "うらろじに すむ。ずるがしこく わなを しかける。",
+   "sprite": {
+    "seed": 802879639,
+    "plan": "bird",
+    "size": 3,
+    "image": "img/mon/148.webp?v=4",
+    "back": "img/mon/148_b.webp?v=4",
+    "shiny": "img/mon/148_s.webp?v=4",
+    "shinyBack": "img/mon/148_sb.webp?v=4"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "m149",
+   "no": 134,
+   "name": "テツカブ",
+   "types": [
+    "steel"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 54,
+    "atk": 47,
+    "def": 79,
+    "spd": 38
+   },
+   "evo": {
+    "to": "m150",
+    "level": 18
+   },
+   "stage": 1,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_09",
+    "normal_02",
+    "normal_01",
+    "rock_03",
+    "rock_05",
+    "dragon_01",
+    "dragon_03",
+    "steel_x10",
+    "steel_x01",
+    "steel_x05",
+    "steel_x03",
+    "steel_x09",
+    "ice_x03",
+    "ice_x08"
+   ],
+   "desc": "こうじょうに すむ。さびないように ていれを かかさない。",
+   "sprite": {
+    "seed": 1038278843,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/mon/149.webp?v=4",
+    "back": "img/mon/149_b.webp?v=4",
+    "shiny": "img/mon/149_s.webp?v=4",
+    "shinyBack": "img/mon/149_sb.webp?v=4"
+   },
+   "starter": true,
+   "expYield": 22
+  },
+  {
+   "id": "m150",
+   "no": 135,
+   "name": "コウカブ",
+   "types": [
+    "steel"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 72,
+    "atk": 62,
+    "def": 114,
+    "spd": 50
+   },
+   "evo": {
+    "to": "m151",
+    "level": 36
+   },
+   "stage": 2,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_09",
+    "normal_02",
+    "normal_01",
+    "rock_03",
+    "rock_05",
+    "dragon_01",
+    "dragon_03",
+    "steel_x10",
+    "steel_x01",
+    "steel_x05",
+    "steel_x03",
+    "steel_x09",
+    "ice_x03",
+    "ice_x08",
+    "steel_05",
+    "normal_08",
+    "fairy_07",
+    "fairy_04",
+    "steel_x06",
+    "steel_x07",
+    "steel_x08",
+    "steel_x11",
+    "steel_x16",
+    "fairy_x09",
+    "fairy_x05"
+   ],
+   "desc": "ふるい線路に すむ。からだは はがねで できている。",
+   "sprite": {
+    "seed": 1038278843,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/mon/150.webp?v=4",
+    "back": "img/mon/150_b.webp?v=4",
+    "shiny": "img/mon/150_s.webp?v=4",
+    "shinyBack": "img/mon/150_sb.webp?v=4"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "m151",
+   "no": 136,
+   "name": "ハガネカブト",
+   "types": [
+    "steel"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 92,
+    "atk": 83,
+    "def": 136,
+    "spd": 69
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_09",
+    "normal_02",
+    "normal_01",
+    "rock_03",
+    "rock_05",
+    "dragon_01",
+    "dragon_03",
+    "steel_x10",
+    "steel_x01",
+    "steel_x05",
+    "steel_x03",
+    "steel_x09",
+    "ice_x03",
+    "ice_x08",
+    "steel_05",
+    "normal_08",
+    "fairy_07",
+    "fairy_04",
+    "steel_x06",
+    "steel_x07",
+    "steel_x08",
+    "steel_x11",
+    "steel_x16",
+    "fairy_x09",
+    "fairy_x05",
+    "steel_06",
+    "normal_04",
+    "grass_04",
+    "grass_08",
+    "steel_x12",
+    "steel_x15",
+    "steel_x13",
+    "ground_x09",
+    "ground_x12"
+   ],
+   "desc": "ジャンクヤードに すむ。からだは はがねで できている。",
+   "sprite": {
+    "seed": 1038278843,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/mon/151.webp?v=4",
+    "back": "img/mon/151_b.webp?v=4",
+    "shiny": "img/mon/151_s.webp?v=4",
+    "shinyBack": "img/mon/151_sb.webp?v=4"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "m152",
+   "no": 137,
+   "name": "ハナコジ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 50,
+    "atk": 54,
+    "def": 54,
+    "spd": 51
+   },
+   "evo": {
+    "to": "m153",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
     "normal_05",
     "normal_08",
     "normal_10",
@@ -25179,16 +25275,74 @@ window.FM_DATA = {
     "ice_02",
     "bug_07",
     "bug_01",
-    "rock_x08",
-    "rock_x06",
-    "rock_x02",
-    "rock_x04",
-    "rock_x07",
-    "rock_x05",
-    "rock_x10",
-    "dark_x08",
-    "dark_x11",
-    "rock_04",
+    "fairy_x08",
+    "fairy_x06",
+    "fairy_x02",
+    "fairy_x04",
+    "fairy_x07",
+    "fairy_x05",
+    "fairy_x10",
+    "dragon_x08",
+    "dragon_x11"
+   ],
+   "desc": "つきあかりの庭に すむ。みたものを しあわせに する。",
+   "sprite": {
+    "seed": 529190369,
+    "plan": "floaty",
+    "size": 1,
+    "image": "img/mon/152.webp?v=4",
+    "back": "img/mon/152_b.webp?v=4",
+    "shiny": "img/mon/152_s.webp?v=4",
+    "shinyBack": "img/mon/152_sb.webp?v=4"
+   },
+   "starter": true,
+   "expYield": 21
+  },
+  {
+   "id": "m153",
+   "no": 138,
+   "name": "フルルカ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 66,
+    "atk": 76,
+    "def": 71,
+    "spd": 68
+   },
+   "evo": {
+    "to": "m154",
+    "level": 34
+   },
+   "stage": 2,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_05",
+    "normal_08",
+    "normal_10",
+    "ground_03",
+    "ground_02",
+    "ice_01",
+    "ice_02",
+    "bug_07",
+    "bug_01",
+    "fairy_x08",
+    "fairy_x06",
+    "fairy_x02",
+    "fairy_x04",
+    "fairy_x07",
+    "fairy_x05",
+    "fairy_x10",
+    "dragon_x08",
+    "dragon_x11",
+    "fairy_04",
     "normal_02",
     "normal_09",
     "normal_04",
@@ -25196,15 +25350,85 @@ window.FM_DATA = {
     "psychic_02",
     "flying_07",
     "flying_04",
-    "ghost_07",
-    "ghost_02",
-    "rock_x13",
-    "rock_x11",
-    "rock_x09",
+    "rock_07",
+    "rock_02",
+    "fairy_x13",
+    "fairy_x11",
+    "fairy_x09",
+    "fairy_x16",
     "rock_x16",
-    "ghost_x16",
-    "ghost_x07",
-    "rock_06",
+    "rock_x07"
+   ],
+   "desc": "にじのふもとに すむ。つきの ひかりを あびて おどる。",
+   "sprite": {
+    "seed": 529190369,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/mon/153.webp?v=4",
+    "back": "img/mon/153_b.webp?v=4",
+    "shiny": "img/mon/153_s.webp?v=4",
+    "shinyBack": "img/mon/153_sb.webp?v=4"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "m154",
+   "no": 139,
+   "name": "セイカローネ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 85,
+    "atk": 94,
+    "def": 100,
+    "spd": 89
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_05",
+    "normal_08",
+    "normal_10",
+    "ground_03",
+    "ground_02",
+    "ice_01",
+    "ice_02",
+    "bug_07",
+    "bug_01",
+    "fairy_x08",
+    "fairy_x06",
+    "fairy_x02",
+    "fairy_x04",
+    "fairy_x07",
+    "fairy_x05",
+    "fairy_x10",
+    "dragon_x08",
+    "dragon_x11",
+    "fairy_04",
+    "normal_02",
+    "normal_09",
+    "normal_04",
+    "psychic_03",
+    "psychic_02",
+    "flying_07",
+    "flying_04",
+    "rock_07",
+    "rock_02",
+    "fairy_x13",
+    "fairy_x11",
+    "fairy_x09",
+    "fairy_x16",
+    "rock_x16",
+    "rock_x07",
+    "fairy_05",
     "normal_06",
     "normal_03",
     "psychic_07",
@@ -25213,987 +25437,21 @@ window.FM_DATA = {
     "grass_x07",
     "grass_x04"
    ],
-   "desc": "いせきに すむ。からだは とても おもい。",
+   "desc": "にじのふもとに すむ。あまい かおりで ひとを いやす。",
    "sprite": {
     "seed": 529190369,
-    "plan": "blob",
-    "size": 3,
-    "image": "img/mon/139.webp?v=3",
-    "back": "img/mon/139_b.webp?v=3",
-    "shiny": "img/mon/139_s.webp?v=3",
-    "shinyBack": "img/mon/139_sb.webp?v=3"
-   },
-   "expYield": 37
-  },
-  {
-   "id": "m140",
-   "no": 140,
-   "name": "ヨルバネ",
-   "types": [
-    "ghost"
-   ],
-   "rarity": 2,
-   "legendary": false,
-   "base": {
-    "hp": 50,
-    "atk": 48,
-    "def": 57,
-    "spd": 60
-   },
-   "evo": {
-    "to": "m141",
-    "level": 14
-   },
-   "stage": 1,
-   "learnset": [
-    "ghost_01",
-    "ghost_02",
-    "ghost_03",
-    "ghost_04",
-    "ghost_07",
-    "ghost_08",
-    "normal_01",
-    "normal_02",
-    "normal_08",
-    "bug_04",
-    "bug_08",
-    "dragon_03",
-    "dragon_01",
-    "ghost_x05",
-    "ghost_x07",
-    "ghost_x08",
-    "ghost_x17",
-    "ghost_x11",
-    "ghost_x06",
-    "ghost_x01",
-    "ghost_x09",
-    "dragon_x17",
-    "dragon_x06"
-   ],
-   "desc": "ぼちに すむ。ふしぎな わらいごえが きこえる。",
-   "sprite": {
-    "seed": 294371540,
-    "plan": "floaty",
-    "size": 1,
-    "image": "img/mon/140.webp?v=3",
-    "back": "img/mon/140_b.webp?v=3",
-    "shiny": "img/mon/140_s.webp?v=3",
-    "shinyBack": "img/mon/140_sb.webp?v=3"
-   },
-   "starter": true,
-   "expYield": 22
-  },
-  {
-   "id": "m141",
-   "no": 141,
-   "name": "ユウバット",
-   "types": [
-    "ghost"
-   ],
-   "rarity": 3,
-   "legendary": false,
-   "base": {
-    "hp": 68,
-    "atk": 69,
-    "def": 82,
-    "spd": 83
-   },
-   "evo": {
-    "to": "m142",
-    "level": 35
-   },
-   "stage": 2,
-   "learnset": [
-    "ghost_01",
-    "ghost_02",
-    "ghost_03",
-    "ghost_04",
-    "ghost_07",
-    "ghost_08",
-    "normal_01",
-    "normal_02",
-    "normal_08",
-    "bug_04",
-    "bug_08",
-    "dragon_03",
-    "dragon_01",
-    "ghost_x05",
-    "ghost_x07",
-    "ghost_x08",
-    "ghost_x17",
-    "ghost_x11",
-    "ghost_x06",
-    "ghost_x01",
-    "ghost_x09",
-    "dragon_x17",
-    "dragon_x06",
-    "ghost_05",
-    "normal_04",
-    "rock_02",
-    "rock_05",
-    "dark_05",
-    "dark_01",
-    "ghost_x12",
-    "ghost_x03",
-    "ghost_x04",
-    "ghost_x13",
-    "ground_x10",
-    "ground_x04"
-   ],
-   "desc": "はいおくに すむ。うしろに たっていても きづかない。",
-   "sprite": {
-    "seed": 294371540,
-    "plan": "floaty",
-    "size": 2,
-    "image": "img/mon/141.webp?v=3",
-    "back": "img/mon/141_b.webp?v=3",
-    "shiny": "img/mon/141_s.webp?v=3",
-    "shinyBack": "img/mon/141_sb.webp?v=3"
-   },
-   "expYield": 30
-  },
-  {
-   "id": "m142",
-   "no": 142,
-   "name": "ヨミバサラ",
-   "types": [
-    "ghost"
-   ],
-   "rarity": 4,
-   "legendary": false,
-   "base": {
-    "hp": 86,
-    "atk": 83,
-    "def": 102,
-    "spd": 107
-   },
-   "evo": null,
-   "stage": 3,
-   "learnset": [
-    "ghost_01",
-    "ghost_02",
-    "ghost_03",
-    "ghost_04",
-    "ghost_07",
-    "ghost_08",
-    "normal_01",
-    "normal_02",
-    "normal_08",
-    "bug_04",
-    "bug_08",
-    "dragon_03",
-    "dragon_01",
-    "ghost_x05",
-    "ghost_x07",
-    "ghost_x08",
-    "ghost_x17",
-    "ghost_x11",
-    "ghost_x06",
-    "ghost_x01",
-    "ghost_x09",
-    "dragon_x17",
-    "dragon_x06",
-    "ghost_05",
-    "normal_04",
-    "rock_02",
-    "rock_05",
-    "dark_05",
-    "dark_01",
-    "ghost_x12",
-    "ghost_x03",
-    "ghost_x04",
-    "ghost_x13",
-    "ground_x10",
-    "ground_x04",
-    "ghost_06",
-    "normal_09",
-    "dragon_04",
-    "fairy_x12",
-    "fairy_x02"
-   ],
-   "desc": "はいおくに すむ。よるに なると すがたを あらわす。",
-   "sprite": {
-    "seed": 294371540,
     "plan": "floaty",
     "size": 3,
-    "image": "img/mon/142.webp?v=3",
-    "back": "img/mon/142_b.webp?v=3",
-    "shiny": "img/mon/142_s.webp?v=3",
-    "shinyBack": "img/mon/142_sb.webp?v=3"
-   },
-   "expYield": 38
-  },
-  {
-   "id": "m143",
-   "no": 143,
-   "name": "タツリュ",
-   "types": [
-    "dragon"
-   ],
-   "rarity": 2,
-   "legendary": false,
-   "base": {
-    "hp": 48,
-    "atk": 68,
-    "def": 58,
-    "spd": 44
-   },
-   "evo": {
-    "to": "m144",
-    "level": 16
-   },
-   "stage": 1,
-   "learnset": [
-    "dragon_01",
-    "dragon_02",
-    "dragon_03",
-    "dragon_07",
-    "normal_08",
-    "normal_03",
-    "normal_10",
-    "grass_05",
-    "grass_03",
-    "bug_07",
-    "bug_01",
-    "dragon_x02",
-    "dragon_x04",
-    "dragon_x16",
-    "dragon_x05",
-    "dragon_x09",
-    "dragon_x01",
-    "dark_x05",
-    "dark_x10"
-   ],
-   "desc": "けわしい峡谷に すむ。くもを つきやぶって とぶ。",
-   "sprite": {
-    "seed": 1143815449,
-    "plan": "bird",
-    "size": 1,
-    "image": "img/mon/143.webp?v=3",
-    "back": "img/mon/143_b.webp?v=3",
-    "shiny": "img/mon/143_s.webp?v=3",
-    "shinyBack": "img/mon/143_sb.webp?v=3"
-   },
-   "starter": true,
-   "expYield": 22
-  },
-  {
-   "id": "m144",
-   "no": 144,
-   "name": "リュウラン",
-   "types": [
-    "dragon"
-   ],
-   "rarity": 3,
-   "legendary": false,
-   "base": {
-    "hp": 64,
-    "atk": 98,
-    "def": 82,
-    "spd": 58
-   },
-   "evo": {
-    "to": "m145",
-    "level": 34
-   },
-   "stage": 2,
-   "learnset": [
-    "dragon_01",
-    "dragon_02",
-    "dragon_03",
-    "dragon_07",
-    "normal_08",
-    "normal_03",
-    "normal_10",
-    "grass_05",
-    "grass_03",
-    "bug_07",
-    "bug_01",
-    "dragon_x02",
-    "dragon_x04",
-    "dragon_x16",
-    "dragon_x05",
-    "dragon_x09",
-    "dragon_x01",
-    "dark_x05",
-    "dark_x10",
-    "dragon_04",
-    "dragon_05",
-    "normal_01",
-    "normal_05",
-    "ghost_08",
-    "ghost_05",
-    "dragon_x11",
-    "dragon_x06",
-    "ghost_x17",
-    "ghost_x08"
-   ],
-   "desc": "しんぴの湖に すむ。くもを つきやぶって とぶ。",
-   "sprite": {
-    "seed": 1143815449,
-    "plan": "bird",
-    "size": 2,
-    "image": "img/mon/144.webp?v=3",
-    "back": "img/mon/144_b.webp?v=3",
-    "shiny": "img/mon/144_s.webp?v=3",
-    "shinyBack": "img/mon/144_sb.webp?v=3"
-   },
-   "expYield": 30
-  },
-  {
-   "id": "m145",
-   "no": 145,
-   "name": "テンリュウガ",
-   "types": [
-    "dragon"
-   ],
-   "rarity": 4,
-   "legendary": false,
-   "base": {
-    "hp": 83,
-    "atk": 120,
-    "def": 101,
-    "spd": 77
-   },
-   "evo": null,
-   "stage": 3,
-   "learnset": [
-    "dragon_01",
-    "dragon_02",
-    "dragon_03",
-    "dragon_07",
-    "normal_08",
-    "normal_03",
-    "normal_10",
-    "grass_05",
-    "grass_03",
-    "bug_07",
-    "bug_01",
-    "dragon_x02",
-    "dragon_x04",
-    "dragon_x16",
-    "dragon_x05",
-    "dragon_x09",
-    "dragon_x01",
-    "dark_x05",
-    "dark_x10",
-    "dragon_04",
-    "dragon_05",
-    "normal_01",
-    "normal_05",
-    "ghost_08",
-    "ghost_05",
-    "dragon_x11",
-    "dragon_x06",
-    "ghost_x17",
-    "ghost_x08",
-    "dragon_06",
-    "normal_09",
-    "normal_02",
-    "normal_06",
-    "psychic_05",
-    "psychic_07",
-    "flying_04",
-    "flying_07",
-    "dragon_x03",
-    "flying_x04",
-    "flying_x13"
-   ],
-   "desc": "けわしい峡谷に すむ。うろこは どんな やいばも とおさない。",
-   "sprite": {
-    "seed": 1143815449,
-    "plan": "bird",
-    "size": 3,
-    "image": "img/mon/145.webp?v=3",
-    "back": "img/mon/145_b.webp?v=3",
-    "shiny": "img/mon/145_s.webp?v=3",
-    "shinyBack": "img/mon/145_sb.webp?v=3"
-   },
-   "expYield": 38
-  },
-  {
-   "id": "m146",
-   "no": 146,
-   "name": "ヤミカラ",
-   "types": [
-    "dark"
-   ],
-   "rarity": 2,
-   "legendary": false,
-   "base": {
-    "hp": 50,
-    "atk": 57,
-    "def": 49,
-    "spd": 59
-   },
-   "evo": {
-    "to": "m147",
-    "level": 17
-   },
-   "stage": 1,
-   "learnset": [
-    "dark_01",
-    "dark_02",
-    "dark_03",
-    "dark_04",
-    "dark_07",
-    "dark_08",
-    "normal_10",
-    "normal_09",
-    "normal_01",
-    "ground_04",
-    "ground_03",
-    "bug_02",
-    "bug_08",
-    "dark_x17",
-    "dark_x02",
-    "dark_x06",
-    "dark_x09",
-    "dark_x05",
-    "dark_x04",
-    "dark_x03",
-    "electric_x09",
-    "electric_x01"
-   ],
-   "desc": "すてられた倉庫に すむ。つきのない よるに かりを する。",
-   "sprite": {
-    "seed": 49827372,
-    "plan": "biped",
-    "size": 1,
-    "image": "img/mon/146.webp?v=3",
-    "back": "img/mon/146_b.webp?v=3",
-    "shiny": "img/mon/146_s.webp?v=3",
-    "shinyBack": "img/mon/146_sb.webp?v=3"
-   },
-   "starter": true,
-   "expYield": 22
-  },
-  {
-   "id": "m147",
-   "no": 147,
-   "name": "ヨルカラ",
-   "types": [
-    "dark"
-   ],
-   "rarity": 3,
-   "legendary": false,
-   "base": {
-    "hp": 71,
-    "atk": 80,
-    "def": 71,
-    "spd": 84
-   },
-   "evo": {
-    "to": "m148",
-    "level": 35
-   },
-   "stage": 2,
-   "learnset": [
-    "dark_01",
-    "dark_02",
-    "dark_03",
-    "dark_04",
-    "dark_07",
-    "dark_08",
-    "normal_10",
-    "normal_09",
-    "normal_01",
-    "ground_04",
-    "ground_03",
-    "bug_02",
-    "bug_08",
-    "dark_x17",
-    "dark_x02",
-    "dark_x06",
-    "dark_x09",
-    "dark_x05",
-    "dark_x04",
-    "dark_x03",
-    "electric_x09",
-    "electric_x01",
-    "dark_05",
-    "normal_03",
-    "bug_05",
-    "dark_x11",
-    "dark_x07",
-    "dark_x13",
-    "dark_x01",
-    "normal_x12",
-    "normal_x05"
-   ],
-   "desc": "つきのない夜道に すむ。つきのない よるに かりを する。",
-   "sprite": {
-    "seed": 49827372,
-    "plan": "biped",
-    "size": 2,
-    "image": "img/mon/147.webp?v=3",
-    "back": "img/mon/147_b.webp?v=3",
-    "shiny": "img/mon/147_s.webp?v=3",
-    "shinyBack": "img/mon/147_sb.webp?v=3"
-   },
-   "expYield": 31
-  },
-  {
-   "id": "m148",
-   "no": 148,
-   "name": "メイカラド",
-   "types": [
-    "dark"
-   ],
-   "rarity": 4,
-   "legendary": false,
-   "base": {
-    "hp": 91,
-    "atk": 97,
-    "def": 90,
-    "spd": 110
-   },
-   "evo": null,
-   "stage": 3,
-   "learnset": [
-    "dark_01",
-    "dark_02",
-    "dark_03",
-    "dark_04",
-    "dark_07",
-    "dark_08",
-    "normal_10",
-    "normal_09",
-    "normal_01",
-    "ground_04",
-    "ground_03",
-    "bug_02",
-    "bug_08",
-    "dark_x17",
-    "dark_x02",
-    "dark_x06",
-    "dark_x09",
-    "dark_x05",
-    "dark_x04",
-    "dark_x03",
-    "electric_x09",
-    "electric_x01",
-    "dark_05",
-    "normal_03",
-    "bug_05",
-    "dark_x11",
-    "dark_x07",
-    "dark_x13",
-    "dark_x01",
-    "normal_x12",
-    "normal_x05",
-    "dark_06",
-    "normal_08",
-    "fairy_02",
-    "fairy_01",
-    "rock_05",
-    "rock_02",
-    "dark_x08",
-    "dark_x14",
-    "fighting_x04",
-    "fighting_x16"
-   ],
-   "desc": "よるの森に すむ。ずるがしこく わなを しかける。",
-   "sprite": {
-    "seed": 49827372,
-    "plan": "biped",
-    "size": 3,
-    "image": "img/mon/148.webp?v=3",
-    "back": "img/mon/148_b.webp?v=3",
-    "shiny": "img/mon/148_s.webp?v=3",
-    "shinyBack": "img/mon/148_sb.webp?v=3"
-   },
-   "expYield": 39
-  },
-  {
-   "id": "m149",
-   "no": 149,
-   "name": "テツカブ",
-   "types": [
-    "steel"
-   ],
-   "rarity": 2,
-   "legendary": false,
-   "base": {
-    "hp": 50,
-    "atk": 50,
-    "def": 73,
-    "spd": 35
-   },
-   "evo": {
-    "to": "m150",
-    "level": 16
-   },
-   "stage": 1,
-   "learnset": [
-    "steel_01",
-    "steel_02",
-    "steel_03",
-    "steel_04",
-    "steel_07",
-    "normal_09",
-    "normal_10",
-    "normal_04",
-    "dark_01",
-    "dark_08",
-    "ground_04",
-    "ground_03",
-    "ice_01",
-    "ice_02",
-    "steel_x04",
-    "steel_x10",
-    "steel_x05",
-    "steel_x11",
-    "steel_x01",
-    "steel_x03",
-    "steel_x02",
-    "steel_x06",
-    "rock_x07",
-    "rock_x01"
-   ],
-   "desc": "てっこうざんに すむ。ギアの おとで きもちを つたえる。",
-   "sprite": {
-    "seed": 1765786014,
-    "plan": "blob",
-    "size": 1,
-    "image": "img/mon/149.webp?v=3",
-    "back": "img/mon/149_b.webp?v=3",
-    "shiny": "img/mon/149_s.webp?v=3",
-    "shinyBack": "img/mon/149_sb.webp?v=3"
-   },
-   "starter": true,
-   "expYield": 21
-  },
-  {
-   "id": "m150",
-   "no": 150,
-   "name": "コウカブ",
-   "types": [
-    "steel"
-   ],
-   "rarity": 3,
-   "legendary": false,
-   "base": {
-    "hp": 69,
-    "atk": 70,
-    "def": 100,
-    "spd": 49
-   },
-   "evo": {
-    "to": "m151",
-    "level": 32
-   },
-   "stage": 2,
-   "learnset": [
-    "steel_01",
-    "steel_02",
-    "steel_03",
-    "steel_04",
-    "steel_07",
-    "normal_09",
-    "normal_10",
-    "normal_04",
-    "dark_01",
-    "dark_08",
-    "ground_04",
-    "ground_03",
-    "ice_01",
-    "ice_02",
-    "steel_x04",
-    "steel_x10",
-    "steel_x05",
-    "steel_x11",
-    "steel_x01",
-    "steel_x03",
-    "steel_x02",
-    "steel_x06",
-    "rock_x07",
-    "rock_x01",
-    "steel_05",
-    "normal_03",
-    "normal_06",
-    "ground_02",
-    "steel_x09",
-    "steel_x08",
-    "ground_x10",
-    "ground_x12"
-   ],
-   "desc": "てっこうざんに すむ。さびないように ていれを かかさない。",
-   "sprite": {
-    "seed": 1765786014,
-    "plan": "blob",
-    "size": 2,
-    "image": "img/mon/150.webp?v=3",
-    "back": "img/mon/150_b.webp?v=3",
-    "shiny": "img/mon/150_s.webp?v=3",
-    "shinyBack": "img/mon/150_sb.webp?v=3"
-   },
-   "expYield": 29
-  },
-  {
-   "id": "m151",
-   "no": 151,
-   "name": "ハガネカブト",
-   "types": [
-    "steel"
-   ],
-   "rarity": 4,
-   "legendary": false,
-   "base": {
-    "hp": 93,
-    "atk": 92,
-    "def": 125,
-    "spd": 63
-   },
-   "evo": null,
-   "stage": 3,
-   "learnset": [
-    "steel_01",
-    "steel_02",
-    "steel_03",
-    "steel_04",
-    "steel_07",
-    "normal_09",
-    "normal_10",
-    "normal_04",
-    "dark_01",
-    "dark_08",
-    "ground_04",
-    "ground_03",
-    "ice_01",
-    "ice_02",
-    "steel_x04",
-    "steel_x10",
-    "steel_x05",
-    "steel_x11",
-    "steel_x01",
-    "steel_x03",
-    "steel_x02",
-    "steel_x06",
-    "rock_x07",
-    "rock_x01",
-    "steel_05",
-    "normal_03",
-    "normal_06",
-    "ground_02",
-    "steel_x09",
-    "steel_x08",
-    "ground_x10",
-    "ground_x12",
-    "steel_06",
-    "bug_04",
-    "bug_08",
-    "steel_x12",
-    "steel_x16",
-    "steel_x17",
-    "psychic_x06",
-    "psychic_x04"
-   ],
-   "desc": "ふるい線路に すむ。じしゃくに すいよせられる。",
-   "sprite": {
-    "seed": 1765786014,
-    "plan": "blob",
-    "size": 3,
-    "image": "img/mon/151.webp?v=3",
-    "back": "img/mon/151_b.webp?v=3",
-    "shiny": "img/mon/151_s.webp?v=3",
-    "shinyBack": "img/mon/151_sb.webp?v=3"
-   },
-   "expYield": 37
-  },
-  {
-   "id": "m152",
-   "no": 152,
-   "name": "ハナコジ",
-   "types": [
-    "fairy"
-   ],
-   "rarity": 2,
-   "legendary": false,
-   "base": {
-    "hp": 49,
-    "atk": 58,
-    "def": 58,
-    "spd": 45
-   },
-   "evo": {
-    "to": "m153",
-    "level": 15
-   },
-   "stage": 1,
-   "learnset": [
-    "fairy_01",
-    "fairy_02",
-    "fairy_03",
-    "fairy_06",
-    "fairy_07",
-    "normal_04",
-    "normal_10",
-    "normal_05",
-    "water_07",
-    "water_08",
-    "fairy_x01",
-    "fairy_x16",
-    "fairy_x07",
-    "fairy_x17",
-    "fairy_x02",
-    "grass_x07",
-    "grass_x08"
-   ],
-   "desc": "ようせいの泉に すむ。みたものを しあわせに する。",
-   "sprite": {
-    "seed": 1486412036,
-    "plan": "floaty",
-    "size": 1,
-    "image": "img/mon/152.webp?v=3",
-    "back": "img/mon/152_b.webp?v=3",
-    "shiny": "img/mon/152_s.webp?v=3",
-    "shinyBack": "img/mon/152_sb.webp?v=3"
-   },
-   "starter": true,
-   "expYield": 21
-  },
-  {
-   "id": "m153",
-   "no": 153,
-   "name": "フルルカ",
-   "types": [
-    "fairy"
-   ],
-   "rarity": 3,
-   "legendary": false,
-   "base": {
-    "hp": 70,
-    "atk": 76,
-    "def": 84,
-    "spd": 64
-   },
-   "evo": {
-    "to": "m154",
-    "level": 33
-   },
-   "stage": 2,
-   "learnset": [
-    "fairy_01",
-    "fairy_02",
-    "fairy_03",
-    "fairy_06",
-    "fairy_07",
-    "normal_04",
-    "normal_10",
-    "normal_05",
-    "water_07",
-    "water_08",
-    "fairy_x01",
-    "fairy_x16",
-    "fairy_x07",
-    "fairy_x17",
-    "fairy_x02",
-    "grass_x07",
-    "grass_x08",
-    "fairy_04",
-    "normal_06",
-    "normal_01",
-    "fire_08",
-    "fire_06",
-    "fighting_06",
-    "fighting_01",
-    "fairy_x06",
-    "fairy_x05",
-    "fairy_x03",
-    "fairy_x12",
-    "fairy_x13",
-    "rock_x09",
-    "rock_x10"
-   ],
-   "desc": "つきあかりの庭に すむ。みたものを しあわせに する。",
-   "sprite": {
-    "seed": 1486412036,
-    "plan": "floaty",
-    "size": 2,
-    "image": "img/mon/153.webp?v=3",
-    "back": "img/mon/153_b.webp?v=3",
-    "shiny": "img/mon/153_s.webp?v=3",
-    "shinyBack": "img/mon/153_sb.webp?v=3"
-   },
-   "expYield": 29
-  },
-  {
-   "id": "m154",
-   "no": 154,
-   "name": "セイカローネ",
-   "types": [
-    "fairy"
-   ],
-   "rarity": 4,
-   "legendary": false,
-   "base": {
-    "hp": 84,
-    "atk": 101,
-    "def": 109,
-    "spd": 80
-   },
-   "evo": null,
-   "stage": 3,
-   "learnset": [
-    "fairy_01",
-    "fairy_02",
-    "fairy_03",
-    "fairy_06",
-    "fairy_07",
-    "normal_04",
-    "normal_10",
-    "normal_05",
-    "water_07",
-    "water_08",
-    "fairy_x01",
-    "fairy_x16",
-    "fairy_x07",
-    "fairy_x17",
-    "fairy_x02",
-    "grass_x07",
-    "grass_x08",
-    "fairy_04",
-    "normal_06",
-    "normal_01",
-    "fire_08",
-    "fire_06",
-    "fighting_06",
-    "fighting_01",
-    "fairy_x06",
-    "fairy_x05",
-    "fairy_x03",
-    "fairy_x12",
-    "fairy_x13",
-    "rock_x09",
-    "rock_x10",
-    "fairy_05",
-    "normal_09",
-    "normal_03",
-    "ground_05",
-    "ground_02",
-    "electric_02",
-    "electric_08",
-    "fairy_x10",
-    "fairy_x04",
-    "bug_x10",
-    "bug_x02"
-   ],
-   "desc": "おはなばたけに すむ。あまい かおりで ひとを いやす。",
-   "sprite": {
-    "seed": 1486412036,
-    "plan": "floaty",
-    "size": 3,
-    "image": "img/mon/154.webp?v=3",
-    "back": "img/mon/154_b.webp?v=3",
-    "shiny": "img/mon/154_s.webp?v=3",
-    "shinyBack": "img/mon/154_sb.webp?v=3"
+    "image": "img/mon/154.webp?v=4",
+    "back": "img/mon/154_b.webp?v=4",
+    "shiny": "img/mon/154_s.webp?v=4",
+    "shinyBack": "img/mon/154_sb.webp?v=4"
    },
    "expYield": 37
   },
   {
    "id": "m155",
-   "no": 155,
+   "no": 140,
    "name": "キノルン",
    "types": [
     "grass"
@@ -26202,13 +25460,13 @@ window.FM_DATA = {
    "legendary": false,
    "base": {
     "hp": 63,
-    "atk": 57,
-    "def": 64,
-    "spd": 49
+    "atk": 47,
+    "def": 63,
+    "spd": 52
    },
    "evo": {
     "to": "m156",
-    "level": 26
+    "level": 18
    },
    "stage": 1,
    "learnset": [
@@ -26219,39 +25477,39 @@ window.FM_DATA = {
     "grass_05",
     "grass_08",
     "grass_09",
-    "normal_09",
-    "normal_04",
-    "normal_10",
-    "flying_02",
-    "flying_03",
-    "ghost_07",
-    "ghost_02",
-    "grass_x09",
+    "normal_01",
+    "normal_02",
+    "normal_08",
+    "rock_05",
+    "rock_07",
+    "dragon_03",
+    "dragon_01",
     "grass_x05",
     "grass_x07",
+    "grass_x08",
     "grass_x17",
-    "grass_x03",
     "grass_x11",
     "grass_x06",
-    "grass_x16",
-    "poison_x08",
-    "poison_x06"
+    "grass_x01",
+    "grass_x09",
+    "dragon_x17",
+    "dragon_x06"
    ],
-   "desc": "たんぼのあぜに すむ。ねむると からだから あまい においが する。",
+   "desc": "はなばたけに すむ。あめあがりに おおきく せいちょうする。",
    "sprite": {
-    "seed": 1302970229,
+    "seed": 294371540,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/155.webp?v=3",
-    "back": "img/mon/155_b.webp?v=3",
-    "shiny": "img/mon/155_s.webp?v=3",
-    "shinyBack": "img/mon/155_sb.webp?v=3"
+    "image": "img/mon/155.webp?v=4",
+    "back": "img/mon/155_b.webp?v=4",
+    "shiny": "img/mon/155_s.webp?v=4",
+    "shinyBack": "img/mon/155_sb.webp?v=4"
    },
-   "expYield": 23
+   "expYield": 22
   },
   {
    "id": "m156",
-   "no": 156,
+   "no": 141,
    "name": "キノガルド",
    "types": [
     "grass"
@@ -26260,9 +25518,9 @@ window.FM_DATA = {
    "legendary": false,
    "base": {
     "hp": 93,
-    "atk": 82,
-    "def": 94,
-    "spd": 77
+    "atk": 74,
+    "def": 99,
+    "spd": 78
    },
    "evo": null,
    "stage": 2,
@@ -26274,299 +25532,307 @@ window.FM_DATA = {
     "grass_05",
     "grass_08",
     "grass_09",
-    "normal_09",
-    "normal_04",
-    "normal_10",
-    "flying_02",
-    "flying_03",
-    "ghost_07",
-    "ghost_02",
-    "grass_x09",
+    "normal_01",
+    "normal_02",
+    "normal_08",
+    "rock_05",
+    "rock_07",
+    "dragon_03",
+    "dragon_01",
     "grass_x05",
     "grass_x07",
+    "grass_x08",
     "grass_x17",
-    "grass_x03",
     "grass_x11",
     "grass_x06",
-    "grass_x16",
-    "poison_x08",
-    "poison_x06",
+    "grass_x01",
+    "grass_x09",
+    "dragon_x17",
+    "dragon_x06",
     "grass_06",
     "grass_07",
-    "normal_08",
-    "normal_03",
-    "poison_04",
-    "poison_07",
-    "dark_07",
-    "dark_03",
+    "normal_04",
+    "ghost_02",
+    "ghost_07",
+    "dark_05",
+    "dark_08",
+    "grass_x12",
+    "grass_x04",
     "grass_x15",
-    "grass_x08",
-    "fighting_x09",
-    "fighting_x17"
+    "flying_x10",
+    "flying_x04"
    ],
-   "desc": "こけむした林に すむ。ねむると からだから あまい においが する。",
+   "desc": "ふかい森に すむ。ねむると からだから あまい においが する。",
    "sprite": {
-    "seed": 1302970229,
+    "seed": 294371540,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/156.webp?v=3",
-    "back": "img/mon/156_b.webp?v=3",
-    "shiny": "img/mon/156_s.webp?v=3",
-    "shinyBack": "img/mon/156_sb.webp?v=3"
+    "image": "img/mon/156.webp?v=4",
+    "back": "img/mon/156_b.webp?v=4",
+    "shiny": "img/mon/156_s.webp?v=4",
+    "shinyBack": "img/mon/156_sb.webp?v=4"
    },
-   "expYield": 35
+   "expYield": 34
   },
   {
    "id": "m157",
-   "no": 157,
+   "no": 142,
    "name": "アメルン",
    "types": [
     "water"
    ],
-   "rarity": 3,
-   "legendary": false,
-   "base": {
-    "hp": 69,
-    "atk": 56,
-    "def": 58,
-    "spd": 50
-   },
-   "evo": {
-    "to": "m158",
-    "level": 18
-   },
-   "stage": 1,
-   "learnset": [
-    "water_01",
-    "water_02",
-    "water_03",
-    "water_05",
-    "water_07",
-    "water_08",
-    "normal_09",
-    "normal_01",
-    "normal_02",
-    "dark_07",
-    "dark_03",
-    "water_x11",
-    "water_x17",
-    "water_x10",
-    "water_x08",
-    "water_x04",
-    "water_x06",
-    "water_x05",
-    "fire_x05",
-    "fire_x10"
-   ],
-   "desc": "みずうみに すむ。みずを はじく つやつやの ひふ。",
-   "sprite": {
-    "seed": 239346305,
-    "plan": "serpent",
-    "size": 1,
-    "image": "img/mon/157.webp?v=3",
-    "back": "img/mon/157_b.webp?v=3",
-    "shiny": "img/mon/157_s.webp?v=3",
-    "shinyBack": "img/mon/157_sb.webp?v=3"
-   },
-   "expYield": 23
-  },
-  {
-   "id": "m158",
-   "no": 158,
-   "name": "アメガルド",
-   "types": [
-    "water"
-   ],
-   "rarity": 5,
-   "legendary": false,
-   "base": {
-    "hp": 109,
-    "atk": 82,
-    "def": 92,
-    "spd": 77
-   },
-   "evo": null,
-   "stage": 2,
-   "learnset": [
-    "water_01",
-    "water_02",
-    "water_03",
-    "water_05",
-    "water_07",
-    "water_08",
-    "normal_09",
-    "normal_01",
-    "normal_02",
-    "dark_07",
-    "dark_03",
-    "water_x11",
-    "water_x17",
-    "water_x10",
-    "water_x08",
-    "water_x04",
-    "water_x06",
-    "water_x05",
-    "fire_x05",
-    "fire_x10",
-    "water_04",
-    "water_06",
-    "normal_06",
-    "dragon_04",
-    "dragon_03",
-    "steel_05",
-    "steel_04",
-    "water_x16",
-    "water_x15",
-    "water_x14",
-    "steel_x05",
-    "steel_x17"
-   ],
-   "desc": "うみべに すむ。ひとばんで みずうみを ひとまわり およぐ。",
-   "sprite": {
-    "seed": 239346305,
-    "plan": "serpent",
-    "size": 3,
-    "image": "img/mon/158.webp?v=3",
-    "back": "img/mon/158_b.webp?v=3",
-    "shiny": "img/mon/158_s.webp?v=3",
-    "shinyBack": "img/mon/158_sb.webp?v=3"
-   },
-   "expYield": 36
-  },
-  {
-   "id": "m159",
-   "no": 159,
-   "name": "セキルン",
-   "types": [
-    "rock"
-   ],
    "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 50,
-    "atk": 55,
-    "def": 74,
-    "spd": 38
+    "hp": 59,
+    "atk": 54,
+    "def": 48,
+    "spd": 57
    },
    "evo": {
-    "to": "m160",
-    "level": 20
+    "to": "m158",
+    "level": 19
    },
    "stage": 1,
    "learnset": [
-    "rock_01",
-    "rock_02",
-    "rock_03",
-    "rock_05",
-    "rock_07",
-    "normal_02",
-    "normal_01",
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_09",
     "normal_05",
-    "poison_07",
-    "poison_02",
-    "rock_x07",
-    "rock_x16",
-    "rock_x11",
-    "rock_x03",
-    "rock_x06",
-    "rock_x17",
-    "rock_x10",
-    "rock_x04",
-    "psychic_x05",
-    "psychic_x03"
+    "normal_01",
+    "dragon_07",
+    "dragon_03",
+    "grass_04",
+    "grass_02",
+    "fire_03",
+    "fire_01",
+    "water_x16",
+    "water_x02",
+    "water_x01",
+    "water_x04",
+    "water_x03",
+    "water_x07",
+    "fairy_x16",
+    "fairy_x02"
    ],
-   "desc": "いわやまに すむ。ぶつかると いしの かけらが とびちる。",
+   "desc": "いずみの底に すむ。あめの ひは とても きげんが いい。",
    "sprite": {
-    "seed": 749367890,
-    "plan": "biped",
+    "seed": 1128645164,
+    "plan": "fish",
     "size": 1,
-    "image": "img/mon/159.webp?v=3",
-    "back": "img/mon/159_b.webp?v=3",
-    "shiny": "img/mon/159_s.webp?v=3",
-    "shinyBack": "img/mon/159_sb.webp?v=3"
+    "image": "img/mon/157.webp?v=4",
+    "back": "img/mon/157_b.webp?v=4",
+    "shiny": "img/mon/157_s.webp?v=4",
+    "shinyBack": "img/mon/157_sb.webp?v=4"
    },
    "expYield": 22
   },
   {
-   "id": "m160",
-   "no": 160,
-   "name": "セキガルド",
+   "id": "m158",
+   "no": 143,
+   "name": "アメガルド",
    "types": [
-    "rock"
+    "water"
    ],
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 78,
+    "hp": 90,
     "atk": 84,
-    "def": 108,
-    "spd": 60
+    "def": 76,
+    "spd": 86
    },
    "evo": null,
    "stage": 2,
    "learnset": [
-    "rock_01",
-    "rock_02",
-    "rock_03",
-    "rock_05",
-    "rock_07",
-    "normal_02",
-    "normal_01",
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_09",
     "normal_05",
-    "poison_07",
-    "poison_02",
-    "rock_x07",
-    "rock_x16",
-    "rock_x11",
-    "rock_x03",
-    "rock_x06",
-    "rock_x17",
-    "rock_x10",
-    "rock_x04",
-    "psychic_x05",
-    "psychic_x03",
-    "rock_04",
-    "rock_06",
-    "normal_03",
-    "flying_02",
-    "flying_05",
-    "rock_x13",
-    "rock_x09",
-    "rock_x05",
-    "rock_x01",
-    "fighting_x07",
-    "fighting_x11"
+    "normal_01",
+    "dragon_07",
+    "dragon_03",
+    "grass_04",
+    "grass_02",
+    "fire_03",
+    "fire_01",
+    "water_x16",
+    "water_x02",
+    "water_x01",
+    "water_x04",
+    "water_x03",
+    "water_x07",
+    "fairy_x16",
+    "fairy_x02",
+    "water_04",
+    "water_06",
+    "normal_04",
+    "normal_02",
+    "normal_06",
+    "grass_05",
+    "grass_01",
+    "fairy_07",
+    "fairy_01",
+    "water_x08",
+    "water_x05",
+    "water_x09",
+    "dark_x05",
+    "dark_x10"
    ],
-   "desc": "がけに すむ。からだは とても おもい。",
+   "desc": "うみべに すむ。くちから すいてきを とばして えものを とる。",
    "sprite": {
-    "seed": 749367890,
-    "plan": "biped",
+    "seed": 1128645164,
+    "plan": "fish",
     "size": 3,
-    "image": "img/mon/160.webp?v=3",
-    "back": "img/mon/160_b.webp?v=3",
-    "shiny": "img/mon/160_s.webp?v=3",
-    "shinyBack": "img/mon/160_sb.webp?v=3"
+    "image": "img/mon/158.webp?v=4",
+    "back": "img/mon/158_b.webp?v=4",
+    "shiny": "img/mon/158_s.webp?v=4",
+    "shinyBack": "img/mon/158_sb.webp?v=4"
    },
-   "expYield": 33
+   "expYield": 34
   },
   {
-   "id": "m161",
-   "no": 161,
-   "name": "ホムルン",
+   "id": "m159",
+   "no": 144,
+   "name": "セキルン",
    "types": [
-    "fire"
+    "rock"
    ],
    "rarity": 3,
    "legendary": false,
    "base": {
     "hp": 58,
-    "atk": 57,
-    "def": 52,
-    "spd": 57
+    "atk": 63,
+    "def": 72,
+    "spd": 34
+   },
+   "evo": {
+    "to": "m160",
+    "level": 21
+   },
+   "stage": 1,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_08",
+    "normal_03",
+    "normal_09",
+    "grass_03",
+    "grass_08",
+    "ghost_04",
+    "ghost_07",
+    "rock_x11",
+    "rock_x06",
+    "rock_x16",
+    "rock_x02",
+    "rock_x04",
+    "dragon_x08",
+    "dragon_x16"
+   ],
+   "desc": "いせきに すむ。からだは とても おもい。",
+   "sprite": {
+    "seed": 661322817,
+    "plan": "quad",
+    "size": 1,
+    "image": "img/mon/159.webp?v=4",
+    "back": "img/mon/159_b.webp?v=4",
+    "shiny": "img/mon/159_s.webp?v=4",
+    "shinyBack": "img/mon/159_sb.webp?v=4"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "m160",
+   "no": 145,
+   "name": "セキガルド",
+   "types": [
+    "rock"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 91,
+    "atk": 91,
+    "def": 105,
+    "spd": 51
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_08",
+    "normal_03",
+    "normal_09",
+    "grass_03",
+    "grass_08",
+    "ghost_04",
+    "ghost_07",
+    "rock_x11",
+    "rock_x06",
+    "rock_x16",
+    "rock_x02",
+    "rock_x04",
+    "dragon_x08",
+    "dragon_x16",
+    "rock_04",
+    "rock_06",
+    "normal_05",
+    "normal_10",
+    "normal_01",
+    "ground_01",
+    "ground_04",
+    "fire_05",
+    "fire_08",
+    "rock_x01",
+    "rock_x03",
+    "flying_x04",
+    "flying_x13"
+   ],
+   "desc": "どうくつに すむ。ぶつかると いしの かけらが とびちる。",
+   "sprite": {
+    "seed": 661322817,
+    "plan": "quad",
+    "size": 3,
+    "image": "img/mon/160.webp?v=4",
+    "back": "img/mon/160_b.webp?v=4",
+    "shiny": "img/mon/160_s.webp?v=4",
+    "shinyBack": "img/mon/160_sb.webp?v=4"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "m161",
+   "no": 146,
+   "name": "ホムルン",
+   "types": [
+    "fire"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 62,
+    "atk": 60,
+    "def": 46,
+    "spd": 62
    },
    "evo": {
     "to": "m162",
-    "level": 18
+    "level": 24
    },
    "stage": 1,
    "learnset": [
@@ -26576,47 +25842,51 @@ window.FM_DATA = {
     "fire_04",
     "fire_08",
     "fire_09",
-    "normal_01",
-    "normal_10",
+    "normal_02",
     "normal_05",
-    "ghost_01",
-    "ghost_08",
-    "fire_x10",
-    "fire_x08",
-    "fire_x11",
-    "fire_x06",
-    "fire_x02",
-    "fire_x04",
+    "normal_01",
+    "fairy_06",
+    "fairy_01",
+    "dragon_02",
+    "dragon_01",
+    "psychic_08",
+    "psychic_07",
     "fire_x16",
-    "fighting_x04",
-    "fighting_x06"
+    "fire_x02",
+    "fire_x06",
+    "fire_x09",
+    "fire_x05",
+    "fire_x08",
+    "fire_x03",
+    "ice_x09",
+    "ice_x01"
    ],
-   "desc": "かざんのふもとに すむ。おこると からだが まっかに もえあがる。",
+   "desc": "あたたかい岩場に すむ。おこると からだが まっかに もえあがる。",
    "sprite": {
-    "seed": 990043698,
-    "plan": "biped",
+    "seed": 650242058,
+    "plan": "blob",
     "size": 1,
-    "image": "img/mon/161.webp?v=3",
-    "back": "img/mon/161_b.webp?v=3",
-    "shiny": "img/mon/161_s.webp?v=3",
-    "shinyBack": "img/mon/161_sb.webp?v=3"
+    "image": "img/mon/161.webp?v=4",
+    "back": "img/mon/161_b.webp?v=4",
+    "shiny": "img/mon/161_s.webp?v=4",
+    "shinyBack": "img/mon/161_sb.webp?v=4"
    },
-   "expYield": 22
+   "expYield": 23
   },
   {
    "id": "m162",
-   "no": 162,
+   "no": 147,
    "name": "ホムガルド",
    "types": [
     "fire"
    ],
-   "rarity": 5,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 88,
-    "atk": 87,
-    "def": 76,
-    "spd": 88
+    "hp": 89,
+    "atk": 91,
+    "def": 70,
+    "spd": 89
    },
    "evo": null,
    "stage": 2,
@@ -26627,52 +25897,53 @@ window.FM_DATA = {
     "fire_04",
     "fire_08",
     "fire_09",
-    "normal_01",
-    "normal_10",
+    "normal_02",
     "normal_05",
-    "ghost_01",
-    "ghost_08",
-    "fire_x10",
-    "fire_x08",
-    "fire_x11",
-    "fire_x06",
-    "fire_x02",
-    "fire_x04",
+    "normal_01",
+    "fairy_06",
+    "fairy_01",
+    "dragon_02",
+    "dragon_01",
+    "psychic_08",
+    "psychic_07",
     "fire_x16",
-    "fighting_x04",
-    "fighting_x06",
+    "fire_x02",
+    "fire_x06",
+    "fire_x09",
+    "fire_x05",
+    "fire_x08",
+    "fire_x03",
+    "ice_x09",
+    "ice_x01",
     "fire_05",
     "fire_06",
     "fire_07",
+    "normal_06",
     "normal_04",
-    "normal_09",
-    "normal_08",
-    "dark_04",
-    "dark_05",
-    "ground_05",
-    "ground_03",
-    "fire_x07",
-    "fire_x05",
-    "fire_x03",
+    "fairy_02",
+    "ghost_05",
+    "ghost_02",
     "fire_x14",
-    "rock_x13",
-    "rock_x06"
+    "fire_x01",
+    "fire_x12",
+    "flying_x07",
+    "flying_x01"
    ],
-   "desc": "たき火のそばに すむ。ひばなを ちらして なわばりを しめす。",
+   "desc": "あたたかい岩場に すむ。おこると からだが まっかに もえあがる。",
    "sprite": {
-    "seed": 990043698,
-    "plan": "biped",
+    "seed": 650242058,
+    "plan": "blob",
     "size": 3,
-    "image": "img/mon/162.webp?v=3",
-    "back": "img/mon/162_b.webp?v=3",
-    "shiny": "img/mon/162_s.webp?v=3",
-    "shinyBack": "img/mon/162_sb.webp?v=3"
+    "image": "img/mon/162.webp?v=4",
+    "back": "img/mon/162_b.webp?v=4",
+    "shiny": "img/mon/162_s.webp?v=4",
+    "shinyBack": "img/mon/162_sb.webp?v=4"
    },
    "expYield": 34
   },
   {
    "id": "m163",
-   "no": 163,
+   "no": 148,
    "name": "デンルン",
    "types": [
     "electric"
@@ -26680,10 +25951,10 @@ window.FM_DATA = {
    "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 48,
-    "atk": 59,
-    "def": 37,
-    "spd": 75
+    "hp": 56,
+    "atk": 56,
+    "def": 53,
+    "spd": 62
    },
    "evo": {
     "to": "m164",
@@ -26697,35 +25968,38 @@ window.FM_DATA = {
     "electric_04",
     "electric_07",
     "electric_08",
-    "normal_08",
+    "normal_09",
     "normal_10",
-    "normal_04",
-    "steel_02",
-    "steel_03",
-    "electric_x11",
-    "electric_x10",
-    "electric_x02",
+    "normal_08",
+    "steel_01",
+    "steel_07",
+    "flying_04",
+    "flying_03",
+    "fighting_01",
+    "fighting_02",
+    "electric_x08",
     "electric_x09",
-    "electric_x06",
-    "electric_x05",
-    "ground_x09",
-    "ground_x06"
+    "electric_x04",
+    "electric_x16",
+    "electric_x01",
+    "ice_x04",
+    "ice_x16"
    ],
-   "desc": "ネオン街に すむ。ふれると ピリッと しびれる。",
+   "desc": "ネオン街に すむ。でんぱで なかまと はなしを する。",
    "sprite": {
-    "seed": 1746974964,
+    "seed": 656885083,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/163.webp?v=3",
-    "back": "img/mon/163_b.webp?v=3",
-    "shiny": "img/mon/163_s.webp?v=3",
-    "shinyBack": "img/mon/163_sb.webp?v=3"
+    "image": "img/mon/163.webp?v=4",
+    "back": "img/mon/163_b.webp?v=4",
+    "shiny": "img/mon/163_s.webp?v=4",
+    "shinyBack": "img/mon/163_sb.webp?v=4"
    },
-   "expYield": 22
+   "expYield": 23
   },
   {
    "id": "m164",
-   "no": 164,
+   "no": 149,
    "name": "デンガルド",
    "types": [
     "electric"
@@ -26733,10 +26007,10 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 72,
-    "atk": 86,
-    "def": 55,
-    "spd": 109
+    "hp": 84,
+    "atk": 85,
+    "def": 79,
+    "spd": 94
    },
    "evo": null,
    "stage": 2,
@@ -26747,116 +26021,120 @@ window.FM_DATA = {
     "electric_04",
     "electric_07",
     "electric_08",
-    "normal_08",
+    "normal_09",
     "normal_10",
-    "normal_04",
-    "steel_02",
-    "steel_03",
-    "electric_x11",
-    "electric_x10",
-    "electric_x02",
+    "normal_08",
+    "steel_01",
+    "steel_07",
+    "flying_04",
+    "flying_03",
+    "fighting_01",
+    "fighting_02",
+    "electric_x08",
     "electric_x09",
-    "electric_x06",
-    "electric_x05",
-    "ground_x09",
-    "ground_x06",
+    "electric_x04",
+    "electric_x16",
+    "electric_x01",
+    "ice_x04",
+    "ice_x16",
     "electric_05",
     "electric_06",
+    "normal_03",
     "normal_06",
-    "normal_01",
-    "normal_05",
-    "fairy_03",
-    "fairy_06",
-    "water_07",
-    "water_04",
-    "electric_x17",
-    "electric_x08",
-    "electric_x16",
-    "electric_x07",
-    "water_x11",
-    "water_x07"
+    "flying_02",
+    "electric_x10",
+    "electric_x05",
+    "electric_x13",
+    "electric_x11",
+    "electric_x12",
+    "fighting_x03",
+    "fighting_x12"
    ],
-   "desc": "ネオン街に すむ。かみなりの よるは おおはしゃぎ。",
+   "desc": "かみなり雲の下に すむ。かみなりの よるは おおはしゃぎ。",
    "sprite": {
-    "seed": 1746974964,
+    "seed": 656885083,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/164.webp?v=3",
-    "back": "img/mon/164_b.webp?v=3",
-    "shiny": "img/mon/164_s.webp?v=3",
-    "shinyBack": "img/mon/164_sb.webp?v=3"
+    "image": "img/mon/164.webp?v=4",
+    "back": "img/mon/164_b.webp?v=4",
+    "shiny": "img/mon/164_s.webp?v=4",
+    "shinyBack": "img/mon/164_sb.webp?v=4"
    },
-   "expYield": 32
+   "expYield": 34
   },
   {
    "id": "m165",
-   "no": 165,
+   "no": 150,
    "name": "レイルン",
-   "types": [
-    "ice"
-   ],
-   "rarity": 1,
-   "legendary": false,
-   "base": {
-    "hp": 53,
-    "atk": 52,
-    "def": 59,
-    "spd": 58
-   },
-   "evo": {
-    "to": "m166",
-    "level": 20
-   },
-   "stage": 1,
-   "learnset": [
-    "ice_01",
-    "ice_02",
-    "ice_03",
-    "ice_04",
-    "ice_07",
-    "ice_08",
-    "normal_02",
-    "normal_10",
-    "normal_09",
-    "dark_01",
-    "dark_04",
-    "flying_03",
-    "flying_04",
-    "ice_x01",
-    "ice_x06",
-    "ice_x08",
-    "ice_x05",
-    "ice_x02",
-    "ice_x11",
-    "bug_x07",
-    "bug_x10"
-   ],
-   "desc": "こおった湖に すむ。いきを はくと あたりが こおりつく。",
-   "sprite": {
-    "seed": 1068399101,
-    "plan": "quad",
-    "size": 1,
-    "image": "img/mon/165.webp?v=3",
-    "back": "img/mon/165_b.webp?v=3",
-    "shiny": "img/mon/165_s.webp?v=3",
-    "shinyBack": "img/mon/165_sb.webp?v=3"
-   },
-   "expYield": 22
-  },
-  {
-   "id": "m166",
-   "no": 166,
-   "name": "レイガルド",
    "types": [
     "ice"
    ],
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 77,
-    "atk": 80,
-    "def": 93,
-    "spd": 91
+    "hp": 53,
+    "atk": 63,
+    "def": 59,
+    "spd": 55
+   },
+   "evo": {
+    "to": "m166",
+    "level": 23
+   },
+   "stage": 1,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_01",
+    "normal_03",
+    "normal_04",
+    "ghost_08",
+    "ghost_02",
+    "fighting_01",
+    "fighting_03",
+    "fire_09",
+    "fire_08",
+    "ice_x07",
+    "ice_x01",
+    "ice_x03",
+    "ice_x10",
+    "ice_x04",
+    "ice_x05",
+    "ice_x06",
+    "ice_x08",
+    "flying_x10",
+    "flying_x01"
+   ],
+   "desc": "ひょうがの裂け目に すむ。からだの けっしょうは とけない。",
+   "sprite": {
+    "seed": 193809924,
+    "plan": "floaty",
+    "size": 1,
+    "image": "img/mon/165.webp?v=4",
+    "back": "img/mon/165_b.webp?v=4",
+    "shiny": "img/mon/165_s.webp?v=4",
+    "shinyBack": "img/mon/165_sb.webp?v=4"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "m166",
+   "no": 151,
+   "name": "レイガルド",
+   "types": [
+    "ice"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 81,
+    "atk": 90,
+    "def": 92,
+    "spd": 80
    },
    "evo": null,
    "stage": 2,
@@ -26867,67 +26145,71 @@ window.FM_DATA = {
     "ice_04",
     "ice_07",
     "ice_08",
-    "normal_02",
-    "normal_10",
-    "normal_09",
-    "dark_01",
-    "dark_04",
-    "flying_03",
-    "flying_04",
+    "normal_01",
+    "normal_03",
+    "normal_04",
+    "ghost_08",
+    "ghost_02",
+    "fighting_01",
+    "fighting_03",
+    "fire_09",
+    "fire_08",
+    "ice_x07",
     "ice_x01",
+    "ice_x03",
+    "ice_x10",
+    "ice_x04",
+    "ice_x05",
     "ice_x06",
     "ice_x08",
-    "ice_x05",
-    "ice_x02",
-    "ice_x11",
-    "bug_x07",
-    "bug_x10",
+    "flying_x10",
+    "flying_x01",
     "ice_05",
     "ice_06",
-    "normal_08",
-    "normal_04",
-    "normal_05",
-    "ghost_05",
-    "ghost_04",
-    "psychic_02",
-    "psychic_04",
-    "ice_x07",
-    "ice_x12",
+    "normal_10",
+    "poison_04",
+    "poison_06",
+    "rock_03",
+    "rock_07",
+    "psychic_08",
+    "psychic_01",
+    "ice_x16",
     "ice_x15",
-    "ice_x04",
-    "psychic_x12",
-    "psychic_x03"
+    "ice_x12",
+    "ice_x13",
+    "fire_x01",
+    "fire_x12"
    ],
-   "desc": "ゆきやまに すむ。あたたかい ばしょが にがて。",
+   "desc": "ゆきやまに すむ。いきを はくと あたりが こおりつく。",
    "sprite": {
-    "seed": 1068399101,
-    "plan": "quad",
+    "seed": 193809924,
+    "plan": "floaty",
     "size": 3,
-    "image": "img/mon/166.webp?v=3",
-    "back": "img/mon/166_b.webp?v=3",
-    "shiny": "img/mon/166_s.webp?v=3",
-    "shinyBack": "img/mon/166_sb.webp?v=3"
+    "image": "img/mon/166.webp?v=4",
+    "back": "img/mon/166_b.webp?v=4",
+    "shiny": "img/mon/166_s.webp?v=4",
+    "shinyBack": "img/mon/166_sb.webp?v=4"
    },
    "expYield": 34
   },
   {
    "id": "m167",
-   "no": 167,
+   "no": 152,
    "name": "ケンルン",
    "types": [
     "fighting"
    ],
-   "rarity": 2,
+   "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 70,
-    "atk": 65,
-    "def": 45,
-    "spd": 48
+    "hp": 58,
+    "atk": 79,
+    "def": 44,
+    "spd": 45
    },
    "evo": {
     "to": "m168",
-    "level": 19
+    "level": 22
    },
    "stage": 1,
    "learnset": [
@@ -26936,49 +26218,52 @@ window.FM_DATA = {
     "fighting_03",
     "fighting_04",
     "fighting_08",
-    "normal_01",
-    "normal_02",
     "normal_10",
-    "bug_04",
-    "bug_03",
-    "grass_01",
-    "grass_05",
-    "ice_04",
-    "ice_03",
-    "fighting_x05",
+    "normal_03",
+    "normal_01",
+    "ice_07",
+    "ice_08",
+    "rock_02",
+    "rock_07",
+    "dragon_02",
+    "dragon_03",
+    "fighting_x01",
     "fighting_x11",
-    "fighting_x08",
-    "fighting_x04",
     "fighting_x02",
-    "psychic_x02",
-    "psychic_x09"
+    "fighting_x16",
+    "fighting_x07",
+    "fighting_x08",
+    "fighting_x03",
+    "fighting_x17",
+    "bug_x05",
+    "bug_x03"
    ],
-   "desc": "たきつぼに すむ。きんにくが じまん。",
+   "desc": "たきつぼに すむ。しゅぎょうの ために たびを する。",
    "sprite": {
-    "seed": 375602185,
-    "plan": "biped",
+    "seed": 1795880000,
+    "plan": "blob",
     "size": 1,
-    "image": "img/mon/167.webp?v=3",
-    "back": "img/mon/167_b.webp?v=3",
-    "shiny": "img/mon/167_s.webp?v=3",
-    "shinyBack": "img/mon/167_sb.webp?v=3"
+    "image": "img/mon/167.webp?v=4",
+    "back": "img/mon/167_b.webp?v=4",
+    "shiny": "img/mon/167_s.webp?v=4",
+    "shinyBack": "img/mon/167_sb.webp?v=4"
    },
    "expYield": 23
   },
   {
    "id": "m168",
-   "no": 168,
+   "no": 153,
    "name": "ケンガルド",
    "types": [
     "fighting"
    ],
-   "rarity": 4,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 103,
-    "atk": 100,
+    "hp": 90,
+    "atk": 115,
     "def": 69,
-    "spd": 69
+    "spd": 67
    },
    "evo": null,
    "stage": 2,
@@ -26988,66 +26273,64 @@ window.FM_DATA = {
     "fighting_03",
     "fighting_04",
     "fighting_08",
-    "normal_01",
-    "normal_02",
     "normal_10",
-    "bug_04",
-    "bug_03",
-    "grass_01",
-    "grass_05",
-    "ice_04",
-    "ice_03",
-    "fighting_x05",
+    "normal_03",
+    "normal_01",
+    "ice_07",
+    "ice_08",
+    "rock_02",
+    "rock_07",
+    "dragon_02",
+    "dragon_03",
+    "fighting_x01",
     "fighting_x11",
-    "fighting_x08",
-    "fighting_x04",
     "fighting_x02",
-    "psychic_x02",
-    "psychic_x09",
+    "fighting_x16",
+    "fighting_x07",
+    "fighting_x08",
+    "fighting_x03",
+    "fighting_x17",
+    "bug_x05",
+    "bug_x03",
     "fighting_05",
     "fighting_06",
     "fighting_07",
-    "normal_06",
+    "normal_08",
     "normal_09",
-    "psychic_07",
-    "psychic_04",
     "steel_01",
-    "steel_04",
-    "ice_02",
-    "ice_08",
-    "fighting_x09",
-    "fighting_x03",
-    "fighting_x17",
+    "steel_02",
+    "fighting_x05",
     "fighting_x10",
-    "dragon_x05",
-    "dragon_x12"
+    "fighting_x09",
+    "normal_x12",
+    "normal_x03"
    ],
-   "desc": "たきつぼに すむ。つよい あいてを みると わくわくする。",
+   "desc": "がけの上に すむ。しゅぎょうの ために たびを する。",
    "sprite": {
-    "seed": 375602185,
-    "plan": "biped",
+    "seed": 1795880000,
+    "plan": "blob",
     "size": 3,
-    "image": "img/mon/168.webp?v=3",
-    "back": "img/mon/168_b.webp?v=3",
-    "shiny": "img/mon/168_s.webp?v=3",
-    "shinyBack": "img/mon/168_sb.webp?v=3"
+    "image": "img/mon/168.webp?v=4",
+    "back": "img/mon/168_b.webp?v=4",
+    "shiny": "img/mon/168_s.webp?v=4",
+    "shinyBack": "img/mon/168_sb.webp?v=4"
    },
    "expYield": 34
   },
   {
    "id": "m169",
-   "no": 169,
+   "no": 154,
    "name": "ヌマルン",
    "types": [
     "poison"
    ],
-   "rarity": 1,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 60,
+    "hp": 57,
     "atk": 56,
-    "def": 55,
-    "spd": 60
+    "def": 58,
+    "spd": 56
    },
    "evo": {
     "to": "m170",
@@ -27060,48 +26343,48 @@ window.FM_DATA = {
     "poison_03",
     "poison_06",
     "poison_07",
+    "normal_08",
     "normal_05",
-    "normal_09",
-    "normal_01",
-    "grass_09",
-    "grass_01",
-    "steel_07",
-    "steel_01",
-    "poison_x11",
-    "poison_x08",
-    "poison_x16",
-    "poison_x02",
-    "poison_x09",
+    "normal_02",
+    "fairy_03",
+    "fairy_02",
+    "water_05",
+    "water_08",
+    "poison_x06",
     "poison_x10",
-    "rock_x07",
-    "rock_x09"
+    "poison_x02",
+    "poison_x07",
+    "poison_x09",
+    "poison_x05",
+    "ghost_x09",
+    "ghost_x03"
    ],
-   "desc": "ぬまちに すむ。どくガスで みを まもる。",
+   "desc": "ごみすてばに すむ。くさった ものが だいこうぶつ。",
    "sprite": {
-    "seed": 1684678064,
+    "seed": 854152064,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/169.webp?v=3",
-    "back": "img/mon/169_b.webp?v=3",
-    "shiny": "img/mon/169_s.webp?v=3",
-    "shinyBack": "img/mon/169_sb.webp?v=3"
+    "image": "img/mon/169.webp?v=4",
+    "back": "img/mon/169_b.webp?v=4",
+    "shiny": "img/mon/169_s.webp?v=4",
+    "shinyBack": "img/mon/169_sb.webp?v=4"
    },
    "expYield": 23
   },
   {
    "id": "m170",
-   "no": 170,
+   "no": 155,
    "name": "ヌマガルド",
    "types": [
     "poison"
    ],
-   "rarity": 3,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 94,
-    "atk": 82,
-    "def": 85,
-    "spd": 88
+    "hp": 84,
+    "atk": 84,
+    "def": 84,
+    "spd": 82
    },
    "evo": null,
    "stage": 2,
@@ -27111,48 +26394,49 @@ window.FM_DATA = {
     "poison_03",
     "poison_06",
     "poison_07",
+    "normal_08",
     "normal_05",
-    "normal_09",
-    "normal_01",
-    "grass_09",
-    "grass_01",
-    "steel_07",
-    "steel_01",
-    "poison_x11",
-    "poison_x08",
-    "poison_x16",
-    "poison_x02",
-    "poison_x09",
+    "normal_02",
+    "fairy_03",
+    "fairy_02",
+    "water_05",
+    "water_08",
+    "poison_x06",
     "poison_x10",
-    "rock_x07",
-    "rock_x09",
+    "poison_x02",
+    "poison_x07",
+    "poison_x09",
+    "poison_x05",
+    "ghost_x09",
+    "ghost_x03",
     "poison_04",
     "poison_05",
-    "normal_02",
-    "fire_05",
-    "fire_04",
-    "poison_x12",
-    "poison_x03",
+    "normal_09",
+    "dark_01",
+    "dark_02",
     "poison_x17",
-    "poison_x07",
-    "dragon_x10",
-    "dragon_x01"
+    "poison_x08",
+    "poison_x11",
+    "poison_x14",
+    "poison_x12",
+    "fairy_x03",
+    "fairy_x08"
    ],
-   "desc": "ぬまちに すむ。くさった ものが だいこうぶつ。",
+   "desc": "ごみすてばに すむ。どくガスで みを まもる。",
    "sprite": {
-    "seed": 1684678064,
+    "seed": 854152064,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/170.webp?v=3",
-    "back": "img/mon/170_b.webp?v=3",
-    "shiny": "img/mon/170_s.webp?v=3",
-    "shinyBack": "img/mon/170_sb.webp?v=3"
+    "image": "img/mon/170.webp?v=4",
+    "back": "img/mon/170_b.webp?v=4",
+    "shiny": "img/mon/170_s.webp?v=4",
+    "shinyBack": "img/mon/170_sb.webp?v=4"
    },
-   "expYield": 35
+   "expYield": 33
   },
   {
    "id": "m171",
-   "no": 171,
+   "no": 156,
    "name": "ガラルン",
    "types": [
     "ground"
@@ -27160,14 +26444,14 @@ window.FM_DATA = {
    "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 63,
-    "atk": 61,
-    "def": 62,
-    "spd": 48
+    "hp": 64,
+    "atk": 62,
+    "def": 65,
+    "spd": 50
    },
    "evo": {
     "to": "m172",
-    "level": 25
+    "level": 19
    },
    "stage": 1,
    "learnset": [
@@ -27176,40 +26460,38 @@ window.FM_DATA = {
     "ground_03",
     "ground_04",
     "ground_07",
-    "normal_02",
+    "normal_03",
+    "normal_01",
     "normal_04",
-    "normal_10",
-    "fairy_07",
-    "fairy_02",
-    "poison_07",
-    "poison_06",
-    "dragon_01",
-    "dragon_02",
-    "ground_x08",
+    "flying_04",
+    "flying_03",
+    "poison_02",
+    "poison_03",
     "ground_x11",
     "ground_x03",
-    "ground_x07",
-    "ground_x01",
+    "ground_x09",
+    "ground_x10",
     "ground_x05",
-    "ground_x04",
-    "fairy_x01",
-    "fairy_x05"
+    "ground_x06",
+    "ground_x07",
+    "dark_x11",
+    "dark_x04"
    ],
-   "desc": "あなぐらに すむ。すなを まきあげて てきを まどわす。",
+   "desc": "がけの地層に すむ。じめんに もぐって ねむる。",
    "sprite": {
-    "seed": 1709420297,
+    "seed": 90274186,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/171.webp?v=3",
-    "back": "img/mon/171_b.webp?v=3",
-    "shiny": "img/mon/171_s.webp?v=3",
-    "shinyBack": "img/mon/171_sb.webp?v=3"
+    "image": "img/mon/171.webp?v=4",
+    "back": "img/mon/171_b.webp?v=4",
+    "shiny": "img/mon/171_s.webp?v=4",
+    "shinyBack": "img/mon/171_sb.webp?v=4"
    },
-   "expYield": 23
+   "expYield": 24
   },
   {
    "id": "m172",
-   "no": 172,
+   "no": 157,
    "name": "ガラガルド",
    "types": [
     "ground"
@@ -27217,10 +26499,10 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 94,
-    "atk": 96,
-    "def": 91,
-    "spd": 71
+    "hp": 92,
+    "atk": 90,
+    "def": 97,
+    "spd": 78
    },
    "evo": null,
    "stage": 2,
@@ -27230,70 +26512,66 @@ window.FM_DATA = {
     "ground_03",
     "ground_04",
     "ground_07",
-    "normal_02",
+    "normal_03",
+    "normal_01",
     "normal_04",
-    "normal_10",
-    "fairy_07",
-    "fairy_02",
-    "poison_07",
-    "poison_06",
-    "dragon_01",
-    "dragon_02",
-    "ground_x08",
+    "flying_04",
+    "flying_03",
+    "poison_02",
+    "poison_03",
     "ground_x11",
     "ground_x03",
-    "ground_x07",
-    "ground_x01",
+    "ground_x09",
+    "ground_x10",
     "ground_x05",
-    "ground_x04",
-    "fairy_x01",
-    "fairy_x05",
+    "ground_x06",
+    "ground_x07",
+    "dark_x11",
+    "dark_x04",
     "ground_05",
     "ground_06",
-    "normal_08",
-    "normal_05",
-    "ice_08",
-    "ice_03",
-    "water_01",
-    "water_07",
+    "normal_06",
+    "grass_01",
+    "grass_04",
     "ground_x02",
-    "ground_x12",
     "ground_x16",
-    "ground_x10",
-    "ground_x06",
-    "bug_x04",
-    "bug_x16"
+    "ground_x01",
+    "ground_x04",
+    "ground_x08",
+    "ground_x15",
+    "steel_x05",
+    "steel_x17"
    ],
-   "desc": "あなぐらに すむ。すなを まきあげて てきを まどわす。",
+   "desc": "あなぐらに すむ。ほねを だいじに もちあるく。",
    "sprite": {
-    "seed": 1709420297,
+    "seed": 90274186,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/172.webp?v=3",
-    "back": "img/mon/172_b.webp?v=3",
-    "shiny": "img/mon/172_s.webp?v=3",
-    "shinyBack": "img/mon/172_sb.webp?v=3"
+    "image": "img/mon/172.webp?v=4",
+    "back": "img/mon/172_b.webp?v=4",
+    "shiny": "img/mon/172_s.webp?v=4",
+    "shinyBack": "img/mon/172_sb.webp?v=4"
    },
-   "expYield": 35
+   "expYield": 36
   },
   {
    "id": "m173",
-   "no": 173,
+   "no": 158,
    "name": "ハネルン",
    "types": [
     "flying"
    ],
-   "rarity": 2,
+   "rarity": 1,
    "legendary": false,
    "base": {
     "hp": 51,
-    "atk": 54,
-    "def": 50,
-    "spd": 89
+    "atk": 49,
+    "def": 56,
+    "spd": 65
    },
    "evo": {
     "to": "m174",
-    "level": 23
+    "level": 27
    },
    "stage": 1,
    "learnset": [
@@ -27302,49 +26580,50 @@ window.FM_DATA = {
     "flying_03",
     "flying_04",
     "flying_07",
-    "normal_04",
+    "normal_01",
     "normal_09",
-    "normal_08",
-    "fighting_02",
-    "fighting_03",
-    "rock_02",
-    "rock_05",
-    "flying_x02",
-    "flying_x08",
-    "flying_x03",
-    "flying_x10",
-    "flying_x05",
-    "flying_x06",
+    "normal_02",
+    "ice_01",
+    "ice_07",
+    "bug_03",
+    "bug_02",
     "flying_x07",
-    "rock_x10",
-    "rock_x08"
+    "flying_x11",
+    "flying_x03",
+    "flying_x06",
+    "flying_x16",
+    "flying_x10",
+    "flying_x04",
+    "flying_x08",
+    "psychic_x03",
+    "psychic_x07"
    ],
-   "desc": "がけの巣に すむ。たかい ところから えものを さがす。",
+   "desc": "ひろい草原の上空に すむ。わたりの きせつに なると むれを つくる。",
    "sprite": {
-    "seed": 1700822676,
+    "seed": 1246884301,
     "plan": "bird",
     "size": 1,
-    "image": "img/mon/173.webp?v=3",
-    "back": "img/mon/173_b.webp?v=3",
-    "shiny": "img/mon/173_s.webp?v=3",
-    "shinyBack": "img/mon/173_sb.webp?v=3"
+    "image": "img/mon/173.webp?v=4",
+    "back": "img/mon/173_b.webp?v=4",
+    "shiny": "img/mon/173_s.webp?v=4",
+    "shinyBack": "img/mon/173_sb.webp?v=4"
    },
-   "expYield": 24
+   "expYield": 22
   },
   {
    "id": "m174",
-   "no": 174,
+   "no": 159,
    "name": "ハネガルド",
    "types": [
     "flying"
    ],
-   "rarity": 4,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 75,
-    "atk": 83,
-    "def": 74,
-    "spd": 137
+    "hp": 78,
+    "atk": 78,
+    "def": 88,
+    "spd": 102
    },
    "evo": null,
    "stage": 2,
@@ -27354,51 +26633,57 @@ window.FM_DATA = {
     "flying_03",
     "flying_04",
     "flying_07",
-    "normal_04",
+    "normal_01",
     "normal_09",
-    "normal_08",
-    "fighting_02",
-    "fighting_03",
-    "rock_02",
-    "rock_05",
-    "flying_x02",
-    "flying_x08",
-    "flying_x03",
-    "flying_x10",
-    "flying_x05",
-    "flying_x06",
+    "normal_02",
+    "ice_01",
+    "ice_07",
+    "bug_03",
+    "bug_02",
     "flying_x07",
-    "rock_x10",
-    "rock_x08",
+    "flying_x11",
+    "flying_x03",
+    "flying_x06",
+    "flying_x16",
+    "flying_x10",
+    "flying_x04",
+    "flying_x08",
+    "psychic_x03",
+    "psychic_x07",
     "flying_05",
     "flying_06",
+    "normal_05",
+    "normal_04",
     "normal_10",
-    "normal_06",
-    "steel_05",
-    "steel_07",
+    "electric_01",
     "electric_08",
-    "electric_05",
+    "grass_01",
+    "grass_03",
+    "dark_01",
+    "dark_08",
+    "flying_x05",
+    "flying_x09",
+    "flying_x17",
     "flying_x12",
-    "flying_x15",
-    "flying_x04",
-    "fairy_x03",
-    "fairy_x16"
+    "flying_x01",
+    "fighting_x07",
+    "fighting_x11"
    ],
-   "desc": "がけの巣に すむ。たかい ところから えものを さがす。",
+   "desc": "ひろい草原の上空に すむ。はねの おとが ここちよい。",
    "sprite": {
-    "seed": 1700822676,
+    "seed": 1246884301,
     "plan": "bird",
     "size": 3,
-    "image": "img/mon/174.webp?v=3",
-    "back": "img/mon/174_b.webp?v=3",
-    "shiny": "img/mon/174_s.webp?v=3",
-    "shinyBack": "img/mon/174_sb.webp?v=3"
+    "image": "img/mon/174.webp?v=4",
+    "back": "img/mon/174_b.webp?v=4",
+    "shiny": "img/mon/174_s.webp?v=4",
+    "shinyBack": "img/mon/174_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 35
   },
   {
    "id": "m175",
-   "no": 175,
+   "no": 160,
    "name": "ユメルン",
    "types": [
     "psychic"
@@ -27406,14 +26691,14 @@ window.FM_DATA = {
    "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 55,
-    "atk": 72,
-    "def": 56,
-    "spd": 62
+    "hp": 58,
+    "atk": 73,
+    "def": 48,
+    "spd": 56
    },
    "evo": {
     "to": "m176",
-    "level": 22
+    "level": 27
    },
    "stage": 1,
    "learnset": [
@@ -27423,39 +26708,38 @@ window.FM_DATA = {
     "psychic_04",
     "psychic_07",
     "psychic_08",
-    "normal_08",
+    "normal_09",
     "normal_04",
-    "normal_03",
-    "poison_07",
-    "poison_02",
-    "fighting_03",
-    "fighting_08",
-    "grass_05",
-    "grass_02",
-    "psychic_x01",
+    "normal_10",
+    "fire_01",
+    "fire_02",
+    "rock_02",
+    "rock_01",
+    "psychic_x10",
+    "psychic_x08",
+    "psychic_x11",
+    "psychic_x06",
     "psychic_x02",
-    "psychic_x03",
     "psychic_x04",
-    "psychic_x05",
     "psychic_x16",
-    "fairy_x02",
-    "fairy_x06"
+    "ice_x04",
+    "ice_x06"
    ],
-   "desc": "しずかな神社に すむ。すこし さきの みらいが みえる。",
+   "desc": "ふるい図書館に すむ。ねんりきで ものを うかせる。",
    "sprite": {
-    "seed": 1782754577,
-    "plan": "floaty",
+    "seed": 822381261,
+    "plan": "blob",
     "size": 1,
-    "image": "img/mon/175.webp?v=3",
-    "back": "img/mon/175_b.webp?v=3",
-    "shiny": "img/mon/175_s.webp?v=3",
-    "shinyBack": "img/mon/175_sb.webp?v=3"
+    "image": "img/mon/175.webp?v=4",
+    "back": "img/mon/175_b.webp?v=4",
+    "shiny": "img/mon/175_s.webp?v=4",
+    "shinyBack": "img/mon/175_sb.webp?v=4"
    },
    "expYield": 24
   },
   {
    "id": "m176",
-   "no": 176,
+   "no": 161,
    "name": "ユメガルド",
    "types": [
     "psychic"
@@ -27463,10 +26747,10 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 83,
-    "atk": 107,
-    "def": 80,
-    "spd": 96
+    "hp": 84,
+    "atk": 115,
+    "def": 74,
+    "spd": 87
    },
    "evo": null,
    "stage": 2,
@@ -27477,70 +26761,69 @@ window.FM_DATA = {
     "psychic_04",
     "psychic_07",
     "psychic_08",
-    "normal_08",
+    "normal_09",
     "normal_04",
-    "normal_03",
-    "poison_07",
-    "poison_02",
-    "fighting_03",
-    "fighting_08",
-    "grass_05",
-    "grass_02",
-    "psychic_x01",
+    "normal_10",
+    "fire_01",
+    "fire_02",
+    "rock_02",
+    "rock_01",
+    "psychic_x10",
+    "psychic_x08",
+    "psychic_x11",
+    "psychic_x06",
     "psychic_x02",
-    "psychic_x03",
     "psychic_x04",
-    "psychic_x05",
     "psychic_x16",
-    "fairy_x02",
-    "fairy_x06",
+    "ice_x04",
+    "ice_x06",
     "psychic_05",
     "psychic_06",
-    "normal_09",
-    "normal_01",
+    "normal_02",
+    "normal_05",
+    "fighting_05",
+    "fighting_02",
     "fairy_01",
-    "fairy_02",
-    "ghost_01",
-    "ghost_03",
-    "psychic_x10",
-    "psychic_x17",
-    "psychic_x06",
+    "fairy_04",
+    "ground_02",
+    "ground_07",
+    "psychic_x07",
+    "psychic_x05",
+    "psychic_x03",
     "psychic_x14",
-    "psychic_x13",
-    "psychic_x15",
-    "poison_x07",
-    "poison_x04"
+    "rock_x13",
+    "rock_x06"
    ],
-   "desc": "ふるい図書館に すむ。すこし さきの みらいが みえる。",
+   "desc": "ゆめのなかに すむ。ひとの ゆめに はいりこむ。",
    "sprite": {
-    "seed": 1782754577,
-    "plan": "floaty",
+    "seed": 822381261,
+    "plan": "blob",
     "size": 3,
-    "image": "img/mon/176.webp?v=3",
-    "back": "img/mon/176_b.webp?v=3",
-    "shiny": "img/mon/176_s.webp?v=3",
-    "shinyBack": "img/mon/176_sb.webp?v=3"
+    "image": "img/mon/176.webp?v=4",
+    "back": "img/mon/176_b.webp?v=4",
+    "shiny": "img/mon/176_s.webp?v=4",
+    "shinyBack": "img/mon/176_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 36
   },
   {
    "id": "m177",
-   "no": 177,
+   "no": 162,
    "name": "イトルン",
    "types": [
     "bug"
    ],
-   "rarity": 1,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 58,
-    "atk": 63,
-    "def": 60,
-    "spd": 52
+    "hp": 60,
+    "atk": 49,
+    "def": 65,
+    "spd": 61
    },
    "evo": {
     "to": "m178",
-    "level": 22
+    "level": 21
    },
    "stage": 1,
    "learnset": [
@@ -27550,47 +26833,48 @@ window.FM_DATA = {
     "bug_04",
     "bug_07",
     "bug_08",
-    "normal_05",
     "normal_04",
-    "normal_01",
-    "ice_08",
-    "ice_02",
-    "flying_01",
-    "flying_07",
-    "bug_x03",
-    "bug_x17",
-    "bug_x08",
+    "normal_10",
+    "normal_02",
+    "ghost_07",
+    "ghost_04",
+    "fire_01",
+    "fire_09",
+    "bug_x11",
+    "bug_x10",
+    "bug_x02",
     "bug_x09",
-    "bug_x07",
-    "flying_x02",
-    "flying_x08"
+    "bug_x06",
+    "bug_x03",
+    "poison_x17",
+    "poison_x09"
    ],
-   "desc": "もりの奥に すむ。ちいさな はねで すばやく とぶ。",
+   "desc": "はなばたけに すむ。ちいさな はねで すばやく とぶ。",
    "sprite": {
-    "seed": 868597077,
-    "plan": "blob",
+    "seed": 339581447,
+    "plan": "bug",
     "size": 1,
-    "image": "img/mon/177.webp?v=3",
-    "back": "img/mon/177_b.webp?v=3",
-    "shiny": "img/mon/177_s.webp?v=3",
-    "shinyBack": "img/mon/177_sb.webp?v=3"
+    "image": "img/mon/177.webp?v=4",
+    "back": "img/mon/177_b.webp?v=4",
+    "shiny": "img/mon/177_s.webp?v=4",
+    "shinyBack": "img/mon/177_sb.webp?v=4"
    },
-   "expYield": 23
+   "expYield": 24
   },
   {
    "id": "m178",
-   "no": 178,
+   "no": 163,
    "name": "イトガルド",
    "types": [
     "bug"
    ],
-   "rarity": 3,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 92,
-    "atk": 90,
-    "def": 88,
-    "spd": 81
+    "hp": 87,
+    "atk": 72,
+    "def": 97,
+    "spd": 87
    },
    "evo": null,
    "stage": 2,
@@ -27601,49 +26885,51 @@ window.FM_DATA = {
     "bug_04",
     "bug_07",
     "bug_08",
-    "normal_05",
     "normal_04",
-    "normal_01",
-    "ice_08",
-    "ice_02",
-    "flying_01",
-    "flying_07",
-    "bug_x03",
-    "bug_x17",
-    "bug_x08",
+    "normal_10",
+    "normal_02",
+    "ghost_07",
+    "ghost_04",
+    "fire_01",
+    "fire_09",
+    "bug_x11",
+    "bug_x10",
+    "bug_x02",
     "bug_x09",
-    "bug_x07",
-    "flying_x02",
-    "flying_x08",
+    "bug_x06",
+    "bug_x03",
+    "poison_x17",
+    "poison_x09",
     "bug_05",
     "bug_06",
-    "normal_09",
+    "normal_03",
+    "normal_01",
     "normal_06",
-    "fire_09",
-    "fire_03",
+    "fighting_04",
+    "fighting_05",
+    "bug_x08",
     "bug_x16",
     "bug_x05",
-    "bug_x14",
-    "bug_x01",
-    "bug_x13",
-    "psychic_x10",
-    "psychic_x11"
+    "bug_x07",
+    "bug_x17",
+    "ghost_x11",
+    "ghost_x04"
    ],
-   "desc": "はなばたけに すむ。かたい からで みを まもる。",
+   "desc": "はなばたけに すむ。ちいさな はねで すばやく とぶ。",
    "sprite": {
-    "seed": 868597077,
-    "plan": "blob",
+    "seed": 339581447,
+    "plan": "bug",
     "size": 3,
-    "image": "img/mon/178.webp?v=3",
-    "back": "img/mon/178_b.webp?v=3",
-    "shiny": "img/mon/178_s.webp?v=3",
-    "shinyBack": "img/mon/178_sb.webp?v=3"
+    "image": "img/mon/178.webp?v=4",
+    "back": "img/mon/178_b.webp?v=4",
+    "shiny": "img/mon/178_s.webp?v=4",
+    "shinyBack": "img/mon/178_sb.webp?v=4"
    },
-   "expYield": 35
+   "expYield": 34
   },
   {
    "id": "m179",
-   "no": 179,
+   "no": 164,
    "name": "ヨミルン",
    "types": [
     "ghost"
@@ -27651,14 +26937,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 44,
-    "atk": 69,
-    "def": 59,
-    "spd": 53
+    "hp": 55,
+    "atk": 68,
+    "def": 49,
+    "spd": 66
    },
    "evo": {
     "to": "m180",
-    "level": 28
+    "level": 24
    },
    "stage": 1,
    "learnset": [
@@ -27668,34 +26954,36 @@ window.FM_DATA = {
     "ghost_04",
     "ghost_07",
     "ghost_08",
-    "normal_04",
     "normal_10",
-    "normal_05",
-    "psychic_08",
-    "psychic_02",
+    "normal_02",
+    "normal_04",
+    "dragon_03",
+    "dragon_01",
+    "poison_06",
+    "poison_01",
+    "ghost_x06",
+    "ghost_x08",
+    "ghost_x05",
     "ghost_x09",
-    "ghost_x10",
-    "ghost_x07",
-    "ghost_x03",
-    "ghost_x01",
-    "fairy_x17",
-    "fairy_x16"
+    "ghost_x02",
+    "psychic_x07",
+    "psychic_x10"
    ],
    "desc": "きりの深い森に すむ。うしろに たっていても きづかない。",
    "sprite": {
-    "seed": 858641219,
+    "seed": 1184139461,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/179.webp?v=3",
-    "back": "img/mon/179_b.webp?v=3",
-    "shiny": "img/mon/179_s.webp?v=3",
-    "shinyBack": "img/mon/179_sb.webp?v=3"
+    "image": "img/mon/179.webp?v=4",
+    "back": "img/mon/179_b.webp?v=4",
+    "shiny": "img/mon/179_s.webp?v=4",
+    "shinyBack": "img/mon/179_sb.webp?v=4"
    },
-   "expYield": 22
+   "expYield": 24
   },
   {
    "id": "m180",
-   "no": 180,
+   "no": 165,
    "name": "ヨミガルド",
    "types": [
     "ghost"
@@ -27703,10 +26991,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 69,
-    "atk": 101,
-    "def": 92,
-    "spd": 84
+    "hp": 79,
+    "atk": 106,
+    "def": 73,
+    "spd": 100
    },
    "evo": null,
    "stage": 2,
@@ -27717,49 +27005,49 @@ window.FM_DATA = {
     "ghost_04",
     "ghost_07",
     "ghost_08",
-    "normal_04",
     "normal_10",
-    "normal_05",
-    "psychic_08",
-    "psychic_02",
+    "normal_02",
+    "normal_04",
+    "dragon_03",
+    "dragon_01",
+    "poison_06",
+    "poison_01",
+    "ghost_x06",
+    "ghost_x08",
+    "ghost_x05",
     "ghost_x09",
-    "ghost_x10",
-    "ghost_x07",
-    "ghost_x03",
-    "ghost_x01",
-    "fairy_x17",
-    "fairy_x16",
+    "ghost_x02",
+    "psychic_x07",
+    "psychic_x10",
     "ghost_05",
     "ghost_06",
-    "normal_01",
     "normal_09",
-    "fairy_02",
-    "fairy_03",
-    "electric_08",
-    "electric_03",
-    "ghost_x16",
-    "ghost_x02",
-    "ghost_x11",
-    "ghost_x05",
-    "ghost_x06",
-    "dark_x06",
-    "dark_x11"
+    "normal_03",
+    "flying_04",
+    "flying_03",
+    "dragon_05",
+    "ghost_x07",
+    "ghost_x12",
+    "ghost_x15",
+    "ghost_x04",
+    "flying_x12",
+    "flying_x03"
    ],
-   "desc": "ぼちに すむ。よるに なると すがたを あらわす。",
+   "desc": "はいおくに すむ。うしろに たっていても きづかない。",
    "sprite": {
-    "seed": 858641219,
+    "seed": 1184139461,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/180.webp?v=3",
-    "back": "img/mon/180_b.webp?v=3",
-    "shiny": "img/mon/180_s.webp?v=3",
-    "shinyBack": "img/mon/180_sb.webp?v=3"
+    "image": "img/mon/180.webp?v=4",
+    "back": "img/mon/180_b.webp?v=4",
+    "shiny": "img/mon/180_s.webp?v=4",
+    "shinyBack": "img/mon/180_sb.webp?v=4"
    },
-   "expYield": 35
+   "expYield": 36
   },
   {
    "id": "m181",
-   "no": 181,
+   "no": 166,
    "name": "ウロルン",
    "types": [
     "dragon"
@@ -27767,14 +27055,14 @@ window.FM_DATA = {
    "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 60,
-    "atk": 59,
-    "def": 46,
-    "spd": 54
+    "hp": 64,
+    "atk": 61,
+    "def": 62,
+    "spd": 49
    },
    "evo": {
     "to": "m182",
-    "level": 18
+    "level": 21
    },
    "stage": 1,
    "learnset": [
@@ -27782,35 +27070,38 @@ window.FM_DATA = {
     "dragon_02",
     "dragon_03",
     "dragon_07",
-    "normal_04",
-    "normal_01",
-    "normal_02",
-    "bug_01",
-    "bug_04",
-    "dragon_x03",
+    "normal_05",
+    "normal_03",
+    "normal_08",
+    "electric_02",
+    "electric_01",
+    "ground_01",
+    "ground_07",
+    "grass_05",
+    "grass_08",
     "dragon_x05",
-    "dragon_x02",
-    "dragon_x01",
+    "dragon_x11",
+    "dragon_x08",
     "dragon_x04",
-    "dragon_x10",
-    "ground_x03",
-    "ground_x05"
+    "dragon_x02",
+    "flying_x02",
+    "flying_x09"
    ],
-   "desc": "けわしい峡谷に すむ。でんせつに うたわれる りゅうの すえ。",
+   "desc": "しんぴの湖に すむ。くもを つきやぶって とぶ。",
    "sprite": {
-    "seed": 1159708986,
-    "plan": "serpent",
+    "seed": 631117905,
+    "plan": "biped",
     "size": 1,
-    "image": "img/mon/181.webp?v=3",
-    "back": "img/mon/181_b.webp?v=3",
-    "shiny": "img/mon/181_s.webp?v=3",
-    "shinyBack": "img/mon/181_sb.webp?v=3"
+    "image": "img/mon/181.webp?v=4",
+    "back": "img/mon/181_b.webp?v=4",
+    "shiny": "img/mon/181_s.webp?v=4",
+    "shinyBack": "img/mon/181_sb.webp?v=4"
    },
-   "expYield": 22
+   "expYield": 24
   },
   {
    "id": "m182",
-   "no": 182,
+   "no": 167,
    "name": "ウロガルド",
    "types": [
     "dragon"
@@ -27818,10 +27109,10 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 90,
-    "atk": 92,
-    "def": 69,
-    "spd": 82
+    "hp": 99,
+    "atk": 93,
+    "def": 98,
+    "spd": 76
    },
    "evo": null,
    "stage": 2,
@@ -27830,67 +27121,67 @@ window.FM_DATA = {
     "dragon_02",
     "dragon_03",
     "dragon_07",
-    "normal_04",
-    "normal_01",
-    "normal_02",
-    "bug_01",
-    "bug_04",
-    "dragon_x03",
+    "normal_05",
+    "normal_03",
+    "normal_08",
+    "electric_02",
+    "electric_01",
+    "ground_01",
+    "ground_07",
+    "grass_05",
+    "grass_08",
     "dragon_x05",
-    "dragon_x02",
-    "dragon_x01",
+    "dragon_x11",
+    "dragon_x08",
     "dragon_x04",
-    "dragon_x10",
-    "ground_x03",
-    "ground_x05",
+    "dragon_x02",
+    "flying_x02",
+    "flying_x09",
     "dragon_04",
     "dragon_05",
     "dragon_06",
-    "normal_03",
-    "dark_01",
-    "dark_03",
-    "ghost_01",
-    "ghost_02",
-    "psychic_05",
-    "psychic_07",
-    "dragon_x06",
-    "dragon_x17",
+    "normal_01",
+    "normal_10",
+    "grass_02",
+    "steel_01",
+    "steel_03",
     "dragon_x09",
-    "dragon_x12",
-    "dragon_x08",
-    "fairy_x02",
-    "fairy_x13"
+    "dragon_x03",
+    "dragon_x17",
+    "dragon_x10",
+    "ghost_x05",
+    "ghost_x12"
    ],
-   "desc": "いにしえの遺跡に すむ。ほこりたかく めったに ひとに なつかない。",
+   "desc": "けわしい峡谷に すむ。くもを つきやぶって とぶ。",
    "sprite": {
-    "seed": 1159708986,
-    "plan": "serpent",
+    "seed": 631117905,
+    "plan": "biped",
     "size": 3,
-    "image": "img/mon/182.webp?v=3",
-    "back": "img/mon/182_b.webp?v=3",
-    "shiny": "img/mon/182_s.webp?v=3",
-    "shinyBack": "img/mon/182_sb.webp?v=3"
+    "image": "img/mon/182.webp?v=4",
+    "back": "img/mon/182_b.webp?v=4",
+    "shiny": "img/mon/182_s.webp?v=4",
+    "shinyBack": "img/mon/182_sb.webp?v=4"
    },
-   "expYield": 33
+   "expYield": 37
   },
   {
    "id": "m183",
-   "no": 183,
+   "no": 168,
    "name": "クロルン",
    "types": [
     "dark"
    ],
-   "rarity": 2,
+   "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 54,
-    "atk": 58,
-    "def": 50,
-    "spd": 76
+    "hp": 45,
+    "atk": 65,
+    "def": 55,
+    "spd": 54
    },
    "evo": {
     "to": "m184",
-    "level": 27
+    "level": 25
    },
    "stage": 1,
    "learnset": [
@@ -27900,49 +27191,46 @@ window.FM_DATA = {
     "dark_04",
     "dark_07",
     "dark_08",
-    "normal_10",
-    "normal_09",
     "normal_05",
+    "normal_04",
+    "normal_01",
+    "psychic_07",
     "psychic_08",
-    "psychic_01",
-    "fairy_07",
-    "fairy_06",
-    "dark_x07",
-    "dark_x09",
-    "dark_x04",
-    "dark_x06",
     "dark_x11",
+    "dark_x08",
+    "dark_x17",
+    "dark_x02",
+    "dark_x09",
     "dark_x03",
-    "dark_x01",
-    "water_x02",
-    "water_x06"
+    "rock_x09",
+    "rock_x02"
    ],
-   "desc": "うらろじに すむ。ずるがしこく わなを しかける。",
+   "desc": "うらろじに すむ。くらやみで めが ひかる。",
    "sprite": {
-    "seed": 1478811650,
+    "seed": 2042305541,
     "plan": "bird",
     "size": 1,
-    "image": "img/mon/183.webp?v=3",
-    "back": "img/mon/183_b.webp?v=3",
-    "shiny": "img/mon/183_s.webp?v=3",
-    "shinyBack": "img/mon/183_sb.webp?v=3"
+    "image": "img/mon/183.webp?v=4",
+    "back": "img/mon/183_b.webp?v=4",
+    "shiny": "img/mon/183_s.webp?v=4",
+    "shinyBack": "img/mon/183_sb.webp?v=4"
    },
-   "expYield": 24
+   "expYield": 22
   },
   {
    "id": "m184",
-   "no": 184,
+   "no": 169,
    "name": "クロガルド",
    "types": [
     "dark"
    ],
-   "rarity": 4,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 78,
-    "atk": 86,
-    "def": 76,
-    "spd": 119
+    "hp": 69,
+    "atk": 98,
+    "def": 83,
+    "spd": 83
    },
    "evo": null,
    "stage": 2,
@@ -27953,67 +27241,67 @@ window.FM_DATA = {
     "dark_04",
     "dark_07",
     "dark_08",
-    "normal_10",
-    "normal_09",
     "normal_05",
+    "normal_04",
+    "normal_01",
+    "psychic_07",
     "psychic_08",
-    "psychic_01",
-    "fairy_07",
-    "fairy_06",
-    "dark_x07",
-    "dark_x09",
-    "dark_x04",
-    "dark_x06",
     "dark_x11",
+    "dark_x08",
+    "dark_x17",
+    "dark_x02",
+    "dark_x09",
     "dark_x03",
-    "dark_x01",
-    "water_x02",
-    "water_x06",
+    "rock_x09",
+    "rock_x02",
     "dark_05",
     "dark_06",
-    "ground_03",
-    "ground_05",
-    "flying_04",
-    "flying_05",
-    "grass_03",
-    "grass_08",
+    "normal_09",
+    "normal_06",
+    "fairy_06",
+    "fairy_02",
+    "poison_06",
+    "poison_04",
+    "ghost_01",
+    "ghost_03",
+    "dark_x04",
+    "dark_x12",
+    "dark_x07",
+    "dark_x14",
     "dark_x10",
-    "dark_x15",
-    "dark_x16",
-    "dark_x05",
-    "poison_x13",
-    "poison_x07"
+    "fire_x16",
+    "fire_x11"
    ],
-   "desc": "つきのない夜道に すむ。ひとの ものを こっそり もちさる。",
+   "desc": "すてられた倉庫に すむ。くらやみで めが ひかる。",
    "sprite": {
-    "seed": 1478811650,
+    "seed": 2042305541,
     "plan": "bird",
     "size": 3,
-    "image": "img/mon/184.webp?v=3",
-    "back": "img/mon/184_b.webp?v=3",
-    "shiny": "img/mon/184_s.webp?v=3",
-    "shinyBack": "img/mon/184_sb.webp?v=3"
+    "image": "img/mon/184.webp?v=4",
+    "back": "img/mon/184_b.webp?v=4",
+    "shiny": "img/mon/184_s.webp?v=4",
+    "shinyBack": "img/mon/184_sb.webp?v=4"
    },
-   "expYield": 36
+   "expYield": 33
   },
   {
    "id": "m185",
-   "no": 185,
+   "no": 170,
    "name": "メカルン",
    "types": [
     "steel"
    ],
-   "rarity": 2,
+   "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 49,
-    "atk": 63,
-    "def": 70,
-    "spd": 47
+    "hp": 45,
+    "atk": 62,
+    "def": 77,
+    "spd": 40
    },
    "evo": {
     "to": "m186",
-    "level": 27
+    "level": 21
    },
    "stage": 1,
    "learnset": [
@@ -28022,49 +27310,47 @@ window.FM_DATA = {
     "steel_03",
     "steel_04",
     "steel_07",
-    "normal_04",
     "normal_03",
-    "normal_02",
-    "dragon_02",
-    "dragon_03",
-    "ice_03",
-    "ice_04",
-    "steel_x09",
-    "steel_x05",
-    "steel_x04",
-    "steel_x03",
-    "steel_x10",
+    "normal_01",
+    "normal_10",
+    "fairy_06",
+    "fairy_03",
+    "steel_x08",
+    "steel_x16",
     "steel_x11",
+    "steel_x03",
+    "steel_x07",
     "steel_x01",
-    "water_x01",
-    "water_x10"
+    "steel_x05",
+    "dark_x09",
+    "dark_x01"
    ],
-   "desc": "てっこうざんに すむ。さびないように ていれを かかさない。",
+   "desc": "てっこうざんに すむ。じしゃくに すいよせられる。",
    "sprite": {
-    "seed": 1551720566,
-    "plan": "blob",
+    "seed": 2001513193,
+    "plan": "floaty",
     "size": 1,
-    "image": "img/mon/185.webp?v=3",
-    "back": "img/mon/185_b.webp?v=3",
-    "shiny": "img/mon/185_s.webp?v=3",
-    "shinyBack": "img/mon/185_sb.webp?v=3"
+    "image": "img/mon/185.webp?v=4",
+    "back": "img/mon/185_b.webp?v=4",
+    "shiny": "img/mon/185_s.webp?v=4",
+    "shinyBack": "img/mon/185_sb.webp?v=4"
    },
-   "expYield": 23
+   "expYield": 22
   },
   {
    "id": "m186",
-   "no": 186,
+   "no": 171,
    "name": "メカガルド",
    "types": [
     "steel"
    ],
-   "rarity": 4,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 76,
-    "atk": 96,
-    "def": 102,
-    "spd": 73
+    "hp": 70,
+    "atk": 98,
+    "def": 114,
+    "spd": 62
    },
    "evo": null,
    "stage": 2,
@@ -28074,52 +27360,50 @@ window.FM_DATA = {
     "steel_03",
     "steel_04",
     "steel_07",
-    "normal_04",
     "normal_03",
-    "normal_02",
-    "dragon_02",
-    "dragon_03",
-    "ice_03",
-    "ice_04",
-    "steel_x09",
-    "steel_x05",
-    "steel_x04",
-    "steel_x03",
-    "steel_x10",
+    "normal_01",
+    "normal_10",
+    "fairy_06",
+    "fairy_03",
+    "steel_x08",
+    "steel_x16",
     "steel_x11",
+    "steel_x03",
+    "steel_x07",
     "steel_x01",
-    "water_x01",
-    "water_x10",
+    "steel_x05",
+    "dark_x09",
+    "dark_x01",
     "steel_05",
     "steel_06",
-    "normal_01",
-    "normal_08",
-    "water_05",
-    "water_01",
-    "electric_07",
-    "electric_01",
-    "grass_09",
-    "grass_04",
-    "steel_x14",
-    "steel_x08",
-    "ice_x17",
-    "ice_x13"
+    "normal_04",
+    "normal_05",
+    "normal_02",
+    "rock_02",
+    "rock_05",
+    "dark_07",
+    "dark_04",
+    "steel_x15",
+    "steel_x02",
+    "steel_x12",
+    "psychic_x06",
+    "psychic_x04"
    ],
-   "desc": "てっこうざんに すむ。じしゃくに すいよせられる。",
+   "desc": "ジャンクヤードに すむ。さびないように ていれを かかさない。",
    "sprite": {
-    "seed": 1551720566,
-    "plan": "blob",
+    "seed": 2001513193,
+    "plan": "floaty",
     "size": 3,
-    "image": "img/mon/186.webp?v=3",
-    "back": "img/mon/186_b.webp?v=3",
-    "shiny": "img/mon/186_s.webp?v=3",
-    "shinyBack": "img/mon/186_sb.webp?v=3"
+    "image": "img/mon/186.webp?v=4",
+    "back": "img/mon/186_b.webp?v=4",
+    "shiny": "img/mon/186_s.webp?v=4",
+    "shinyBack": "img/mon/186_sb.webp?v=4"
    },
-   "expYield": 35
+   "expYield": 34
   },
   {
    "id": "m187",
-   "no": 187,
+   "no": 172,
    "name": "リリルン",
    "types": [
     "fairy"
@@ -28127,14 +27411,14 @@ window.FM_DATA = {
    "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 67,
-    "atk": 54,
-    "def": 64,
-    "spd": 49
+    "hp": 62,
+    "atk": 62,
+    "def": 49,
+    "spd": 46
    },
    "evo": {
     "to": "m188",
-    "level": 25
+    "level": 21
    },
    "stage": 1,
    "learnset": [
@@ -28144,38 +27428,37 @@ window.FM_DATA = {
     "fairy_06",
     "fairy_07",
     "normal_04",
-    "normal_01",
-    "normal_10",
-    "electric_07",
-    "electric_02",
-    "fire_04",
-    "fire_02",
-    "fairy_x09",
-    "fairy_x16",
+    "normal_05",
+    "normal_09",
+    "ground_02",
+    "ground_01",
+    "dragon_01",
+    "dragon_02",
+    "fairy_x02",
     "fairy_x08",
+    "fairy_x03",
+    "fairy_x11",
     "fairy_x05",
     "fairy_x06",
-    "fairy_x01",
-    "fairy_x03",
-    "fairy_x07",
-    "fighting_x07",
-    "fighting_x04"
+    "fairy_x09",
+    "dragon_x03",
+    "dragon_x06"
    ],
-   "desc": "おはなばたけに すむ。あまい かおりで ひとを いやす。",
+   "desc": "にじのふもとに すむ。ほしくずを まとって とぶ。",
    "sprite": {
-    "seed": 1131583979,
+    "seed": 1512189340,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/187.webp?v=3",
-    "back": "img/mon/187_b.webp?v=3",
-    "shiny": "img/mon/187_s.webp?v=3",
-    "shinyBack": "img/mon/187_sb.webp?v=3"
+    "image": "img/mon/187.webp?v=4",
+    "back": "img/mon/187_b.webp?v=4",
+    "shiny": "img/mon/187_s.webp?v=4",
+    "shinyBack": "img/mon/187_sb.webp?v=4"
    },
-   "expYield": 23
+   "expYield": 22
   },
   {
    "id": "m188",
-   "no": 188,
+   "no": 173,
    "name": "リリガルド",
    "types": [
     "fairy"
@@ -28183,10 +27466,10 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 101,
-    "atk": 79,
-    "def": 96,
-    "spd": 71
+    "hp": 98,
+    "atk": 92,
+    "def": 71,
+    "spd": 67
    },
    "evo": null,
    "stage": 2,
@@ -28197,63 +27480,58 @@ window.FM_DATA = {
     "fairy_06",
     "fairy_07",
     "normal_04",
-    "normal_01",
-    "normal_10",
-    "electric_07",
-    "electric_02",
-    "fire_04",
-    "fire_02",
-    "fairy_x09",
-    "fairy_x16",
+    "normal_05",
+    "normal_09",
+    "ground_02",
+    "ground_01",
+    "dragon_01",
+    "dragon_02",
+    "fairy_x02",
     "fairy_x08",
+    "fairy_x03",
+    "fairy_x11",
     "fairy_x05",
     "fairy_x06",
-    "fairy_x01",
-    "fairy_x03",
-    "fairy_x07",
-    "fighting_x07",
-    "fighting_x04",
+    "fairy_x09",
+    "dragon_x03",
+    "dragon_x06",
     "fairy_04",
     "fairy_05",
-    "normal_09",
-    "normal_05",
-    "ice_01",
-    "ice_07",
-    "rock_02",
-    "rock_01",
-    "ground_03",
-    "ground_05",
-    "fairy_x10",
-    "fairy_x13",
-    "dark_x05",
-    "dark_x07"
+    "ghost_03",
+    "ghost_01",
+    "fairy_x12",
+    "fairy_x04",
+    "fairy_x15",
+    "fairy_x01",
+    "water_x03",
+    "water_x04"
    ],
-   "desc": "つきあかりの庭に すむ。ほしくずを まとって とぶ。",
+   "desc": "にじのふもとに すむ。みたものを しあわせに する。",
    "sprite": {
-    "seed": 1131583979,
+    "seed": 1512189340,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/188.webp?v=3",
-    "back": "img/mon/188_b.webp?v=3",
-    "shiny": "img/mon/188_s.webp?v=3",
-    "shinyBack": "img/mon/188_sb.webp?v=3"
+    "image": "img/mon/188.webp?v=4",
+    "back": "img/mon/188_b.webp?v=4",
+    "shiny": "img/mon/188_s.webp?v=4",
+    "shinyBack": "img/mon/188_sb.webp?v=4"
    },
-   "expYield": 35
+   "expYield": 33
   },
   {
    "id": "m189",
-   "no": 189,
+   "no": 174,
    "name": "モチルン",
    "types": [
     "normal"
    ],
-   "rarity": 1,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 71,
-    "atk": 61,
-    "def": 43,
-    "spd": 52
+    "hp": 66,
+    "atk": 54,
+    "def": 62,
+    "spd": 55
    },
    "evo": {
     "to": "m190",
@@ -28269,45 +27547,44 @@ window.FM_DATA = {
     "normal_08",
     "normal_09",
     "normal_10",
-    "dark_01",
-    "dark_03",
-    "normal_x01",
-    "normal_x03",
-    "normal_x16",
-    "normal_x06",
-    "normal_x11",
+    "psychic_03",
+    "psychic_04",
     "normal_x02",
-    "normal_x05",
-    "normal_x04",
-    "fire_x01",
-    "fire_x04"
+    "normal_x10",
+    "normal_x09",
+    "normal_x17",
+    "normal_x06",
+    "normal_x07",
+    "normal_x03",
+    "psychic_x03",
+    "psychic_x10"
    ],
-   "desc": "ひろい野原に すむ。ひとなつっこく すぐに なつく。",
+   "desc": "まちはずれに すむ。げんきな なきごえで なかまを よぶ。",
    "sprite": {
-    "seed": 1053716231,
-    "plan": "biped",
+    "seed": 1864428800,
+    "plan": "quad",
     "size": 1,
-    "image": "img/mon/189.webp?v=3",
-    "back": "img/mon/189_b.webp?v=3",
-    "shiny": "img/mon/189_s.webp?v=3",
-    "shinyBack": "img/mon/189_sb.webp?v=3"
+    "image": "img/mon/189.webp?v=4",
+    "back": "img/mon/189_b.webp?v=4",
+    "shiny": "img/mon/189_s.webp?v=4",
+    "shinyBack": "img/mon/189_sb.webp?v=4"
    },
-   "expYield": 23
+   "expYield": 24
   },
   {
    "id": "m190",
-   "no": 190,
+   "no": 175,
    "name": "モチガルド",
    "types": [
     "normal"
    ],
-   "rarity": 3,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 108,
-    "atk": 94,
-    "def": 65,
-    "spd": 75
+    "hp": 96,
+    "atk": 82,
+    "def": 94,
+    "spd": 83
    },
    "evo": null,
    "stage": 2,
@@ -28320,45 +27597,43 @@ window.FM_DATA = {
     "normal_08",
     "normal_09",
     "normal_10",
-    "dark_01",
-    "dark_03",
-    "normal_x01",
-    "normal_x03",
-    "normal_x16",
-    "normal_x06",
-    "normal_x11",
+    "psychic_03",
+    "psychic_04",
     "normal_x02",
-    "normal_x05",
-    "normal_x04",
-    "fire_x01",
-    "fire_x04",
+    "normal_x10",
+    "normal_x09",
+    "normal_x17",
+    "normal_x06",
+    "normal_x07",
+    "normal_x03",
+    "psychic_x03",
+    "psychic_x10",
     "normal_06",
     "normal_07",
-    "flying_03",
-    "flying_05",
-    "normal_x13",
-    "normal_x08",
+    "psychic_02",
+    "psychic_05",
+    "normal_x11",
+    "normal_x04",
     "normal_x15",
-    "normal_x10",
     "normal_x12",
-    "psychic_x09",
-    "psychic_x03"
+    "fire_x03",
+    "fire_x17"
    ],
-   "desc": "まちはずれに すむ。まるい からだで ころがって いどうする。",
+   "desc": "くさむらに すむ。げんきな なきごえで なかまを よぶ。",
    "sprite": {
-    "seed": 1053716231,
-    "plan": "biped",
+    "seed": 1864428800,
+    "plan": "quad",
     "size": 3,
-    "image": "img/mon/190.webp?v=3",
-    "back": "img/mon/190_b.webp?v=3",
-    "shiny": "img/mon/190_s.webp?v=3",
-    "shinyBack": "img/mon/190_sb.webp?v=3"
+    "image": "img/mon/190.webp?v=4",
+    "back": "img/mon/190_b.webp?v=4",
+    "shiny": "img/mon/190_s.webp?v=4",
+    "shinyBack": "img/mon/190_sb.webp?v=4"
    },
-   "expYield": 34
+   "expYield": 36
   },
   {
    "id": "m191",
-   "no": 191,
+   "no": 176,
    "name": "サンルン",
    "types": [
     "fire",
@@ -28367,14 +27642,14 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 55,
-    "atk": 68,
-    "def": 49,
-    "spd": 47
+    "hp": 48,
+    "atk": 58,
+    "def": 74,
+    "spd": 65
    },
    "evo": {
     "to": "m192",
-    "level": 25
+    "level": 22
    },
    "stage": 1,
    "learnset": [
@@ -28389,42 +27664,44 @@ window.FM_DATA = {
     "rock_03",
     "rock_05",
     "rock_07",
-    "normal_03",
     "normal_10",
-    "normal_01",
-    "poison_07",
-    "poison_06",
-    "water_07",
-    "water_03",
+    "normal_09",
+    "normal_03",
+    "fairy_01",
+    "fairy_06",
     "fire_x09",
-    "fire_x17",
-    "fire_x01",
-    "fire_x06",
+    "fire_x11",
+    "fire_x07",
+    "fire_x10",
+    "fire_x05",
     "fire_x02",
-    "rock_x06",
+    "fire_x04",
+    "fire_x17",
+    "rock_x16",
     "rock_x08",
     "rock_x04",
-    "rock_x10",
-    "rock_x11",
+    "rock_x05",
     "rock_x01",
-    "flying_x04",
-    "flying_x06"
+    "rock_x17",
+    "rock_x09",
+    "bug_x10",
+    "bug_x11"
    ],
-   "desc": "あたたかい岩場に すむ。おこると からだが まっかに もえあがる。なんぜんねんも ねむっていた。",
+   "desc": "かざんのふもとに すむ。たいおんは 400ど いじょう。いわを たべて おおきくなる。",
    "sprite": {
-    "seed": 532144812,
+    "seed": 149676447,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/191.webp?v=3",
-    "back": "img/mon/191_b.webp?v=3",
-    "shiny": "img/mon/191_s.webp?v=3",
-    "shinyBack": "img/mon/191_sb.webp?v=3"
+    "image": "img/mon/191.webp?v=4",
+    "back": "img/mon/191_b.webp?v=4",
+    "shiny": "img/mon/191_s.webp?v=4",
+    "shinyBack": "img/mon/191_sb.webp?v=4"
    },
-   "expYield": 22
+   "expYield": 24
   },
   {
    "id": "m192",
-   "no": 192,
+   "no": 177,
    "name": "サンガルド",
    "types": [
     "fire",
@@ -28433,10 +27710,10 @@ window.FM_DATA = {
    "rarity": 5,
    "legendary": false,
    "base": {
-    "hp": 79,
-    "atk": 105,
-    "def": 73,
-    "spd": 73
+    "hp": 71,
+    "atk": 90,
+    "def": 113,
+    "spd": 95
    },
    "evo": null,
    "stage": 2,
@@ -28452,79 +27729,79 @@ window.FM_DATA = {
     "rock_03",
     "rock_05",
     "rock_07",
-    "normal_03",
     "normal_10",
-    "normal_01",
-    "poison_07",
-    "poison_06",
-    "water_07",
-    "water_03",
+    "normal_09",
+    "normal_03",
+    "fairy_01",
+    "fairy_06",
     "fire_x09",
-    "fire_x17",
-    "fire_x01",
-    "fire_x06",
+    "fire_x11",
+    "fire_x07",
+    "fire_x10",
+    "fire_x05",
     "fire_x02",
-    "rock_x06",
+    "fire_x04",
+    "fire_x17",
+    "rock_x16",
     "rock_x08",
     "rock_x04",
-    "rock_x10",
-    "rock_x11",
+    "rock_x05",
     "rock_x01",
-    "flying_x04",
-    "flying_x06",
+    "rock_x17",
+    "rock_x09",
+    "bug_x10",
+    "bug_x11",
     "fire_05",
     "fire_06",
     "fire_07",
     "rock_04",
     "rock_06",
-    "normal_04",
-    "normal_05",
-    "water_02",
-    "water_08",
-    "fighting_01",
-    "fighting_02",
-    "fire_x07",
+    "normal_08",
+    "ice_05",
+    "ice_01",
+    "flying_03",
+    "flying_02",
     "fire_x14",
     "fire_x12",
-    "fire_x10",
-    "rock_x17",
+    "fire_x13",
+    "fire_x03",
+    "rock_x11",
     "rock_x13",
-    "rock_x03",
-    "rock_x05",
-    "psychic_x06",
-    "psychic_x12"
+    "rock_x10",
+    "normal_x01",
+    "normal_x02"
    ],
-   "desc": "かざんのふもとに すむ。おこると からだが まっかに もえあがる。からだは とても おもい。",
+   "desc": "あたたかい岩場に すむ。ひばなを ちらして なわばりを しめす。なんぜんねんも ねむっていた。",
    "sprite": {
-    "seed": 532144812,
+    "seed": 149676447,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/192.webp?v=3",
-    "back": "img/mon/192_b.webp?v=3",
-    "shiny": "img/mon/192_s.webp?v=3",
-    "shinyBack": "img/mon/192_sb.webp?v=3"
+    "image": "img/mon/192.webp?v=4",
+    "back": "img/mon/192_b.webp?v=4",
+    "shiny": "img/mon/192_s.webp?v=4",
+    "shinyBack": "img/mon/192_sb.webp?v=4"
    },
-   "expYield": 33
+   "expYield": 37
   },
   {
    "id": "m193",
-   "no": 193,
+   "no": 178,
    "name": "アオルン",
    "types": [
     "water",
     "grass"
    ],
-   "rarity": 3,
+   "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 64,
-    "atk": 60,
-    "def": 62,
-    "spd": 58
+    "hp": 70,
+    "atk": 53,
+    "def": 53,
+    "spd": 62
    },
    "evo": {
     "to": "m194",
-    "level": 19
+    "level": 24
    },
    "stage": 1,
    "learnset": [
@@ -28541,58 +27818,55 @@ window.FM_DATA = {
     "grass_05",
     "grass_08",
     "grass_09",
-    "normal_08",
-    "normal_05",
+    "normal_04",
+    "normal_10",
     "normal_02",
-    "bug_01",
-    "bug_02",
-    "fairy_07",
-    "fairy_03",
-    "ghost_03",
-    "ghost_08",
-    "water_x03",
+    "poison_03",
+    "poison_01",
+    "steel_07",
+    "steel_01",
     "water_x06",
+    "water_x08",
     "water_x17",
+    "water_x03",
+    "water_x10",
     "water_x05",
-    "water_x16",
-    "grass_x08",
-    "grass_x03",
-    "grass_x01",
-    "grass_x07",
-    "grass_x17",
-    "grass_x16",
-    "grass_x09",
+    "water_x01",
     "grass_x04",
-    "ground_x07",
-    "ground_x06"
+    "grass_x01",
+    "grass_x05",
+    "grass_x03",
+    "grass_x11",
+    "ghost_x03",
+    "ghost_x17"
    ],
-   "desc": "きよらかな川に すむ。みずを はじく つやつやの ひふ。あめあがりに おおきく せいちょうする。",
+   "desc": "きよらかな川に すむ。ひとばんで みずうみを ひとまわり およぐ。つちの なかで ふゆを こす。",
    "sprite": {
-    "seed": 217775565,
-    "plan": "blob",
+    "seed": 1723181949,
+    "plan": "fish",
     "size": 1,
-    "image": "img/mon/193.webp?v=3",
-    "back": "img/mon/193_b.webp?v=3",
-    "shiny": "img/mon/193_s.webp?v=3",
-    "shinyBack": "img/mon/193_sb.webp?v=3"
+    "image": "img/mon/193.webp?v=4",
+    "back": "img/mon/193_b.webp?v=4",
+    "shiny": "img/mon/193_s.webp?v=4",
+    "shinyBack": "img/mon/193_sb.webp?v=4"
    },
    "expYield": 24
   },
   {
    "id": "m194",
-   "no": 194,
+   "no": 179,
    "name": "アオガルド",
    "types": [
     "water",
     "grass"
    ],
-   "rarity": 5,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 98,
-    "atk": 93,
-    "def": 93,
-    "spd": 89
+    "hp": 101,
+    "atk": 84,
+    "def": 81,
+    "spd": 90
    },
    "evo": null,
    "stage": 2,
@@ -28610,85 +27884,79 @@ window.FM_DATA = {
     "grass_05",
     "grass_08",
     "grass_09",
-    "normal_08",
-    "normal_05",
+    "normal_04",
+    "normal_10",
     "normal_02",
-    "bug_01",
-    "bug_02",
-    "fairy_07",
-    "fairy_03",
-    "ghost_03",
-    "ghost_08",
-    "water_x03",
+    "poison_03",
+    "poison_01",
+    "steel_07",
+    "steel_01",
     "water_x06",
+    "water_x08",
     "water_x17",
+    "water_x03",
+    "water_x10",
     "water_x05",
-    "water_x16",
-    "grass_x08",
-    "grass_x03",
-    "grass_x01",
-    "grass_x07",
-    "grass_x17",
-    "grass_x16",
-    "grass_x09",
+    "water_x01",
     "grass_x04",
-    "ground_x07",
-    "ground_x06",
+    "grass_x01",
+    "grass_x05",
+    "grass_x03",
+    "grass_x11",
+    "ghost_x03",
+    "ghost_x17",
     "water_04",
     "water_06",
     "grass_06",
     "grass_07",
-    "normal_10",
     "normal_09",
-    "dragon_04",
-    "dragon_01",
-    "ground_03",
-    "ground_07",
-    "water_x08",
+    "ground_01",
+    "ground_04",
     "water_x15",
-    "water_x04",
-    "water_x10",
-    "water_x07",
+    "water_x09",
+    "water_x02",
+    "water_x13",
     "grass_x13",
-    "grass_x02",
-    "grass_x10",
-    "grass_x05",
-    "grass_x12",
+    "grass_x07",
+    "grass_x06",
+    "grass_x15",
     "grass_x14",
-    "fairy_x17",
-    "fairy_x03"
+    "grass_x02",
+    "grass_x12",
+    "electric_x06",
+    "electric_x07"
    ],
-   "desc": "いずみの底に すむ。あめの ひは とても きげんが いい。あめあがりに おおきく せいちょうする。",
+   "desc": "いずみの底に すむ。みずを はじく つやつやの ひふ。せなかの はっぱで ひかりを たべる。",
    "sprite": {
-    "seed": 217775565,
-    "plan": "blob",
+    "seed": 1723181949,
+    "plan": "fish",
     "size": 3,
-    "image": "img/mon/194.webp?v=3",
-    "back": "img/mon/194_b.webp?v=3",
-    "shiny": "img/mon/194_s.webp?v=3",
-    "shinyBack": "img/mon/194_sb.webp?v=3"
+    "image": "img/mon/194.webp?v=4",
+    "back": "img/mon/194_b.webp?v=4",
+    "shiny": "img/mon/194_s.webp?v=4",
+    "shinyBack": "img/mon/194_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 36
   },
   {
    "id": "m195",
-   "no": 195,
+   "no": 180,
    "name": "ツラルン",
    "types": [
     "ice",
     "bug"
    ],
-   "rarity": 2,
+   "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 48,
-    "atk": 62,
-    "def": 55,
-    "spd": 51
+    "hp": 66,
+    "atk": 61,
+    "def": 53,
+    "spd": 54
    },
    "evo": {
     "to": "m196",
-    "level": 24
+    "level": 20
    },
    "stage": 1,
    "learnset": [
@@ -28704,56 +27972,54 @@ window.FM_DATA = {
     "bug_04",
     "bug_07",
     "bug_08",
-    "normal_08",
-    "normal_03",
-    "normal_10",
-    "dragon_02",
-    "dragon_07",
-    "grass_05",
-    "grass_04",
-    "ice_x03",
+    "normal_05",
+    "normal_01",
+    "normal_02",
+    "rock_07",
+    "rock_05",
+    "ice_x09",
+    "ice_x08",
     "ice_x06",
+    "ice_x07",
     "ice_x10",
-    "ice_x04",
-    "ice_x01",
-    "bug_x17",
-    "bug_x03",
-    "bug_x05",
-    "bug_x02",
-    "bug_x09",
-    "bug_x11",
-    "bug_x10",
+    "ice_x02",
+    "ice_x03",
+    "bug_x07",
     "bug_x06",
-    "ghost_x16",
-    "ghost_x02"
+    "bug_x09",
+    "bug_x05",
+    "bug_x04",
+    "bug_x02",
+    "fighting_x11",
+    "fighting_x10"
    ],
-   "desc": "ゆきやまに すむ。からだの けっしょうは とけない。ちいさな はねで すばやく とぶ。",
+   "desc": "こおった湖に すむ。ゆきを まとって すがたを かくす。なんども だっぴを くりかえす。",
    "sprite": {
-    "seed": 1840650857,
-    "plan": "floaty",
+    "seed": 957813463,
+    "plan": "quad",
     "size": 1,
-    "image": "img/mon/195.webp?v=3",
-    "back": "img/mon/195_b.webp?v=3",
-    "shiny": "img/mon/195_s.webp?v=3",
-    "shinyBack": "img/mon/195_sb.webp?v=3"
+    "image": "img/mon/195.webp?v=4",
+    "back": "img/mon/195_b.webp?v=4",
+    "shiny": "img/mon/195_s.webp?v=4",
+    "shinyBack": "img/mon/195_sb.webp?v=4"
    },
-   "expYield": 22
+   "expYield": 23
   },
   {
    "id": "m196",
-   "no": 196,
+   "no": 181,
    "name": "ツラガルド",
    "types": [
     "ice",
     "bug"
    ],
-   "rarity": 4,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 76,
-    "atk": 96,
-    "def": 87,
-    "spd": 77
+    "hp": 97,
+    "atk": 95,
+    "def": 81,
+    "spd": 78
    },
    "evo": null,
    "stage": 2,
@@ -28770,62 +28036,131 @@ window.FM_DATA = {
     "bug_04",
     "bug_07",
     "bug_08",
-    "normal_08",
-    "normal_03",
-    "normal_10",
-    "dragon_02",
-    "dragon_07",
-    "grass_05",
-    "grass_04",
-    "ice_x03",
+    "normal_05",
+    "normal_01",
+    "normal_02",
+    "rock_07",
+    "rock_05",
+    "ice_x09",
+    "ice_x08",
     "ice_x06",
+    "ice_x07",
     "ice_x10",
-    "ice_x04",
-    "ice_x01",
-    "bug_x17",
-    "bug_x03",
-    "bug_x05",
-    "bug_x02",
-    "bug_x09",
-    "bug_x11",
-    "bug_x10",
+    "ice_x02",
+    "ice_x03",
+    "bug_x07",
     "bug_x06",
-    "ghost_x16",
-    "ghost_x02",
+    "bug_x09",
+    "bug_x05",
+    "bug_x04",
+    "bug_x02",
+    "fighting_x11",
+    "fighting_x10",
     "ice_05",
     "ice_06",
     "bug_05",
     "bug_06",
-    "normal_06",
-    "rock_07",
-    "rock_01",
-    "steel_05",
-    "steel_02",
-    "ice_x11",
-    "ice_x05",
-    "ice_x16",
+    "normal_03",
+    "normal_09",
+    "psychic_05",
+    "psychic_04",
+    "ice_x01",
     "ice_x14",
+    "ice_x11",
     "bug_x01",
-    "bug_x12",
-    "fire_x10",
-    "fire_x12"
+    "bug_x11",
+    "bug_x14",
+    "bug_x08",
+    "fighting_x17",
+    "fighting_x13"
    ],
-   "desc": "つめたい洞窟に すむ。あたたかい ばしょが にがて。ちいさな はねで すばやく とぶ。",
+   "desc": "ゆきやまに すむ。からだの けっしょうは とけない。ちいさな はねで すばやく とぶ。",
    "sprite": {
-    "seed": 1840650857,
-    "plan": "floaty",
+    "seed": 957813463,
+    "plan": "quad",
     "size": 3,
-    "image": "img/mon/196.webp?v=3",
-    "back": "img/mon/196_b.webp?v=3",
-    "shiny": "img/mon/196_s.webp?v=3",
-    "shinyBack": "img/mon/196_sb.webp?v=3"
+    "image": "img/mon/196.webp?v=4",
+    "back": "img/mon/196_b.webp?v=4",
+    "shiny": "img/mon/196_s.webp?v=4",
+    "shinyBack": "img/mon/196_sb.webp?v=4"
    },
-   "expYield": 34
+   "expYield": 35
   },
   {
    "id": "m197",
-   "no": 197,
+   "no": 182,
    "name": "ユウルン",
+   "types": [
+    "ghost",
+    "grass"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 57,
+    "atk": 61,
+    "def": 59,
+    "spd": 56
+   },
+   "evo": {
+    "to": "m198",
+    "level": 20
+   },
+   "stage": 1,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_08",
+    "grass_09",
+    "normal_05",
+    "normal_10",
+    "normal_04",
+    "dark_03",
+    "dark_07",
+    "bug_04",
+    "bug_03",
+    "ghost_x09",
+    "ghost_x16",
+    "ghost_x08",
+    "ghost_x05",
+    "ghost_x06",
+    "ghost_x01",
+    "ghost_x03",
+    "ghost_x07",
+    "grass_x07",
+    "grass_x04",
+    "grass_x01",
+    "grass_x09",
+    "grass_x05",
+    "grass_x11",
+    "dragon_x17",
+    "dragon_x08"
+   ],
+   "desc": "きりの深い森に すむ。うしろに たっていても きづかない。ねむると からだから あまい においが する。",
+   "sprite": {
+    "seed": 813408035,
+    "plan": "floaty",
+    "size": 1,
+    "image": "img/mon/197.webp?v=4",
+    "back": "img/mon/197_b.webp?v=4",
+    "shiny": "img/mon/197_s.webp?v=4",
+    "shinyBack": "img/mon/197_sb.webp?v=4"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "m198",
+   "no": 183,
+   "name": "ユウガルド",
    "types": [
     "ghost",
     "grass"
@@ -28833,82 +28168,10 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 60,
-    "atk": 48,
-    "def": 64,
-    "spd": 45
-   },
-   "evo": {
-    "to": "m198",
-    "level": 26
-   },
-   "stage": 1,
-   "learnset": [
-    "ghost_01",
-    "ghost_02",
-    "ghost_03",
-    "ghost_04",
-    "ghost_07",
-    "ghost_08",
-    "grass_01",
-    "grass_02",
-    "grass_03",
-    "grass_04",
-    "grass_05",
-    "grass_08",
-    "grass_09",
-    "normal_01",
-    "normal_02",
-    "normal_08",
-    "steel_04",
-    "steel_01",
-    "bug_02",
-    "bug_04",
-    "poison_01",
-    "poison_07",
-    "ghost_x03",
-    "ghost_x05",
-    "ghost_x09",
-    "ghost_x01",
-    "ghost_x06",
-    "ghost_x10",
-    "ghost_x16",
-    "ghost_x08",
-    "grass_x08",
-    "grass_x02",
-    "grass_x03",
-    "grass_x04",
-    "grass_x09",
-    "rock_x05",
-    "rock_x10"
-   ],
-   "desc": "ぼちに すむ。よるに なると すがたを あらわす。つちの なかで ふゆを こす。",
-   "sprite": {
-    "seed": 1124661757,
-    "plan": "blob",
-    "size": 1,
-    "image": "img/mon/197.webp?v=3",
-    "back": "img/mon/197_b.webp?v=3",
-    "shiny": "img/mon/197_s.webp?v=3",
-    "shinyBack": "img/mon/197_sb.webp?v=3"
-   },
-   "expYield": 22
-  },
-  {
-   "id": "m198",
-   "no": 198,
-   "name": "ユウガルド",
-   "types": [
-    "ghost",
-    "grass"
-   ],
-   "rarity": 5,
-   "legendary": false,
-   "base": {
-    "hp": 87,
-    "atk": 72,
-    "def": 99,
-    "spd": 69
+    "hp": 83,
+    "atk": 88,
+    "def": 91,
+    "spd": 86
    },
    "evo": null,
    "stage": 2,
@@ -28926,63 +28189,62 @@ window.FM_DATA = {
     "grass_05",
     "grass_08",
     "grass_09",
-    "normal_01",
-    "normal_02",
-    "normal_08",
-    "steel_04",
-    "steel_01",
-    "bug_02",
+    "normal_05",
+    "normal_10",
+    "normal_04",
+    "dark_03",
+    "dark_07",
     "bug_04",
-    "poison_01",
-    "poison_07",
-    "ghost_x03",
-    "ghost_x05",
+    "bug_03",
     "ghost_x09",
-    "ghost_x01",
-    "ghost_x06",
-    "ghost_x10",
     "ghost_x16",
     "ghost_x08",
-    "grass_x08",
-    "grass_x02",
-    "grass_x03",
+    "ghost_x05",
+    "ghost_x06",
+    "ghost_x01",
+    "ghost_x03",
+    "ghost_x07",
+    "grass_x07",
     "grass_x04",
+    "grass_x01",
     "grass_x09",
-    "rock_x05",
-    "rock_x10",
+    "grass_x05",
+    "grass_x11",
+    "dragon_x17",
+    "dragon_x08",
     "ghost_05",
     "ghost_06",
     "grass_06",
     "grass_07",
-    "normal_04",
-    "normal_10",
-    "fairy_01",
-    "fairy_07",
-    "psychic_02",
-    "psychic_04",
-    "ghost_x11",
-    "ghost_x07",
-    "grass_x01",
-    "grass_x07",
-    "grass_x13",
-    "fighting_x05",
-    "fighting_x13"
+    "normal_03",
+    "fighting_05",
+    "fighting_03",
+    "steel_04",
+    "steel_01",
+    "ice_07",
+    "ice_01",
+    "ghost_x14",
+    "ghost_x17",
+    "ghost_x13",
+    "grass_x15",
+    "grass_x16",
+    "dragon_x04"
    ],
-   "desc": "ぼちに すむ。ふしぎな わらいごえが きこえる。せなかの はっぱで ひかりを たべる。",
+   "desc": "ぼちに すむ。うしろに たっていても きづかない。ねむると からだから あまい においが する。",
    "sprite": {
-    "seed": 1124661757,
-    "plan": "blob",
+    "seed": 813408035,
+    "plan": "floaty",
     "size": 3,
-    "image": "img/mon/198.webp?v=3",
-    "back": "img/mon/198_b.webp?v=3",
-    "shiny": "img/mon/198_s.webp?v=3",
-    "shinyBack": "img/mon/198_sb.webp?v=3"
+    "image": "img/mon/198.webp?v=4",
+    "back": "img/mon/198_b.webp?v=4",
+    "shiny": "img/mon/198_s.webp?v=4",
+    "shinyBack": "img/mon/198_sb.webp?v=4"
    },
-   "expYield": 33
+   "expYield": 35
   },
   {
    "id": "m199",
-   "no": 199,
+   "no": 184,
    "name": "ジオルン",
    "types": [
     "ground",
@@ -28991,14 +28253,14 @@ window.FM_DATA = {
    "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 62,
-    "atk": 60,
-    "def": 70,
-    "spd": 39
+    "hp": 57,
+    "atk": 53,
+    "def": 72,
+    "spd": 38
    },
    "evo": {
     "to": "m200",
-    "level": 20
+    "level": 24
    },
    "stage": 1,
    "learnset": [
@@ -29012,45 +28274,43 @@ window.FM_DATA = {
     "steel_03",
     "steel_04",
     "steel_07",
-    "normal_04",
     "normal_10",
-    "normal_01",
-    "ice_08",
-    "ice_02",
-    "rock_01",
+    "normal_04",
+    "normal_05",
+    "bug_03",
+    "bug_04",
     "rock_07",
-    "ground_x03",
-    "ground_x09",
-    "ground_x02",
+    "rock_02",
     "ground_x06",
-    "ground_x04",
-    "ground_x01",
+    "ground_x05",
+    "ground_x09",
+    "ground_x03",
+    "ground_x02",
+    "ground_x11",
     "ground_x07",
-    "steel_x08",
-    "steel_x06",
-    "steel_x03",
+    "steel_x17",
     "steel_x11",
+    "steel_x06",
     "steel_x02",
-    "steel_x10",
     "steel_x04",
-    "water_x07",
-    "water_x03"
+    "bug_x08",
+    "bug_x04"
    ],
-   "desc": "こうやに すむ。すなを まきあげて てきを まどわす。さびないように ていれを かかさない。",
+   "desc": "すなはまに すむ。じめんに もぐって ねむる。からだは はがねで できている。",
    "sprite": {
-    "seed": 1728006327,
+    "seed": 1740909996,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/199.webp?v=3",
-    "back": "img/mon/199_b.webp?v=3",
-    "shiny": "img/mon/199_s.webp?v=3",
-    "shinyBack": "img/mon/199_sb.webp?v=3"
+    "image": "img/mon/199.webp?v=4",
+    "back": "img/mon/199_b.webp?v=4",
+    "shiny": "img/mon/199_s.webp?v=4",
+    "shinyBack": "img/mon/199_sb.webp?v=4"
    },
-   "expYield": 23
+   "expYield": 22
   },
   {
    "id": "m200",
-   "no": 200,
+   "no": 185,
    "name": "ジオガルド",
    "types": [
     "ground",
@@ -29059,9 +28319,9 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 98,
-    "atk": 89,
-    "def": 111,
+    "hp": 88,
+    "atk": 76,
+    "def": 104,
     "spd": 57
    },
    "evo": null,
@@ -29077,63 +28337,64 @@ window.FM_DATA = {
     "steel_03",
     "steel_04",
     "steel_07",
-    "normal_04",
     "normal_10",
-    "normal_01",
-    "ice_08",
-    "ice_02",
-    "rock_01",
+    "normal_04",
+    "normal_05",
+    "bug_03",
+    "bug_04",
     "rock_07",
-    "ground_x03",
-    "ground_x09",
-    "ground_x02",
+    "rock_02",
     "ground_x06",
-    "ground_x04",
-    "ground_x01",
+    "ground_x05",
+    "ground_x09",
+    "ground_x03",
+    "ground_x02",
+    "ground_x11",
     "ground_x07",
-    "steel_x08",
-    "steel_x06",
-    "steel_x03",
+    "steel_x17",
     "steel_x11",
+    "steel_x06",
     "steel_x02",
-    "steel_x10",
     "steel_x04",
-    "water_x07",
-    "water_x03",
+    "bug_x08",
+    "bug_x04",
     "ground_05",
     "ground_06",
     "steel_05",
     "steel_06",
-    "normal_05",
-    "normal_08",
-    "normal_02",
-    "fire_03",
-    "fire_01",
-    "psychic_04",
-    "psychic_05",
-    "ground_x08",
-    "ground_x11",
-    "ground_x16",
+    "normal_09",
+    "psychic_02",
+    "psychic_08",
+    "flying_02",
+    "flying_04",
+    "ground_x01",
+    "ground_x04",
+    "ground_x10",
+    "ground_x14",
+    "steel_x07",
+    "steel_x14",
+    "steel_x09",
+    "steel_x13",
     "steel_x12",
-    "steel_x15",
-    "ghost_x10",
-    "ghost_x13"
+    "steel_x10",
+    "water_x10",
+    "water_x11"
    ],
-   "desc": "こうやに すむ。じしんを よちできる という。さびないように ていれを かかさない。",
+   "desc": "こうやに すむ。じめんに もぐって ねむる。さびないように ていれを かかさない。",
    "sprite": {
-    "seed": 1728006327,
+    "seed": 1740909996,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/200.webp?v=3",
-    "back": "img/mon/200_b.webp?v=3",
-    "shiny": "img/mon/200_s.webp?v=3",
-    "shinyBack": "img/mon/200_sb.webp?v=3"
+    "image": "img/mon/200.webp?v=4",
+    "back": "img/mon/200_b.webp?v=4",
+    "shiny": "img/mon/200_s.webp?v=4",
+    "shinyBack": "img/mon/200_sb.webp?v=4"
    },
-   "expYield": 36
+   "expYield": 32
   },
   {
    "id": "m201",
-   "no": 201,
+   "no": 186,
    "name": "ハクルン",
    "types": [
     "fairy",
@@ -29142,10 +28403,10 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 65,
-    "atk": 59,
-    "def": 62,
-    "spd": 58
+    "hp": 60,
+    "atk": 62,
+    "def": 45,
+    "spd": 61
    },
    "evo": {
     "to": "m202",
@@ -29164,43 +28425,45 @@ window.FM_DATA = {
     "dark_04",
     "dark_07",
     "dark_08",
-    "normal_01",
-    "normal_02",
     "normal_10",
-    "dragon_01",
-    "dragon_02",
-    "grass_05",
-    "grass_08",
-    "fairy_x11",
-    "fairy_x07",
-    "fairy_x08",
+    "normal_04",
+    "normal_09",
+    "poison_01",
+    "poison_07",
+    "bug_07",
+    "bug_04",
+    "fairy_x03",
     "fairy_x05",
-    "fairy_x09",
+    "fairy_x11",
+    "fairy_x16",
+    "fairy_x06",
     "fairy_x02",
+    "fairy_x08",
+    "fairy_x17",
+    "dark_x05",
     "dark_x11",
-    "dark_x04",
-    "dark_x03",
-    "dark_x17",
-    "dark_x01",
-    "dark_x07",
-    "grass_x05",
-    "grass_x11"
+    "dark_x06",
+    "dark_x08",
+    "dark_x09",
+    "dark_x02",
+    "normal_x11",
+    "normal_x07"
    ],
-   "desc": "おはなばたけに すむ。つきの ひかりを あびて おどる。くらやみで めが ひかる。",
+   "desc": "にじのふもとに すむ。あまい かおりで ひとを いやす。ずるがしこく わなを しかける。",
    "sprite": {
-    "seed": 522482974,
+    "seed": 997310479,
     "plan": "floaty",
     "size": 1,
-    "image": "img/mon/201.webp?v=3",
-    "back": "img/mon/201_b.webp?v=3",
-    "shiny": "img/mon/201_s.webp?v=3",
-    "shinyBack": "img/mon/201_sb.webp?v=3"
+    "image": "img/mon/201.webp?v=4",
+    "back": "img/mon/201_b.webp?v=4",
+    "shiny": "img/mon/201_s.webp?v=4",
+    "shinyBack": "img/mon/201_sb.webp?v=4"
    },
-   "expYield": 24
+   "expYield": 23
   },
   {
    "id": "m202",
-   "no": 202,
+   "no": 187,
    "name": "ハクガルド",
    "types": [
     "fairy",
@@ -29210,9 +28473,9 @@ window.FM_DATA = {
    "legendary": false,
    "base": {
     "hp": 93,
-    "atk": 84,
-    "def": 90,
-    "spd": 90
+    "atk": 91,
+    "def": 65,
+    "spd": 91
    },
    "evo": null,
    "stage": 2,
@@ -29228,79 +28491,80 @@ window.FM_DATA = {
     "dark_04",
     "dark_07",
     "dark_08",
-    "normal_01",
-    "normal_02",
     "normal_10",
-    "dragon_01",
-    "dragon_02",
-    "grass_05",
-    "grass_08",
-    "fairy_x11",
-    "fairy_x07",
-    "fairy_x08",
+    "normal_04",
+    "normal_09",
+    "poison_01",
+    "poison_07",
+    "bug_07",
+    "bug_04",
+    "fairy_x03",
     "fairy_x05",
-    "fairy_x09",
+    "fairy_x11",
+    "fairy_x16",
+    "fairy_x06",
     "fairy_x02",
+    "fairy_x08",
+    "fairy_x17",
+    "dark_x05",
     "dark_x11",
-    "dark_x04",
-    "dark_x03",
-    "dark_x17",
-    "dark_x01",
-    "dark_x07",
-    "grass_x05",
-    "grass_x11",
+    "dark_x06",
+    "dark_x08",
+    "dark_x09",
+    "dark_x02",
+    "normal_x11",
+    "normal_x07",
     "fairy_04",
     "fairy_05",
     "dark_05",
     "dark_06",
-    "normal_09",
-    "normal_06",
-    "rock_03",
-    "rock_05",
-    "bug_04",
-    "bug_07",
-    "fairy_x06",
-    "fairy_x16",
-    "fairy_x14",
+    "normal_05",
+    "steel_05",
+    "steel_02",
+    "fairy_x12",
     "fairy_x04",
-    "dark_x12",
-    "dark_x16",
+    "fairy_x07",
+    "fairy_x14",
+    "dark_x17",
     "dark_x15",
+    "dark_x04",
+    "dark_x03",
+    "dark_x16",
     "dark_x10",
-    "poison_x04",
-    "poison_x02"
+    "ground_x13",
+    "ground_x07"
    ],
-   "desc": "にじのふもとに すむ。みたものを しあわせに する。つきのない よるに かりを する。",
+   "desc": "ようせいの泉に すむ。ほしくずを まとって とぶ。くらやみで めが ひかる。",
    "sprite": {
-    "seed": 522482974,
+    "seed": 997310479,
     "plan": "floaty",
     "size": 3,
-    "image": "img/mon/202.webp?v=3",
-    "back": "img/mon/202_b.webp?v=3",
-    "shiny": "img/mon/202_s.webp?v=3",
-    "shinyBack": "img/mon/202_sb.webp?v=3"
+    "image": "img/mon/202.webp?v=4",
+    "back": "img/mon/202_b.webp?v=4",
+    "shiny": "img/mon/202_s.webp?v=4",
+    "shinyBack": "img/mon/202_sb.webp?v=4"
    },
-   "expYield": 36
+   "expYield": 34
   },
   {
    "id": "m203",
-   "no": 203,
+   "no": 188,
    "name": "ミツチ",
    "types": [
     "bug",
     "fairy"
    ],
-   "rarity": 1,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 50,
-    "atk": 59,
-    "def": 51,
-    "spd": 41
+    "hp": 45,
+    "atk": 50,
+    "def": 58,
+    "spd": 48
    },
    "evo": {
     "to": "m204",
-    "level": 18
+    "level": 15
    },
    "stage": 1,
    "learnset": [
@@ -29315,62 +28579,63 @@ window.FM_DATA = {
     "fairy_03",
     "fairy_06",
     "fairy_07",
+    "normal_09",
+    "normal_04",
     "normal_10",
-    "normal_03",
-    "normal_02",
-    "ghost_07",
-    "ghost_04",
-    "ground_01",
-    "ground_02",
-    "bug_x06",
-    "bug_x17",
-    "bug_x07",
-    "bug_x01",
+    "grass_05",
+    "grass_08",
+    "electric_02",
+    "electric_03",
     "bug_x11",
-    "bug_x05",
+    "bug_x07",
+    "bug_x09",
+    "bug_x01",
+    "bug_x04",
     "bug_x03",
-    "fairy_x09",
+    "bug_x06",
+    "bug_x02",
     "fairy_x03",
-    "fairy_x17",
-    "fairy_x11",
     "fairy_x01",
+    "fairy_x17",
     "fairy_x06",
     "fairy_x04",
     "fairy_x16",
-    "normal_x03",
-    "normal_x02"
+    "fairy_x07",
+    "fairy_x10",
+    "dragon_x16",
+    "dragon_x03"
    ],
-   "desc": "はなばたけに すむ。じゅえきを もとめて あつまる。ほしくずを まとって とぶ。",
+   "desc": "じゅえきのでる木に すむ。じゅえきを もとめて あつまる。みたものを しあわせに する。",
    "sprite": {
-    "seed": 102166649,
-    "plan": "bug",
+    "seed": 129144958,
+    "plan": "blob",
     "size": 1,
-    "image": "img/mon/203.webp?v=3",
-    "back": "img/mon/203_b.webp?v=3",
-    "shiny": "img/mon/203_s.webp?v=3",
-    "shinyBack": "img/mon/203_sb.webp?v=3"
+    "image": "img/mon/203.webp?v=4",
+    "back": "img/mon/203_b.webp?v=4",
+    "shiny": "img/mon/203_s.webp?v=4",
+    "shinyBack": "img/mon/203_sb.webp?v=4"
    },
    "expYield": 20
   },
   {
    "id": "m204",
-   "no": 204,
+   "no": 189,
    "name": "ミツラ",
    "types": [
     "bug",
     "fairy"
    ],
-   "rarity": 2,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 73,
-    "atk": 84,
-    "def": 68,
-    "spd": 59
+    "hp": 59,
+    "atk": 68,
+    "def": 76,
+    "spd": 66
    },
    "evo": {
     "to": "m205",
-    "level": 30
+    "level": 34
    },
    "stage": 2,
    "learnset": [
@@ -29385,70 +28650,73 @@ window.FM_DATA = {
     "fairy_03",
     "fairy_06",
     "fairy_07",
+    "normal_09",
+    "normal_04",
     "normal_10",
-    "normal_03",
-    "normal_02",
-    "ghost_07",
-    "ghost_04",
-    "ground_01",
-    "ground_02",
-    "bug_x06",
-    "bug_x17",
-    "bug_x07",
-    "bug_x01",
+    "grass_05",
+    "grass_08",
+    "electric_02",
+    "electric_03",
     "bug_x11",
-    "bug_x05",
+    "bug_x07",
+    "bug_x09",
+    "bug_x01",
+    "bug_x04",
     "bug_x03",
-    "fairy_x09",
+    "bug_x06",
+    "bug_x02",
     "fairy_x03",
-    "fairy_x17",
-    "fairy_x11",
     "fairy_x01",
+    "fairy_x17",
     "fairy_x06",
     "fairy_x04",
     "fairy_x16",
-    "normal_x03",
-    "normal_x02",
+    "fairy_x07",
+    "fairy_x10",
+    "dragon_x16",
+    "dragon_x03",
     "bug_05",
     "fairy_04",
-    "normal_06",
     "normal_08",
-    "psychic_07",
-    "psychic_08",
-    "bug_x04",
-    "bug_x12",
-    "bug_x13",
-    "fairy_x08",
-    "ground_x04",
-    "ground_x05"
+    "normal_05",
+    "rock_05",
+    "rock_02",
+    "bug_x17",
+    "bug_x05",
+    "bug_x10",
+    "bug_x16",
+    "fairy_x05",
+    "fairy_x11",
+    "fighting_x09",
+    "fighting_x06"
    ],
-   "desc": "はなばたけに すむ。じゅえきを もとめて あつまる。あまい かおりで ひとを いやす。",
+   "desc": "はなばたけに すむ。なんども だっぴを くりかえす。みたものを しあわせに する。",
    "sprite": {
-    "seed": 102166649,
-    "plan": "bug",
+    "seed": 129144958,
+    "plan": "blob",
     "size": 2,
-    "image": "img/mon/204.webp?v=3",
-    "back": "img/mon/204_b.webp?v=3",
-    "shiny": "img/mon/204_s.webp?v=3",
-    "shinyBack": "img/mon/204_sb.webp?v=3"
+    "image": "img/mon/204.webp?v=4",
+    "back": "img/mon/204_b.webp?v=4",
+    "shiny": "img/mon/204_s.webp?v=4",
+    "shinyBack": "img/mon/204_sb.webp?v=4"
    },
-   "expYield": 28
+   "expYield": 27
   },
   {
    "id": "m205",
-   "no": 205,
+   "no": 190,
    "name": "ミツリオン",
    "types": [
     "bug",
     "fairy"
    ],
-   "rarity": 3,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 88,
-    "atk": 106,
-    "def": 88,
-    "spd": 74
+    "hp": 81,
+    "atk": 92,
+    "def": 107,
+    "spd": 83
    },
    "evo": null,
    "stage": 3,
@@ -29464,90 +28732,92 @@ window.FM_DATA = {
     "fairy_03",
     "fairy_06",
     "fairy_07",
+    "normal_09",
+    "normal_04",
     "normal_10",
-    "normal_03",
-    "normal_02",
-    "ghost_07",
-    "ghost_04",
-    "ground_01",
-    "ground_02",
-    "bug_x06",
-    "bug_x17",
-    "bug_x07",
-    "bug_x01",
+    "grass_05",
+    "grass_08",
+    "electric_02",
+    "electric_03",
     "bug_x11",
-    "bug_x05",
+    "bug_x07",
+    "bug_x09",
+    "bug_x01",
+    "bug_x04",
     "bug_x03",
-    "fairy_x09",
+    "bug_x06",
+    "bug_x02",
     "fairy_x03",
-    "fairy_x17",
-    "fairy_x11",
     "fairy_x01",
+    "fairy_x17",
     "fairy_x06",
     "fairy_x04",
     "fairy_x16",
-    "normal_x03",
-    "normal_x02",
+    "fairy_x07",
+    "fairy_x10",
+    "dragon_x16",
+    "dragon_x03",
     "bug_05",
     "fairy_04",
-    "normal_06",
     "normal_08",
-    "psychic_07",
-    "psychic_08",
-    "bug_x04",
-    "bug_x12",
-    "bug_x13",
-    "fairy_x08",
-    "ground_x04",
-    "ground_x05",
+    "normal_05",
+    "rock_05",
+    "rock_02",
+    "bug_x17",
+    "bug_x05",
+    "bug_x10",
+    "bug_x16",
+    "fairy_x05",
+    "fairy_x11",
+    "fighting_x09",
+    "fighting_x06",
     "bug_06",
     "fairy_05",
-    "normal_05",
-    "normal_04",
+    "normal_03",
     "normal_01",
-    "water_05",
-    "water_03",
-    "grass_01",
-    "grass_05",
-    "bug_x09",
-    "bug_x02",
-    "bug_x10",
-    "fairy_x14",
-    "fairy_x02",
-    "ground_x17",
-    "ground_x01"
+    "ground_01",
+    "ground_05",
+    "steel_03",
+    "steel_04",
+    "bug_x12",
+    "bug_x15",
+    "fairy_x09",
+    "fairy_x12",
+    "fairy_x13",
+    "grass_x11",
+    "grass_x13"
    ],
-   "desc": "じゅえきのでる木に すむ。ちいさな はねで すばやく とぶ。つきの ひかりを あびて おどる。",
+   "desc": "じゅえきのでる木に すむ。なんども だっぴを くりかえす。みたものを しあわせに する。",
    "sprite": {
-    "seed": 102166649,
-    "plan": "bug",
+    "seed": 129144958,
+    "plan": "blob",
     "size": 3,
-    "image": "img/mon/205.webp?v=3",
-    "back": "img/mon/205_b.webp?v=3",
-    "shiny": "img/mon/205_s.webp?v=3",
-    "shinyBack": "img/mon/205_sb.webp?v=3"
+    "image": "img/mon/205.webp?v=4",
+    "back": "img/mon/205_b.webp?v=4",
+    "shiny": "img/mon/205_s.webp?v=4",
+    "shinyBack": "img/mon/205_sb.webp?v=4"
    },
    "expYield": 36
   },
   {
    "id": "m206",
-   "no": 206,
+   "no": 191,
    "name": "コハチ",
    "types": [
     "rock",
     "bug"
    ],
-   "rarity": 2,
+   "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 47,
-    "atk": 47,
-    "def": 73,
-    "spd": 34
+    "hp": 48,
+    "atk": 52,
+    "def": 59,
+    "spd": 32
    },
    "evo": {
     "to": "m207",
-    "level": 14
+    "level": 17
    },
    "stage": 1,
    "learnset": [
@@ -29562,58 +28832,55 @@ window.FM_DATA = {
     "bug_04",
     "bug_07",
     "bug_08",
-    "normal_04",
-    "normal_01",
-    "normal_02",
-    "steel_02",
-    "steel_04",
-    "water_02",
-    "water_01",
-    "psychic_04",
-    "psychic_07",
-    "rock_x01",
-    "rock_x07",
+    "normal_03",
+    "normal_05",
+    "normal_08",
+    "fighting_03",
+    "fighting_08",
+    "dragon_07",
+    "dragon_03",
+    "rock_x08",
     "rock_x02",
-    "rock_x06",
-    "rock_x11",
-    "bug_x01",
-    "bug_x09",
-    "bug_x03",
+    "rock_x03",
+    "rock_x04",
+    "rock_x09",
     "bug_x05",
-    "bug_x06",
     "bug_x10",
-    "bug_x07",
+    "bug_x03",
+    "bug_x17",
     "bug_x04",
-    "electric_x17",
-    "electric_x04"
+    "bug_x06",
+    "bug_x08",
+    "normal_x03",
+    "normal_x10"
    ],
-   "desc": "どうくつに すむ。なんぜんねんも ねむっていた。かたい からで みを まもる。",
+   "desc": "いせきに すむ。ぶつかると いしの かけらが とびちる。なんども だっぴを くりかえす。",
    "sprite": {
-    "seed": 2021914481,
+    "seed": 2144407451,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/206.webp?v=3",
-    "back": "img/mon/206_b.webp?v=3",
-    "shiny": "img/mon/206_s.webp?v=3",
-    "shinyBack": "img/mon/206_sb.webp?v=3"
+    "image": "img/mon/206.webp?v=4",
+    "back": "img/mon/206_b.webp?v=4",
+    "shiny": "img/mon/206_s.webp?v=4",
+    "shinyBack": "img/mon/206_sb.webp?v=4"
    },
-   "expYield": 20
+   "expYield": 19
   },
   {
    "id": "m207",
-   "no": 207,
+   "no": 192,
    "name": "コハラ",
    "types": [
     "rock",
     "bug"
    ],
-   "rarity": 3,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 62,
-    "atk": 62,
-    "def": 104,
-    "spd": 47
+    "hp": 68,
+    "atk": 71,
+    "def": 85,
+    "spd": 45
    },
    "evo": {
     "to": "m208",
@@ -29632,76 +28899,72 @@ window.FM_DATA = {
     "bug_04",
     "bug_07",
     "bug_08",
-    "normal_04",
-    "normal_01",
-    "normal_02",
-    "steel_02",
-    "steel_04",
-    "water_02",
-    "water_01",
-    "psychic_04",
-    "psychic_07",
-    "rock_x01",
-    "rock_x07",
+    "normal_03",
+    "normal_05",
+    "normal_08",
+    "fighting_03",
+    "fighting_08",
+    "dragon_07",
+    "dragon_03",
+    "rock_x08",
     "rock_x02",
-    "rock_x06",
-    "rock_x11",
-    "bug_x01",
-    "bug_x09",
-    "bug_x03",
+    "rock_x03",
+    "rock_x04",
+    "rock_x09",
     "bug_x05",
-    "bug_x06",
     "bug_x10",
-    "bug_x07",
+    "bug_x03",
+    "bug_x17",
     "bug_x04",
-    "electric_x17",
-    "electric_x04",
+    "bug_x06",
+    "bug_x08",
+    "normal_x03",
+    "normal_x10",
     "rock_04",
     "bug_05",
-    "normal_03",
-    "normal_10",
     "normal_09",
-    "electric_08",
-    "electric_05",
-    "fire_04",
-    "fire_02",
-    "flying_07",
-    "flying_01",
-    "rock_x05",
-    "rock_x04",
+    "normal_02",
+    "water_07",
+    "water_04",
+    "steel_01",
+    "steel_03",
     "rock_x17",
+    "rock_x13",
+    "rock_x16",
+    "rock_x01",
+    "rock_x07",
     "bug_x13",
-    "bug_x17",
-    "dark_x11",
-    "dark_x03"
+    "bug_x16",
+    "grass_x12",
+    "grass_x11"
    ],
-   "desc": "いせきに すむ。なんぜんねんも ねむっていた。ちいさな はねで すばやく とぶ。",
+   "desc": "がけに すむ。いわを たべて おおきくなる。かたい からで みを まもる。",
    "sprite": {
-    "seed": 2021914481,
+    "seed": 2144407451,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/207.webp?v=3",
-    "back": "img/mon/207_b.webp?v=3",
-    "shiny": "img/mon/207_s.webp?v=3",
-    "shinyBack": "img/mon/207_sb.webp?v=3"
+    "image": "img/mon/207.webp?v=4",
+    "back": "img/mon/207_b.webp?v=4",
+    "shiny": "img/mon/207_s.webp?v=4",
+    "shinyBack": "img/mon/207_sb.webp?v=4"
    },
-   "expYield": 28
+   "expYield": 27
   },
   {
    "id": "m208",
-   "no": 208,
+   "no": 193,
    "name": "コハリオン",
    "types": [
     "rock",
     "bug"
    ],
-   "rarity": 4,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 86,
-    "atk": 80,
-    "def": 132,
-    "spd": 64
+    "hp": 82,
+    "atk": 89,
+    "def": 101,
+    "spd": 57
    },
    "evo": null,
    "stage": 3,
@@ -29717,95 +28980,89 @@ window.FM_DATA = {
     "bug_04",
     "bug_07",
     "bug_08",
-    "normal_04",
-    "normal_01",
-    "normal_02",
-    "steel_02",
-    "steel_04",
-    "water_02",
-    "water_01",
-    "psychic_04",
-    "psychic_07",
-    "rock_x01",
-    "rock_x07",
+    "normal_03",
+    "normal_05",
+    "normal_08",
+    "fighting_03",
+    "fighting_08",
+    "dragon_07",
+    "dragon_03",
+    "rock_x08",
     "rock_x02",
-    "rock_x06",
-    "rock_x11",
-    "bug_x01",
-    "bug_x09",
-    "bug_x03",
+    "rock_x03",
+    "rock_x04",
+    "rock_x09",
     "bug_x05",
-    "bug_x06",
     "bug_x10",
-    "bug_x07",
+    "bug_x03",
+    "bug_x17",
     "bug_x04",
-    "electric_x17",
-    "electric_x04",
+    "bug_x06",
+    "bug_x08",
+    "normal_x03",
+    "normal_x10",
     "rock_04",
     "bug_05",
-    "normal_03",
-    "normal_10",
     "normal_09",
-    "electric_08",
-    "electric_05",
-    "fire_04",
-    "fire_02",
-    "flying_07",
-    "flying_01",
-    "rock_x05",
-    "rock_x04",
+    "normal_02",
+    "water_07",
+    "water_04",
+    "steel_01",
+    "steel_03",
     "rock_x17",
+    "rock_x13",
+    "rock_x16",
+    "rock_x01",
+    "rock_x07",
     "bug_x13",
-    "bug_x17",
-    "dark_x11",
-    "dark_x03",
+    "bug_x16",
+    "grass_x12",
+    "grass_x11",
     "rock_06",
     "bug_06",
     "normal_06",
-    "electric_02",
-    "electric_01",
-    "ghost_08",
+    "dragon_02",
+    "dragon_04",
     "ghost_05",
+    "ghost_04",
     "rock_x14",
-    "rock_x13",
-    "bug_x16",
-    "bug_x15",
+    "rock_x05",
+    "rock_x06",
     "bug_x11",
-    "bug_x12",
-    "poison_x01",
-    "poison_x07"
+    "water_x07",
+    "water_x03"
    ],
-   "desc": "いわやまに すむ。ぶつかると いしの かけらが とびちる。じゅえきを もとめて あつまる。",
+   "desc": "がけに すむ。ぶつかると いしの かけらが とびちる。かたい からで みを まもる。",
    "sprite": {
-    "seed": 2021914481,
+    "seed": 2144407451,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/208.webp?v=3",
-    "back": "img/mon/208_b.webp?v=3",
-    "shiny": "img/mon/208_s.webp?v=3",
-    "shinyBack": "img/mon/208_sb.webp?v=3"
+    "image": "img/mon/208.webp?v=4",
+    "back": "img/mon/208_b.webp?v=4",
+    "shiny": "img/mon/208_s.webp?v=4",
+    "shinyBack": "img/mon/208_sb.webp?v=4"
    },
-   "expYield": 36
+   "expYield": 33
   },
   {
    "id": "m209",
-   "no": 209,
+   "no": 194,
    "name": "カイチ",
    "types": [
     "water",
     "steel"
    ],
-   "rarity": 3,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 49,
-    "atk": 50,
-    "def": 58,
-    "spd": 41
+    "hp": 46,
+    "atk": 52,
+    "def": 60,
+    "spd": 35
    },
    "evo": {
     "to": "m210",
-    "level": 14
+    "level": 18
    },
    "stage": 1,
    "learnset": [
@@ -29820,61 +29077,61 @@ window.FM_DATA = {
     "steel_03",
     "steel_04",
     "steel_07",
-    "normal_09",
-    "normal_05",
+    "normal_01",
     "normal_10",
-    "dark_03",
-    "dark_04",
-    "rock_01",
-    "rock_02",
-    "water_x07",
+    "normal_09",
+    "fairy_02",
+    "fairy_01",
+    "flying_07",
+    "flying_04",
+    "fire_01",
+    "fire_02",
+    "water_x09",
     "water_x04",
     "water_x02",
-    "water_x03",
-    "water_x10",
-    "water_x01",
+    "water_x11",
     "water_x16",
-    "steel_x01",
     "steel_x03",
-    "steel_x06",
-    "steel_x17",
+    "steel_x02",
     "steel_x10",
-    "steel_x04",
-    "steel_x08",
-    "poison_x01",
-    "poison_x08"
+    "steel_x16",
+    "steel_x07",
+    "steel_x17",
+    "steel_x06",
+    "ghost_x08",
+    "ghost_x05"
    ],
-   "desc": "うみべに すむ。みずを はじく つやつやの ひふ。さびないように ていれを かかさない。",
+   "desc": "きよらかな川に すむ。ひとばんで みずうみを ひとまわり およぐ。ギアの おとで きもちを つたえる。",
    "sprite": {
-    "seed": 1851820086,
-    "plan": "serpent",
+    "seed": 53614740,
+    "plan": "blob",
     "size": 1,
-    "image": "img/mon/209.webp?v=3",
-    "back": "img/mon/209_b.webp?v=3",
-    "shiny": "img/mon/209_s.webp?v=3",
-    "shinyBack": "img/mon/209_sb.webp?v=3"
+    "image": "img/mon/209.webp?v=4",
+    "back": "img/mon/209_b.webp?v=4",
+    "shiny": "img/mon/209_s.webp?v=4",
+    "shinyBack": "img/mon/209_sb.webp?v=4"
    },
-   "expYield": 20
+   "expYield": 19
   },
   {
    "id": "m210",
-   "no": 210,
+   "no": 195,
    "name": "カイラ",
    "types": [
     "water",
     "steel"
    ],
-   "rarity": 4,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 70,
-    "atk": 69,
-    "def": 79,
-    "spd": 58
+    "hp": 65,
+    "atk": 75,
+    "def": 87,
+    "spd": 50
    },
    "evo": {
     "to": "m211",
-    "level": 31
+    "level": 30
    },
    "stage": 2,
    "learnset": [
@@ -29889,73 +29146,70 @@ window.FM_DATA = {
     "steel_03",
     "steel_04",
     "steel_07",
-    "normal_09",
-    "normal_05",
+    "normal_01",
     "normal_10",
-    "dark_03",
-    "dark_04",
-    "rock_01",
-    "rock_02",
-    "water_x07",
+    "normal_09",
+    "fairy_02",
+    "fairy_01",
+    "flying_07",
+    "flying_04",
+    "fire_01",
+    "fire_02",
+    "water_x09",
     "water_x04",
     "water_x02",
-    "water_x03",
-    "water_x10",
-    "water_x01",
+    "water_x11",
     "water_x16",
-    "steel_x01",
     "steel_x03",
-    "steel_x06",
-    "steel_x17",
+    "steel_x02",
     "steel_x10",
-    "steel_x04",
-    "steel_x08",
-    "poison_x01",
-    "poison_x08",
+    "steel_x16",
+    "steel_x07",
+    "steel_x17",
+    "steel_x06",
+    "ghost_x08",
+    "ghost_x05",
     "water_04",
     "steel_05",
-    "normal_06",
-    "normal_04",
-    "normal_03",
-    "ground_02",
-    "ground_07",
-    "fairy_07",
-    "fairy_01",
-    "water_x06",
-    "water_x05",
-    "steel_x05",
-    "steel_x16",
-    "steel_x02",
-    "fire_x10",
-    "fire_x13"
+    "normal_02",
+    "psychic_02",
+    "psychic_03",
+    "water_x12",
+    "water_x03",
+    "steel_x09",
+    "steel_x11",
+    "steel_x01",
+    "steel_x12",
+    "electric_x05",
+    "electric_x11"
    ],
-   "desc": "いずみの底に すむ。くちから すいてきを とばして えものを とる。じしゃくに すいよせられる。",
+   "desc": "きよらかな川に すむ。ひとばんで みずうみを ひとまわり およぐ。ギアの おとで きもちを つたえる。",
    "sprite": {
-    "seed": 1851820086,
-    "plan": "serpent",
+    "seed": 53614740,
+    "plan": "blob",
     "size": 2,
-    "image": "img/mon/210.webp?v=3",
-    "back": "img/mon/210_b.webp?v=3",
-    "shiny": "img/mon/210_s.webp?v=3",
-    "shinyBack": "img/mon/210_sb.webp?v=3"
+    "image": "img/mon/210.webp?v=4",
+    "back": "img/mon/210_b.webp?v=4",
+    "shiny": "img/mon/210_s.webp?v=4",
+    "shinyBack": "img/mon/210_sb.webp?v=4"
    },
    "expYield": 28
   },
   {
    "id": "m211",
-   "no": 211,
+   "no": 196,
    "name": "カイリオン",
    "types": [
     "water",
     "steel"
    ],
-   "rarity": 5,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 91,
-    "atk": 86,
-    "def": 101,
-    "spd": 75
+    "hp": 84,
+    "atk": 94,
+    "def": 103,
+    "spd": 61
    },
    "evo": null,
    "stage": 3,
@@ -29971,92 +29225,88 @@ window.FM_DATA = {
     "steel_03",
     "steel_04",
     "steel_07",
-    "normal_09",
-    "normal_05",
+    "normal_01",
     "normal_10",
-    "dark_03",
-    "dark_04",
-    "rock_01",
-    "rock_02",
-    "water_x07",
+    "normal_09",
+    "fairy_02",
+    "fairy_01",
+    "flying_07",
+    "flying_04",
+    "fire_01",
+    "fire_02",
+    "water_x09",
     "water_x04",
     "water_x02",
-    "water_x03",
-    "water_x10",
-    "water_x01",
+    "water_x11",
     "water_x16",
-    "steel_x01",
     "steel_x03",
-    "steel_x06",
-    "steel_x17",
+    "steel_x02",
     "steel_x10",
-    "steel_x04",
-    "steel_x08",
-    "poison_x01",
-    "poison_x08",
+    "steel_x16",
+    "steel_x07",
+    "steel_x17",
+    "steel_x06",
+    "ghost_x08",
+    "ghost_x05",
     "water_04",
     "steel_05",
-    "normal_06",
-    "normal_04",
-    "normal_03",
-    "ground_02",
-    "ground_07",
-    "fairy_07",
-    "fairy_01",
-    "water_x06",
-    "water_x05",
-    "steel_x05",
-    "steel_x16",
-    "steel_x02",
-    "fire_x10",
-    "fire_x13",
+    "normal_02",
+    "psychic_02",
+    "psychic_03",
+    "water_x12",
+    "water_x03",
+    "steel_x09",
+    "steel_x11",
+    "steel_x01",
+    "steel_x12",
+    "electric_x05",
+    "electric_x11",
     "water_06",
     "steel_06",
-    "normal_08",
-    "fighting_08",
-    "fighting_03",
-    "ground_03",
-    "ground_04",
-    "water_x13",
+    "normal_05",
+    "dragon_04",
+    "dragon_05",
+    "dark_05",
+    "dark_02",
+    "water_x07",
+    "water_x06",
     "water_x14",
-    "water_x11",
-    "steel_x14",
-    "steel_x12",
-    "steel_x07",
-    "poison_x11",
-    "poison_x05"
+    "steel_x04",
+    "steel_x15",
+    "ground_x04",
+    "ground_x02"
    ],
-   "desc": "いずみの底に すむ。あめの ひは とても きげんが いい。じしゃくに すいよせられる。",
+   "desc": "みずうみに すむ。みずを はじく つやつやの ひふ。ギアの おとで きもちを つたえる。",
    "sprite": {
-    "seed": 1851820086,
-    "plan": "serpent",
+    "seed": 53614740,
+    "plan": "blob",
     "size": 3,
-    "image": "img/mon/211.webp?v=3",
-    "back": "img/mon/211_b.webp?v=3",
-    "shiny": "img/mon/211_s.webp?v=3",
-    "shinyBack": "img/mon/211_sb.webp?v=3"
+    "image": "img/mon/211.webp?v=4",
+    "back": "img/mon/211_b.webp?v=4",
+    "shiny": "img/mon/211_s.webp?v=4",
+    "shinyBack": "img/mon/211_sb.webp?v=4"
    },
-   "expYield": 35
+   "expYield": 34
   },
   {
    "id": "m212",
-   "no": 212,
+   "no": 197,
    "name": "キリチ",
    "types": [
     "ghost",
     "flying"
    ],
-   "rarity": 2,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 49,
-    "atk": 63,
-    "def": 51,
-    "spd": 48
+    "hp": 41,
+    "atk": 55,
+    "def": 47,
+    "spd": 62
    },
    "evo": {
     "to": "m213",
-    "level": 14
+    "level": 15
    },
    "stage": 1,
    "learnset": [
@@ -30072,59 +29322,61 @@ window.FM_DATA = {
     "flying_04",
     "flying_07",
     "normal_05",
-    "normal_04",
-    "normal_10",
-    "ice_02",
-    "ice_04",
-    "fire_09",
-    "fire_08",
+    "normal_03",
+    "normal_08",
+    "water_01",
+    "water_08",
+    "psychic_03",
+    "psychic_02",
+    "ghost_x06",
+    "ghost_x17",
+    "ghost_x07",
     "ghost_x01",
-    "ghost_x03",
+    "ghost_x16",
     "ghost_x09",
-    "ghost_x02",
-    "ghost_x05",
-    "ghost_x10",
-    "flying_x02",
+    "ghost_x11",
+    "flying_x09",
+    "flying_x03",
     "flying_x16",
+    "flying_x10",
     "flying_x01",
     "flying_x06",
-    "flying_x07",
-    "flying_x04",
     "flying_x11",
-    "grass_x05",
-    "grass_x03"
+    "flying_x04",
+    "rock_x01",
+    "rock_x03"
    ],
-   "desc": "ぼちに すむ。ふしぎな わらいごえが きこえる。かぜを よんで そらを まう。",
+   "desc": "ぼちに すむ。さわろうとすると すりぬける。かぜを よんで そらを まう。",
    "sprite": {
-    "seed": 489534177,
-    "plan": "blob",
+    "seed": 1849646317,
+    "plan": "floaty",
     "size": 1,
-    "image": "img/mon/212.webp?v=3",
-    "back": "img/mon/212_b.webp?v=3",
-    "shiny": "img/mon/212_s.webp?v=3",
-    "shinyBack": "img/mon/212_sb.webp?v=3"
+    "image": "img/mon/212.webp?v=4",
+    "back": "img/mon/212_b.webp?v=4",
+    "shiny": "img/mon/212_s.webp?v=4",
+    "shinyBack": "img/mon/212_sb.webp?v=4"
    },
-   "expYield": 21
+   "expYield": 20
   },
   {
    "id": "m213",
-   "no": 213,
+   "no": 198,
    "name": "キリラ",
    "types": [
     "ghost",
     "flying"
    ],
-   "rarity": 3,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 65,
-    "atk": 86,
-    "def": 72,
-    "spd": 65
+    "hp": 60,
+    "atk": 74,
+    "def": 62,
+    "spd": 83
    },
    "evo": {
     "to": "m214",
-    "level": 30
+    "level": 36
    },
    "stage": 2,
    "learnset": [
@@ -30140,71 +29392,74 @@ window.FM_DATA = {
     "flying_04",
     "flying_07",
     "normal_05",
-    "normal_04",
-    "normal_10",
-    "ice_02",
-    "ice_04",
-    "fire_09",
-    "fire_08",
-    "ghost_x01",
-    "ghost_x03",
-    "ghost_x09",
-    "ghost_x02",
-    "ghost_x05",
-    "ghost_x10",
-    "flying_x02",
-    "flying_x16",
-    "flying_x01",
-    "flying_x06",
-    "flying_x07",
-    "flying_x04",
-    "flying_x11",
-    "grass_x05",
-    "grass_x03",
-    "ghost_05",
-    "flying_05",
-    "normal_06",
+    "normal_03",
     "normal_08",
-    "fire_05",
-    "steel_07",
-    "steel_03",
-    "ghost_x17",
-    "ghost_x11",
+    "water_01",
+    "water_08",
+    "psychic_03",
+    "psychic_02",
     "ghost_x06",
+    "ghost_x17",
     "ghost_x07",
-    "flying_x13",
+    "ghost_x01",
+    "ghost_x16",
+    "ghost_x09",
+    "ghost_x11",
     "flying_x09",
     "flying_x03",
-    "poison_x04",
-    "poison_x13"
+    "flying_x16",
+    "flying_x10",
+    "flying_x01",
+    "flying_x06",
+    "flying_x11",
+    "flying_x04",
+    "rock_x01",
+    "rock_x03",
+    "ghost_05",
+    "flying_05",
+    "normal_04",
+    "normal_01",
+    "water_05",
+    "water_02",
+    "poison_01",
+    "poison_02",
+    "ghost_x04",
+    "ghost_x03",
+    "ghost_x05",
+    "flying_x05",
+    "flying_x02",
+    "flying_x08",
+    "flying_x17",
+    "poison_x05",
+    "poison_x10"
    ],
-   "desc": "よるの遺跡に すむ。ふしぎな わらいごえが きこえる。はねの おとが ここちよい。",
+   "desc": "よるの遺跡に すむ。さわろうとすると すりぬける。たかい ところから えものを さがす。",
    "sprite": {
-    "seed": 489534177,
-    "plan": "blob",
+    "seed": 1849646317,
+    "plan": "floaty",
     "size": 2,
-    "image": "img/mon/213.webp?v=3",
-    "back": "img/mon/213_b.webp?v=3",
-    "shiny": "img/mon/213_s.webp?v=3",
-    "shinyBack": "img/mon/213_sb.webp?v=3"
+    "image": "img/mon/213.webp?v=4",
+    "back": "img/mon/213_b.webp?v=4",
+    "shiny": "img/mon/213_s.webp?v=4",
+    "shinyBack": "img/mon/213_sb.webp?v=4"
    },
-   "expYield": 29
+   "expYield": 28
   },
   {
    "id": "m214",
-   "no": 214,
+   "no": 199,
    "name": "キリリオン",
    "types": [
     "ghost",
     "flying"
    ],
-   "rarity": 4,
+   "rarity": 5,
    "legendary": false,
    "base": {
-    "hp": 83,
-    "atk": 113,
-    "def": 92,
-    "spd": 83
+    "hp": 73,
+    "atk": 99,
+    "def": 82,
+    "spd": 111
    },
    "evo": null,
    "stage": 3,
@@ -30221,89 +29476,88 @@ window.FM_DATA = {
     "flying_04",
     "flying_07",
     "normal_05",
-    "normal_04",
-    "normal_10",
-    "ice_02",
-    "ice_04",
-    "fire_09",
-    "fire_08",
-    "ghost_x01",
-    "ghost_x03",
-    "ghost_x09",
-    "ghost_x02",
-    "ghost_x05",
-    "ghost_x10",
-    "flying_x02",
-    "flying_x16",
-    "flying_x01",
-    "flying_x06",
-    "flying_x07",
-    "flying_x04",
-    "flying_x11",
-    "grass_x05",
-    "grass_x03",
-    "ghost_05",
-    "flying_05",
-    "normal_06",
+    "normal_03",
     "normal_08",
-    "fire_05",
-    "steel_07",
-    "steel_03",
-    "ghost_x17",
-    "ghost_x11",
+    "water_01",
+    "water_08",
+    "psychic_03",
+    "psychic_02",
     "ghost_x06",
+    "ghost_x17",
     "ghost_x07",
-    "flying_x13",
+    "ghost_x01",
+    "ghost_x16",
+    "ghost_x09",
+    "ghost_x11",
     "flying_x09",
     "flying_x03",
-    "poison_x04",
-    "poison_x13",
+    "flying_x16",
+    "flying_x10",
+    "flying_x01",
+    "flying_x06",
+    "flying_x11",
+    "flying_x04",
+    "rock_x01",
+    "rock_x03",
+    "ghost_05",
+    "flying_05",
+    "normal_04",
+    "normal_01",
+    "water_05",
+    "water_02",
+    "poison_01",
+    "poison_02",
+    "ghost_x04",
+    "ghost_x03",
+    "ghost_x05",
+    "flying_x05",
+    "flying_x02",
+    "flying_x08",
+    "flying_x17",
+    "poison_x05",
+    "poison_x10",
     "ghost_06",
     "flying_06",
-    "normal_09",
-    "normal_01",
-    "ice_01",
-    "ground_03",
-    "ground_07",
-    "ghost_x16",
-    "ghost_x13",
-    "ghost_x04",
-    "flying_x15",
-    "flying_x08",
-    "fighting_x04",
-    "fighting_x08"
+    "normal_02",
+    "grass_02",
+    "grass_08",
+    "ghost_x02",
+    "ghost_x10",
+    "flying_x14",
+    "ground_x17",
+    "ground_x01"
    ],
-   "desc": "ぼちに すむ。うしろに たっていても きづかない。わたりの きせつに なると むれを つくる。",
+   "desc": "ぼちに すむ。ふしぎな わらいごえが きこえる。わたりの きせつに なると むれを つくる。",
    "sprite": {
-    "seed": 489534177,
-    "plan": "blob",
+    "seed": 1849646317,
+    "plan": "floaty",
     "size": 3,
-    "image": "img/mon/214.webp?v=3",
-    "back": "img/mon/214_b.webp?v=3",
-    "shiny": "img/mon/214_s.webp?v=3",
-    "shinyBack": "img/mon/214_sb.webp?v=3"
+    "image": "img/mon/214.webp?v=4",
+    "back": "img/mon/214_b.webp?v=4",
+    "shiny": "img/mon/214_s.webp?v=4",
+    "shinyBack": "img/mon/214_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 36
   },
   {
    "id": "m215",
-   "no": 215,
+   "no": 200,
    "name": "ボルチ",
    "types": [
     "electric",
     "rock"
    ],
-   "rarity": 3,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 43,
-    "atk": 54,
-    "def": 60,
-    "spd": 57
+    "hp": 58,
+    "atk": 49,
+    "def": 47,
+    "spd": 54
    },
    "evo": {
     "to": "m216",
-    "level": 15
+    "level": 18
    },
    "stage": 1,
    "learnset": [
@@ -30318,60 +29572,62 @@ window.FM_DATA = {
     "rock_03",
     "rock_05",
     "rock_07",
-    "normal_02",
-    "normal_04",
+    "normal_10",
     "normal_09",
+    "normal_08",
+    "dragon_03",
+    "dragon_07",
     "bug_04",
-    "bug_08",
-    "water_01",
-    "water_02",
-    "electric_x09",
-    "electric_x16",
-    "electric_x05",
-    "electric_x03",
-    "electric_x02",
-    "electric_x11",
+    "bug_03",
+    "poison_06",
+    "poison_01",
+    "electric_x01",
     "electric_x07",
-    "electric_x04",
+    "electric_x02",
+    "electric_x06",
+    "electric_x11",
     "rock_x01",
+    "rock_x09",
+    "rock_x03",
     "rock_x05",
+    "rock_x06",
+    "rock_x16",
     "rock_x07",
-    "rock_x04",
-    "rock_x10",
-    "fighting_x01",
-    "fighting_x05"
+    "rock_x11",
+    "dragon_x03",
+    "dragon_x04"
    ],
-   "desc": "ネオン街に すむ。ほおぶくろに でんきを ためる。ぶつかると いしの かけらが とびちる。",
+   "desc": "ネオン街に すむ。かみなりの よるは おおはしゃぎ。いわを たべて おおきくなる。",
    "sprite": {
-    "seed": 348551869,
-    "plan": "blob",
+    "seed": 75930800,
+    "plan": "quad",
     "size": 1,
-    "image": "img/mon/215.webp?v=3",
-    "back": "img/mon/215_b.webp?v=3",
-    "shiny": "img/mon/215_s.webp?v=3",
-    "shinyBack": "img/mon/215_sb.webp?v=3"
+    "image": "img/mon/215.webp?v=4",
+    "back": "img/mon/215_b.webp?v=4",
+    "shiny": "img/mon/215_s.webp?v=4",
+    "shinyBack": "img/mon/215_sb.webp?v=4"
    },
    "expYield": 21
   },
   {
    "id": "m216",
-   "no": 216,
+   "no": 201,
    "name": "ボルラ",
    "types": [
     "electric",
     "rock"
    ],
-   "rarity": 4,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 59,
-    "atk": 76,
-    "def": 86,
-    "spd": 77
+    "hp": 77,
+    "atk": 68,
+    "def": 68,
+    "spd": 75
    },
    "evo": {
     "to": "m217",
-    "level": 33
+    "level": 35
    },
    "stage": 2,
    "learnset": [
@@ -30386,78 +29642,74 @@ window.FM_DATA = {
     "rock_03",
     "rock_05",
     "rock_07",
-    "normal_02",
-    "normal_04",
+    "normal_10",
     "normal_09",
+    "normal_08",
+    "dragon_03",
+    "dragon_07",
     "bug_04",
-    "bug_08",
-    "water_01",
-    "water_02",
-    "electric_x09",
-    "electric_x16",
-    "electric_x05",
-    "electric_x03",
-    "electric_x02",
-    "electric_x11",
+    "bug_03",
+    "poison_06",
+    "poison_01",
+    "electric_x01",
     "electric_x07",
-    "electric_x04",
+    "electric_x02",
+    "electric_x06",
+    "electric_x11",
     "rock_x01",
+    "rock_x09",
+    "rock_x03",
     "rock_x05",
+    "rock_x06",
+    "rock_x16",
     "rock_x07",
-    "rock_x04",
-    "rock_x10",
-    "fighting_x01",
-    "fighting_x05",
+    "rock_x11",
+    "dragon_x03",
+    "dragon_x04",
     "electric_05",
     "rock_04",
-    "normal_01",
-    "normal_10",
-    "fairy_02",
-    "fairy_03",
-    "fire_08",
-    "fire_05",
-    "steel_05",
-    "steel_07",
-    "electric_x01",
-    "electric_x12",
-    "electric_x06",
-    "electric_x10",
-    "rock_x11",
-    "rock_x08",
-    "rock_x17",
-    "rock_x16",
+    "normal_03",
+    "normal_04",
+    "grass_03",
+    "grass_06",
+    "bug_05",
+    "electric_x05",
+    "electric_x04",
+    "electric_x17",
+    "rock_x04",
     "rock_x13",
-    "rock_x12",
-    "fire_x10",
-    "fire_x08"
+    "rock_x17",
+    "rock_x10",
+    "dark_x11",
+    "dark_x03"
    ],
-   "desc": "ネオン街に すむ。ほおぶくろに でんきを ためる。ぶつかると いしの かけらが とびちる。",
+   "desc": "はつでんしょに すむ。かみなりの よるは おおはしゃぎ。いわを たべて おおきくなる。",
    "sprite": {
-    "seed": 348551869,
-    "plan": "blob",
+    "seed": 75930800,
+    "plan": "quad",
     "size": 2,
-    "image": "img/mon/216.webp?v=3",
-    "back": "img/mon/216_b.webp?v=3",
-    "shiny": "img/mon/216_s.webp?v=3",
-    "shinyBack": "img/mon/216_sb.webp?v=3"
+    "image": "img/mon/216.webp?v=4",
+    "back": "img/mon/216_b.webp?v=4",
+    "shiny": "img/mon/216_s.webp?v=4",
+    "shinyBack": "img/mon/216_sb.webp?v=4"
    },
-   "expYield": 30
+   "expYield": 29
   },
   {
    "id": "m217",
-   "no": 217,
+   "no": 202,
    "name": "ボルリオン",
    "types": [
     "electric",
     "rock"
    ],
-   "rarity": 5,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 80,
-    "atk": 98,
-    "def": 113,
-    "spd": 102
+    "hp": 103,
+    "atk": 91,
+    "def": 87,
+    "spd": 101
    },
    "evo": null,
    "stage": 3,
@@ -30473,79 +29725,146 @@ window.FM_DATA = {
     "rock_03",
     "rock_05",
     "rock_07",
-    "normal_02",
-    "normal_04",
+    "normal_10",
     "normal_09",
+    "normal_08",
+    "dragon_03",
+    "dragon_07",
     "bug_04",
-    "bug_08",
-    "water_01",
-    "water_02",
-    "electric_x09",
-    "electric_x16",
-    "electric_x05",
-    "electric_x03",
-    "electric_x02",
-    "electric_x11",
+    "bug_03",
+    "poison_06",
+    "poison_01",
+    "electric_x01",
     "electric_x07",
-    "electric_x04",
+    "electric_x02",
+    "electric_x06",
+    "electric_x11",
     "rock_x01",
+    "rock_x09",
+    "rock_x03",
     "rock_x05",
+    "rock_x06",
+    "rock_x16",
     "rock_x07",
-    "rock_x04",
-    "rock_x10",
-    "fighting_x01",
-    "fighting_x05",
+    "rock_x11",
+    "dragon_x03",
+    "dragon_x04",
     "electric_05",
     "rock_04",
-    "normal_01",
-    "normal_10",
-    "fairy_02",
-    "fairy_03",
-    "fire_08",
-    "fire_05",
-    "steel_05",
-    "steel_07",
-    "electric_x01",
-    "electric_x12",
-    "electric_x06",
-    "electric_x10",
-    "rock_x11",
-    "rock_x08",
-    "rock_x17",
-    "rock_x16",
+    "normal_03",
+    "normal_04",
+    "grass_03",
+    "grass_06",
+    "bug_05",
+    "electric_x05",
+    "electric_x04",
+    "electric_x17",
+    "rock_x04",
     "rock_x13",
-    "rock_x12",
-    "fire_x10",
-    "fire_x08",
+    "rock_x17",
+    "rock_x10",
+    "dark_x11",
+    "dark_x03",
     "electric_06",
     "rock_06",
-    "normal_05",
+    "normal_02",
     "normal_06",
-    "ice_01",
-    "ice_03",
-    "fighting_03",
-    "fighting_06",
-    "rock_x03",
-    "rock_x14",
-    "normal_x04",
-    "normal_x05"
+    "water_05",
+    "water_03",
+    "dark_08",
+    "dark_01",
+    "electric_x14",
+    "electric_x13",
+    "rock_x15",
+    "rock_x12",
+    "ground_x01",
+    "ground_x07"
    ],
-   "desc": "かみなり雲の下に すむ。かみなりの よるは おおはしゃぎ。いわを たべて おおきくなる。",
+   "desc": "でんせんの上に すむ。かみなりの よるは おおはしゃぎ。いわを たべて おおきくなる。",
    "sprite": {
-    "seed": 348551869,
-    "plan": "blob",
+    "seed": 75930800,
+    "plan": "quad",
     "size": 3,
-    "image": "img/mon/217.webp?v=3",
-    "back": "img/mon/217_b.webp?v=3",
-    "shiny": "img/mon/217_s.webp?v=3",
-    "shinyBack": "img/mon/217_sb.webp?v=3"
+    "image": "img/mon/217.webp?v=4",
+    "back": "img/mon/217_b.webp?v=4",
+    "shiny": "img/mon/217_s.webp?v=4",
+    "shinyBack": "img/mon/217_sb.webp?v=4"
    },
-   "expYield": 39
+   "expYield": 38
   },
   {
    "id": "m218",
-   "no": 218,
+   "no": 203,
    "name": "セツチ",
+   "types": [
+    "ice",
+    "ground"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 57,
+    "atk": 49,
+    "def": 54,
+    "spd": 47
+   },
+   "evo": {
+    "to": "m219",
+    "level": 15
+   },
+   "stage": 1,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_03",
+    "normal_01",
+    "normal_02",
+    "fire_08",
+    "fire_01",
+    "bug_07",
+    "bug_04",
+    "ice_x07",
+    "ice_x04",
+    "ice_x02",
+    "ice_x03",
+    "ice_x09",
+    "ice_x01",
+    "ice_x11",
+    "ground_x01",
+    "ground_x03",
+    "ground_x06",
+    "ground_x17",
+    "ground_x09",
+    "ground_x02",
+    "ground_x04",
+    "poison_x01",
+    "poison_x08"
+   ],
+   "desc": "つめたい洞窟に すむ。あたたかい ばしょが にがて。じめんに もぐって ねむる。",
+   "sprite": {
+    "seed": 756261945,
+    "plan": "floaty",
+    "size": 1,
+    "image": "img/mon/218.webp?v=4",
+    "back": "img/mon/218_b.webp?v=4",
+    "shiny": "img/mon/218_s.webp?v=4",
+    "shinyBack": "img/mon/218_sb.webp?v=4"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "m219",
+   "no": 204,
+   "name": "セツラ",
    "types": [
     "ice",
     "ground"
@@ -30553,82 +29872,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 44,
-    "atk": 48,
-    "def": 58,
-    "spd": 54
-   },
-   "evo": {
-    "to": "m219",
-    "level": 18
-   },
-   "stage": 1,
-   "learnset": [
-    "ice_01",
-    "ice_02",
-    "ice_03",
-    "ice_04",
-    "ice_07",
-    "ice_08",
-    "ground_01",
-    "ground_02",
-    "ground_03",
-    "ground_04",
-    "ground_07",
-    "normal_02",
-    "normal_03",
-    "normal_08",
-    "ghost_04",
-    "ghost_01",
-    "fire_08",
-    "fire_02",
-    "ice_x11",
-    "ice_x09",
-    "ice_x05",
-    "ice_x03",
-    "ice_x10",
-    "ground_x06",
-    "ground_x03",
-    "ground_x04",
-    "ground_x01",
-    "ground_x09",
-    "ground_x02",
-    "ground_x05",
-    "ground_x07",
-    "flying_x05",
-    "flying_x04"
-   ],
-   "desc": "つめたい洞窟に すむ。からだの けっしょうは とけない。ほねを だいじに もちあるく。",
-   "sprite": {
-    "seed": 74199804,
-    "plan": "floaty",
-    "size": 1,
-    "image": "img/mon/218.webp?v=3",
-    "back": "img/mon/218_b.webp?v=3",
-    "shiny": "img/mon/218_s.webp?v=3",
-    "shinyBack": "img/mon/218_sb.webp?v=3"
-   },
-   "expYield": 20
-  },
-  {
-   "id": "m219",
-   "no": 219,
-   "name": "セツラ",
-   "types": [
-    "ice",
-    "ground"
-   ],
-   "rarity": 3,
-   "legendary": false,
-   "base": {
-    "hp": 59,
-    "atk": 67,
-    "def": 78,
-    "spd": 72
+    "hp": 78,
+    "atk": 68,
+    "def": 72,
+    "spd": 65
    },
    "evo": {
     "to": "m220",
-    "level": 36
+    "level": 30
    },
    "stage": 2,
    "learnset": [
@@ -30643,72 +29894,72 @@ window.FM_DATA = {
     "ground_03",
     "ground_04",
     "ground_07",
-    "normal_02",
     "normal_03",
-    "normal_08",
-    "ghost_04",
-    "ghost_01",
+    "normal_01",
+    "normal_02",
     "fire_08",
-    "fire_02",
-    "ice_x11",
-    "ice_x09",
-    "ice_x05",
+    "fire_01",
+    "bug_07",
+    "bug_04",
+    "ice_x07",
+    "ice_x04",
+    "ice_x02",
     "ice_x03",
-    "ice_x10",
-    "ground_x06",
-    "ground_x03",
-    "ground_x04",
+    "ice_x09",
+    "ice_x01",
+    "ice_x11",
     "ground_x01",
+    "ground_x03",
+    "ground_x06",
+    "ground_x17",
     "ground_x09",
     "ground_x02",
-    "ground_x05",
-    "ground_x07",
-    "flying_x05",
-    "flying_x04",
+    "ground_x04",
+    "poison_x01",
+    "poison_x08",
     "ice_05",
     "ground_05",
-    "normal_09",
     "normal_10",
-    "normal_05",
-    "fire_01",
-    "fire_06",
-    "ice_x02",
+    "normal_04",
+    "ghost_08",
+    "ghost_01",
+    "psychic_05",
+    "psychic_02",
     "ice_x16",
-    "ice_x17",
-    "ground_x11",
-    "ground_x08",
-    "ground_x12",
-    "ground_x17",
-    "fighting_x01",
-    "fighting_x09"
+    "ice_x06",
+    "ice_x05",
+    "ground_x05",
+    "ground_x16",
+    "fire_x10",
+    "fire_x13"
    ],
-   "desc": "ゆきやまに すむ。あたたかい ばしょが にがて。じしんを よちできる という。",
+   "desc": "こおった湖に すむ。あたたかい ばしょが にがて。すなを まきあげて てきを まどわす。",
    "sprite": {
-    "seed": 74199804,
+    "seed": 756261945,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/219.webp?v=3",
-    "back": "img/mon/219_b.webp?v=3",
-    "shiny": "img/mon/219_s.webp?v=3",
-    "shinyBack": "img/mon/219_sb.webp?v=3"
+    "image": "img/mon/219.webp?v=4",
+    "back": "img/mon/219_b.webp?v=4",
+    "shiny": "img/mon/219_s.webp?v=4",
+    "shinyBack": "img/mon/219_sb.webp?v=4"
    },
    "expYield": 28
   },
   {
    "id": "m220",
-   "no": 220,
+   "no": 205,
    "name": "セツリオン",
    "types": [
     "ice",
     "ground"
    ],
-   "rarity": 4,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 77,
-    "atk": 89,
-    "def": 102,
-    "spd": 93
+    "hp": 103,
+    "atk": 90,
+    "def": 93,
+    "spd": 83
    },
    "evo": null,
    "stage": 3,
@@ -30724,73 +29975,75 @@ window.FM_DATA = {
     "ground_03",
     "ground_04",
     "ground_07",
-    "normal_02",
     "normal_03",
-    "normal_08",
-    "ghost_04",
-    "ghost_01",
+    "normal_01",
+    "normal_02",
     "fire_08",
-    "fire_02",
-    "ice_x11",
-    "ice_x09",
-    "ice_x05",
+    "fire_01",
+    "bug_07",
+    "bug_04",
+    "ice_x07",
+    "ice_x04",
+    "ice_x02",
     "ice_x03",
-    "ice_x10",
-    "ground_x06",
-    "ground_x03",
-    "ground_x04",
+    "ice_x09",
+    "ice_x01",
+    "ice_x11",
     "ground_x01",
+    "ground_x03",
+    "ground_x06",
+    "ground_x17",
     "ground_x09",
     "ground_x02",
-    "ground_x05",
-    "ground_x07",
-    "flying_x05",
-    "flying_x04",
+    "ground_x04",
+    "poison_x01",
+    "poison_x08",
     "ice_05",
     "ground_05",
-    "normal_09",
     "normal_10",
-    "normal_05",
-    "fire_01",
-    "fire_06",
-    "ice_x02",
+    "normal_04",
+    "ghost_08",
+    "ghost_01",
+    "psychic_05",
+    "psychic_02",
     "ice_x16",
-    "ice_x17",
-    "ground_x11",
-    "ground_x08",
-    "ground_x12",
-    "ground_x17",
-    "fighting_x01",
-    "fighting_x09",
+    "ice_x06",
+    "ice_x05",
+    "ground_x05",
+    "ground_x16",
+    "fire_x10",
+    "fire_x13",
     "ice_06",
     "ground_06",
-    "normal_01",
-    "ghost_07",
-    "ice_x15",
-    "ice_x07",
-    "ice_x06",
+    "normal_09",
+    "grass_03",
+    "grass_02",
+    "flying_03",
+    "flying_04",
     "ice_x13",
+    "ice_x14",
+    "ground_x14",
     "ground_x10",
-    "ground_x16",
-    "ground_x15",
-    "dragon_x03",
-    "dragon_x11"
+    "ground_x12",
+    "ground_x07",
+    "poison_x11",
+    "poison_x05"
    ],
-   "desc": "ゆきやまに すむ。ゆきを まとって すがたを かくす。ほねを だいじに もちあるく。",
+   "desc": "ゆきやまに すむ。ゆきを まとって すがたを かくす。じめんに もぐって ねむる。",
    "sprite": {
-    "seed": 74199804,
+    "seed": 756261945,
     "plan": "floaty",
     "size": 3,
-    "image": "img/mon/220.webp?v=3",
-    "back": "img/mon/220_b.webp?v=3",
-    "shiny": "img/mon/220_s.webp?v=3",
-    "shinyBack": "img/mon/220_sb.webp?v=3"
+    "image": "img/mon/220.webp?v=4",
+    "back": "img/mon/220_b.webp?v=4",
+    "shiny": "img/mon/220_s.webp?v=4",
+    "shinyBack": "img/mon/220_sb.webp?v=4"
    },
-   "expYield": 36
+   "expYield": 37
   },
   {
    "id": "m221",
-   "no": 221,
+   "no": 206,
    "name": "ホウチ",
    "types": [
     "fire",
@@ -30799,10 +30052,10 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 47,
-    "atk": 49,
-    "def": 42,
-    "spd": 64
+    "hp": 41,
+    "atk": 63,
+    "def": 47,
+    "spd": 45
    },
    "evo": {
     "to": "m222",
@@ -30821,40 +30074,42 @@ window.FM_DATA = {
     "flying_03",
     "flying_04",
     "flying_07",
-    "normal_01",
-    "normal_08",
+    "normal_10",
     "normal_05",
-    "electric_07",
-    "electric_03",
+    "normal_02",
+    "fairy_06",
+    "fairy_02",
+    "fire_x01",
+    "fire_x03",
+    "fire_x09",
+    "fire_x02",
     "fire_x05",
-    "fire_x06",
-    "fire_x11",
-    "fire_x17",
-    "fire_x07",
-    "flying_x08",
+    "fire_x10",
     "flying_x02",
-    "flying_x09",
     "flying_x16",
     "flying_x01",
-    "flying_x10",
-    "electric_x03",
-    "electric_x09"
+    "flying_x06",
+    "flying_x07",
+    "flying_x04",
+    "flying_x11",
+    "electric_x05",
+    "electric_x03"
    ],
-   "desc": "かざんのふもとに すむ。ひばなを ちらして なわばりを しめす。はねの おとが ここちよい。",
+   "desc": "あたたかい岩場に すむ。ひばなを ちらして なわばりを しめす。かぜを よんで そらを まう。",
    "sprite": {
-    "seed": 1036336558,
-    "plan": "quad",
+    "seed": 1730571909,
+    "plan": "blob",
     "size": 1,
-    "image": "img/mon/221.webp?v=3",
-    "back": "img/mon/221_b.webp?v=3",
-    "shiny": "img/mon/221_s.webp?v=3",
-    "shinyBack": "img/mon/221_sb.webp?v=3"
+    "image": "img/mon/221.webp?v=4",
+    "back": "img/mon/221_b.webp?v=4",
+    "shiny": "img/mon/221_s.webp?v=4",
+    "shinyBack": "img/mon/221_sb.webp?v=4"
    },
    "expYield": 20
   },
   {
    "id": "m222",
-   "no": 222,
+   "no": 207,
    "name": "ホウラ",
    "types": [
     "fire",
@@ -30863,14 +30118,14 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 68,
-    "atk": 67,
-    "def": 61,
-    "spd": 86
+    "hp": 55,
+    "atk": 85,
+    "def": 67,
+    "spd": 59
    },
    "evo": {
     "to": "m223",
-    "level": 31
+    "level": 35
    },
    "stage": 2,
    "learnset": [
@@ -30885,58 +30140,63 @@ window.FM_DATA = {
     "flying_03",
     "flying_04",
     "flying_07",
-    "normal_01",
-    "normal_08",
+    "normal_10",
     "normal_05",
-    "electric_07",
-    "electric_03",
+    "normal_02",
+    "fairy_06",
+    "fairy_02",
+    "fire_x01",
+    "fire_x03",
+    "fire_x09",
+    "fire_x02",
     "fire_x05",
-    "fire_x06",
-    "fire_x11",
-    "fire_x17",
-    "fire_x07",
-    "flying_x08",
+    "fire_x10",
     "flying_x02",
-    "flying_x09",
     "flying_x16",
     "flying_x01",
-    "flying_x10",
+    "flying_x06",
+    "flying_x07",
+    "flying_x04",
+    "flying_x11",
+    "electric_x05",
     "electric_x03",
-    "electric_x09",
     "fire_05",
     "fire_06",
     "flying_05",
+    "normal_01",
+    "normal_03",
     "normal_06",
-    "normal_04",
-    "ground_04",
-    "ground_01",
-    "fire_x08",
-    "fire_x10",
-    "fire_x16",
-    "fire_x04",
-    "fire_x02",
+    "rock_03",
+    "rock_07",
+    "dark_07",
+    "dark_08",
+    "fairy_04",
+    "fairy_01",
+    "fire_x17",
+    "fire_x11",
+    "fire_x06",
+    "fire_x07",
     "flying_x13",
-    "flying_x12",
-    "flying_x04",
-    "flying_x17",
-    "dark_x04",
-    "dark_x10"
+    "flying_x09",
+    "flying_x03",
+    "ground_x04",
+    "ground_x13"
    ],
-   "desc": "あたたかい岩場に すむ。ひばなを ちらして なわばりを しめす。たかい ところから えものを さがす。",
+   "desc": "たき火のそばに すむ。ひばなを ちらして なわばりを しめす。わたりの きせつに なると むれを つくる。",
    "sprite": {
-    "seed": 1036336558,
-    "plan": "quad",
+    "seed": 1730571909,
+    "plan": "blob",
     "size": 2,
-    "image": "img/mon/222.webp?v=3",
-    "back": "img/mon/222_b.webp?v=3",
-    "shiny": "img/mon/222_s.webp?v=3",
-    "shinyBack": "img/mon/222_sb.webp?v=3"
+    "image": "img/mon/222.webp?v=4",
+    "back": "img/mon/222_b.webp?v=4",
+    "shiny": "img/mon/222_s.webp?v=4",
+    "shinyBack": "img/mon/222_sb.webp?v=4"
    },
-   "expYield": 28
+   "expYield": 27
   },
   {
    "id": "m223",
-   "no": 223,
+   "no": 208,
    "name": "ホウリオン",
    "types": [
     "fire",
@@ -30945,10 +30205,10 @@ window.FM_DATA = {
    "rarity": 5,
    "legendary": false,
    "base": {
-    "hp": 87,
-    "atk": 84,
-    "def": 77,
-    "spd": 114
+    "hp": 71,
+    "atk": 116,
+    "def": 85,
+    "spd": 83
    },
    "evo": null,
    "stage": 3,
@@ -30964,89 +30224,92 @@ window.FM_DATA = {
     "flying_03",
     "flying_04",
     "flying_07",
-    "normal_01",
-    "normal_08",
+    "normal_10",
     "normal_05",
-    "electric_07",
-    "electric_03",
+    "normal_02",
+    "fairy_06",
+    "fairy_02",
+    "fire_x01",
+    "fire_x03",
+    "fire_x09",
+    "fire_x02",
     "fire_x05",
-    "fire_x06",
-    "fire_x11",
-    "fire_x17",
-    "fire_x07",
-    "flying_x08",
+    "fire_x10",
     "flying_x02",
-    "flying_x09",
     "flying_x16",
     "flying_x01",
-    "flying_x10",
+    "flying_x06",
+    "flying_x07",
+    "flying_x04",
+    "flying_x11",
+    "electric_x05",
     "electric_x03",
-    "electric_x09",
     "fire_05",
     "fire_06",
     "flying_05",
+    "normal_01",
+    "normal_03",
     "normal_06",
-    "normal_04",
-    "ground_04",
-    "ground_01",
-    "fire_x08",
-    "fire_x10",
-    "fire_x16",
-    "fire_x04",
-    "fire_x02",
+    "rock_03",
+    "rock_07",
+    "dark_07",
+    "dark_08",
+    "fairy_04",
+    "fairy_01",
+    "fire_x17",
+    "fire_x11",
+    "fire_x06",
+    "fire_x07",
     "flying_x13",
-    "flying_x12",
-    "flying_x04",
-    "flying_x17",
-    "dark_x04",
-    "dark_x10",
+    "flying_x09",
+    "flying_x03",
+    "ground_x04",
+    "ground_x13",
     "fire_07",
     "flying_06",
-    "normal_09",
-    "fighting_03",
-    "fighting_04",
-    "steel_01",
-    "steel_03",
-    "ice_08",
-    "ice_04",
+    "bug_04",
+    "bug_08",
+    "fighting_02",
+    "fighting_06",
+    "fire_x16",
     "fire_x13",
-    "fire_x01",
-    "flying_x05",
-    "flying_x07",
-    "fairy_x06",
-    "fairy_x13"
+    "fire_x04",
+    "flying_x15",
+    "flying_x08",
+    "poison_x04",
+    "poison_x08"
    ],
-   "desc": "かざんのふもとに すむ。たいおんは 400ど いじょう。かぜを よんで そらを まう。",
+   "desc": "たき火のそばに すむ。ひばなを ちらして なわばりを しめす。わたりの きせつに なると むれを つくる。",
    "sprite": {
-    "seed": 1036336558,
-    "plan": "quad",
+    "seed": 1730571909,
+    "plan": "blob",
     "size": 3,
-    "image": "img/mon/223.webp?v=3",
-    "back": "img/mon/223_b.webp?v=3",
-    "shiny": "img/mon/223_s.webp?v=3",
-    "shinyBack": "img/mon/223_sb.webp?v=3"
+    "image": "img/mon/223.webp?v=4",
+    "back": "img/mon/223_b.webp?v=4",
+    "shiny": "img/mon/223_s.webp?v=4",
+    "shinyBack": "img/mon/223_sb.webp?v=4"
    },
    "expYield": 36
   },
   {
    "id": "m224",
-   "no": 224,
+   "no": 209,
    "name": "センチ",
    "types": [
     "fighting",
     "steel"
    ],
-   "rarity": 2,
+   "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 43,
-    "atk": 57,
-    "def": 56,
-    "spd": 45
+    "hp": 42,
+    "atk": 46,
+    "def": 59,
+    "spd": 48
    },
    "evo": {
     "to": "m225",
-    "level": 18
+    "level": 17
    },
    "stage": 1,
    "learnset": [
@@ -31060,62 +30323,60 @@ window.FM_DATA = {
     "steel_03",
     "steel_04",
     "steel_07",
-    "normal_09",
-    "normal_05",
     "normal_04",
-    "fire_09",
-    "fire_01",
-    "ground_01",
-    "ground_04",
-    "rock_01",
-    "rock_02",
-    "fighting_x16",
-    "fighting_x17",
-    "fighting_x07",
-    "fighting_x08",
-    "fighting_x05",
-    "fighting_x06",
+    "normal_03",
+    "normal_10",
+    "poison_06",
+    "poison_01",
+    "ghost_02",
+    "ghost_08",
     "fighting_x09",
+    "fighting_x16",
+    "fighting_x05",
+    "fighting_x03",
     "fighting_x02",
-    "steel_x03",
-    "steel_x06",
-    "steel_x11",
-    "steel_x10",
+    "fighting_x11",
+    "fighting_x07",
+    "fighting_x04",
     "steel_x01",
-    "ground_x11",
-    "ground_x04"
+    "steel_x05",
+    "steel_x07",
+    "steel_x04",
+    "steel_x10",
+    "ice_x01",
+    "ice_x05"
    ],
-   "desc": "たきつぼに すむ。きんにくが じまん。ギアの おとで きもちを つたえる。",
+   "desc": "ふるい修行場に すむ。きんにくが じまん。ギアの おとで きもちを つたえる。",
    "sprite": {
-    "seed": 1085079734,
-    "plan": "blob",
+    "seed": 1874167075,
+    "plan": "biped",
     "size": 1,
-    "image": "img/mon/224.webp?v=3",
-    "back": "img/mon/224_b.webp?v=3",
-    "shiny": "img/mon/224_s.webp?v=3",
-    "shinyBack": "img/mon/224_sb.webp?v=3"
+    "image": "img/mon/224.webp?v=4",
+    "back": "img/mon/224_b.webp?v=4",
+    "shiny": "img/mon/224_s.webp?v=4",
+    "shinyBack": "img/mon/224_sb.webp?v=4"
    },
    "expYield": 20
   },
   {
    "id": "m225",
-   "no": 225,
+   "no": 210,
    "name": "センラ",
    "types": [
     "fighting",
     "steel"
    ],
-   "rarity": 3,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 60,
-    "atk": 76,
-    "def": 79,
-    "spd": 60
+    "hp": 58,
+    "atk": 65,
+    "def": 86,
+    "spd": 69
    },
    "evo": {
     "to": "m226",
-    "level": 33
+    "level": 34
    },
    "stage": 2,
    "learnset": [
@@ -31129,75 +30390,77 @@ window.FM_DATA = {
     "steel_03",
     "steel_04",
     "steel_07",
-    "normal_09",
-    "normal_05",
     "normal_04",
-    "fire_09",
-    "fire_01",
-    "ground_01",
-    "ground_04",
-    "rock_01",
-    "rock_02",
-    "fighting_x16",
-    "fighting_x17",
-    "fighting_x07",
-    "fighting_x08",
-    "fighting_x05",
-    "fighting_x06",
+    "normal_03",
+    "normal_10",
+    "poison_06",
+    "poison_01",
+    "ghost_02",
+    "ghost_08",
     "fighting_x09",
+    "fighting_x16",
+    "fighting_x05",
+    "fighting_x03",
     "fighting_x02",
-    "steel_x03",
-    "steel_x06",
-    "steel_x11",
-    "steel_x10",
+    "fighting_x11",
+    "fighting_x07",
+    "fighting_x04",
     "steel_x01",
-    "ground_x11",
-    "ground_x04",
+    "steel_x05",
+    "steel_x07",
+    "steel_x04",
+    "steel_x10",
+    "ice_x01",
+    "ice_x05",
     "fighting_05",
     "fighting_06",
     "steel_05",
-    "normal_03",
-    "psychic_08",
-    "psychic_03",
+    "normal_01",
+    "normal_05",
+    "ice_02",
+    "ice_07",
+    "fire_09",
+    "fire_06",
+    "fighting_x01",
     "fighting_x12",
+    "fighting_x06",
     "fighting_x10",
+    "steel_x11",
     "steel_x08",
-    "steel_x12",
     "steel_x17",
+    "steel_x16",
     "steel_x13",
-    "steel_x07",
-    "steel_x04",
-    "steel_x05",
-    "dragon_x12",
-    "dragon_x17"
+    "steel_x12",
+    "fire_x10",
+    "fire_x08"
    ],
-   "desc": "たきつぼに すむ。しゅぎょうの ために たびを する。さびないように ていれを かかさない。",
+   "desc": "やまの道場に すむ。つよい あいてを みると わくわくする。じしゃくに すいよせられる。",
    "sprite": {
-    "seed": 1085079734,
-    "plan": "blob",
+    "seed": 1874167075,
+    "plan": "biped",
     "size": 2,
-    "image": "img/mon/225.webp?v=3",
-    "back": "img/mon/225_b.webp?v=3",
-    "shiny": "img/mon/225_s.webp?v=3",
-    "shinyBack": "img/mon/225_sb.webp?v=3"
+    "image": "img/mon/225.webp?v=4",
+    "back": "img/mon/225_b.webp?v=4",
+    "shiny": "img/mon/225_s.webp?v=4",
+    "shinyBack": "img/mon/225_sb.webp?v=4"
    },
    "expYield": 28
   },
   {
    "id": "m226",
-   "no": 226,
+   "no": 211,
    "name": "センリオン",
    "types": [
     "fighting",
     "steel"
    ],
-   "rarity": 4,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 78,
-    "atk": 99,
-    "def": 98,
-    "spd": 83
+    "hp": 75,
+    "atk": 85,
+    "def": 111,
+    "spd": 89
    },
    "evo": null,
    "stage": 3,
@@ -31212,97 +30475,91 @@ window.FM_DATA = {
     "steel_03",
     "steel_04",
     "steel_07",
-    "normal_09",
-    "normal_05",
     "normal_04",
-    "fire_09",
-    "fire_01",
-    "ground_01",
-    "ground_04",
-    "rock_01",
-    "rock_02",
-    "fighting_x16",
-    "fighting_x17",
-    "fighting_x07",
-    "fighting_x08",
-    "fighting_x05",
-    "fighting_x06",
+    "normal_03",
+    "normal_10",
+    "poison_06",
+    "poison_01",
+    "ghost_02",
+    "ghost_08",
     "fighting_x09",
+    "fighting_x16",
+    "fighting_x05",
+    "fighting_x03",
     "fighting_x02",
-    "steel_x03",
-    "steel_x06",
-    "steel_x11",
-    "steel_x10",
+    "fighting_x11",
+    "fighting_x07",
+    "fighting_x04",
     "steel_x01",
-    "ground_x11",
-    "ground_x04",
+    "steel_x05",
+    "steel_x07",
+    "steel_x04",
+    "steel_x10",
+    "ice_x01",
+    "ice_x05",
     "fighting_05",
     "fighting_06",
     "steel_05",
-    "normal_03",
-    "psychic_08",
-    "psychic_03",
+    "normal_01",
+    "normal_05",
+    "ice_02",
+    "ice_07",
+    "fire_09",
+    "fire_06",
+    "fighting_x01",
     "fighting_x12",
+    "fighting_x06",
     "fighting_x10",
+    "steel_x11",
     "steel_x08",
-    "steel_x12",
     "steel_x17",
+    "steel_x16",
     "steel_x13",
-    "steel_x07",
-    "steel_x04",
-    "steel_x05",
-    "dragon_x12",
-    "dragon_x17",
+    "steel_x12",
+    "fire_x10",
+    "fire_x08",
     "fighting_07",
     "steel_06",
-    "normal_10",
-    "normal_06",
-    "normal_01",
-    "flying_05",
-    "flying_02",
-    "psychic_01",
-    "psychic_02",
-    "grass_02",
-    "grass_03",
-    "fighting_x04",
-    "fighting_x11",
-    "fighting_x15",
-    "fighting_x01",
-    "steel_x16",
-    "bug_x06",
-    "bug_x16"
+    "normal_09",
+    "dark_03",
+    "dark_01",
+    "ghost_07",
+    "steel_x03",
+    "steel_x14",
+    "normal_x04",
+    "normal_x05"
    ],
-   "desc": "やまの道場に すむ。しゅぎょうの ために たびを する。ギアの おとで きもちを つたえる。",
+   "desc": "がけの上に すむ。きんにくが じまん。じしゃくに すいよせられる。",
    "sprite": {
-    "seed": 1085079734,
-    "plan": "blob",
+    "seed": 1874167075,
+    "plan": "biped",
     "size": 3,
-    "image": "img/mon/226.webp?v=3",
-    "back": "img/mon/226_b.webp?v=3",
-    "shiny": "img/mon/226_s.webp?v=3",
-    "shinyBack": "img/mon/226_sb.webp?v=3"
+    "image": "img/mon/226.webp?v=4",
+    "back": "img/mon/226_b.webp?v=4",
+    "shiny": "img/mon/226_s.webp?v=4",
+    "shinyBack": "img/mon/226_sb.webp?v=4"
    },
    "expYield": 36
   },
   {
    "id": "m227",
-   "no": 227,
+   "no": 212,
    "name": "ビオチ",
    "types": [
     "poison",
     "grass"
    ],
-   "rarity": 1,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 58,
-    "atk": 50,
-    "def": 48,
-    "spd": 60
+    "hp": 52,
+    "atk": 42,
+    "def": 49,
+    "spd": 47
    },
    "evo": {
     "to": "m228",
-    "level": 17
+    "level": 14
    },
    "stage": 1,
    "learnset": [
@@ -31318,60 +30575,60 @@ window.FM_DATA = {
     "grass_05",
     "grass_08",
     "grass_09",
-    "normal_04",
+    "normal_01",
+    "normal_08",
     "normal_03",
-    "normal_05",
-    "electric_03",
-    "electric_07",
-    "dark_04",
-    "dark_01",
-    "flying_04",
-    "flying_03",
-    "poison_x02",
-    "poison_x16",
-    "poison_x05",
-    "poison_x08",
+    "psychic_02",
+    "psychic_03",
+    "fire_03",
+    "fire_01",
     "poison_x11",
-    "poison_x06",
-    "grass_x09",
-    "grass_x08",
-    "grass_x07",
+    "poison_x09",
+    "poison_x05",
+    "poison_x03",
+    "poison_x17",
+    "grass_x06",
+    "grass_x03",
+    "grass_x04",
     "grass_x01",
     "grass_x10",
-    "rock_x05",
-    "rock_x08"
+    "grass_x16",
+    "grass_x07",
+    "grass_x05",
+    "fighting_x04",
+    "fighting_x05"
    ],
-   "desc": "くらい下水道に すむ。からだの もようは もうどくの しるし。あめあがりに おおきく せいちょうする。",
+   "desc": "ごみすてばに すむ。ふれた くさが たちまち かれる。つちの なかで ふゆを こす。",
    "sprite": {
-    "seed": 2129527883,
-    "plan": "serpent",
+    "seed": 1415344355,
+    "plan": "bug",
     "size": 1,
-    "image": "img/mon/227.webp?v=3",
-    "back": "img/mon/227_b.webp?v=3",
-    "shiny": "img/mon/227_s.webp?v=3",
-    "shinyBack": "img/mon/227_sb.webp?v=3"
+    "image": "img/mon/227.webp?v=4",
+    "back": "img/mon/227_b.webp?v=4",
+    "shiny": "img/mon/227_s.webp?v=4",
+    "shinyBack": "img/mon/227_sb.webp?v=4"
    },
-   "expYield": 22
+   "expYield": 19
   },
   {
    "id": "m228",
-   "no": 228,
+   "no": 213,
    "name": "ビオラ",
    "types": [
     "poison",
     "grass"
    ],
-   "rarity": 2,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 83,
-    "atk": 68,
-    "def": 68,
-    "spd": 83
+    "hp": 69,
+    "atk": 56,
+    "def": 70,
+    "spd": 66
    },
    "evo": {
     "to": "m229",
-    "level": 36
+    "level": 31
    },
    "stage": 2,
    "learnset": [
@@ -31387,71 +30644,76 @@ window.FM_DATA = {
     "grass_05",
     "grass_08",
     "grass_09",
-    "normal_04",
+    "normal_01",
+    "normal_08",
     "normal_03",
-    "normal_05",
-    "electric_03",
-    "electric_07",
-    "dark_04",
-    "dark_01",
-    "flying_04",
-    "flying_03",
-    "poison_x02",
-    "poison_x16",
-    "poison_x05",
-    "poison_x08",
+    "psychic_02",
+    "psychic_03",
+    "fire_03",
+    "fire_01",
     "poison_x11",
-    "poison_x06",
-    "grass_x09",
-    "grass_x08",
-    "grass_x07",
+    "poison_x09",
+    "poison_x05",
+    "poison_x03",
+    "poison_x17",
+    "grass_x06",
+    "grass_x03",
+    "grass_x04",
     "grass_x01",
     "grass_x10",
-    "rock_x05",
-    "rock_x08",
+    "grass_x16",
+    "grass_x07",
+    "grass_x05",
+    "fighting_x04",
+    "fighting_x05",
     "poison_04",
     "grass_06",
-    "normal_01",
-    "normal_10",
-    "fairy_01",
-    "fairy_07",
-    "poison_x03",
-    "poison_x07",
-    "poison_x09",
-    "poison_x04",
-    "grass_x03",
-    "grass_x06",
-    "grass_x05",
-    "water_x09",
-    "water_x12"
+    "normal_04",
+    "normal_06",
+    "normal_05",
+    "dragon_04",
+    "dragon_01",
+    "fire_08",
+    "fire_04",
+    "ghost_02",
+    "ghost_05",
+    "poison_x10",
+    "poison_x02",
+    "poison_x16",
+    "poison_x12",
+    "grass_x11",
+    "grass_x17",
+    "grass_x09",
+    "ghost_x08",
+    "ghost_x06"
    ],
-   "desc": "くらい下水道に すむ。ふれた くさが たちまち かれる。ねむると からだから あまい においが する。",
+   "desc": "くらい下水道に すむ。どくガスで みを まもる。あめあがりに おおきく せいちょうする。",
    "sprite": {
-    "seed": 2129527883,
-    "plan": "serpent",
+    "seed": 1415344355,
+    "plan": "bug",
     "size": 2,
-    "image": "img/mon/228.webp?v=3",
-    "back": "img/mon/228_b.webp?v=3",
-    "shiny": "img/mon/228_s.webp?v=3",
-    "shinyBack": "img/mon/228_sb.webp?v=3"
+    "image": "img/mon/228.webp?v=4",
+    "back": "img/mon/228_b.webp?v=4",
+    "shiny": "img/mon/228_s.webp?v=4",
+    "shinyBack": "img/mon/228_sb.webp?v=4"
    },
-   "expYield": 30
+   "expYield": 26
   },
   {
    "id": "m229",
-   "no": 229,
+   "no": 214,
    "name": "ビオリオン",
    "types": [
     "poison",
     "grass"
    ],
-   "rarity": 3,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 104,
-    "atk": 85,
-    "def": 86,
-    "spd": 104
+    "hp": 97,
+    "atk": 75,
+    "def": 89,
+    "spd": 84
    },
    "evo": null,
    "stage": 3,
@@ -31468,77 +30730,80 @@ window.FM_DATA = {
     "grass_05",
     "grass_08",
     "grass_09",
-    "normal_04",
+    "normal_01",
+    "normal_08",
     "normal_03",
-    "normal_05",
-    "electric_03",
-    "electric_07",
-    "dark_04",
-    "dark_01",
-    "flying_04",
-    "flying_03",
-    "poison_x02",
-    "poison_x16",
-    "poison_x05",
-    "poison_x08",
+    "psychic_02",
+    "psychic_03",
+    "fire_03",
+    "fire_01",
     "poison_x11",
-    "poison_x06",
-    "grass_x09",
-    "grass_x08",
-    "grass_x07",
+    "poison_x09",
+    "poison_x05",
+    "poison_x03",
+    "poison_x17",
+    "grass_x06",
+    "grass_x03",
+    "grass_x04",
     "grass_x01",
     "grass_x10",
-    "rock_x05",
-    "rock_x08",
+    "grass_x16",
+    "grass_x07",
+    "grass_x05",
+    "fighting_x04",
+    "fighting_x05",
     "poison_04",
     "grass_06",
-    "normal_01",
-    "normal_10",
-    "fairy_01",
-    "fairy_07",
-    "poison_x03",
-    "poison_x07",
-    "poison_x09",
-    "poison_x04",
-    "grass_x03",
-    "grass_x06",
-    "grass_x05",
-    "water_x09",
-    "water_x12",
+    "normal_04",
+    "normal_06",
+    "normal_05",
+    "dragon_04",
+    "dragon_01",
+    "fire_08",
+    "fire_04",
+    "ghost_02",
+    "ghost_05",
+    "poison_x10",
+    "poison_x02",
+    "poison_x16",
+    "poison_x12",
+    "grass_x11",
+    "grass_x17",
+    "grass_x09",
+    "ghost_x08",
+    "ghost_x06",
     "poison_05",
     "grass_07",
-    "normal_02",
-    "dark_02",
-    "rock_02",
-    "rock_07",
-    "poison_x15",
-    "poison_x01",
-    "poison_x14",
+    "normal_09",
+    "normal_10",
+    "bug_04",
+    "bug_01",
+    "poison_x06",
+    "poison_x07",
     "poison_x13",
-    "poison_x17",
-    "grass_x02",
-    "grass_x11",
-    "grass_x12",
     "grass_x14",
+    "grass_x02",
+    "grass_x12",
+    "grass_x15",
     "grass_x13",
-    "fighting_x06",
-    "fighting_x08"
+    "water_x01",
+    "water_x02"
    ],
-   "desc": "どくの湿地に すむ。どくガスで みを まもる。せなかの はっぱで ひかりを たべる。",
+   "desc": "ごみすてばに すむ。どくガスで みを まもる。せなかの はっぱで ひかりを たべる。",
    "sprite": {
-    "seed": 2129527883,
-    "plan": "serpent",
+    "seed": 1415344355,
+    "plan": "bug",
     "size": 3,
-    "image": "img/mon/229.webp?v=3",
-    "back": "img/mon/229_b.webp?v=3",
-    "shiny": "img/mon/229_s.webp?v=3",
-    "shinyBack": "img/mon/229_sb.webp?v=3"
+    "image": "img/mon/229.webp?v=4",
+    "back": "img/mon/229_b.webp?v=4",
+    "shiny": "img/mon/229_s.webp?v=4",
+    "shinyBack": "img/mon/229_sb.webp?v=4"
    },
-   "expYield": 38
+   "expYield": 34
   },
   {
    "id": "m230",
-   "no": 230,
+   "no": 215,
    "name": "トウチ",
    "types": [
     "grass",
@@ -31547,14 +30812,14 @@ window.FM_DATA = {
    "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 52,
-    "atk": 46,
-    "def": 60,
-    "spd": 44
+    "hp": 44,
+    "atk": 45,
+    "def": 54,
+    "spd": 47
    },
    "evo": {
     "to": "m231",
-    "level": 16
+    "level": 15
    },
    "stage": 1,
    "learnset": [
@@ -31570,42 +30835,41 @@ window.FM_DATA = {
     "ground_03",
     "ground_04",
     "ground_07",
+    "normal_08",
     "normal_09",
-    "normal_03",
-    "normal_01",
-    "water_05",
-    "water_07",
-    "grass_x07",
-    "grass_x02",
-    "grass_x04",
-    "grass_x01",
+    "normal_02",
+    "fairy_02",
+    "fairy_07",
+    "dragon_03",
+    "dragon_01",
     "grass_x05",
-    "grass_x08",
+    "grass_x02",
     "grass_x10",
-    "ground_x04",
-    "ground_x08",
-    "ground_x03",
-    "ground_x07",
+    "grass_x07",
+    "grass_x03",
+    "ground_x05",
     "ground_x06",
     "ground_x17",
-    "water_x05",
-    "water_x17"
+    "ground_x07",
+    "ground_x03",
+    "fairy_x02",
+    "fairy_x09"
    ],
    "desc": "こけむした林に すむ。ねむると からだから あまい においが する。じしんを よちできる という。",
    "sprite": {
-    "seed": 1356115868,
+    "seed": 1905837711,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/230.webp?v=3",
-    "back": "img/mon/230_b.webp?v=3",
-    "shiny": "img/mon/230_s.webp?v=3",
-    "shinyBack": "img/mon/230_sb.webp?v=3"
+    "image": "img/mon/230.webp?v=4",
+    "back": "img/mon/230_b.webp?v=4",
+    "shiny": "img/mon/230_s.webp?v=4",
+    "shinyBack": "img/mon/230_sb.webp?v=4"
    },
-   "expYield": 20
+   "expYield": 19
   },
   {
    "id": "m231",
-   "no": 231,
+   "no": 216,
    "name": "トウラ",
    "types": [
     "grass",
@@ -31614,14 +30878,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 72,
-    "atk": 62,
-    "def": 80,
-    "spd": 59
+    "hp": 60,
+    "atk": 64,
+    "def": 75,
+    "spd": 62
    },
    "evo": {
     "to": "m232",
-    "level": 31
+    "level": 32
    },
    "stage": 2,
    "learnset": [
@@ -31637,59 +30901,63 @@ window.FM_DATA = {
     "ground_03",
     "ground_04",
     "ground_07",
+    "normal_08",
     "normal_09",
-    "normal_03",
-    "normal_01",
-    "water_05",
-    "water_07",
-    "grass_x07",
-    "grass_x02",
-    "grass_x04",
-    "grass_x01",
+    "normal_02",
+    "fairy_02",
+    "fairy_07",
+    "dragon_03",
+    "dragon_01",
     "grass_x05",
-    "grass_x08",
+    "grass_x02",
     "grass_x10",
-    "ground_x04",
-    "ground_x08",
-    "ground_x03",
-    "ground_x07",
+    "grass_x07",
+    "grass_x03",
+    "ground_x05",
     "ground_x06",
     "ground_x17",
-    "water_x05",
-    "water_x17",
+    "ground_x07",
+    "ground_x03",
+    "fairy_x02",
+    "fairy_x09",
     "grass_06",
     "ground_05",
-    "normal_06",
-    "normal_08",
-    "normal_10",
-    "flying_01",
-    "flying_04",
-    "steel_07",
-    "steel_02",
+    "normal_01",
+    "normal_03",
+    "psychic_01",
+    "psychic_03",
+    "dragon_07",
+    "dragon_02",
+    "grass_x01",
     "grass_x16",
-    "grass_x03",
-    "ground_x11",
+    "grass_x09",
+    "grass_x11",
+    "grass_x08",
     "ground_x10",
-    "ground_x12",
+    "ground_x04",
     "ground_x02",
     "ground_x01",
-    "water_x13"
+    "ground_x08",
+    "ground_x16",
+    "ground_x11",
+    "flying_x10",
+    "flying_x01"
    ],
    "desc": "こけむした林に すむ。ねむると からだから あまい においが する。すなを まきあげて てきを まどわす。",
    "sprite": {
-    "seed": 1356115868,
+    "seed": 1905837711,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/231.webp?v=3",
-    "back": "img/mon/231_b.webp?v=3",
-    "shiny": "img/mon/231_s.webp?v=3",
-    "shinyBack": "img/mon/231_sb.webp?v=3"
+    "image": "img/mon/231.webp?v=4",
+    "back": "img/mon/231_b.webp?v=4",
+    "shiny": "img/mon/231_s.webp?v=4",
+    "shinyBack": "img/mon/231_sb.webp?v=4"
    },
-   "expYield": 27
+   "expYield": 26
   },
   {
    "id": "m232",
-   "no": 232,
+   "no": 217,
    "name": "トウリオン",
    "types": [
     "grass",
@@ -31698,10 +30966,10 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 90,
-    "atk": 82,
-    "def": 112,
-    "spd": 77
+    "hp": 80,
+    "atk": 79,
+    "def": 98,
+    "spd": 81
    },
    "evo": null,
    "stage": 3,
@@ -31718,89 +30986,93 @@ window.FM_DATA = {
     "ground_03",
     "ground_04",
     "ground_07",
+    "normal_08",
     "normal_09",
-    "normal_03",
-    "normal_01",
-    "water_05",
-    "water_07",
-    "grass_x07",
-    "grass_x02",
-    "grass_x04",
-    "grass_x01",
+    "normal_02",
+    "fairy_02",
+    "fairy_07",
+    "dragon_03",
+    "dragon_01",
     "grass_x05",
-    "grass_x08",
+    "grass_x02",
     "grass_x10",
-    "ground_x04",
-    "ground_x08",
-    "ground_x03",
-    "ground_x07",
+    "grass_x07",
+    "grass_x03",
+    "ground_x05",
     "ground_x06",
     "ground_x17",
-    "water_x05",
-    "water_x17",
+    "ground_x07",
+    "ground_x03",
+    "fairy_x02",
+    "fairy_x09",
     "grass_06",
     "ground_05",
-    "normal_06",
-    "normal_08",
-    "normal_10",
-    "flying_01",
-    "flying_04",
-    "steel_07",
-    "steel_02",
+    "normal_01",
+    "normal_03",
+    "psychic_01",
+    "psychic_03",
+    "dragon_07",
+    "dragon_02",
+    "grass_x01",
     "grass_x16",
-    "grass_x03",
-    "ground_x11",
+    "grass_x09",
+    "grass_x11",
+    "grass_x08",
     "ground_x10",
-    "ground_x12",
+    "ground_x04",
     "ground_x02",
     "ground_x01",
-    "water_x13",
+    "ground_x08",
+    "ground_x16",
+    "ground_x11",
+    "flying_x10",
+    "flying_x01",
     "grass_07",
     "ground_06",
-    "normal_04",
-    "normal_05",
-    "psychic_05",
-    "psychic_04",
-    "grass_x14",
-    "grass_x12",
-    "grass_x17",
-    "ground_x15",
-    "ground_x05",
-    "ground_x09",
-    "normal_x05",
-    "normal_x06"
+    "normal_10",
+    "fairy_06",
+    "fairy_01",
+    "steel_01",
+    "steel_07",
+    "psychic_07",
+    "grass_x13",
+    "grass_x15",
+    "ground_x13",
+    "ground_x12",
+    "dark_x08",
+    "dark_x05"
    ],
-   "desc": "たんぼのあぜに すむ。つちの なかで ふゆを こす。じめんに もぐって ねむる。",
+   "desc": "ふかい森に すむ。ねむると からだから あまい においが する。じしんを よちできる という。",
    "sprite": {
-    "seed": 1356115868,
+    "seed": 1905837711,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/232.webp?v=3",
-    "back": "img/mon/232_b.webp?v=3",
-    "shiny": "img/mon/232_s.webp?v=3",
-    "shinyBack": "img/mon/232_sb.webp?v=3"
+    "image": "img/mon/232.webp?v=4",
+    "back": "img/mon/232_b.webp?v=4",
+    "shiny": "img/mon/232_s.webp?v=4",
+    "shinyBack": "img/mon/232_sb.webp?v=4"
    },
-   "expYield": 36
+   "expYield": 34
   },
   {
    "id": "m233",
-   "no": 233,
+   "no": 218,
    "name": "アマチ",
    "types": [
     "water",
     "psychic"
    ],
-   "rarity": 3,
+   "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 52,
-    "atk": 50,
-    "def": 47,
-    "spd": 47
+    "hp": 54,
+    "atk": 49,
+    "def": 50,
+    "spd": 53
    },
    "evo": {
     "to": "m234",
-    "level": 17
+    "level": 16
    },
    "stage": 1,
    "learnset": [
@@ -31816,61 +31088,62 @@ window.FM_DATA = {
     "psychic_04",
     "psychic_07",
     "psychic_08",
-    "normal_09",
-    "normal_05",
-    "normal_02",
-    "ice_08",
-    "ice_01",
-    "poison_01",
-    "poison_07",
-    "water_x10",
-    "water_x11",
-    "water_x16",
-    "water_x02",
+    "normal_04",
+    "normal_10",
+    "normal_08",
+    "flying_03",
+    "flying_07",
+    "grass_08",
+    "grass_09",
+    "rock_01",
+    "rock_05",
     "water_x09",
-    "water_x01",
     "water_x03",
-    "psychic_x04",
-    "psychic_x07",
+    "water_x01",
+    "water_x16",
+    "water_x06",
+    "water_x11",
+    "water_x17",
     "psychic_x11",
+    "psychic_x04",
+    "psychic_x02",
+    "psychic_x10",
     "psychic_x09",
-    "psychic_x05",
-    "psychic_x16",
-    "psychic_x06",
-    "steel_x02",
-    "steel_x03"
+    "psychic_x17",
+    "flying_x05",
+    "flying_x08"
    ],
-   "desc": "いずみの底に すむ。くちから すいてきを とばして えものを とる。ひとの ゆめに はいりこむ。",
+   "desc": "きよらかな川に すむ。みずを はじく つやつやの ひふ。めを とじて めいそうを する。",
    "sprite": {
-    "seed": 1379094953,
-    "plan": "fish",
+    "seed": 298690537,
+    "plan": "serpent",
     "size": 1,
-    "image": "img/mon/233.webp?v=3",
-    "back": "img/mon/233_b.webp?v=3",
-    "shiny": "img/mon/233_s.webp?v=3",
-    "shinyBack": "img/mon/233_sb.webp?v=3"
+    "image": "img/mon/233.webp?v=4",
+    "back": "img/mon/233_b.webp?v=4",
+    "shiny": "img/mon/233_s.webp?v=4",
+    "shinyBack": "img/mon/233_sb.webp?v=4"
    },
-   "expYield": 20
+   "expYield": 21
   },
   {
    "id": "m234",
-   "no": 234,
+   "no": 219,
    "name": "アマラ",
    "types": [
     "water",
     "psychic"
    ],
-   "rarity": 4,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 69,
-    "atk": 70,
-    "def": 69,
-    "spd": 67
+    "hp": 77,
+    "atk": 64,
+    "def": 70,
+    "spd": 71
    },
    "evo": {
     "to": "m235",
-    "level": 36
+    "level": 33
    },
    "stage": 2,
    "learnset": [
@@ -31886,74 +31159,78 @@ window.FM_DATA = {
     "psychic_04",
     "psychic_07",
     "psychic_08",
-    "normal_09",
-    "normal_05",
-    "normal_02",
-    "ice_08",
-    "ice_01",
-    "poison_01",
-    "poison_07",
-    "water_x10",
-    "water_x11",
-    "water_x16",
-    "water_x02",
+    "normal_04",
+    "normal_10",
+    "normal_08",
+    "flying_03",
+    "flying_07",
+    "grass_08",
+    "grass_09",
+    "rock_01",
+    "rock_05",
     "water_x09",
-    "water_x01",
     "water_x03",
-    "psychic_x04",
-    "psychic_x07",
+    "water_x01",
+    "water_x16",
+    "water_x06",
+    "water_x11",
+    "water_x17",
     "psychic_x11",
+    "psychic_x04",
+    "psychic_x02",
+    "psychic_x10",
     "psychic_x09",
-    "psychic_x05",
-    "psychic_x16",
-    "psychic_x06",
-    "steel_x02",
-    "steel_x03",
+    "psychic_x17",
+    "flying_x05",
+    "flying_x08",
     "water_04",
     "psychic_05",
     "normal_03",
-    "electric_08",
-    "electric_02",
-    "dragon_02",
+    "poison_01",
+    "poison_04",
+    "dragon_01",
     "dragon_04",
-    "water_x07",
     "water_x08",
+    "water_x07",
+    "water_x04",
+    "water_x05",
     "water_x12",
-    "water_x17",
-    "water_x06",
-    "psychic_x08",
-    "psychic_x03",
+    "water_x02",
+    "psychic_x01",
+    "psychic_x05",
+    "psychic_x07",
+    "psychic_x06",
     "psychic_x12",
-    "psychic_x17",
-    "steel_x11"
+    "ground_x05",
+    "ground_x03"
    ],
-   "desc": "いずみの底に すむ。くちから すいてきを とばして えものを とる。ねんりきで ものを うかせる。",
+   "desc": "うみべに すむ。あめの ひは とても きげんが いい。めを とじて めいそうを する。",
    "sprite": {
-    "seed": 1379094953,
-    "plan": "fish",
+    "seed": 298690537,
+    "plan": "serpent",
     "size": 2,
-    "image": "img/mon/234.webp?v=3",
-    "back": "img/mon/234_b.webp?v=3",
-    "shiny": "img/mon/234_s.webp?v=3",
-    "shinyBack": "img/mon/234_sb.webp?v=3"
+    "image": "img/mon/234.webp?v=4",
+    "back": "img/mon/234_b.webp?v=4",
+    "shiny": "img/mon/234_s.webp?v=4",
+    "shinyBack": "img/mon/234_sb.webp?v=4"
    },
    "expYield": 28
   },
   {
    "id": "m235",
-   "no": 235,
+   "no": 220,
    "name": "アマリオン",
    "types": [
     "water",
     "psychic"
    ],
-   "rarity": 5,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 93,
-    "atk": 89,
-    "def": 88,
-    "spd": 87
+    "hp": 96,
+    "atk": 90,
+    "def": 85,
+    "spd": 96
    },
    "evo": null,
    "stage": 3,
@@ -31970,140 +31247,79 @@ window.FM_DATA = {
     "psychic_04",
     "psychic_07",
     "psychic_08",
-    "normal_09",
-    "normal_05",
-    "normal_02",
-    "ice_08",
-    "ice_01",
-    "poison_01",
-    "poison_07",
-    "water_x10",
-    "water_x11",
-    "water_x16",
-    "water_x02",
+    "normal_04",
+    "normal_10",
+    "normal_08",
+    "flying_03",
+    "flying_07",
+    "grass_08",
+    "grass_09",
+    "rock_01",
+    "rock_05",
     "water_x09",
-    "water_x01",
     "water_x03",
-    "psychic_x04",
-    "psychic_x07",
+    "water_x01",
+    "water_x16",
+    "water_x06",
+    "water_x11",
+    "water_x17",
     "psychic_x11",
+    "psychic_x04",
+    "psychic_x02",
+    "psychic_x10",
     "psychic_x09",
-    "psychic_x05",
-    "psychic_x16",
-    "psychic_x06",
-    "steel_x02",
-    "steel_x03",
+    "psychic_x17",
+    "flying_x05",
+    "flying_x08",
     "water_04",
     "psychic_05",
     "normal_03",
-    "electric_08",
-    "electric_02",
-    "dragon_02",
+    "poison_01",
+    "poison_04",
+    "dragon_01",
     "dragon_04",
-    "water_x07",
     "water_x08",
+    "water_x07",
+    "water_x04",
+    "water_x05",
     "water_x12",
-    "water_x17",
-    "water_x06",
-    "psychic_x08",
-    "psychic_x03",
+    "water_x02",
+    "psychic_x01",
+    "psychic_x05",
+    "psychic_x07",
+    "psychic_x06",
     "psychic_x12",
-    "psychic_x17",
-    "steel_x11",
+    "ground_x05",
+    "ground_x03",
     "water_06",
     "psychic_06",
-    "normal_08",
-    "normal_04",
-    "fighting_03",
-    "fighting_05",
-    "ice_07",
-    "water_x04",
-    "water_x13",
-    "psychic_x14",
-    "psychic_x15",
-    "fairy_x12",
-    "fairy_x10"
+    "normal_05",
+    "normal_02",
+    "steel_07",
+    "steel_04",
+    "fairy_03",
+    "fairy_02",
+    "water_x14",
+    "psychic_x08",
+    "rock_x05",
+    "rock_x08"
    ],
-   "desc": "きよらかな川に すむ。みずを はじく つやつやの ひふ。ねんりきで ものを うかせる。",
+   "desc": "いずみの底に すむ。あめの ひは とても きげんが いい。すこし さきの みらいが みえる。",
    "sprite": {
-    "seed": 1379094953,
-    "plan": "fish",
+    "seed": 298690537,
+    "plan": "serpent",
     "size": 3,
-    "image": "img/mon/235.webp?v=3",
-    "back": "img/mon/235_b.webp?v=3",
-    "shiny": "img/mon/235_s.webp?v=3",
-    "shinyBack": "img/mon/235_sb.webp?v=3"
+    "image": "img/mon/235.webp?v=4",
+    "back": "img/mon/235_b.webp?v=4",
+    "shiny": "img/mon/235_s.webp?v=4",
+    "shinyBack": "img/mon/235_sb.webp?v=4"
    },
-   "expYield": 36
+   "expYield": 37
   },
   {
    "id": "m236",
-   "no": 236,
+   "no": 221,
    "name": "カザチ",
-   "types": [
-    "flying",
-    "dragon"
-   ],
-   "rarity": 1,
-   "legendary": false,
-   "base": {
-    "hp": 49,
-    "atk": 49,
-    "def": 41,
-    "spd": 60
-   },
-   "evo": {
-    "to": "m237",
-    "level": 15
-   },
-   "stage": 1,
-   "learnset": [
-    "flying_01",
-    "flying_02",
-    "flying_03",
-    "flying_04",
-    "flying_07",
-    "dragon_01",
-    "dragon_02",
-    "dragon_03",
-    "dragon_07",
-    "normal_01",
-    "normal_09",
-    "normal_05",
-    "fairy_07",
-    "fairy_01",
-    "psychic_01",
-    "psychic_08",
-    "flying_x05",
-    "flying_x09",
-    "flying_x04",
-    "flying_x06",
-    "flying_x02",
-    "flying_x11",
-    "dragon_x07",
-    "dragon_x08",
-    "dragon_x03",
-    "dragon_x17",
-    "dragon_x06",
-    "dark_x02",
-    "dark_x10"
-   ],
-   "desc": "ふうしゃの丘に すむ。はねの おとが ここちよい。ほこりたかく めったに ひとに なつかない。",
-   "sprite": {
-    "seed": 1777341959,
-    "plan": "bird",
-    "size": 1,
-    "image": "img/mon/236.webp?v=3",
-    "back": "img/mon/236_b.webp?v=3",
-    "shiny": "img/mon/236_s.webp?v=3",
-    "shinyBack": "img/mon/236_sb.webp?v=3"
-   },
-   "expYield": 20
-  },
-  {
-   "id": "m237",
-   "no": 237,
-   "name": "カザラ",
    "types": [
     "flying",
     "dragon"
@@ -32111,14 +31327,80 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 69,
-    "atk": 71,
-    "def": 55,
-    "spd": 79
+    "hp": 44,
+    "atk": 56,
+    "def": 47,
+    "spd": 49
+   },
+   "evo": {
+    "to": "m237",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_07",
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_07",
+    "normal_10",
+    "normal_08",
+    "normal_03",
+    "steel_04",
+    "steel_07",
+    "poison_01",
+    "poison_06",
+    "bug_08",
+    "bug_01",
+    "flying_x02",
+    "flying_x03",
+    "flying_x07",
+    "flying_x09",
+    "flying_x04",
+    "dragon_x03",
+    "dragon_x06",
+    "dragon_x01",
+    "dragon_x09",
+    "dragon_x07",
+    "dragon_x05",
+    "water_x09",
+    "water_x16"
+   ],
+   "desc": "ひろい草原の上空に すむ。はねの おとが ここちよい。でんせつに うたわれる りゅうの すえ。",
+   "sprite": {
+    "seed": 559313454,
+    "plan": "bird",
+    "size": 1,
+    "image": "img/mon/236.webp?v=4",
+    "back": "img/mon/236_b.webp?v=4",
+    "shiny": "img/mon/236_s.webp?v=4",
+    "shinyBack": "img/mon/236_sb.webp?v=4"
+   },
+   "expYield": 20
+  },
+  {
+   "id": "m237",
+   "no": 222,
+   "name": "カザラ",
+   "types": [
+    "flying",
+    "dragon"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 64,
+    "atk": 77,
+    "def": 66,
+    "spd": 66
    },
    "evo": {
     "to": "m238",
-    "level": 31
+    "level": 34
    },
    "stage": 2,
    "learnset": [
@@ -32131,77 +31413,75 @@ window.FM_DATA = {
     "dragon_02",
     "dragon_03",
     "dragon_07",
-    "normal_01",
-    "normal_09",
-    "normal_05",
-    "fairy_07",
-    "fairy_01",
-    "psychic_01",
-    "psychic_08",
-    "flying_x05",
+    "normal_10",
+    "normal_08",
+    "normal_03",
+    "steel_04",
+    "steel_07",
+    "poison_01",
+    "poison_06",
+    "bug_08",
+    "bug_01",
+    "flying_x02",
+    "flying_x03",
+    "flying_x07",
     "flying_x09",
     "flying_x04",
-    "flying_x06",
-    "flying_x02",
-    "flying_x11",
-    "dragon_x07",
-    "dragon_x08",
     "dragon_x03",
-    "dragon_x17",
     "dragon_x06",
-    "dark_x02",
-    "dark_x10",
+    "dragon_x01",
+    "dragon_x09",
+    "dragon_x07",
+    "dragon_x05",
+    "water_x09",
+    "water_x16",
     "flying_05",
     "dragon_04",
     "dragon_05",
-    "normal_08",
+    "normal_09",
     "normal_06",
-    "dark_07",
-    "dark_03",
-    "steel_03",
-    "steel_01",
-    "electric_03",
-    "electric_02",
+    "ground_04",
+    "ground_01",
+    "grass_05",
+    "grass_09",
     "flying_x08",
-    "flying_x07",
+    "flying_x01",
+    "flying_x12",
     "flying_x13",
-    "flying_x16",
-    "flying_x10",
-    "dragon_x11",
-    "dragon_x10",
-    "dragon_x16",
-    "dragon_x02",
+    "flying_x05",
     "dragon_x12",
-    "ghost_x12",
-    "ghost_x03"
+    "dragon_x13",
+    "dragon_x17",
+    "dark_x07",
+    "dark_x16"
    ],
    "desc": "たかい空に すむ。たかい ところから えものを さがす。でんせつに うたわれる りゅうの すえ。",
    "sprite": {
-    "seed": 1777341959,
+    "seed": 559313454,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/237.webp?v=3",
-    "back": "img/mon/237_b.webp?v=3",
-    "shiny": "img/mon/237_s.webp?v=3",
-    "shinyBack": "img/mon/237_sb.webp?v=3"
+    "image": "img/mon/237.webp?v=4",
+    "back": "img/mon/237_b.webp?v=4",
+    "shiny": "img/mon/237_s.webp?v=4",
+    "shinyBack": "img/mon/237_sb.webp?v=4"
    },
    "expYield": 27
   },
   {
    "id": "m238",
-   "no": 238,
+   "no": 223,
    "name": "カザリオン",
    "types": [
     "flying",
     "dragon"
    ],
-   "rarity": 3,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 91,
-    "atk": 85,
-    "def": 70,
-    "spd": 106
+    "hp": 76,
+    "atk": 106,
+    "def": 81,
+    "spd": 90
    },
    "evo": null,
    "stage": 3,
@@ -32215,95 +31495,92 @@ window.FM_DATA = {
     "dragon_02",
     "dragon_03",
     "dragon_07",
-    "normal_01",
-    "normal_09",
-    "normal_05",
-    "fairy_07",
-    "fairy_01",
-    "psychic_01",
-    "psychic_08",
-    "flying_x05",
+    "normal_10",
+    "normal_08",
+    "normal_03",
+    "steel_04",
+    "steel_07",
+    "poison_01",
+    "poison_06",
+    "bug_08",
+    "bug_01",
+    "flying_x02",
+    "flying_x03",
+    "flying_x07",
     "flying_x09",
     "flying_x04",
-    "flying_x06",
-    "flying_x02",
-    "flying_x11",
-    "dragon_x07",
-    "dragon_x08",
     "dragon_x03",
-    "dragon_x17",
     "dragon_x06",
-    "dark_x02",
-    "dark_x10",
+    "dragon_x01",
+    "dragon_x09",
+    "dragon_x07",
+    "dragon_x05",
+    "water_x09",
+    "water_x16",
     "flying_05",
     "dragon_04",
     "dragon_05",
-    "normal_08",
+    "normal_09",
     "normal_06",
-    "dark_07",
-    "dark_03",
-    "steel_03",
-    "steel_01",
-    "electric_03",
-    "electric_02",
+    "ground_04",
+    "ground_01",
+    "grass_05",
+    "grass_09",
     "flying_x08",
-    "flying_x07",
+    "flying_x01",
+    "flying_x12",
     "flying_x13",
-    "flying_x16",
-    "flying_x10",
-    "dragon_x11",
-    "dragon_x10",
-    "dragon_x16",
-    "dragon_x02",
+    "flying_x05",
     "dragon_x12",
-    "ghost_x12",
-    "ghost_x03",
+    "dragon_x13",
+    "dragon_x17",
+    "dark_x07",
+    "dark_x16",
     "flying_06",
     "dragon_06",
+    "normal_01",
     "normal_04",
-    "normal_10",
-    "steel_05",
-    "bug_08",
-    "bug_04",
+    "fairy_02",
+    "fairy_01",
+    "bug_02",
+    "flying_x06",
     "flying_x17",
-    "flying_x12",
-    "flying_x14",
-    "dragon_x13",
-    "dragon_x04",
-    "fighting_x04",
-    "fighting_x01"
+    "dragon_x11",
+    "dragon_x08",
+    "grass_x13",
+    "grass_x04"
    ],
-   "desc": "ふうしゃの丘に すむ。はねの おとが ここちよい。くもを つきやぶって とぶ。",
+   "desc": "がけの巣に すむ。はねの おとが ここちよい。うろこは どんな やいばも とおさない。",
    "sprite": {
-    "seed": 1777341959,
+    "seed": 559313454,
     "plan": "bird",
     "size": 3,
-    "image": "img/mon/238.webp?v=3",
-    "back": "img/mon/238_b.webp?v=3",
-    "shiny": "img/mon/238_s.webp?v=3",
-    "shinyBack": "img/mon/238_sb.webp?v=3"
+    "image": "img/mon/238.webp?v=4",
+    "back": "img/mon/238_b.webp?v=4",
+    "shiny": "img/mon/238_s.webp?v=4",
+    "shinyBack": "img/mon/238_sb.webp?v=4"
    },
    "expYield": 35
   },
   {
    "id": "m239",
-   "no": 239,
+   "no": 224,
    "name": "メイチ",
    "types": [
     "psychic",
     "fairy"
    ],
-   "rarity": 3,
+   "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 48,
-    "atk": 56,
-    "def": 38,
-    "spd": 52
+    "hp": 54,
+    "atk": 54,
+    "def": 43,
+    "spd": 65
    },
    "evo": {
     "to": "m240",
-    "level": 18
+    "level": 17
    },
    "stage": 1,
    "learnset": [
@@ -32318,56 +31595,62 @@ window.FM_DATA = {
     "fairy_03",
     "fairy_06",
     "fairy_07",
-    "normal_09",
-    "normal_01",
-    "normal_10",
-    "dark_04",
-    "dark_07",
-    "psychic_x07",
+    "normal_04",
+    "normal_03",
+    "normal_05",
+    "grass_09",
+    "grass_03",
+    "dragon_07",
+    "dragon_01",
+    "poison_06",
+    "poison_03",
     "psychic_x08",
-    "psychic_x17",
-    "psychic_x16",
     "psychic_x03",
-    "psychic_x01",
-    "fairy_x06",
-    "fairy_x16",
-    "fairy_x11",
+    "psychic_x07",
+    "psychic_x06",
+    "psychic_x11",
+    "psychic_x02",
+    "fairy_x17",
+    "fairy_x05",
     "fairy_x01",
+    "fairy_x07",
     "fairy_x03",
-    "ghost_x04",
-    "ghost_x10"
+    "fairy_x08",
+    "fairy_x10",
+    "bug_x11",
+    "bug_x10"
    ],
-   "desc": "ふるい図書館に すむ。ひとの ゆめに はいりこむ。ほしくずを まとって とぶ。",
+   "desc": "ふるい図書館に すむ。すこし さきの みらいが みえる。みたものを しあわせに する。",
    "sprite": {
-    "seed": 1303587315,
+    "seed": 1004354289,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/239.webp?v=3",
-    "back": "img/mon/239_b.webp?v=3",
-    "shiny": "img/mon/239_s.webp?v=3",
-    "shinyBack": "img/mon/239_sb.webp?v=3"
+    "image": "img/mon/239.webp?v=4",
+    "back": "img/mon/239_b.webp?v=4",
+    "shiny": "img/mon/239_s.webp?v=4",
+    "shinyBack": "img/mon/239_sb.webp?v=4"
    },
-   "expYield": 19
+   "expYield": 22
   },
   {
    "id": "m240",
-   "no": 240,
+   "no": 225,
    "name": "メイラ",
    "types": [
     "psychic",
     "fairy"
    ],
-   "rarity": 4,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 69,
-    "atk": 78,
-    "def": 54,
-    "spd": 69
+    "hp": 78,
+    "atk": 74,
+    "def": 61,
+    "spd": 90
    },
    "evo": {
     "to": "m241",
-    "level": 31
+    "level": 36
    },
    "stage": 2,
    "learnset": [
@@ -32382,72 +31665,71 @@ window.FM_DATA = {
     "fairy_03",
     "fairy_06",
     "fairy_07",
-    "normal_09",
-    "normal_01",
-    "normal_10",
-    "dark_04",
-    "dark_07",
-    "psychic_x07",
+    "normal_04",
+    "normal_03",
+    "normal_05",
+    "grass_09",
+    "grass_03",
+    "dragon_07",
+    "dragon_01",
+    "poison_06",
+    "poison_03",
     "psychic_x08",
-    "psychic_x17",
-    "psychic_x16",
     "psychic_x03",
-    "psychic_x01",
-    "fairy_x06",
-    "fairy_x16",
-    "fairy_x11",
+    "psychic_x07",
+    "psychic_x06",
+    "psychic_x11",
+    "psychic_x02",
+    "fairy_x17",
+    "fairy_x05",
     "fairy_x01",
+    "fairy_x07",
     "fairy_x03",
-    "ghost_x04",
-    "ghost_x10",
+    "fairy_x08",
+    "fairy_x10",
+    "bug_x11",
+    "bug_x10",
     "psychic_05",
     "fairy_04",
-    "normal_08",
-    "normal_04",
-    "water_08",
-    "water_05",
-    "electric_07",
-    "electric_02",
-    "fire_03",
-    "fire_01",
-    "psychic_x04",
-    "psychic_x02",
-    "psychic_x11",
-    "psychic_x13",
-    "fairy_x12",
-    "fairy_x05",
-    "fairy_x02",
-    "fairy_x08",
-    "water_x10",
-    "water_x11"
+    "normal_01",
+    "normal_10",
+    "steel_01",
+    "steel_07",
+    "psychic_x12",
+    "psychic_x01",
+    "psychic_x16",
+    "fairy_x13",
+    "fairy_x04",
+    "rock_x12",
+    "rock_x03"
    ],
-   "desc": "ほしのみえる丘に すむ。ひとの ゆめに はいりこむ。あまい かおりで ひとを いやす。",
+   "desc": "ふるい図書館に すむ。ひとの ゆめに はいりこむ。つきの ひかりを あびて おどる。",
    "sprite": {
-    "seed": 1303587315,
+    "seed": 1004354289,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/240.webp?v=3",
-    "back": "img/mon/240_b.webp?v=3",
-    "shiny": "img/mon/240_s.webp?v=3",
-    "shinyBack": "img/mon/240_sb.webp?v=3"
+    "image": "img/mon/240.webp?v=4",
+    "back": "img/mon/240_b.webp?v=4",
+    "shiny": "img/mon/240_s.webp?v=4",
+    "shinyBack": "img/mon/240_sb.webp?v=4"
    },
-   "expYield": 27
+   "expYield": 30
   },
   {
    "id": "m241",
-   "no": 241,
+   "no": 226,
    "name": "メイリオン",
    "types": [
     "psychic",
     "fairy"
    ],
-   "rarity": 5,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 82,
-    "atk": 105,
-    "def": 69,
-    "spd": 95
+    "hp": 97,
+    "atk": 92,
+    "def": 77,
+    "spd": 113
    },
    "evo": null,
    "stage": 3,
@@ -32463,78 +31745,74 @@ window.FM_DATA = {
     "fairy_03",
     "fairy_06",
     "fairy_07",
-    "normal_09",
-    "normal_01",
-    "normal_10",
-    "dark_04",
-    "dark_07",
-    "psychic_x07",
+    "normal_04",
+    "normal_03",
+    "normal_05",
+    "grass_09",
+    "grass_03",
+    "dragon_07",
+    "dragon_01",
+    "poison_06",
+    "poison_03",
     "psychic_x08",
-    "psychic_x17",
-    "psychic_x16",
     "psychic_x03",
-    "psychic_x01",
-    "fairy_x06",
-    "fairy_x16",
-    "fairy_x11",
+    "psychic_x07",
+    "psychic_x06",
+    "psychic_x11",
+    "psychic_x02",
+    "fairy_x17",
+    "fairy_x05",
     "fairy_x01",
+    "fairy_x07",
     "fairy_x03",
-    "ghost_x04",
-    "ghost_x10",
+    "fairy_x08",
+    "fairy_x10",
+    "bug_x11",
+    "bug_x10",
     "psychic_05",
     "fairy_04",
-    "normal_08",
-    "normal_04",
-    "water_08",
-    "water_05",
-    "electric_07",
-    "electric_02",
-    "fire_03",
-    "fire_01",
-    "psychic_x04",
-    "psychic_x02",
-    "psychic_x11",
-    "psychic_x13",
-    "fairy_x12",
-    "fairy_x05",
-    "fairy_x02",
-    "fairy_x08",
-    "water_x10",
-    "water_x11",
+    "normal_01",
+    "normal_10",
+    "steel_01",
+    "steel_07",
+    "psychic_x12",
+    "psychic_x01",
+    "psychic_x16",
+    "fairy_x13",
+    "fairy_x04",
+    "rock_x12",
+    "rock_x03",
     "psychic_06",
     "fairy_05",
     "normal_02",
-    "flying_02",
-    "flying_03",
-    "bug_04",
+    "dragon_04",
+    "dragon_02",
+    "bug_02",
     "bug_08",
-    "grass_03",
-    "grass_06",
-    "psychic_x05",
-    "psychic_x12",
+    "psychic_x13",
     "psychic_x10",
-    "psychic_x15",
-    "fairy_x15",
-    "fairy_x07",
-    "fairy_x17",
-    "dragon_x17",
-    "dragon_x06"
+    "fairy_x09",
+    "fairy_x06",
+    "fairy_x14",
+    "fairy_x11",
+    "grass_x11",
+    "grass_x09"
    ],
-   "desc": "しずかな神社に すむ。めを とじて めいそうを する。つきの ひかりを あびて おどる。",
+   "desc": "ゆめのなかに すむ。めを とじて めいそうを する。あまい かおりで ひとを いやす。",
    "sprite": {
-    "seed": 1303587315,
+    "seed": 1004354289,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/241.webp?v=3",
-    "back": "img/mon/241_b.webp?v=3",
-    "shiny": "img/mon/241_s.webp?v=3",
-    "shinyBack": "img/mon/241_sb.webp?v=3"
+    "image": "img/mon/241.webp?v=4",
+    "back": "img/mon/241_b.webp?v=4",
+    "shiny": "img/mon/241_s.webp?v=4",
+    "shinyBack": "img/mon/241_sb.webp?v=4"
    },
-   "expYield": 35
+   "expYield": 38
   },
   {
    "id": "m242",
-   "no": 242,
+   "no": 227,
    "name": "フジチ",
    "types": [
     "rock",
@@ -32543,14 +31821,14 @@ window.FM_DATA = {
    "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 55,
-    "atk": 57,
-    "def": 52,
-    "spd": 42
+    "hp": 48,
+    "atk": 48,
+    "def": 66,
+    "spd": 39
    },
    "evo": {
     "to": "m243",
-    "level": 18
+    "level": 16
    },
    "stage": 1,
    "learnset": [
@@ -32563,47 +31841,41 @@ window.FM_DATA = {
     "dragon_02",
     "dragon_03",
     "dragon_07",
-    "normal_08",
-    "normal_02",
+    "normal_09",
+    "normal_03",
     "normal_01",
-    "psychic_02",
-    "psychic_03",
-    "water_08",
-    "water_01",
-    "grass_05",
-    "grass_08",
-    "rock_x10",
-    "rock_x08",
-    "rock_x02",
-    "rock_x11",
+    "water_05",
+    "water_07",
     "rock_x06",
-    "rock_x17",
-    "dragon_x02",
-    "dragon_x16",
-    "dragon_x05",
-    "dragon_x03",
-    "dragon_x09",
-    "dragon_x04",
-    "dragon_x11",
+    "rock_x05",
+    "rock_x04",
+    "rock_x07",
+    "rock_x09",
     "dragon_x07",
-    "normal_x05",
-    "normal_x08"
+    "dragon_x16",
+    "dragon_x08",
+    "dragon_x02",
+    "dragon_x03",
+    "dragon_x05",
+    "dragon_x04",
+    "steel_x03",
+    "steel_x16"
    ],
-   "desc": "がけに すむ。ぶつかると いしの かけらが とびちる。うろこは どんな やいばも とおさない。",
+   "desc": "どうくつに すむ。なんぜんねんも ねむっていた。ほこりたかく めったに ひとに なつかない。",
    "sprite": {
-    "seed": 1590799807,
-    "plan": "blob",
+    "seed": 1356115868,
+    "plan": "biped",
     "size": 1,
-    "image": "img/mon/242.webp?v=3",
-    "back": "img/mon/242_b.webp?v=3",
-    "shiny": "img/mon/242_s.webp?v=3",
-    "shinyBack": "img/mon/242_sb.webp?v=3"
+    "image": "img/mon/242.webp?v=4",
+    "back": "img/mon/242_b.webp?v=4",
+    "shiny": "img/mon/242_s.webp?v=4",
+    "shinyBack": "img/mon/242_sb.webp?v=4"
    },
-   "expYield": 21
+   "expYield": 20
   },
   {
    "id": "m243",
-   "no": 243,
+   "no": 228,
    "name": "フジラ",
    "types": [
     "rock",
@@ -32612,14 +31884,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 78,
-    "atk": 76,
-    "def": 68,
-    "spd": 57
+    "hp": 66,
+    "atk": 64,
+    "def": 88,
+    "spd": 52
    },
    "evo": {
     "to": "m244",
-    "level": 32
+    "level": 31
    },
    "stage": 2,
    "learnset": [
@@ -32632,62 +31904,61 @@ window.FM_DATA = {
     "dragon_02",
     "dragon_03",
     "dragon_07",
-    "normal_08",
-    "normal_02",
+    "normal_09",
+    "normal_03",
     "normal_01",
-    "psychic_02",
-    "psychic_03",
-    "water_08",
-    "water_01",
-    "grass_05",
-    "grass_08",
-    "rock_x10",
-    "rock_x08",
-    "rock_x02",
-    "rock_x11",
+    "water_05",
+    "water_07",
     "rock_x06",
-    "rock_x17",
-    "dragon_x02",
-    "dragon_x16",
-    "dragon_x05",
-    "dragon_x03",
-    "dragon_x09",
-    "dragon_x04",
-    "dragon_x11",
+    "rock_x05",
+    "rock_x04",
+    "rock_x07",
+    "rock_x09",
     "dragon_x07",
-    "normal_x05",
-    "normal_x08",
+    "dragon_x16",
+    "dragon_x08",
+    "dragon_x02",
+    "dragon_x03",
+    "dragon_x05",
+    "dragon_x04",
+    "steel_x03",
+    "steel_x16",
     "rock_04",
     "dragon_04",
     "dragon_05",
-    "normal_05",
-    "normal_03",
-    "fire_08",
-    "fire_06",
+    "normal_06",
+    "normal_08",
+    "normal_10",
+    "poison_01",
+    "poison_04",
+    "steel_07",
+    "steel_02",
+    "rock_x10",
+    "rock_x12",
+    "rock_x16",
+    "rock_x08",
     "rock_x03",
-    "rock_x05",
-    "rock_x09",
-    "rock_x04",
-    "dragon_x10",
+    "dragon_x12",
+    "dragon_x11",
     "dragon_x06",
-    "psychic_x02",
-    "psychic_x07"
+    "ice_x04",
+    "ice_x07"
    ],
-   "desc": "がけに すむ。からだは とても おもい。でんせつに うたわれる りゅうの すえ。",
+   "desc": "どうくつに すむ。なんぜんねんも ねむっていた。うろこは どんな やいばも とおさない。",
    "sprite": {
-    "seed": 1590799807,
-    "plan": "blob",
+    "seed": 1356115868,
+    "plan": "biped",
     "size": 2,
-    "image": "img/mon/243.webp?v=3",
-    "back": "img/mon/243_b.webp?v=3",
-    "shiny": "img/mon/243_s.webp?v=3",
-    "shinyBack": "img/mon/243_sb.webp?v=3"
+    "image": "img/mon/243.webp?v=4",
+    "back": "img/mon/243_b.webp?v=4",
+    "shiny": "img/mon/243_s.webp?v=4",
+    "shinyBack": "img/mon/243_sb.webp?v=4"
    },
-   "expYield": 28
+   "expYield": 27
   },
   {
    "id": "m244",
-   "no": 244,
+   "no": 229,
    "name": "フジリオン",
    "types": [
     "rock",
@@ -32696,10 +31967,10 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 95,
-    "atk": 104,
-    "def": 91,
-    "spd": 74
+    "hp": 83,
+    "atk": 86,
+    "def": 123,
+    "spd": 68
    },
    "evo": null,
    "stage": 3,
@@ -32713,77 +31984,73 @@ window.FM_DATA = {
     "dragon_02",
     "dragon_03",
     "dragon_07",
-    "normal_08",
-    "normal_02",
+    "normal_09",
+    "normal_03",
     "normal_01",
-    "psychic_02",
-    "psychic_03",
-    "water_08",
-    "water_01",
-    "grass_05",
-    "grass_08",
-    "rock_x10",
-    "rock_x08",
-    "rock_x02",
-    "rock_x11",
+    "water_05",
+    "water_07",
     "rock_x06",
-    "rock_x17",
-    "dragon_x02",
-    "dragon_x16",
-    "dragon_x05",
-    "dragon_x03",
-    "dragon_x09",
-    "dragon_x04",
-    "dragon_x11",
+    "rock_x05",
+    "rock_x04",
+    "rock_x07",
+    "rock_x09",
     "dragon_x07",
-    "normal_x05",
-    "normal_x08",
+    "dragon_x16",
+    "dragon_x08",
+    "dragon_x02",
+    "dragon_x03",
+    "dragon_x05",
+    "dragon_x04",
+    "steel_x03",
+    "steel_x16",
     "rock_04",
     "dragon_04",
     "dragon_05",
-    "normal_05",
-    "normal_03",
-    "fire_08",
-    "fire_06",
+    "normal_06",
+    "normal_08",
+    "normal_10",
+    "poison_01",
+    "poison_04",
+    "steel_07",
+    "steel_02",
+    "rock_x10",
+    "rock_x12",
+    "rock_x16",
+    "rock_x08",
     "rock_x03",
-    "rock_x05",
-    "rock_x09",
-    "rock_x04",
-    "dragon_x10",
+    "dragon_x12",
+    "dragon_x11",
     "dragon_x06",
-    "psychic_x02",
-    "psychic_x07",
+    "ice_x04",
+    "ice_x07",
     "rock_06",
     "dragon_06",
-    "normal_09",
-    "normal_10",
-    "poison_06",
-    "poison_07",
-    "rock_x15",
-    "rock_x13",
-    "rock_x16",
-    "rock_x14",
-    "dragon_x13",
-    "dragon_x17",
+    "normal_04",
+    "normal_05",
+    "ground_05",
+    "ground_04",
+    "rock_x11",
     "dragon_x14",
-    "fire_x10",
-    "fire_x17"
+    "dragon_x10",
+    "dragon_x15",
+    "ground_x13",
+    "ground_x09"
    ],
-   "desc": "がけに すむ。からだは とても おもい。ほこりたかく めったに ひとに なつかない。",
+   "desc": "がけに すむ。ぶつかると いしの かけらが とびちる。でんせつに うたわれる りゅうの すえ。",
    "sprite": {
-    "seed": 1590799807,
-    "plan": "blob",
+    "seed": 1356115868,
+    "plan": "biped",
     "size": 3,
-    "image": "img/mon/244.webp?v=3",
-    "back": "img/mon/244_b.webp?v=3",
-    "shiny": "img/mon/244_s.webp?v=3",
-    "shinyBack": "img/mon/244_sb.webp?v=3"
+    "image": "img/mon/244.webp?v=4",
+    "back": "img/mon/244_b.webp?v=4",
+    "shiny": "img/mon/244_s.webp?v=4",
+    "shinyBack": "img/mon/244_sb.webp?v=4"
    },
    "expYield": 36
   },
   {
    "id": "m245",
-   "no": 245,
+   "no": 230,
    "name": "ノクチ",
    "types": [
     "dark",
@@ -32792,10 +32059,10 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 54,
-    "atk": 59,
-    "def": 36,
-    "spd": 59
+    "hp": 46,
+    "atk": 53,
+    "def": 44,
+    "spd": 53
    },
    "evo": {
     "to": "m246",
@@ -32816,42 +32083,44 @@ window.FM_DATA = {
     "ghost_07",
     "ghost_08",
     "normal_09",
-    "normal_04",
-    "normal_08",
-    "dragon_01",
-    "dragon_03",
-    "dark_x04",
-    "dark_x17",
-    "dark_x02",
-    "dark_x08",
-    "dark_x03",
-    "dark_x09",
-    "dark_x01",
+    "normal_05",
+    "normal_02",
+    "electric_08",
+    "electric_01",
+    "fighting_01",
+    "fighting_08",
     "dark_x06",
-    "ghost_x10",
-    "ghost_x03",
-    "ghost_x09",
+    "dark_x02",
+    "dark_x01",
+    "dark_x07",
+    "dark_x08",
+    "dark_x11",
+    "ghost_x17",
+    "ghost_x11",
     "ghost_x06",
+    "ghost_x07",
+    "ghost_x02",
     "ghost_x16",
-    "ghost_x08",
-    "normal_x08",
-    "normal_x09"
+    "ghost_x03",
+    "ghost_x04",
+    "dragon_x04",
+    "dragon_x07"
    ],
-   "desc": "うらろじに すむ。つきのない よるに かりを する。さわろうとすると すりぬける。",
+   "desc": "つきのない夜道に すむ。ずるがしこく わなを しかける。ふしぎな わらいごえが きこえる。",
    "sprite": {
-    "seed": 1864972232,
-    "plan": "biped",
+    "seed": 1379094953,
+    "plan": "quad",
     "size": 1,
-    "image": "img/mon/245.webp?v=3",
-    "back": "img/mon/245_b.webp?v=3",
-    "shiny": "img/mon/245_s.webp?v=3",
-    "shinyBack": "img/mon/245_sb.webp?v=3"
+    "image": "img/mon/245.webp?v=4",
+    "back": "img/mon/245_b.webp?v=4",
+    "shiny": "img/mon/245_s.webp?v=4",
+    "shinyBack": "img/mon/245_sb.webp?v=4"
    },
-   "expYield": 21
+   "expYield": 20
   },
   {
    "id": "m246",
-   "no": 246,
+   "no": 231,
    "name": "ノクラ",
    "types": [
     "dark",
@@ -32860,14 +32129,14 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 77,
-    "atk": 78,
-    "def": 51,
-    "spd": 84
+    "hp": 61,
+    "atk": 74,
+    "def": 64,
+    "spd": 75
    },
    "evo": {
     "to": "m247",
-    "level": 32
+    "level": 36
    },
    "stage": 2,
    "learnset": [
@@ -32884,62 +32153,62 @@ window.FM_DATA = {
     "ghost_07",
     "ghost_08",
     "normal_09",
-    "normal_04",
-    "normal_08",
-    "dragon_01",
-    "dragon_03",
-    "dark_x04",
-    "dark_x17",
-    "dark_x02",
-    "dark_x08",
-    "dark_x03",
-    "dark_x09",
-    "dark_x01",
+    "normal_05",
+    "normal_02",
+    "electric_08",
+    "electric_01",
+    "fighting_01",
+    "fighting_08",
     "dark_x06",
-    "ghost_x10",
-    "ghost_x03",
-    "ghost_x09",
+    "dark_x02",
+    "dark_x01",
+    "dark_x07",
+    "dark_x08",
+    "dark_x11",
+    "ghost_x17",
+    "ghost_x11",
     "ghost_x06",
+    "ghost_x07",
+    "ghost_x02",
     "ghost_x16",
-    "ghost_x08",
-    "normal_x08",
-    "normal_x09",
+    "ghost_x03",
+    "ghost_x04",
+    "dragon_x04",
+    "dragon_x07",
     "dark_05",
     "ghost_05",
-    "normal_01",
-    "normal_02",
-    "grass_01",
-    "grass_04",
-    "steel_05",
-    "steel_03",
-    "flying_01",
-    "flying_03",
-    "dark_x12",
-    "dark_x11",
+    "normal_03",
+    "grass_03",
+    "grass_02",
+    "rock_04",
+    "rock_07",
     "dark_x05",
+    "dark_x17",
+    "dark_x10",
+    "dark_x12",
+    "dark_x03",
     "ghost_x12",
     "ghost_x01",
-    "ghost_x02",
-    "ghost_x04",
-    "ghost_x17",
-    "grass_x07",
-    "grass_x06"
+    "ghost_x09",
+    "ghost_x13",
+    "poison_x02",
+    "poison_x12"
    ],
-   "desc": "よるの森に すむ。ずるがしこく わなを しかける。よるに なると すがたを あらわす。",
+   "desc": "つきのない夜道に すむ。ずるがしこく わなを しかける。うしろに たっていても きづかない。",
    "sprite": {
-    "seed": 1864972232,
-    "plan": "biped",
+    "seed": 1379094953,
+    "plan": "quad",
     "size": 2,
-    "image": "img/mon/246.webp?v=3",
-    "back": "img/mon/246_b.webp?v=3",
-    "shiny": "img/mon/246_s.webp?v=3",
-    "shinyBack": "img/mon/246_sb.webp?v=3"
+    "image": "img/mon/246.webp?v=4",
+    "back": "img/mon/246_b.webp?v=4",
+    "shiny": "img/mon/246_s.webp?v=4",
+    "shinyBack": "img/mon/246_sb.webp?v=4"
    },
-   "expYield": 29
+   "expYield": 27
   },
   {
    "id": "m247",
-   "no": 247,
+   "no": 232,
    "name": "ノクリオン",
    "types": [
     "dark",
@@ -32948,10 +32217,10 @@ window.FM_DATA = {
    "rarity": 5,
    "legendary": false,
    "base": {
-    "hp": 97,
-    "atk": 104,
-    "def": 63,
-    "spd": 105
+    "hp": 80,
+    "atk": 96,
+    "def": 78,
+    "spd": 99
    },
    "evo": null,
    "stage": 3,
@@ -32969,92 +32238,92 @@ window.FM_DATA = {
     "ghost_07",
     "ghost_08",
     "normal_09",
-    "normal_04",
-    "normal_08",
-    "dragon_01",
-    "dragon_03",
-    "dark_x04",
-    "dark_x17",
-    "dark_x02",
-    "dark_x08",
-    "dark_x03",
-    "dark_x09",
-    "dark_x01",
+    "normal_05",
+    "normal_02",
+    "electric_08",
+    "electric_01",
+    "fighting_01",
+    "fighting_08",
     "dark_x06",
-    "ghost_x10",
-    "ghost_x03",
-    "ghost_x09",
+    "dark_x02",
+    "dark_x01",
+    "dark_x07",
+    "dark_x08",
+    "dark_x11",
+    "ghost_x17",
+    "ghost_x11",
     "ghost_x06",
+    "ghost_x07",
+    "ghost_x02",
     "ghost_x16",
-    "ghost_x08",
-    "normal_x08",
-    "normal_x09",
+    "ghost_x03",
+    "ghost_x04",
+    "dragon_x04",
+    "dragon_x07",
     "dark_05",
     "ghost_05",
-    "normal_01",
-    "normal_02",
-    "grass_01",
-    "grass_04",
-    "steel_05",
-    "steel_03",
-    "flying_01",
-    "flying_03",
-    "dark_x12",
-    "dark_x11",
+    "normal_03",
+    "grass_03",
+    "grass_02",
+    "rock_04",
+    "rock_07",
     "dark_x05",
+    "dark_x17",
+    "dark_x10",
+    "dark_x12",
+    "dark_x03",
     "ghost_x12",
     "ghost_x01",
-    "ghost_x02",
-    "ghost_x04",
-    "ghost_x17",
-    "grass_x07",
-    "grass_x06",
+    "ghost_x09",
+    "ghost_x13",
+    "poison_x02",
+    "poison_x12",
     "dark_06",
     "ghost_06",
-    "normal_10",
-    "fighting_04",
-    "fighting_01",
-    "steel_01",
-    "steel_04",
+    "normal_04",
+    "normal_06",
+    "ice_03",
+    "ice_05",
+    "electric_07",
     "dark_x13",
-    "dark_x15",
-    "ghost_x13",
-    "ghost_x14",
-    "ghost_x07",
-    "bug_x06",
-    "bug_x11"
+    "dark_x04",
+    "ghost_x15",
+    "ghost_x08",
+    "ghost_x10",
+    "water_x06",
+    "water_x12"
    ],
-   "desc": "うらろじに すむ。くらやみで めが ひかる。ふしぎな わらいごえが きこえる。",
+   "desc": "うらろじに すむ。ひとの ものを こっそり もちさる。さわろうとすると すりぬける。",
    "sprite": {
-    "seed": 1864972232,
-    "plan": "biped",
+    "seed": 1379094953,
+    "plan": "quad",
     "size": 3,
-    "image": "img/mon/247.webp?v=3",
-    "back": "img/mon/247_b.webp?v=3",
-    "shiny": "img/mon/247_s.webp?v=3",
-    "shinyBack": "img/mon/247_sb.webp?v=3"
+    "image": "img/mon/247.webp?v=4",
+    "back": "img/mon/247_b.webp?v=4",
+    "shiny": "img/mon/247_s.webp?v=4",
+    "shinyBack": "img/mon/247_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 35
   },
   {
    "id": "m248",
-   "no": 248,
+   "no": 233,
    "name": "ギンチ",
    "types": [
     "steel",
     "ice"
    ],
-   "rarity": 2,
+   "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 46,
-    "atk": 56,
-    "def": 58,
-    "spd": 32
+    "hp": 49,
+    "atk": 49,
+    "def": 57,
+    "spd": 44
    },
    "evo": {
     "to": "m249",
-    "level": 14
+    "level": 15
    },
    "stage": 1,
    "learnset": [
@@ -33069,60 +32338,57 @@ window.FM_DATA = {
     "ice_04",
     "ice_07",
     "ice_08",
-    "normal_05",
+    "normal_01",
     "normal_09",
-    "normal_08",
-    "ghost_03",
-    "ghost_08",
-    "psychic_02",
-    "psychic_04",
-    "steel_x02",
-    "steel_x17",
-    "steel_x01",
-    "steel_x06",
-    "steel_x05",
-    "ice_x02",
-    "ice_x01",
-    "ice_x06",
-    "ice_x11",
-    "ice_x09",
-    "ice_x07",
-    "ice_x10",
+    "normal_05",
+    "fairy_07",
+    "fairy_01",
+    "psychic_01",
+    "psychic_08",
+    "steel_x03",
+    "steel_x07",
+    "steel_x04",
+    "steel_x10",
+    "steel_x11",
     "ice_x04",
-    "psychic_x10",
-    "psychic_x09"
+    "ice_x02",
+    "ice_x16",
+    "ice_x06",
+    "ice_x03",
+    "psychic_x02",
+    "psychic_x11"
    ],
-   "desc": "ふるい線路に すむ。さびないように ていれを かかさない。いきを はくと あたりが こおりつく。",
+   "desc": "てっこうざんに すむ。ギアの おとで きもちを つたえる。あたたかい ばしょが にがて。",
    "sprite": {
-    "seed": 319961882,
+    "seed": 237108579,
     "plan": "floaty",
     "size": 1,
-    "image": "img/mon/248.webp?v=3",
-    "back": "img/mon/248_b.webp?v=3",
-    "shiny": "img/mon/248_s.webp?v=3",
-    "shinyBack": "img/mon/248_sb.webp?v=3"
+    "image": "img/mon/248.webp?v=4",
+    "back": "img/mon/248_b.webp?v=4",
+    "shiny": "img/mon/248_s.webp?v=4",
+    "shinyBack": "img/mon/248_sb.webp?v=4"
    },
-   "expYield": 19
+   "expYield": 20
   },
   {
    "id": "m249",
-   "no": 249,
+   "no": 234,
    "name": "ギンラ",
    "types": [
     "steel",
     "ice"
    ],
-   "rarity": 3,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 63,
-    "atk": 81,
-    "def": 82,
-    "spd": 44
+    "hp": 69,
+    "atk": 71,
+    "def": 76,
+    "spd": 58
    },
    "evo": {
     "to": "m250",
-    "level": 36
+    "level": 31
    },
    "stage": 2,
    "learnset": [
@@ -33137,68 +32403,74 @@ window.FM_DATA = {
     "ice_04",
     "ice_07",
     "ice_08",
-    "normal_05",
+    "normal_01",
     "normal_09",
-    "normal_08",
-    "ghost_03",
-    "ghost_08",
-    "psychic_02",
-    "psychic_04",
-    "steel_x02",
-    "steel_x17",
-    "steel_x01",
-    "steel_x06",
-    "steel_x05",
-    "ice_x02",
-    "ice_x01",
-    "ice_x06",
-    "ice_x11",
-    "ice_x09",
-    "ice_x07",
-    "ice_x10",
+    "normal_05",
+    "fairy_07",
+    "fairy_01",
+    "psychic_01",
+    "psychic_08",
+    "steel_x03",
+    "steel_x07",
+    "steel_x04",
+    "steel_x10",
+    "steel_x11",
     "ice_x04",
-    "psychic_x10",
-    "psychic_x09",
+    "ice_x02",
+    "ice_x16",
+    "ice_x06",
+    "ice_x03",
+    "psychic_x02",
+    "psychic_x11",
     "steel_05",
     "ice_05",
-    "normal_03",
-    "grass_06",
-    "grass_01",
-    "steel_x04",
-    "steel_x03",
-    "steel_x10",
-    "ice_x16",
+    "normal_08",
+    "normal_06",
+    "dragon_07",
+    "dragon_03",
+    "dark_03",
+    "dark_01",
+    "electric_03",
+    "electric_02",
+    "steel_x06",
+    "steel_x02",
+    "steel_x09",
+    "steel_x08",
+    "steel_x01",
     "ice_x08",
-    "dark_x11",
-    "dark_x02"
+    "ice_x07",
+    "ice_x12",
+    "ice_x01",
+    "dragon_x17",
+    "dragon_x06"
    ],
-   "desc": "てっこうざんに すむ。じしゃくに すいよせられる。からだの けっしょうは とけない。",
+   "desc": "こうじょうに すむ。さびないように ていれを かかさない。いきを はくと あたりが こおりつく。",
    "sprite": {
-    "seed": 319961882,
+    "seed": 237108579,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/249.webp?v=3",
-    "back": "img/mon/249_b.webp?v=3",
-    "shiny": "img/mon/249_s.webp?v=3",
-    "shinyBack": "img/mon/249_sb.webp?v=3"
+    "image": "img/mon/249.webp?v=4",
+    "back": "img/mon/249_b.webp?v=4",
+    "shiny": "img/mon/249_s.webp?v=4",
+    "shinyBack": "img/mon/249_sb.webp?v=4"
    },
    "expYield": 27
   },
   {
    "id": "m250",
-   "no": 250,
+   "no": 235,
    "name": "ギンリオン",
    "types": [
     "steel",
     "ice"
    ],
-   "rarity": 4,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 87,
-    "atk": 96,
-    "def": 109,
-    "spd": 60
+    "hp": 91,
+    "atk": 85,
+    "def": 97,
+    "spd": 78
    },
    "evo": null,
    "stage": 3,
@@ -33214,86 +32486,96 @@ window.FM_DATA = {
     "ice_04",
     "ice_07",
     "ice_08",
-    "normal_05",
+    "normal_01",
     "normal_09",
-    "normal_08",
-    "ghost_03",
-    "ghost_08",
-    "psychic_02",
-    "psychic_04",
-    "steel_x02",
-    "steel_x17",
-    "steel_x01",
-    "steel_x06",
-    "steel_x05",
-    "ice_x02",
-    "ice_x01",
-    "ice_x06",
-    "ice_x11",
-    "ice_x09",
-    "ice_x07",
-    "ice_x10",
+    "normal_05",
+    "fairy_07",
+    "fairy_01",
+    "psychic_01",
+    "psychic_08",
+    "steel_x03",
+    "steel_x07",
+    "steel_x04",
+    "steel_x10",
+    "steel_x11",
     "ice_x04",
-    "psychic_x10",
-    "psychic_x09",
+    "ice_x02",
+    "ice_x16",
+    "ice_x06",
+    "ice_x03",
+    "psychic_x02",
+    "psychic_x11",
     "steel_05",
     "ice_05",
-    "normal_03",
-    "grass_06",
-    "grass_01",
-    "steel_x04",
-    "steel_x03",
-    "steel_x10",
-    "ice_x16",
+    "normal_08",
+    "normal_06",
+    "dragon_07",
+    "dragon_03",
+    "dark_03",
+    "dark_01",
+    "electric_03",
+    "electric_02",
+    "steel_x06",
+    "steel_x02",
+    "steel_x09",
+    "steel_x08",
+    "steel_x01",
     "ice_x08",
-    "dark_x11",
-    "dark_x02",
+    "ice_x07",
+    "ice_x12",
+    "ice_x01",
+    "dragon_x17",
+    "dragon_x06",
     "steel_06",
     "ice_06",
+    "normal_04",
     "normal_10",
-    "ghost_02",
-    "ghost_04",
-    "flying_02",
-    "flying_07",
-    "fighting_01",
-    "fighting_05",
+    "dark_08",
+    "dark_05",
+    "bug_01",
+    "bug_04",
     "steel_x15",
-    "ice_x15",
-    "ice_x03",
-    "poison_x02",
-    "poison_x01"
+    "steel_x17",
+    "ice_x10",
+    "ice_x17",
+    "ice_x11",
+    "ice_x09",
+    "ice_x13",
+    "ice_x14",
+    "normal_x05",
+    "normal_x08"
    ],
-   "desc": "ジャンクヤードに すむ。じしゃくに すいよせられる。からだの けっしょうは とけない。",
+   "desc": "てっこうざんに すむ。ギアの おとで きもちを つたえる。ゆきを まとって すがたを かくす。",
    "sprite": {
-    "seed": 319961882,
+    "seed": 237108579,
     "plan": "floaty",
     "size": 3,
-    "image": "img/mon/250.webp?v=3",
-    "back": "img/mon/250_b.webp?v=3",
-    "shiny": "img/mon/250_s.webp?v=3",
-    "shinyBack": "img/mon/250_sb.webp?v=3"
+    "image": "img/mon/250.webp?v=4",
+    "back": "img/mon/250_b.webp?v=4",
+    "shiny": "img/mon/250_s.webp?v=4",
+    "shinyBack": "img/mon/250_sb.webp?v=4"
    },
    "expYield": 35
   },
   {
    "id": "m251",
-   "no": 251,
+   "no": 236,
    "name": "エルチ",
    "types": [
     "fairy",
     "grass"
    ],
-   "rarity": 1,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 59,
+    "hp": 52,
     "atk": 52,
-    "def": 49,
-    "spd": 43
+    "def": 42,
+    "spd": 48
    },
    "evo": {
     "to": "m252",
-    "level": 16
+    "level": 18
    },
    "stage": 1,
    "learnset": [
@@ -33309,62 +32591,59 @@ window.FM_DATA = {
     "grass_05",
     "grass_08",
     "grass_09",
-    "normal_03",
-    "normal_02",
-    "normal_05",
-    "psychic_02",
-    "psychic_04",
-    "rock_03",
-    "rock_07",
+    "normal_09",
+    "normal_01",
+    "normal_10",
+    "dark_04",
+    "dark_07",
+    "fairy_x10",
+    "fairy_x08",
+    "fairy_x03",
     "fairy_x05",
     "fairy_x09",
-    "fairy_x06",
-    "fairy_x10",
-    "fairy_x07",
-    "fairy_x02",
-    "fairy_x16",
-    "fairy_x03",
-    "grass_x07",
-    "grass_x08",
+    "fairy_x04",
     "grass_x10",
-    "grass_x11",
-    "grass_x04",
-    "grass_x02",
+    "grass_x06",
     "grass_x05",
-    "steel_x06",
-    "steel_x16"
+    "grass_x07",
+    "grass_x02",
+    "grass_x17",
+    "grass_x08",
+    "grass_x16",
+    "ghost_x10",
+    "ghost_x06"
    ],
-   "desc": "にじのふもとに すむ。ほしくずを まとって とぶ。ねむると からだから あまい においが する。",
+   "desc": "つきあかりの庭に すむ。みたものを しあわせに する。つちの なかで ふゆを こす。",
    "sprite": {
-    "seed": 1681898700,
-    "plan": "floaty",
+    "seed": 1303587315,
+    "plan": "blob",
     "size": 1,
-    "image": "img/mon/251.webp?v=3",
-    "back": "img/mon/251_b.webp?v=3",
-    "shiny": "img/mon/251_s.webp?v=3",
-    "shinyBack": "img/mon/251_sb.webp?v=3"
+    "image": "img/mon/251.webp?v=4",
+    "back": "img/mon/251_b.webp?v=4",
+    "shiny": "img/mon/251_s.webp?v=4",
+    "shinyBack": "img/mon/251_sb.webp?v=4"
    },
-   "expYield": 20
+   "expYield": 19
   },
   {
    "id": "m252",
-   "no": 252,
+   "no": 237,
    "name": "エルラ",
    "types": [
     "fairy",
     "grass"
    ],
-   "rarity": 2,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 86,
-    "atk": 76,
-    "def": 69,
-    "spd": 60
+    "hp": 75,
+    "atk": 73,
+    "def": 60,
+    "spd": 64
    },
    "evo": {
     "to": "m253",
-    "level": 32
+    "level": 31
    },
    "stage": 2,
    "learnset": [
@@ -33380,72 +32659,73 @@ window.FM_DATA = {
     "grass_05",
     "grass_08",
     "grass_09",
-    "normal_03",
-    "normal_02",
-    "normal_05",
-    "psychic_02",
-    "psychic_04",
-    "rock_03",
-    "rock_07",
+    "normal_09",
+    "normal_01",
+    "normal_10",
+    "dark_04",
+    "dark_07",
+    "fairy_x10",
+    "fairy_x08",
+    "fairy_x03",
     "fairy_x05",
     "fairy_x09",
-    "fairy_x06",
-    "fairy_x10",
-    "fairy_x07",
-    "fairy_x02",
-    "fairy_x16",
-    "fairy_x03",
-    "grass_x07",
-    "grass_x08",
+    "fairy_x04",
     "grass_x10",
-    "grass_x11",
-    "grass_x04",
-    "grass_x02",
+    "grass_x06",
     "grass_x05",
-    "steel_x06",
-    "steel_x16",
+    "grass_x07",
+    "grass_x02",
+    "grass_x17",
+    "grass_x08",
+    "grass_x16",
+    "ghost_x10",
+    "ghost_x06",
     "fairy_04",
     "grass_06",
-    "normal_10",
-    "normal_06",
-    "steel_04",
-    "steel_07",
-    "fairy_x01",
+    "normal_08",
+    "normal_04",
+    "water_08",
+    "water_05",
+    "ice_07",
+    "ice_02",
+    "fire_03",
+    "fire_01",
+    "fairy_x17",
+    "fairy_x07",
     "fairy_x13",
-    "fairy_x12",
-    "grass_x01",
-    "grass_x12",
+    "fairy_x16",
     "grass_x09",
-    "fire_x16",
-    "fire_x04"
+    "grass_x13",
+    "dragon_x09",
+    "dragon_x07"
    ],
-   "desc": "ようせいの泉に すむ。あまい かおりで ひとを いやす。ねむると からだから あまい においが する。",
+   "desc": "にじのふもとに すむ。みたものを しあわせに する。せなかの はっぱで ひかりを たべる。",
    "sprite": {
-    "seed": 1681898700,
-    "plan": "floaty",
+    "seed": 1303587315,
+    "plan": "blob",
     "size": 2,
-    "image": "img/mon/252.webp?v=3",
-    "back": "img/mon/252_b.webp?v=3",
-    "shiny": "img/mon/252_s.webp?v=3",
-    "shinyBack": "img/mon/252_sb.webp?v=3"
+    "image": "img/mon/252.webp?v=4",
+    "back": "img/mon/252_b.webp?v=4",
+    "shiny": "img/mon/252_s.webp?v=4",
+    "shinyBack": "img/mon/252_sb.webp?v=4"
    },
-   "expYield": 29
+   "expYield": 27
   },
   {
    "id": "m253",
-   "no": 253,
+   "no": 238,
    "name": "エルリオン",
    "types": [
     "fairy",
     "grass"
    ],
-   "rarity": 3,
+   "rarity": 5,
    "legendary": false,
    "base": {
-    "hp": 103,
-    "atk": 90,
-    "def": 84,
-    "spd": 79
+    "hp": 89,
+    "atk": 97,
+    "def": 76,
+    "spd": 87
    },
    "evo": null,
    "stage": 3,
@@ -33462,78 +32742,75 @@ window.FM_DATA = {
     "grass_05",
     "grass_08",
     "grass_09",
-    "normal_03",
-    "normal_02",
-    "normal_05",
-    "psychic_02",
-    "psychic_04",
-    "rock_03",
-    "rock_07",
+    "normal_09",
+    "normal_01",
+    "normal_10",
+    "dark_04",
+    "dark_07",
+    "fairy_x10",
+    "fairy_x08",
+    "fairy_x03",
     "fairy_x05",
     "fairy_x09",
-    "fairy_x06",
-    "fairy_x10",
-    "fairy_x07",
-    "fairy_x02",
-    "fairy_x16",
-    "fairy_x03",
-    "grass_x07",
-    "grass_x08",
+    "fairy_x04",
     "grass_x10",
-    "grass_x11",
-    "grass_x04",
-    "grass_x02",
+    "grass_x06",
     "grass_x05",
-    "steel_x06",
-    "steel_x16",
+    "grass_x07",
+    "grass_x02",
+    "grass_x17",
+    "grass_x08",
+    "grass_x16",
+    "ghost_x10",
+    "ghost_x06",
     "fairy_04",
     "grass_06",
-    "normal_10",
-    "normal_06",
-    "steel_04",
-    "steel_07",
-    "fairy_x01",
+    "normal_08",
+    "normal_04",
+    "water_08",
+    "water_05",
+    "ice_07",
+    "ice_02",
+    "fire_03",
+    "fire_01",
+    "fairy_x17",
+    "fairy_x07",
     "fairy_x13",
-    "fairy_x12",
-    "grass_x01",
-    "grass_x12",
+    "fairy_x16",
     "grass_x09",
-    "fire_x16",
-    "fire_x04",
+    "grass_x13",
+    "dragon_x09",
+    "dragon_x07",
     "fairy_05",
     "grass_07",
-    "normal_08",
-    "normal_01",
-    "steel_01",
-    "steel_02",
-    "dragon_02",
-    "dragon_04",
-    "fairy_x14",
-    "fairy_x04",
-    "fairy_x17",
-    "fairy_x08",
-    "grass_x17",
-    "grass_x13",
+    "normal_02",
+    "psychic_08",
+    "psychic_02",
+    "bug_03",
+    "bug_04",
+    "electric_04",
+    "electric_02",
+    "fairy_x15",
+    "fairy_x01",
     "grass_x03",
-    "grass_x14",
-    "ghost_x03",
-    "ghost_x17"
+    "electric_x01",
+    "electric_x16"
    ],
-   "desc": "つきあかりの庭に すむ。つきの ひかりを あびて おどる。つちの なかで ふゆを こす。",
+   "desc": "ようせいの泉に すむ。ほしくずを まとって とぶ。ねむると からだから あまい においが する。",
    "sprite": {
-    "seed": 1681898700,
-    "plan": "floaty",
+    "seed": 1303587315,
+    "plan": "blob",
     "size": 3,
-    "image": "img/mon/253.webp?v=3",
-    "back": "img/mon/253_b.webp?v=3",
-    "shiny": "img/mon/253_s.webp?v=3",
-    "shinyBack": "img/mon/253_sb.webp?v=3"
+    "image": "img/mon/253.webp?v=4",
+    "back": "img/mon/253_b.webp?v=4",
+    "shiny": "img/mon/253_s.webp?v=4",
+    "shinyBack": "img/mon/253_sb.webp?v=4"
    },
-   "expYield": 36
+   "expYield": 35
   },
   {
    "id": "m254",
-   "no": 254,
+   "no": 239,
    "name": "コロチ",
    "types": [
     "normal",
@@ -33542,10 +32819,10 @@ window.FM_DATA = {
    "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 60,
+    "hp": 62,
     "atk": 54,
-    "def": 43,
-    "spd": 53
+    "def": 40,
+    "spd": 49
    },
    "evo": {
     "to": "m255",
@@ -33566,39 +32843,41 @@ window.FM_DATA = {
     "fighting_03",
     "fighting_04",
     "fighting_08",
-    "dragon_03",
-    "dragon_01",
-    "fire_03",
-    "fire_08",
-    "normal_x08",
-    "normal_x04",
-    "normal_x16",
-    "normal_x01",
-    "normal_x07",
+    "electric_03",
+    "electric_01",
+    "grass_05",
+    "grass_08",
+    "fairy_03",
+    "fairy_01",
+    "normal_x10",
+    "normal_x03",
     "normal_x09",
-    "fighting_x16",
-    "fighting_x11",
-    "fighting_x03",
-    "fighting_x10",
+    "normal_x06",
+    "normal_x16",
+    "normal_x08",
+    "fighting_x08",
+    "fighting_x09",
+    "fighting_x07",
+    "fighting_x04",
     "fighting_x17",
-    "flying_x07",
-    "flying_x03"
+    "fire_x05",
+    "fire_x10"
    ],
-   "desc": "ひとざとの近くに すむ。げんきな なきごえで なかまを よぶ。きんにくが じまん。",
+   "desc": "ひろい野原に すむ。げんきな なきごえで なかまを よぶ。きんにくが じまん。",
    "sprite": {
-    "seed": 1677825204,
+    "seed": 1590799807,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/254.webp?v=3",
-    "back": "img/mon/254_b.webp?v=3",
-    "shiny": "img/mon/254_s.webp?v=3",
-    "shinyBack": "img/mon/254_sb.webp?v=3"
+    "image": "img/mon/254.webp?v=4",
+    "back": "img/mon/254_b.webp?v=4",
+    "shiny": "img/mon/254_s.webp?v=4",
+    "shinyBack": "img/mon/254_sb.webp?v=4"
    },
-   "expYield": 21
+   "expYield": 20
   },
   {
    "id": "m255",
-   "no": 255,
+   "no": 240,
    "name": "コロラ",
    "types": [
     "normal",
@@ -33608,13 +32887,13 @@ window.FM_DATA = {
    "legendary": false,
    "base": {
     "hp": 82,
-    "atk": 71,
-    "def": 61,
-    "spd": 74
+    "atk": 77,
+    "def": 56,
+    "spd": 67
    },
    "evo": {
     "to": "m256",
-    "level": 31
+    "level": 33
    },
    "stage": 2,
    "learnset": [
@@ -33631,59 +32910,59 @@ window.FM_DATA = {
     "fighting_03",
     "fighting_04",
     "fighting_08",
-    "dragon_03",
-    "dragon_01",
-    "fire_03",
-    "fire_08",
-    "normal_x08",
-    "normal_x04",
-    "normal_x16",
-    "normal_x01",
-    "normal_x07",
+    "electric_03",
+    "electric_01",
+    "grass_05",
+    "grass_08",
+    "fairy_03",
+    "fairy_01",
+    "normal_x10",
+    "normal_x03",
     "normal_x09",
-    "fighting_x16",
-    "fighting_x11",
-    "fighting_x03",
-    "fighting_x10",
+    "normal_x06",
+    "normal_x16",
+    "normal_x08",
+    "fighting_x08",
+    "fighting_x09",
+    "fighting_x07",
+    "fighting_x04",
     "fighting_x17",
-    "flying_x07",
-    "flying_x03",
+    "fire_x05",
+    "fire_x10",
     "normal_06",
     "fighting_05",
     "fighting_06",
-    "poison_06",
-    "poison_01",
-    "electric_05",
-    "electric_03",
-    "normal_x03",
-    "normal_x11",
-    "normal_x05",
+    "poison_07",
+    "poison_03",
+    "fairy_06",
+    "ghost_03",
+    "ghost_07",
     "normal_x12",
-    "normal_x17",
+    "normal_x01",
+    "normal_x02",
+    "normal_x04",
     "fighting_x06",
-    "fighting_x01",
-    "fighting_x04",
-    "fighting_x02",
+    "fighting_x10",
     "fighting_x13",
-    "fighting_x09",
-    "dragon_x16",
-    "dragon_x12"
+    "fighting_x03",
+    "dragon_x01",
+    "dragon_x06"
    ],
-   "desc": "ひろい野原に すむ。ひとなつっこく すぐに なつく。つよい あいてを みると わくわくする。",
+   "desc": "くさむらに すむ。まるい からだで ころがって いどうする。しゅぎょうの ために たびを する。",
    "sprite": {
-    "seed": 1677825204,
+    "seed": 1590799807,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/255.webp?v=3",
-    "back": "img/mon/255_b.webp?v=3",
-    "shiny": "img/mon/255_s.webp?v=3",
-    "shinyBack": "img/mon/255_sb.webp?v=3"
+    "image": "img/mon/255.webp?v=4",
+    "back": "img/mon/255_b.webp?v=4",
+    "shiny": "img/mon/255_s.webp?v=4",
+    "shinyBack": "img/mon/255_sb.webp?v=4"
    },
-   "expYield": 29
+   "expYield": 28
   },
   {
    "id": "m256",
-   "no": 256,
+   "no": 241,
    "name": "コロリオン",
    "types": [
     "normal",
@@ -33692,10 +32971,10 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 108,
-    "atk": 92,
-    "def": 74,
-    "spd": 97
+    "hp": 109,
+    "atk": 99,
+    "def": 75,
+    "spd": 87
    },
    "evo": null,
    "stage": 3,
@@ -33713,87 +32992,88 @@ window.FM_DATA = {
     "fighting_03",
     "fighting_04",
     "fighting_08",
-    "dragon_03",
-    "dragon_01",
-    "fire_03",
-    "fire_08",
-    "normal_x08",
-    "normal_x04",
-    "normal_x16",
-    "normal_x01",
-    "normal_x07",
+    "electric_03",
+    "electric_01",
+    "grass_05",
+    "grass_08",
+    "fairy_03",
+    "fairy_01",
+    "normal_x10",
+    "normal_x03",
     "normal_x09",
-    "fighting_x16",
-    "fighting_x11",
-    "fighting_x03",
-    "fighting_x10",
+    "normal_x06",
+    "normal_x16",
+    "normal_x08",
+    "fighting_x08",
+    "fighting_x09",
+    "fighting_x07",
+    "fighting_x04",
     "fighting_x17",
-    "flying_x07",
-    "flying_x03",
+    "fire_x05",
+    "fire_x10",
     "normal_06",
     "fighting_05",
     "fighting_06",
-    "poison_06",
-    "poison_01",
-    "electric_05",
-    "electric_03",
-    "normal_x03",
-    "normal_x11",
-    "normal_x05",
+    "poison_07",
+    "poison_03",
+    "fairy_06",
+    "ghost_03",
+    "ghost_07",
     "normal_x12",
-    "normal_x17",
+    "normal_x01",
+    "normal_x02",
+    "normal_x04",
     "fighting_x06",
-    "fighting_x01",
-    "fighting_x04",
-    "fighting_x02",
+    "fighting_x10",
     "fighting_x13",
-    "fighting_x09",
-    "dragon_x16",
-    "dragon_x12",
+    "fighting_x03",
+    "dragon_x01",
+    "dragon_x06",
     "normal_07",
     "fighting_07",
-    "water_01",
-    "water_04",
-    "psychic_02",
-    "psychic_08",
-    "normal_x02",
-    "normal_x15",
-    "fighting_x07",
+    "fire_02",
+    "fire_06",
+    "normal_x07",
+    "normal_x13",
+    "fighting_x12",
+    "fighting_x01",
+    "fighting_x02",
     "fighting_x15",
-    "electric_x01",
-    "electric_x10"
+    "fighting_x16",
+    "psychic_x07",
+    "psychic_x16"
    ],
-   "desc": "ひろい野原に すむ。げんきな なきごえで なかまを よぶ。まいにち 1000かい せいけんづきを する。",
+   "desc": "ひとざとの近くに すむ。なにを たべても げんき。まいにち 1000かい せいけんづきを する。",
    "sprite": {
-    "seed": 1677825204,
+    "seed": 1590799807,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/256.webp?v=3",
-    "back": "img/mon/256_b.webp?v=3",
-    "shiny": "img/mon/256_s.webp?v=3",
-    "shinyBack": "img/mon/256_sb.webp?v=3"
+    "image": "img/mon/256.webp?v=4",
+    "back": "img/mon/256_b.webp?v=4",
+    "shiny": "img/mon/256_s.webp?v=4",
+    "shinyBack": "img/mon/256_sb.webp?v=4"
    },
    "expYield": 37
   },
   {
    "id": "m257",
-   "no": 257,
+   "no": 242,
    "name": "サビチ",
    "types": [
     "ground",
     "poison"
    ],
-   "rarity": 1,
+   "rarity": 3,
    "legendary": false,
    "base": {
     "hp": 54,
-    "atk": 51,
-    "def": 58,
-    "spd": 43
+    "atk": 50,
+    "def": 53,
+    "spd": 36
    },
    "evo": {
     "to": "m258",
-    "level": 15
+    "level": 17
    },
    "stage": 1,
    "learnset": [
@@ -33807,64 +33087,57 @@ window.FM_DATA = {
     "poison_03",
     "poison_06",
     "poison_07",
-    "normal_09",
     "normal_08",
+    "normal_01",
     "normal_10",
-    "psychic_01",
-    "psychic_07",
-    "dark_07",
-    "dark_01",
-    "dragon_03",
-    "dragon_02",
-    "ground_x08",
-    "ground_x09",
-    "ground_x02",
-    "ground_x03",
-    "ground_x17",
-    "ground_x04",
+    "fairy_01",
+    "fairy_06",
     "ground_x01",
-    "poison_x05",
-    "poison_x02",
-    "poison_x11",
+    "ground_x06",
+    "ground_x17",
+    "ground_x10",
+    "ground_x07",
+    "poison_x10",
     "poison_x09",
+    "poison_x16",
+    "poison_x05",
+    "poison_x04",
     "poison_x01",
-    "poison_x03",
-    "poison_x06",
-    "poison_x08",
-    "rock_x10",
-    "rock_x03"
+    "poison_x02",
+    "ghost_x05",
+    "ghost_x02"
    ],
-   "desc": "すなはまに すむ。すなを まきあげて てきを まどわす。ふれた くさが たちまち かれる。",
+   "desc": "すなはまに すむ。ほねを だいじに もちあるく。くさった ものが だいこうぶつ。",
    "sprite": {
-    "seed": 1981966327,
-    "plan": "blob",
+    "seed": 860016009,
+    "plan": "biped",
     "size": 1,
-    "image": "img/mon/257.webp?v=3",
-    "back": "img/mon/257_b.webp?v=3",
-    "shiny": "img/mon/257_s.webp?v=3",
-    "shinyBack": "img/mon/257_sb.webp?v=3"
+    "image": "img/mon/257.webp?v=4",
+    "back": "img/mon/257_b.webp?v=4",
+    "shiny": "img/mon/257_s.webp?v=4",
+    "shinyBack": "img/mon/257_sb.webp?v=4"
    },
-   "expYield": 21
+   "expYield": 19
   },
   {
    "id": "m258",
-   "no": 258,
+   "no": 243,
    "name": "サビラ",
    "types": [
     "ground",
     "poison"
    ],
-   "rarity": 2,
+   "rarity": 4,
    "legendary": false,
    "base": {
     "hp": 74,
-    "atk": 68,
-    "def": 82,
-    "spd": 57
+    "atk": 72,
+    "def": 70,
+    "spd": 50
    },
    "evo": {
     "to": "m259",
-    "level": 36
+    "level": 30
    },
    "stage": 2,
    "learnset": [
@@ -33878,78 +33151,69 @@ window.FM_DATA = {
     "poison_03",
     "poison_06",
     "poison_07",
-    "normal_09",
     "normal_08",
+    "normal_01",
     "normal_10",
-    "psychic_01",
-    "psychic_07",
-    "dark_07",
-    "dark_01",
-    "dragon_03",
-    "dragon_02",
-    "ground_x08",
-    "ground_x09",
-    "ground_x02",
-    "ground_x03",
-    "ground_x17",
-    "ground_x04",
+    "fairy_01",
+    "fairy_06",
     "ground_x01",
-    "poison_x05",
-    "poison_x02",
-    "poison_x11",
+    "ground_x06",
+    "ground_x17",
+    "ground_x10",
+    "ground_x07",
+    "poison_x10",
     "poison_x09",
+    "poison_x16",
+    "poison_x05",
+    "poison_x04",
     "poison_x01",
-    "poison_x03",
-    "poison_x06",
-    "poison_x08",
-    "rock_x10",
-    "rock_x03",
+    "poison_x02",
+    "ghost_x05",
+    "ghost_x02",
     "ground_05",
     "poison_04",
-    "normal_01",
-    "normal_03",
+    "normal_06",
     "normal_04",
-    "fire_04",
-    "fire_03",
-    "rock_04",
-    "rock_03",
-    "ground_x11",
+    "water_03",
+    "water_05",
     "ground_x16",
-    "ground_x12",
-    "ground_x10",
-    "poison_x16",
-    "poison_x17",
+    "ground_x08",
+    "ground_x04",
+    "poison_x11",
+    "poison_x08",
     "poison_x12",
-    "dark_x02",
-    "dark_x10"
+    "poison_x13",
+    "poison_x03",
+    "fire_x08",
+    "fire_x02"
    ],
-   "desc": "こうやに すむ。ほねを だいじに もちあるく。くさった ものが だいこうぶつ。",
+   "desc": "こうやに すむ。すなを まきあげて てきを まどわす。どくガスで みを まもる。",
    "sprite": {
-    "seed": 1981966327,
-    "plan": "blob",
+    "seed": 860016009,
+    "plan": "biped",
     "size": 2,
-    "image": "img/mon/258.webp?v=3",
-    "back": "img/mon/258_b.webp?v=3",
-    "shiny": "img/mon/258_s.webp?v=3",
-    "shinyBack": "img/mon/258_sb.webp?v=3"
+    "image": "img/mon/258.webp?v=4",
+    "back": "img/mon/258_b.webp?v=4",
+    "shiny": "img/mon/258_s.webp?v=4",
+    "shinyBack": "img/mon/258_sb.webp?v=4"
    },
-   "expYield": 28
+   "expYield": 27
   },
   {
    "id": "m259",
-   "no": 259,
+   "no": 244,
    "name": "サビリオン",
    "types": [
     "ground",
     "poison"
    ],
-   "rarity": 3,
+   "rarity": 5,
    "legendary": false,
    "base": {
-    "hp": 93,
-    "atk": 93,
-    "def": 103,
-    "spd": 78
+    "hp": 96,
+    "atk": 92,
+    "def": 93,
+    "spd": 67
    },
    "evo": null,
    "stage": 3,
@@ -33964,80 +33228,76 @@ window.FM_DATA = {
     "poison_03",
     "poison_06",
     "poison_07",
-    "normal_09",
     "normal_08",
+    "normal_01",
     "normal_10",
-    "psychic_01",
-    "psychic_07",
-    "dark_07",
-    "dark_01",
-    "dragon_03",
-    "dragon_02",
-    "ground_x08",
-    "ground_x09",
-    "ground_x02",
-    "ground_x03",
-    "ground_x17",
-    "ground_x04",
+    "fairy_01",
+    "fairy_06",
     "ground_x01",
-    "poison_x05",
-    "poison_x02",
-    "poison_x11",
+    "ground_x06",
+    "ground_x17",
+    "ground_x10",
+    "ground_x07",
+    "poison_x10",
     "poison_x09",
+    "poison_x16",
+    "poison_x05",
+    "poison_x04",
     "poison_x01",
-    "poison_x03",
-    "poison_x06",
-    "poison_x08",
-    "rock_x10",
-    "rock_x03",
+    "poison_x02",
+    "ghost_x05",
+    "ghost_x02",
     "ground_05",
     "poison_04",
-    "normal_01",
-    "normal_03",
+    "normal_06",
     "normal_04",
-    "fire_04",
-    "fire_03",
-    "rock_04",
-    "rock_03",
-    "ground_x11",
+    "water_03",
+    "water_05",
     "ground_x16",
-    "ground_x12",
-    "ground_x10",
-    "poison_x16",
-    "poison_x17",
+    "ground_x08",
+    "ground_x04",
+    "poison_x11",
+    "poison_x08",
     "poison_x12",
-    "dark_x02",
-    "dark_x10",
+    "poison_x13",
+    "poison_x03",
+    "fire_x08",
+    "fire_x02",
     "ground_06",
     "poison_05",
-    "normal_02",
-    "rock_05",
-    "dark_02",
-    "dark_05",
-    "fire_08",
-    "ground_x13",
-    "ground_x07",
-    "ground_x15",
-    "poison_x15",
+    "normal_05",
+    "normal_09",
+    "dragon_01",
+    "dragon_05",
+    "ice_02",
+    "ice_07",
+    "ground_x03",
+    "ground_x12",
+    "ground_x05",
+    "ground_x09",
     "poison_x14",
-    "rock_x13",
-    "rock_x02"
+    "poison_x17",
+    "poison_x06",
+    "poison_x15",
+    "poison_x07",
+    "fighting_x11",
+    "fighting_x13"
    ],
-   "desc": "すなはまに すむ。じしんを よちできる という。くさった ものが だいこうぶつ。",
+   "desc": "こうやに すむ。じめんに もぐって ねむる。どくガスで みを まもる。",
    "sprite": {
-    "seed": 1981966327,
-    "plan": "blob",
+    "seed": 860016009,
+    "plan": "biped",
     "size": 3,
-    "image": "img/mon/259.webp?v=3",
-    "back": "img/mon/259_b.webp?v=3",
-    "shiny": "img/mon/259_s.webp?v=3",
-    "shinyBack": "img/mon/259_sb.webp?v=3"
+    "image": "img/mon/259.webp?v=4",
+    "back": "img/mon/259_b.webp?v=4",
+    "shiny": "img/mon/259_s.webp?v=4",
+    "shinyBack": "img/mon/259_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 35
   },
   {
    "id": "m260",
-   "no": 260,
+   "no": 245,
    "name": "ハルチ",
    "types": [
     "bug",
@@ -34046,14 +33306,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 46,
-    "atk": 54,
-    "def": 61,
+    "hp": 50,
+    "atk": 46,
+    "def": 49,
     "spd": 50
    },
    "evo": {
     "to": "m261",
-    "level": 17
+    "level": 18
    },
    "stage": 1,
    "learnset": [
@@ -34068,49 +33328,43 @@ window.FM_DATA = {
     "flying_03",
     "flying_04",
     "flying_07",
-    "normal_05",
     "normal_10",
-    "normal_09",
-    "rock_03",
-    "rock_01",
-    "ghost_02",
-    "ghost_07",
-    "fire_08",
-    "fire_03",
-    "bug_x03",
-    "bug_x01",
-    "bug_x09",
-    "bug_x11",
-    "bug_x05",
-    "bug_x17",
-    "bug_x02",
+    "normal_04",
+    "normal_03",
+    "fighting_02",
+    "fighting_03",
+    "grass_08",
+    "grass_03",
+    "bug_x10",
+    "bug_x08",
+    "bug_x06",
     "bug_x04",
-    "flying_x06",
+    "bug_x01",
     "flying_x07",
-    "flying_x10",
-    "flying_x02",
+    "flying_x06",
     "flying_x11",
     "flying_x04",
     "flying_x05",
     "flying_x01",
-    "dragon_x09",
-    "dragon_x11"
+    "flying_x10",
+    "grass_x08",
+    "grass_x01"
    ],
-   "desc": "もりの奥に すむ。なんども だっぴを くりかえす。わたりの きせつに なると むれを つくる。",
+   "desc": "はなばたけに すむ。かたい からで みを まもる。たかい ところから えものを さがす。",
    "sprite": {
-    "seed": 2126420591,
+    "seed": 1400792947,
     "plan": "bug",
     "size": 1,
-    "image": "img/mon/260.webp?v=3",
-    "back": "img/mon/260_b.webp?v=3",
-    "shiny": "img/mon/260_s.webp?v=3",
-    "shinyBack": "img/mon/260_sb.webp?v=3"
+    "image": "img/mon/260.webp?v=4",
+    "back": "img/mon/260_b.webp?v=4",
+    "shiny": "img/mon/260_s.webp?v=4",
+    "shinyBack": "img/mon/260_sb.webp?v=4"
    },
-   "expYield": 21
+   "expYield": 20
   },
   {
    "id": "m261",
-   "no": 261,
+   "no": 246,
    "name": "ハルラ",
    "types": [
     "bug",
@@ -34119,14 +33373,14 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 63,
-    "atk": 78,
-    "def": 83,
-    "spd": 70
+    "hp": 67,
+    "atk": 65,
+    "def": 70,
+    "spd": 67
    },
    "evo": {
     "to": "m262",
-    "level": 36
+    "level": 31
    },
    "stage": 2,
    "learnset": [
@@ -34141,66 +33395,65 @@ window.FM_DATA = {
     "flying_03",
     "flying_04",
     "flying_07",
-    "normal_05",
     "normal_10",
-    "normal_09",
-    "rock_03",
-    "rock_01",
-    "ghost_02",
-    "ghost_07",
-    "fire_08",
-    "fire_03",
-    "bug_x03",
-    "bug_x01",
-    "bug_x09",
-    "bug_x11",
-    "bug_x05",
-    "bug_x17",
-    "bug_x02",
+    "normal_04",
+    "normal_03",
+    "fighting_02",
+    "fighting_03",
+    "grass_08",
+    "grass_03",
+    "bug_x10",
+    "bug_x08",
+    "bug_x06",
     "bug_x04",
-    "flying_x06",
+    "bug_x01",
     "flying_x07",
-    "flying_x10",
-    "flying_x02",
+    "flying_x06",
     "flying_x11",
     "flying_x04",
     "flying_x05",
     "flying_x01",
-    "dragon_x09",
-    "dragon_x11",
+    "flying_x10",
+    "grass_x08",
+    "grass_x01",
     "bug_05",
     "flying_05",
-    "normal_03",
-    "normal_06",
-    "water_01",
-    "water_07",
+    "normal_09",
+    "normal_08",
+    "ice_02",
+    "ice_07",
+    "fighting_08",
+    "dark_04",
     "dark_07",
-    "dark_05",
-    "bug_x08",
+    "bug_x09",
+    "bug_x13",
+    "bug_x07",
+    "bug_x02",
     "bug_x16",
-    "bug_x12",
-    "bug_x06",
     "flying_x03",
+    "flying_x13",
     "flying_x08",
+    "flying_x02",
     "flying_x09",
-    "water_x16",
-    "water_x02"
+    "flying_x16",
+    "dragon_x03",
+    "dragon_x12"
    ],
-   "desc": "はなばたけに すむ。ちいさな はねで すばやく とぶ。かぜを よんで そらを まう。",
+   "desc": "くさむらに すむ。なんども だっぴを くりかえす。かぜを よんで そらを まう。",
    "sprite": {
-    "seed": 2126420591,
+    "seed": 1400792947,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/261.webp?v=3",
-    "back": "img/mon/261_b.webp?v=3",
-    "shiny": "img/mon/261_s.webp?v=3",
-    "shinyBack": "img/mon/261_sb.webp?v=3"
+    "image": "img/mon/261.webp?v=4",
+    "back": "img/mon/261_b.webp?v=4",
+    "shiny": "img/mon/261_s.webp?v=4",
+    "shinyBack": "img/mon/261_sb.webp?v=4"
    },
-   "expYield": 29
+   "expYield": 27
   },
   {
    "id": "m262",
-   "no": 262,
+   "no": 247,
    "name": "ハルリオン",
    "types": [
     "bug",
@@ -34209,10 +33462,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 87,
-    "atk": 98,
-    "def": 109,
-    "spd": 88
+    "hp": 89,
+    "atk": 79,
+    "def": 85,
+    "spd": 85
    },
    "evo": null,
    "stage": 3,
@@ -34228,93 +33481,92 @@ window.FM_DATA = {
     "flying_03",
     "flying_04",
     "flying_07",
-    "normal_05",
     "normal_10",
-    "normal_09",
-    "rock_03",
-    "rock_01",
-    "ghost_02",
-    "ghost_07",
-    "fire_08",
-    "fire_03",
-    "bug_x03",
-    "bug_x01",
-    "bug_x09",
-    "bug_x11",
-    "bug_x05",
-    "bug_x17",
-    "bug_x02",
+    "normal_04",
+    "normal_03",
+    "fighting_02",
+    "fighting_03",
+    "grass_08",
+    "grass_03",
+    "bug_x10",
+    "bug_x08",
+    "bug_x06",
     "bug_x04",
-    "flying_x06",
+    "bug_x01",
     "flying_x07",
-    "flying_x10",
-    "flying_x02",
+    "flying_x06",
     "flying_x11",
     "flying_x04",
     "flying_x05",
     "flying_x01",
-    "dragon_x09",
-    "dragon_x11",
+    "flying_x10",
+    "grass_x08",
+    "grass_x01",
     "bug_05",
     "flying_05",
-    "normal_03",
-    "normal_06",
-    "water_01",
-    "water_07",
+    "normal_09",
+    "normal_08",
+    "ice_02",
+    "ice_07",
+    "fighting_08",
+    "dark_04",
     "dark_07",
-    "dark_05",
-    "bug_x08",
+    "bug_x09",
+    "bug_x13",
+    "bug_x07",
+    "bug_x02",
     "bug_x16",
-    "bug_x12",
-    "bug_x06",
     "flying_x03",
+    "flying_x13",
     "flying_x08",
+    "flying_x02",
     "flying_x09",
-    "water_x16",
-    "water_x02",
+    "flying_x16",
+    "dragon_x03",
+    "dragon_x12",
     "bug_06",
     "flying_06",
-    "rock_04",
-    "rock_02",
-    "bug_x10",
-    "bug_x14",
+    "normal_02",
+    "electric_04",
+    "electric_01",
+    "bug_x15",
+    "bug_x03",
+    "bug_x17",
+    "bug_x12",
     "flying_x15",
-    "flying_x17",
-    "flying_x14",
-    "dark_x10",
-    "dark_x02"
+    "dragon_x07"
    ],
    "desc": "くさむらに すむ。じゅえきを もとめて あつまる。たかい ところから えものを さがす。",
    "sprite": {
-    "seed": 2126420591,
+    "seed": 1400792947,
     "plan": "bug",
     "size": 3,
-    "image": "img/mon/262.webp?v=3",
-    "back": "img/mon/262_b.webp?v=3",
-    "shiny": "img/mon/262_s.webp?v=3",
-    "shinyBack": "img/mon/262_sb.webp?v=3"
+    "image": "img/mon/262.webp?v=4",
+    "back": "img/mon/262_b.webp?v=4",
+    "shiny": "img/mon/262_s.webp?v=4",
+    "shinyBack": "img/mon/262_sb.webp?v=4"
    },
-   "expYield": 38
+   "expYield": 34
   },
   {
    "id": "m263",
-   "no": 263,
+   "no": 248,
    "name": "ソルチ",
    "types": [
     "fire",
     "psychic"
    ],
-   "rarity": 2,
+   "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 52,
-    "atk": 56,
-    "def": 37,
-    "spd": 54
+    "hp": 40,
+    "atk": 57,
+    "def": 43,
+    "spd": 55
    },
    "evo": {
     "to": "m264",
-    "level": 18
+    "level": 16
    },
    "stage": 1,
    "learnset": [
@@ -34330,58 +33582,54 @@ window.FM_DATA = {
     "psychic_04",
     "psychic_07",
     "psychic_08",
-    "normal_03",
-    "normal_04",
+    "normal_08",
     "normal_10",
-    "ice_03",
-    "ice_07",
-    "steel_01",
-    "steel_03",
-    "grass_04",
-    "grass_05",
-    "fire_x02",
-    "fire_x01",
+    "normal_02",
+    "rock_01",
+    "rock_07",
+    "water_02",
+    "water_07",
     "fire_x16",
-    "fire_x07",
-    "fire_x09",
+    "fire_x11",
+    "fire_x03",
+    "fire_x10",
+    "fire_x17",
     "psychic_x07",
     "psychic_x03",
-    "psychic_x02",
+    "psychic_x16",
     "psychic_x11",
-    "psychic_x09",
-    "psychic_x01",
-    "psychic_x06",
     "psychic_x05",
-    "dark_x02",
-    "dark_x10"
+    "psychic_x10",
+    "steel_x09",
+    "steel_x03"
    ],
-   "desc": "さばくの奥に すむ。おこると からだが まっかに もえあがる。ねんりきで ものを うかせる。",
+   "desc": "あたたかい岩場に すむ。ひばなを ちらして なわばりを しめす。ひとの ゆめに はいりこむ。",
    "sprite": {
-    "seed": 1169056141,
-    "plan": "biped",
+    "seed": 875127857,
+    "plan": "blob",
     "size": 1,
-    "image": "img/mon/263.webp?v=3",
-    "back": "img/mon/263_b.webp?v=3",
-    "shiny": "img/mon/263_s.webp?v=3",
-    "shinyBack": "img/mon/263_sb.webp?v=3"
+    "image": "img/mon/263.webp?v=4",
+    "back": "img/mon/263_b.webp?v=4",
+    "shiny": "img/mon/263_s.webp?v=4",
+    "shinyBack": "img/mon/263_sb.webp?v=4"
    },
    "expYield": 20
   },
   {
    "id": "m264",
-   "no": 264,
+   "no": 249,
    "name": "ソルラ",
    "types": [
     "fire",
     "psychic"
    ],
-   "rarity": 3,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 73,
-    "atk": 81,
-    "def": 53,
-    "spd": 72
+    "hp": 58,
+    "atk": 78,
+    "def": 57,
+    "spd": 78
    },
    "evo": {
     "to": "m265",
@@ -34401,78 +33649,74 @@ window.FM_DATA = {
     "psychic_04",
     "psychic_07",
     "psychic_08",
-    "normal_03",
-    "normal_04",
+    "normal_08",
     "normal_10",
-    "ice_03",
-    "ice_07",
-    "steel_01",
-    "steel_03",
-    "grass_04",
-    "grass_05",
-    "fire_x02",
-    "fire_x01",
+    "normal_02",
+    "rock_01",
+    "rock_07",
+    "water_02",
+    "water_07",
     "fire_x16",
-    "fire_x07",
-    "fire_x09",
+    "fire_x11",
+    "fire_x03",
+    "fire_x10",
+    "fire_x17",
     "psychic_x07",
     "psychic_x03",
-    "psychic_x02",
+    "psychic_x16",
     "psychic_x11",
-    "psychic_x09",
-    "psychic_x01",
-    "psychic_x06",
     "psychic_x05",
-    "dark_x02",
-    "dark_x10",
+    "psychic_x10",
+    "steel_x09",
+    "steel_x03",
     "fire_05",
     "fire_06",
     "psychic_05",
-    "normal_09",
-    "normal_08",
-    "fighting_04",
-    "fighting_02",
-    "dark_01",
-    "dark_02",
-    "ground_01",
-    "ground_03",
-    "fire_x17",
+    "normal_03",
+    "fairy_04",
+    "fairy_03",
+    "bug_05",
+    "bug_04",
+    "electric_01",
+    "electric_05",
+    "fire_x01",
+    "fire_x04",
+    "fire_x02",
+    "fire_x09",
+    "fire_x07",
     "fire_x08",
-    "fire_x11",
-    "fire_x05",
-    "fire_x06",
-    "fire_x12",
-    "psychic_x16",
-    "psychic_x13",
-    "bug_x07",
-    "bug_x04"
+    "psychic_x01",
+    "psychic_x17",
+    "psychic_x12",
+    "grass_x01",
+    "grass_x02"
    ],
-   "desc": "さばくの奥に すむ。おこると からだが まっかに もえあがる。ねんりきで ものを うかせる。",
+   "desc": "さばくの奥に すむ。おこると からだが まっかに もえあがる。めを とじて めいそうを する。",
    "sprite": {
-    "seed": 1169056141,
-    "plan": "biped",
+    "seed": 875127857,
+    "plan": "blob",
     "size": 2,
-    "image": "img/mon/264.webp?v=3",
-    "back": "img/mon/264_b.webp?v=3",
-    "shiny": "img/mon/264_s.webp?v=3",
-    "shinyBack": "img/mon/264_sb.webp?v=3"
+    "image": "img/mon/264.webp?v=4",
+    "back": "img/mon/264_b.webp?v=4",
+    "shiny": "img/mon/264_s.webp?v=4",
+    "shinyBack": "img/mon/264_sb.webp?v=4"
    },
-   "expYield": 28
+   "expYield": 27
   },
   {
    "id": "m265",
-   "no": 265,
+   "no": 250,
    "name": "ソルリオン",
    "types": [
     "fire",
     "psychic"
    ],
-   "rarity": 4,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 92,
-    "atk": 95,
-    "def": 70,
+    "hp": 72,
+    "atk": 106,
+    "def": 74,
     "spd": 94
    },
    "evo": null,
@@ -34490,93 +33734,87 @@ window.FM_DATA = {
     "psychic_04",
     "psychic_07",
     "psychic_08",
-    "normal_03",
-    "normal_04",
+    "normal_08",
     "normal_10",
-    "ice_03",
-    "ice_07",
-    "steel_01",
-    "steel_03",
-    "grass_04",
-    "grass_05",
-    "fire_x02",
-    "fire_x01",
+    "normal_02",
+    "rock_01",
+    "rock_07",
+    "water_02",
+    "water_07",
     "fire_x16",
-    "fire_x07",
-    "fire_x09",
+    "fire_x11",
+    "fire_x03",
+    "fire_x10",
+    "fire_x17",
     "psychic_x07",
     "psychic_x03",
-    "psychic_x02",
+    "psychic_x16",
     "psychic_x11",
-    "psychic_x09",
-    "psychic_x01",
-    "psychic_x06",
     "psychic_x05",
-    "dark_x02",
-    "dark_x10",
+    "psychic_x10",
+    "steel_x09",
+    "steel_x03",
     "fire_05",
     "fire_06",
     "psychic_05",
-    "normal_09",
-    "normal_08",
-    "fighting_04",
-    "fighting_02",
-    "dark_01",
-    "dark_02",
-    "ground_01",
-    "ground_03",
-    "fire_x17",
+    "normal_03",
+    "fairy_04",
+    "fairy_03",
+    "bug_05",
+    "bug_04",
+    "electric_01",
+    "electric_05",
+    "fire_x01",
+    "fire_x04",
+    "fire_x02",
+    "fire_x09",
+    "fire_x07",
     "fire_x08",
-    "fire_x11",
-    "fire_x05",
-    "fire_x06",
-    "fire_x12",
-    "psychic_x16",
-    "psychic_x13",
-    "bug_x07",
-    "bug_x04",
+    "psychic_x01",
+    "psychic_x17",
+    "psychic_x12",
+    "grass_x01",
+    "grass_x02",
     "fire_07",
     "psychic_06",
-    "normal_06",
     "normal_01",
+    "rock_04",
     "poison_06",
-    "poison_02",
-    "ghost_01",
-    "ghost_07",
-    "fire_x03",
-    "fire_x14",
-    "psychic_x12",
-    "psychic_x10",
-    "ice_x16",
-    "ice_x02"
+    "poison_04",
+    "fire_x13",
+    "fire_x15",
+    "psychic_x04",
+    "psychic_x08",
+    "steel_x17",
+    "steel_x05"
    ],
-   "desc": "たき火のそばに すむ。おこると からだが まっかに もえあがる。すこし さきの みらいが みえる。",
+   "desc": "さばくの奥に すむ。たいおんは 400ど いじょう。ひとの ゆめに はいりこむ。",
    "sprite": {
-    "seed": 1169056141,
-    "plan": "biped",
+    "seed": 875127857,
+    "plan": "blob",
     "size": 3,
-    "image": "img/mon/265.webp?v=3",
-    "back": "img/mon/265_b.webp?v=3",
-    "shiny": "img/mon/265_s.webp?v=3",
-    "shinyBack": "img/mon/265_sb.webp?v=3"
+    "image": "img/mon/265.webp?v=4",
+    "back": "img/mon/265_b.webp?v=4",
+    "shiny": "img/mon/265_s.webp?v=4",
+    "shinyBack": "img/mon/265_sb.webp?v=4"
    },
    "expYield": 35
   },
   {
    "id": "m266",
-   "no": 266,
+   "no": 251,
    "name": "ルナチ",
    "types": [
     "dark",
     "fairy"
    ],
-   "rarity": 2,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 47,
-    "atk": 61,
-    "def": 52,
-    "spd": 48
+    "hp": 44,
+    "atk": 59,
+    "def": 39,
+    "spd": 65
    },
    "evo": {
     "to": "m267",
@@ -34595,58 +33833,59 @@ window.FM_DATA = {
     "fairy_03",
     "fairy_06",
     "fairy_07",
-    "normal_09",
-    "normal_05",
+    "normal_08",
+    "normal_04",
     "normal_01",
-    "water_07",
-    "water_08",
-    "dark_x03",
-    "dark_x06",
+    "rock_07",
+    "rock_03",
+    "ground_02",
+    "ground_07",
+    "dark_x11",
     "dark_x09",
     "dark_x01",
-    "dark_x17",
-    "dark_x07",
-    "fairy_x17",
-    "fairy_x08",
-    "fairy_x09",
-    "fairy_x11",
+    "dark_x03",
+    "dark_x05",
+    "fairy_x10",
+    "fairy_x03",
+    "fairy_x01",
     "fairy_x16",
-    "fairy_x05",
+    "fairy_x17",
     "fairy_x02",
-    "poison_x02",
-    "poison_x03"
+    "fairy_x07",
+    "ground_x02",
+    "ground_x17"
    ],
-   "desc": "つきのない夜道に すむ。ひとの ものを こっそり もちさる。みたものを しあわせに する。",
+   "desc": "すてられた倉庫に すむ。ひとの ものを こっそり もちさる。みたものを しあわせに する。",
    "sprite": {
-    "seed": 1677097102,
-    "plan": "quad",
+    "seed": 555264226,
+    "plan": "biped",
     "size": 1,
-    "image": "img/mon/266.webp?v=3",
-    "back": "img/mon/266_b.webp?v=3",
-    "shiny": "img/mon/266_s.webp?v=3",
-    "shinyBack": "img/mon/266_sb.webp?v=3"
+    "image": "img/mon/266.webp?v=4",
+    "back": "img/mon/266_b.webp?v=4",
+    "shiny": "img/mon/266_s.webp?v=4",
+    "shinyBack": "img/mon/266_sb.webp?v=4"
    },
    "expYield": 21
   },
   {
    "id": "m267",
-   "no": 267,
+   "no": 252,
    "name": "ルナラ",
    "types": [
     "dark",
     "fairy"
    ],
-   "rarity": 3,
+   "rarity": 4,
    "legendary": false,
    "base": {
     "hp": 63,
-    "atk": 81,
-    "def": 71,
-    "spd": 66
+    "atk": 83,
+    "def": 51,
+    "spd": 93
    },
    "evo": {
     "to": "m268",
-    "level": 36
+    "level": 34
    },
    "stage": 2,
    "learnset": [
@@ -34661,72 +33900,72 @@ window.FM_DATA = {
     "fairy_03",
     "fairy_06",
     "fairy_07",
-    "normal_09",
-    "normal_05",
+    "normal_08",
+    "normal_04",
     "normal_01",
-    "water_07",
-    "water_08",
-    "dark_x03",
-    "dark_x06",
+    "rock_07",
+    "rock_03",
+    "ground_02",
+    "ground_07",
+    "dark_x11",
     "dark_x09",
     "dark_x01",
-    "dark_x17",
-    "dark_x07",
-    "fairy_x17",
-    "fairy_x08",
-    "fairy_x09",
-    "fairy_x11",
+    "dark_x03",
+    "dark_x05",
+    "fairy_x10",
+    "fairy_x03",
+    "fairy_x01",
     "fairy_x16",
-    "fairy_x05",
+    "fairy_x17",
     "fairy_x02",
-    "poison_x02",
-    "poison_x03",
+    "fairy_x07",
+    "ground_x02",
+    "ground_x17",
     "dark_05",
     "fairy_04",
-    "normal_04",
-    "normal_08",
-    "normal_03",
-    "rock_03",
-    "rock_01",
-    "poison_02",
-    "poison_06",
-    "dark_x02",
-    "dark_x12",
-    "dark_x11",
+    "normal_06",
+    "normal_05",
+    "water_05",
+    "water_07",
     "dark_x16",
-    "fairy_x10",
+    "dark_x12",
+    "dark_x07",
+    "dark_x02",
+    "dark_x10",
+    "fairy_x11",
+    "fairy_x05",
+    "fairy_x04",
     "fairy_x13",
-    "fairy_x07",
-    "poison_x16",
-    "poison_x11"
+    "ice_x04",
+    "ice_x10"
    ],
-   "desc": "うらろじに すむ。くらやみで めが ひかる。つきの ひかりを あびて おどる。",
+   "desc": "よるの森に すむ。ひとの ものを こっそり もちさる。あまい かおりで ひとを いやす。",
    "sprite": {
-    "seed": 1677097102,
-    "plan": "quad",
+    "seed": 555264226,
+    "plan": "biped",
     "size": 2,
-    "image": "img/mon/267.webp?v=3",
-    "back": "img/mon/267_b.webp?v=3",
-    "shiny": "img/mon/267_s.webp?v=3",
-    "shinyBack": "img/mon/267_sb.webp?v=3"
+    "image": "img/mon/267.webp?v=4",
+    "back": "img/mon/267_b.webp?v=4",
+    "shiny": "img/mon/267_s.webp?v=4",
+    "shinyBack": "img/mon/267_sb.webp?v=4"
    },
-   "expYield": 28
+   "expYield": 29
   },
   {
    "id": "m268",
-   "no": 268,
+   "no": 253,
    "name": "ルナリオン",
    "types": [
     "dark",
     "fairy"
    ],
-   "rarity": 4,
+   "rarity": 5,
    "legendary": false,
    "base": {
-    "hp": 87,
-    "atk": 108,
-    "def": 98,
-    "spd": 87
+    "hp": 79,
+    "atk": 105,
+    "def": 70,
+    "spd": 111
    },
    "evo": null,
    "stage": 3,
@@ -34742,76 +33981,76 @@ window.FM_DATA = {
     "fairy_03",
     "fairy_06",
     "fairy_07",
-    "normal_09",
-    "normal_05",
+    "normal_08",
+    "normal_04",
     "normal_01",
-    "water_07",
-    "water_08",
-    "dark_x03",
-    "dark_x06",
+    "rock_07",
+    "rock_03",
+    "ground_02",
+    "ground_07",
+    "dark_x11",
     "dark_x09",
     "dark_x01",
-    "dark_x17",
-    "dark_x07",
-    "fairy_x17",
-    "fairy_x08",
-    "fairy_x09",
-    "fairy_x11",
+    "dark_x03",
+    "dark_x05",
+    "fairy_x10",
+    "fairy_x03",
+    "fairy_x01",
     "fairy_x16",
-    "fairy_x05",
+    "fairy_x17",
     "fairy_x02",
-    "poison_x02",
-    "poison_x03",
+    "fairy_x07",
+    "ground_x02",
+    "ground_x17",
     "dark_05",
     "fairy_04",
-    "normal_04",
-    "normal_08",
-    "normal_03",
-    "rock_03",
-    "rock_01",
-    "poison_02",
-    "poison_06",
-    "dark_x02",
-    "dark_x12",
-    "dark_x11",
+    "normal_06",
+    "normal_05",
+    "water_05",
+    "water_07",
     "dark_x16",
-    "fairy_x10",
+    "dark_x12",
+    "dark_x07",
+    "dark_x02",
+    "dark_x10",
+    "fairy_x11",
+    "fairy_x05",
+    "fairy_x04",
     "fairy_x13",
-    "fairy_x07",
-    "poison_x16",
-    "poison_x11",
+    "ice_x04",
+    "ice_x10",
     "dark_06",
     "fairy_05",
-    "psychic_04",
-    "psychic_05",
-    "grass_02",
-    "grass_09",
-    "steel_05",
-    "steel_03",
-    "dark_x04",
-    "dark_x05",
+    "normal_09",
+    "normal_03",
+    "normal_02",
+    "grass_05",
+    "grass_06",
+    "flying_01",
+    "flying_03",
+    "water_08",
     "dark_x15",
-    "dark_x08",
-    "fairy_x04",
+    "dark_x14",
+    "fairy_x09",
     "fairy_x14",
-    "bug_x13",
-    "bug_x07"
+    "flying_x05",
+    "flying_x03"
    ],
-   "desc": "つきのない夜道に すむ。ずるがしこく わなを しかける。みたものを しあわせに する。",
+   "desc": "すてられた倉庫に すむ。くらやみで めが ひかる。あまい かおりで ひとを いやす。",
    "sprite": {
-    "seed": 1677097102,
-    "plan": "quad",
+    "seed": 555264226,
+    "plan": "biped",
     "size": 3,
-    "image": "img/mon/268.webp?v=3",
-    "back": "img/mon/268_b.webp?v=3",
-    "shiny": "img/mon/268_s.webp?v=3",
-    "shinyBack": "img/mon/268_sb.webp?v=3"
+    "image": "img/mon/268.webp?v=4",
+    "back": "img/mon/268_b.webp?v=4",
+    "shiny": "img/mon/268_s.webp?v=4",
+    "shinyBack": "img/mon/268_sb.webp?v=4"
    },
-   "expYield": 38
+   "expYield": 36
   },
   {
    "id": "m269",
-   "no": 269,
+   "no": 254,
    "name": "ワダチ",
    "types": [
     "water",
@@ -34820,14 +34059,14 @@ window.FM_DATA = {
    "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 52,
-    "atk": 54,
-    "def": 57,
-    "spd": 50
+    "hp": 48,
+    "atk": 51,
+    "def": 47,
+    "spd": 54
    },
    "evo": {
     "to": "m270",
-    "level": 17
+    "level": 15
    },
    "stage": 1,
    "learnset": [
@@ -34841,44 +34080,44 @@ window.FM_DATA = {
     "dragon_02",
     "dragon_03",
     "dragon_07",
-    "normal_01",
-    "normal_08",
+    "normal_05",
+    "normal_03",
     "normal_04",
-    "grass_09",
-    "grass_05",
-    "steel_01",
-    "steel_07",
+    "grass_02",
+    "grass_01",
+    "rock_03",
+    "rock_01",
+    "water_x08",
+    "water_x06",
+    "water_x07",
+    "water_x10",
+    "water_x02",
     "water_x11",
-    "water_x05",
-    "water_x17",
     "water_x04",
-    "water_x01",
+    "water_x05",
+    "dragon_x17",
     "dragon_x07",
-    "dragon_x01",
-    "dragon_x10",
-    "dragon_x04",
-    "dragon_x11",
-    "dragon_x08",
-    "dragon_x03",
+    "dragon_x09",
     "dragon_x16",
-    "fairy_x08",
-    "fairy_x02"
+    "dragon_x04",
+    "fairy_x01",
+    "fairy_x08"
    ],
-   "desc": "うみべに すむ。みずを はじく つやつやの ひふ。ほこりたかく めったに ひとに なつかない。",
+   "desc": "きよらかな川に すむ。みずを はじく つやつやの ひふ。うろこは どんな やいばも とおさない。",
    "sprite": {
-    "seed": 1204990460,
+    "seed": 520627747,
     "plan": "serpent",
     "size": 1,
-    "image": "img/mon/269.webp?v=3",
-    "back": "img/mon/269_b.webp?v=3",
-    "shiny": "img/mon/269_s.webp?v=3",
-    "shinyBack": "img/mon/269_sb.webp?v=3"
+    "image": "img/mon/269.webp?v=4",
+    "back": "img/mon/269_b.webp?v=4",
+    "shiny": "img/mon/269_s.webp?v=4",
+    "shinyBack": "img/mon/269_sb.webp?v=4"
    },
-   "expYield": 21
+   "expYield": 20
   },
   {
    "id": "m270",
-   "no": 270,
+   "no": 255,
    "name": "ワダラ",
    "types": [
     "water",
@@ -34887,14 +34126,14 @@ window.FM_DATA = {
    "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 74,
-    "atk": 78,
-    "def": 75,
+    "hp": 67,
+    "atk": 69,
+    "def": 67,
     "spd": 72
    },
    "evo": {
     "to": "m271",
-    "level": 36
+    "level": 34
    },
    "stage": 2,
    "learnset": [
@@ -34908,63 +34147,64 @@ window.FM_DATA = {
     "dragon_02",
     "dragon_03",
     "dragon_07",
-    "normal_01",
-    "normal_08",
+    "normal_05",
+    "normal_03",
     "normal_04",
-    "grass_09",
-    "grass_05",
-    "steel_01",
-    "steel_07",
+    "grass_02",
+    "grass_01",
+    "rock_03",
+    "rock_01",
+    "water_x08",
+    "water_x06",
+    "water_x07",
+    "water_x10",
+    "water_x02",
     "water_x11",
-    "water_x05",
-    "water_x17",
     "water_x04",
-    "water_x01",
+    "water_x05",
+    "dragon_x17",
     "dragon_x07",
-    "dragon_x01",
-    "dragon_x10",
-    "dragon_x04",
-    "dragon_x11",
-    "dragon_x08",
-    "dragon_x03",
+    "dragon_x09",
     "dragon_x16",
+    "dragon_x04",
+    "fairy_x01",
     "fairy_x08",
-    "fairy_x02",
     "water_04",
     "dragon_04",
     "dragon_05",
-    "normal_05",
     "normal_06",
     "normal_09",
-    "psychic_02",
-    "psychic_05",
-    "flying_03",
-    "flying_07",
+    "normal_08",
+    "electric_07",
+    "electric_01",
+    "fire_08",
+    "fire_04",
     "water_x16",
-    "water_x08",
     "water_x12",
-    "water_x09",
-    "water_x10",
+    "dragon_x03",
     "dragon_x05",
-    "dragon_x17",
-    "normal_x06",
-    "normal_x02"
+    "dragon_x08",
+    "dragon_x12",
+    "dragon_x10",
+    "dragon_x02",
+    "grass_x01",
+    "grass_x02"
    ],
-   "desc": "みずうみに すむ。みずを はじく つやつやの ひふ。くもを つきやぶって とぶ。",
+   "desc": "みずうみに すむ。みずを はじく つやつやの ひふ。ほこりたかく めったに ひとに なつかない。",
    "sprite": {
-    "seed": 1204990460,
+    "seed": 520627747,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/270.webp?v=3",
-    "back": "img/mon/270_b.webp?v=3",
-    "shiny": "img/mon/270_s.webp?v=3",
-    "shinyBack": "img/mon/270_sb.webp?v=3"
+    "image": "img/mon/270.webp?v=4",
+    "back": "img/mon/270_b.webp?v=4",
+    "shiny": "img/mon/270_s.webp?v=4",
+    "shinyBack": "img/mon/270_sb.webp?v=4"
    },
-   "expYield": 30
+   "expYield": 28
   },
   {
    "id": "m271",
-   "no": 271,
+   "no": 256,
    "name": "ワダリオン",
    "types": [
     "water",
@@ -34973,10 +34213,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 95,
-    "atk": 95,
-    "def": 96,
-    "spd": 88
+    "hp": 87,
+    "atk": 96,
+    "def": 86,
+    "spd": 93
    },
    "evo": null,
    "stage": 3,
@@ -34991,91 +34231,90 @@ window.FM_DATA = {
     "dragon_02",
     "dragon_03",
     "dragon_07",
-    "normal_01",
-    "normal_08",
+    "normal_05",
+    "normal_03",
     "normal_04",
-    "grass_09",
-    "grass_05",
-    "steel_01",
-    "steel_07",
+    "grass_02",
+    "grass_01",
+    "rock_03",
+    "rock_01",
+    "water_x08",
+    "water_x06",
+    "water_x07",
+    "water_x10",
+    "water_x02",
     "water_x11",
-    "water_x05",
-    "water_x17",
     "water_x04",
-    "water_x01",
+    "water_x05",
+    "dragon_x17",
     "dragon_x07",
-    "dragon_x01",
-    "dragon_x10",
-    "dragon_x04",
-    "dragon_x11",
-    "dragon_x08",
-    "dragon_x03",
+    "dragon_x09",
     "dragon_x16",
+    "dragon_x04",
+    "fairy_x01",
     "fairy_x08",
-    "fairy_x02",
     "water_04",
     "dragon_04",
     "dragon_05",
-    "normal_05",
     "normal_06",
     "normal_09",
-    "psychic_02",
-    "psychic_05",
-    "flying_03",
-    "flying_07",
+    "normal_08",
+    "electric_07",
+    "electric_01",
+    "fire_08",
+    "fire_04",
     "water_x16",
-    "water_x08",
     "water_x12",
-    "water_x09",
-    "water_x10",
+    "dragon_x03",
     "dragon_x05",
-    "dragon_x17",
-    "normal_x06",
-    "normal_x02",
+    "dragon_x08",
+    "dragon_x12",
+    "dragon_x10",
+    "dragon_x02",
+    "grass_x01",
+    "grass_x02",
     "water_06",
     "dragon_06",
     "normal_10",
-    "psychic_07",
-    "fire_02",
-    "fire_03",
-    "water_x02",
+    "steel_04",
+    "steel_05",
     "water_x15",
-    "water_x13",
-    "dragon_x14",
-    "rock_x04",
-    "rock_x05"
+    "dragon_x11",
+    "dragon_x06",
+    "normal_x02",
+    "normal_x01"
    ],
-   "desc": "みずうみに すむ。くちから すいてきを とばして えものを とる。くもを つきやぶって とぶ。",
+   "desc": "みずうみに すむ。ひとばんで みずうみを ひとまわり およぐ。ほこりたかく めったに ひとに なつかない。",
    "sprite": {
-    "seed": 1204990460,
+    "seed": 520627747,
     "plan": "serpent",
     "size": 3,
-    "image": "img/mon/271.webp?v=3",
-    "back": "img/mon/271_b.webp?v=3",
-    "shiny": "img/mon/271_s.webp?v=3",
-    "shinyBack": "img/mon/271_sb.webp?v=3"
+    "image": "img/mon/271.webp?v=4",
+    "back": "img/mon/271_b.webp?v=4",
+    "shiny": "img/mon/271_s.webp?v=4",
+    "shinyBack": "img/mon/271_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 36
   },
   {
    "id": "m272",
-   "no": 272,
+   "no": 257,
    "name": "ジンチ",
    "types": [
     "steel",
     "fighting"
    ],
-   "rarity": 3,
+   "rarity": 1,
    "legendary": false,
    "base": {
-    "hp": 45,
-    "atk": 56,
-    "def": 64,
-    "spd": 35
+    "hp": 50,
+    "atk": 58,
+    "def": 63,
+    "spd": 44
    },
    "evo": {
     "to": "m273",
-    "level": 15
+    "level": 18
    },
    "stage": 1,
    "learnset": [
@@ -35090,60 +34329,57 @@ window.FM_DATA = {
     "fighting_04",
     "fighting_08",
     "normal_09",
-    "normal_03",
     "normal_05",
-    "poison_02",
-    "poison_07",
-    "grass_09",
-    "grass_03",
-    "steel_x05",
-    "steel_x16",
-    "steel_x03",
-    "steel_x02",
+    "normal_01",
+    "dragon_03",
+    "dragon_07",
+    "rock_07",
+    "rock_05",
+    "steel_x07",
     "steel_x10",
-    "steel_x17",
+    "steel_x09",
     "steel_x08",
-    "steel_x04",
-    "fighting_x05",
-    "fighting_x07",
-    "fighting_x16",
+    "steel_x17",
     "fighting_x17",
     "fighting_x02",
-    "fighting_x11",
-    "fairy_x08",
-    "fairy_x04"
+    "fighting_x16",
+    "fighting_x09",
+    "fighting_x01",
+    "fighting_x07",
+    "water_x10",
+    "water_x17"
    ],
-   "desc": "ジャンクヤードに すむ。からだは はがねで できている。まいにち 1000かい せいけんづきを する。",
+   "desc": "てっこうざんに すむ。からだは はがねで できている。つよい あいてを みると わくわくする。",
    "sprite": {
-    "seed": 1512138966,
-    "plan": "floaty",
+    "seed": 1046992643,
+    "plan": "blob",
     "size": 1,
-    "image": "img/mon/272.webp?v=3",
-    "back": "img/mon/272_b.webp?v=3",
-    "shiny": "img/mon/272_s.webp?v=3",
-    "shinyBack": "img/mon/272_sb.webp?v=3"
+    "image": "img/mon/272.webp?v=4",
+    "back": "img/mon/272_b.webp?v=4",
+    "shiny": "img/mon/272_s.webp?v=4",
+    "shinyBack": "img/mon/272_sb.webp?v=4"
    },
-   "expYield": 20
+   "expYield": 22
   },
   {
    "id": "m273",
-   "no": 273,
+   "no": 258,
    "name": "ジンラ",
    "types": [
     "steel",
     "fighting"
    ],
-   "rarity": 4,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 60,
-    "atk": 82,
-    "def": 88,
-    "spd": 50
+    "hp": 70,
+    "atk": 76,
+    "def": 92,
+    "spd": 58
    },
    "evo": {
     "to": "m274",
-    "level": 31
+    "level": 33
    },
    "stage": 2,
    "learnset": [
@@ -35158,75 +34394,73 @@ window.FM_DATA = {
     "fighting_04",
     "fighting_08",
     "normal_09",
-    "normal_03",
     "normal_05",
-    "poison_02",
-    "poison_07",
-    "grass_09",
-    "grass_03",
-    "steel_x05",
-    "steel_x16",
-    "steel_x03",
-    "steel_x02",
+    "normal_01",
+    "dragon_03",
+    "dragon_07",
+    "rock_07",
+    "rock_05",
+    "steel_x07",
     "steel_x10",
-    "steel_x17",
+    "steel_x09",
     "steel_x08",
-    "steel_x04",
-    "fighting_x05",
-    "fighting_x07",
-    "fighting_x16",
+    "steel_x17",
     "fighting_x17",
     "fighting_x02",
-    "fighting_x11",
-    "fairy_x08",
-    "fairy_x04",
+    "fighting_x16",
+    "fighting_x09",
+    "fighting_x01",
+    "fighting_x07",
+    "water_x10",
+    "water_x17",
     "steel_05",
     "fighting_05",
     "fighting_06",
-    "normal_01",
-    "normal_08",
-    "flying_04",
-    "flying_03",
-    "dragon_05",
-    "dragon_03",
-    "rock_01",
-    "rock_07",
-    "steel_x01",
+    "normal_10",
+    "normal_02",
+    "bug_05",
+    "bug_01",
+    "ground_05",
+    "ground_02",
     "steel_x11",
+    "steel_x05",
+    "steel_x06",
+    "steel_x12",
+    "steel_x02",
     "fighting_x03",
-    "fighting_x10",
-    "fighting_x12",
     "fighting_x06",
-    "dragon_x11",
-    "dragon_x17"
+    "fighting_x05",
+    "fighting_x13",
+    "psychic_x07",
+    "psychic_x04"
    ],
-   "desc": "ふるい線路に すむ。からだは はがねで できている。つよい あいてを みると わくわくする。",
+   "desc": "ふるい線路に すむ。ギアの おとで きもちを つたえる。しゅぎょうの ために たびを する。",
    "sprite": {
-    "seed": 1512138966,
-    "plan": "floaty",
+    "seed": 1046992643,
+    "plan": "blob",
     "size": 2,
-    "image": "img/mon/273.webp?v=3",
-    "back": "img/mon/273_b.webp?v=3",
-    "shiny": "img/mon/273_s.webp?v=3",
-    "shinyBack": "img/mon/273_sb.webp?v=3"
+    "image": "img/mon/273.webp?v=4",
+    "back": "img/mon/273_b.webp?v=4",
+    "shiny": "img/mon/273_s.webp?v=4",
+    "shinyBack": "img/mon/273_sb.webp?v=4"
    },
-   "expYield": 28
+   "expYield": 30
   },
   {
    "id": "m274",
-   "no": 274,
+   "no": 259,
    "name": "ジンリオン",
    "types": [
     "steel",
     "fighting"
    ],
-   "rarity": 5,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 83,
-    "atk": 96,
+    "hp": 91,
+    "atk": 100,
     "def": 118,
-    "spd": 61
+    "spd": 75
    },
    "evo": null,
    "stage": 3,
@@ -35242,92 +34476,90 @@ window.FM_DATA = {
     "fighting_04",
     "fighting_08",
     "normal_09",
-    "normal_03",
     "normal_05",
-    "poison_02",
-    "poison_07",
-    "grass_09",
-    "grass_03",
-    "steel_x05",
-    "steel_x16",
-    "steel_x03",
-    "steel_x02",
+    "normal_01",
+    "dragon_03",
+    "dragon_07",
+    "rock_07",
+    "rock_05",
+    "steel_x07",
     "steel_x10",
-    "steel_x17",
+    "steel_x09",
     "steel_x08",
-    "steel_x04",
-    "fighting_x05",
-    "fighting_x07",
-    "fighting_x16",
+    "steel_x17",
     "fighting_x17",
     "fighting_x02",
-    "fighting_x11",
-    "fairy_x08",
-    "fairy_x04",
+    "fighting_x16",
+    "fighting_x09",
+    "fighting_x01",
+    "fighting_x07",
+    "water_x10",
+    "water_x17",
     "steel_05",
     "fighting_05",
     "fighting_06",
-    "normal_01",
-    "normal_08",
-    "flying_04",
-    "flying_03",
-    "dragon_05",
-    "dragon_03",
-    "rock_01",
-    "rock_07",
-    "steel_x01",
+    "normal_10",
+    "normal_02",
+    "bug_05",
+    "bug_01",
+    "ground_05",
+    "ground_02",
     "steel_x11",
+    "steel_x05",
+    "steel_x06",
+    "steel_x12",
+    "steel_x02",
     "fighting_x03",
-    "fighting_x10",
-    "fighting_x12",
     "fighting_x06",
-    "dragon_x11",
-    "dragon_x17",
+    "fighting_x05",
+    "fighting_x13",
+    "psychic_x07",
+    "psychic_x04",
     "steel_06",
     "fighting_07",
-    "normal_02",
-    "normal_04",
-    "ice_07",
-    "ice_02",
-    "steel_x09",
-    "steel_x15",
-    "steel_x07",
-    "fighting_x01",
-    "fighting_x09",
-    "normal_x01",
-    "normal_x17"
+    "normal_06",
+    "grass_09",
+    "grass_03",
+    "bug_03",
+    "steel_x03",
+    "steel_x16",
+    "steel_x14",
+    "fighting_x12",
+    "fighting_x10",
+    "electric_x16",
+    "electric_x02"
    ],
-   "desc": "てっこうざんに すむ。ギアの おとで きもちを つたえる。まいにち 1000かい せいけんづきを する。",
+   "desc": "ジャンクヤードに すむ。さびないように ていれを かかさない。しゅぎょうの ために たびを する。",
    "sprite": {
-    "seed": 1512138966,
-    "plan": "floaty",
+    "seed": 1046992643,
+    "plan": "blob",
     "size": 3,
-    "image": "img/mon/274.webp?v=3",
-    "back": "img/mon/274_b.webp?v=3",
-    "shiny": "img/mon/274_s.webp?v=3",
-    "shinyBack": "img/mon/274_sb.webp?v=3"
+    "image": "img/mon/274.webp?v=4",
+    "back": "img/mon/274_b.webp?v=4",
+    "shiny": "img/mon/274_s.webp?v=4",
+    "shinyBack": "img/mon/274_sb.webp?v=4"
    },
-   "expYield": 36
+   "expYield": 38
   },
   {
    "id": "m275",
-   "no": 275,
+   "no": 260,
    "name": "ショウチ",
    "types": [
     "grass",
     "rock"
    ],
-   "rarity": 1,
+   "rarity": 2,
    "legendary": false,
    "base": {
-    "hp": 53,
-    "atk": 48,
-    "def": 59,
-    "spd": 30
+    "hp": 52,
+    "atk": 52,
+    "def": 67,
+    "spd": 42
    },
    "evo": {
     "to": "m276",
-    "level": 17
+    "level": 15
    },
    "stage": 1,
    "learnset": [
@@ -35343,58 +34575,61 @@ window.FM_DATA = {
     "rock_03",
     "rock_05",
     "rock_07",
-    "normal_05",
+    "normal_10",
     "normal_04",
-    "normal_01",
-    "dark_01",
-    "dark_07",
-    "grass_x17",
+    "normal_08",
+    "steel_02",
+    "steel_04",
+    "ice_03",
+    "ice_04",
     "grass_x03",
-    "grass_x08",
-    "grass_x04",
+    "grass_x06",
+    "grass_x09",
     "grass_x01",
+    "grass_x17",
     "grass_x05",
-    "grass_x10",
-    "grass_x02",
-    "rock_x10",
+    "rock_x09",
+    "rock_x17",
     "rock_x08",
+    "rock_x05",
+    "rock_x03",
+    "rock_x04",
+    "rock_x01",
     "rock_x02",
-    "rock_x07",
-    "rock_x16",
-    "normal_x04",
-    "normal_x08"
+    "ice_x02",
+    "ice_x11"
    ],
-   "desc": "はなばたけに すむ。あめあがりに おおきく せいちょうする。ぶつかると いしの かけらが とびちる。",
+   "desc": "ふかい森に すむ。ねむると からだから あまい においが する。ぶつかると いしの かけらが とびちる。",
    "sprite": {
-    "seed": 1330300524,
+    "seed": 1539448173,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/275.webp?v=3",
-    "back": "img/mon/275_b.webp?v=3",
-    "shiny": "img/mon/275_s.webp?v=3",
-    "shinyBack": "img/mon/275_sb.webp?v=3"
+    "image": "img/mon/275.webp?v=4",
+    "back": "img/mon/275_b.webp?v=4",
+    "shiny": "img/mon/275_s.webp?v=4",
+    "shinyBack": "img/mon/275_sb.webp?v=4"
    },
-   "expYield": 19
+   "expYield": 21
   },
   {
    "id": "m276",
-   "no": 276,
+   "no": 261,
    "name": "ショウラ",
    "types": [
     "grass",
     "rock"
    ],
-   "rarity": 2,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 75,
-    "atk": 67,
-    "def": 85,
-    "spd": 42
+    "hp": 70,
+    "atk": 75,
+    "def": 96,
+    "spd": 58
    },
    "evo": {
     "to": "m277",
-    "level": 36
+    "level": 30
    },
    "stage": 2,
    "learnset": [
@@ -35410,69 +34645,72 @@ window.FM_DATA = {
     "rock_03",
     "rock_05",
     "rock_07",
-    "normal_05",
+    "normal_10",
     "normal_04",
-    "normal_01",
-    "dark_01",
-    "dark_07",
-    "grass_x17",
+    "normal_08",
+    "steel_02",
+    "steel_04",
+    "ice_03",
+    "ice_04",
     "grass_x03",
-    "grass_x08",
-    "grass_x04",
+    "grass_x06",
+    "grass_x09",
     "grass_x01",
+    "grass_x17",
     "grass_x05",
-    "grass_x10",
-    "grass_x02",
-    "rock_x10",
+    "rock_x09",
+    "rock_x17",
     "rock_x08",
+    "rock_x05",
+    "rock_x03",
+    "rock_x04",
+    "rock_x01",
     "rock_x02",
-    "rock_x07",
-    "rock_x16",
-    "normal_x04",
-    "normal_x08",
+    "ice_x02",
+    "ice_x11",
     "grass_06",
     "rock_04",
-    "normal_03",
-    "psychic_07",
-    "psychic_04",
-    "poison_06",
-    "poison_03",
-    "grass_x12",
-    "grass_x09",
-    "grass_x06",
-    "grass_x16",
-    "rock_x17",
-    "rock_x01",
-    "ghost_x09",
-    "ghost_x05"
+    "normal_02",
+    "normal_09",
+    "flying_05",
+    "flying_04",
+    "fairy_03",
+    "fairy_04",
+    "grass_x07",
+    "grass_x10",
+    "grass_x02",
+    "rock_x07",
+    "rock_x11",
+    "steel_x12",
+    "steel_x01"
    ],
-   "desc": "たんぼのあぜに すむ。ねむると からだから あまい においが する。からだは とても おもい。",
+   "desc": "たんぼのあぜに すむ。つちの なかで ふゆを こす。ぶつかると いしの かけらが とびちる。",
    "sprite": {
-    "seed": 1330300524,
+    "seed": 1539448173,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/276.webp?v=3",
-    "back": "img/mon/276_b.webp?v=3",
-    "shiny": "img/mon/276_s.webp?v=3",
-    "shinyBack": "img/mon/276_sb.webp?v=3"
+    "image": "img/mon/276.webp?v=4",
+    "back": "img/mon/276_b.webp?v=4",
+    "shiny": "img/mon/276_s.webp?v=4",
+    "shinyBack": "img/mon/276_sb.webp?v=4"
    },
-   "expYield": 27
+   "expYield": 30
   },
   {
    "id": "m277",
-   "no": 277,
+   "no": 262,
    "name": "ショウリオン",
    "types": [
     "grass",
     "rock"
    ],
-   "rarity": 3,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 98,
-    "atk": 89,
-    "def": 102,
-    "spd": 52
+    "hp": 93,
+    "atk": 88,
+    "def": 115,
+    "spd": 74
    },
    "evo": null,
    "stage": 3,
@@ -35489,85 +34727,91 @@ window.FM_DATA = {
     "rock_03",
     "rock_05",
     "rock_07",
-    "normal_05",
+    "normal_10",
     "normal_04",
-    "normal_01",
-    "dark_01",
-    "dark_07",
-    "grass_x17",
+    "normal_08",
+    "steel_02",
+    "steel_04",
+    "ice_03",
+    "ice_04",
     "grass_x03",
-    "grass_x08",
-    "grass_x04",
+    "grass_x06",
+    "grass_x09",
     "grass_x01",
+    "grass_x17",
     "grass_x05",
-    "grass_x10",
-    "grass_x02",
-    "rock_x10",
+    "rock_x09",
+    "rock_x17",
     "rock_x08",
+    "rock_x05",
+    "rock_x03",
+    "rock_x04",
+    "rock_x01",
     "rock_x02",
-    "rock_x07",
-    "rock_x16",
-    "normal_x04",
-    "normal_x08",
+    "ice_x02",
+    "ice_x11",
     "grass_06",
     "rock_04",
-    "normal_03",
-    "psychic_07",
-    "psychic_04",
-    "poison_06",
-    "poison_03",
-    "grass_x12",
-    "grass_x09",
-    "grass_x06",
-    "grass_x16",
-    "rock_x17",
-    "rock_x01",
-    "ghost_x09",
-    "ghost_x05",
+    "normal_02",
+    "normal_09",
+    "flying_05",
+    "flying_04",
+    "fairy_03",
+    "fairy_04",
+    "grass_x07",
+    "grass_x10",
+    "grass_x02",
+    "rock_x07",
+    "rock_x11",
+    "steel_x12",
+    "steel_x01",
     "grass_07",
     "rock_06",
-    "normal_10",
-    "flying_01",
-    "flying_04",
+    "normal_05",
+    "psychic_05",
+    "psychic_02",
+    "dragon_01",
+    "dragon_03",
+    "grass_x04",
+    "grass_x16",
     "grass_x14",
-    "grass_x13",
-    "rock_x03",
-    "rock_x06",
-    "rock_x04",
-    "water_x10",
-    "water_x06"
+    "rock_x14",
+    "rock_x15",
+    "rock_x12",
+    "normal_x08",
+    "normal_x07"
    ],
-   "desc": "こけむした林に すむ。つちの なかで ふゆを こす。ぶつかると いしの かけらが とびちる。",
+   "desc": "ふかい森に すむ。せなかの はっぱで ひかりを たべる。ぶつかると いしの かけらが とびちる。",
    "sprite": {
-    "seed": 1330300524,
+    "seed": 1539448173,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/277.webp?v=3",
-    "back": "img/mon/277_b.webp?v=3",
-    "shiny": "img/mon/277_s.webp?v=3",
-    "shinyBack": "img/mon/277_sb.webp?v=3"
+    "image": "img/mon/277.webp?v=4",
+    "back": "img/mon/277_b.webp?v=4",
+    "shiny": "img/mon/277_s.webp?v=4",
+    "shinyBack": "img/mon/277_sb.webp?v=4"
    },
-   "expYield": 34
+   "expYield": 37
   },
   {
    "id": "m278",
-   "no": 278,
+   "no": 263,
    "name": "オウチ",
    "types": [
     "dragon",
     "electric"
    ],
-   "rarity": 1,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 40,
-    "atk": 55,
+    "hp": 51,
+    "atk": 51,
     "def": 43,
-    "spd": 60
+    "spd": 52
    },
    "evo": {
     "to": "m279",
-    "level": 14
+    "level": 18
    },
    "stage": 1,
    "learnset": [
@@ -35584,55 +34828,56 @@ window.FM_DATA = {
     "normal_08",
     "normal_05",
     "normal_01",
-    "fairy_07",
-    "fairy_01",
-    "fire_08",
-    "fire_04",
-    "dragon_x02",
-    "dragon_x06",
-    "dragon_x03",
-    "dragon_x05",
+    "bug_07",
+    "bug_03",
+    "dark_04",
+    "dark_07",
+    "ice_01",
+    "ice_08",
+    "dragon_x10",
     "dragon_x04",
+    "dragon_x16",
+    "dragon_x08",
+    "dragon_x05",
+    "electric_x08",
     "electric_x17",
-    "electric_x05",
+    "electric_x02",
+    "electric_x09",
     "electric_x10",
-    "electric_x11",
-    "electric_x03",
-    "electric_x04",
-    "flying_x16",
-    "flying_x03"
+    "fighting_x04",
+    "fighting_x08"
    ],
-   "desc": "いにしえの遺跡に すむ。うろこは どんな やいばも とおさない。ふれると ピリッと しびれる。",
+   "desc": "しんぴの湖に すむ。ほこりたかく めったに ひとに なつかない。ほおぶくろに でんきを ためる。",
    "sprite": {
-    "seed": 360937108,
+    "seed": 803922484,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/278.webp?v=3",
-    "back": "img/mon/278_b.webp?v=3",
-    "shiny": "img/mon/278_s.webp?v=3",
-    "shinyBack": "img/mon/278_sb.webp?v=3"
+    "image": "img/mon/278.webp?v=4",
+    "back": "img/mon/278_b.webp?v=4",
+    "shiny": "img/mon/278_s.webp?v=4",
+    "shinyBack": "img/mon/278_sb.webp?v=4"
    },
    "expYield": 20
   },
   {
    "id": "m279",
-   "no": 279,
+   "no": 264,
    "name": "オウラ",
    "types": [
     "dragon",
     "electric"
    ],
-   "rarity": 2,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 58,
-    "atk": 78,
-    "def": 57,
-    "spd": 82
+    "hp": 68,
+    "atk": 71,
+    "def": 58,
+    "spd": 76
    },
    "evo": {
     "to": "m280",
-    "level": 35
+    "level": 36
    },
    "stage": 2,
    "learnset": [
@@ -35649,69 +34894,70 @@ window.FM_DATA = {
     "normal_08",
     "normal_05",
     "normal_01",
-    "fairy_07",
-    "fairy_01",
-    "fire_08",
-    "fire_04",
-    "dragon_x02",
-    "dragon_x06",
-    "dragon_x03",
-    "dragon_x05",
+    "bug_07",
+    "bug_03",
+    "dark_04",
+    "dark_07",
+    "ice_01",
+    "ice_08",
+    "dragon_x10",
     "dragon_x04",
+    "dragon_x16",
+    "dragon_x08",
+    "dragon_x05",
+    "electric_x08",
     "electric_x17",
-    "electric_x05",
+    "electric_x02",
+    "electric_x09",
     "electric_x10",
-    "electric_x11",
-    "electric_x03",
-    "electric_x04",
-    "flying_x16",
-    "flying_x03",
+    "fighting_x04",
+    "fighting_x08",
     "dragon_04",
     "dragon_05",
     "electric_05",
-    "normal_04",
+    "normal_03",
     "normal_02",
-    "water_07",
-    "water_01",
-    "dragon_x16",
+    "fighting_06",
+    "fighting_04",
+    "psychic_03",
+    "psychic_01",
+    "poison_02",
+    "poison_06",
     "dragon_x11",
-    "dragon_x08",
+    "dragon_x17",
     "dragon_x07",
-    "dragon_x13",
-    "electric_x01",
-    "electric_x07",
-    "electric_x08",
-    "electric_x09",
-    "fire_x03",
-    "fire_x02"
+    "electric_x06",
+    "electric_x13",
+    "grass_x01",
+    "grass_x02"
    ],
-   "desc": "いにしえの遺跡に すむ。うろこは どんな やいばも とおさない。ふれると ピリッと しびれる。",
+   "desc": "いにしえの遺跡に すむ。でんせつに うたわれる りゅうの すえ。ほおぶくろに でんきを ためる。",
    "sprite": {
-    "seed": 360937108,
+    "seed": 803922484,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/279.webp?v=3",
-    "back": "img/mon/279_b.webp?v=3",
-    "shiny": "img/mon/279_s.webp?v=3",
-    "shinyBack": "img/mon/279_sb.webp?v=3"
+    "image": "img/mon/279.webp?v=4",
+    "back": "img/mon/279_b.webp?v=4",
+    "shiny": "img/mon/279_s.webp?v=4",
+    "shinyBack": "img/mon/279_sb.webp?v=4"
    },
-   "expYield": 28
+   "expYield": 27
   },
   {
    "id": "m280",
-   "no": 280,
+   "no": 265,
    "name": "オウリオン",
    "types": [
     "dragon",
     "electric"
    ],
-   "rarity": 3,
+   "rarity": 5,
    "legendary": false,
    "base": {
-    "hp": 73,
-    "atk": 103,
-    "def": 77,
-    "spd": 110
+    "hp": 94,
+    "atk": 90,
+    "def": 81,
+    "spd": 95
    },
    "evo": null,
    "stage": 3,
@@ -35729,83 +34975,88 @@ window.FM_DATA = {
     "normal_08",
     "normal_05",
     "normal_01",
-    "fairy_07",
-    "fairy_01",
-    "fire_08",
-    "fire_04",
-    "dragon_x02",
-    "dragon_x06",
-    "dragon_x03",
-    "dragon_x05",
+    "bug_07",
+    "bug_03",
+    "dark_04",
+    "dark_07",
+    "ice_01",
+    "ice_08",
+    "dragon_x10",
     "dragon_x04",
+    "dragon_x16",
+    "dragon_x08",
+    "dragon_x05",
+    "electric_x08",
     "electric_x17",
-    "electric_x05",
+    "electric_x02",
+    "electric_x09",
     "electric_x10",
-    "electric_x11",
-    "electric_x03",
-    "electric_x04",
-    "flying_x16",
-    "flying_x03",
+    "fighting_x04",
+    "fighting_x08",
     "dragon_04",
     "dragon_05",
     "electric_05",
-    "normal_04",
+    "normal_03",
     "normal_02",
-    "water_07",
-    "water_01",
-    "dragon_x16",
+    "fighting_06",
+    "fighting_04",
+    "psychic_03",
+    "psychic_01",
+    "poison_02",
+    "poison_06",
     "dragon_x11",
-    "dragon_x08",
+    "dragon_x17",
     "dragon_x07",
-    "dragon_x13",
-    "electric_x01",
-    "electric_x07",
-    "electric_x08",
-    "electric_x09",
-    "fire_x03",
-    "fire_x02",
+    "electric_x06",
+    "electric_x13",
+    "grass_x01",
+    "grass_x02",
     "dragon_06",
     "electric_06",
-    "normal_03",
     "normal_09",
-    "steel_07",
-    "steel_02",
-    "flying_01",
-    "flying_05",
-    "bug_07",
-    "bug_03",
-    "dragon_x14",
-    "electric_x12",
-    "rock_x03",
-    "rock_x16"
+    "normal_04",
+    "bug_04",
+    "bug_05",
+    "grass_02",
+    "grass_09",
+    "fairy_06",
+    "fairy_03",
+    "electric_x01",
+    "electric_x14",
+    "electric_x11",
+    "electric_x04",
+    "electric_x05",
+    "electric_x07",
+    "psychic_x12",
+    "psychic_x03"
    ],
-   "desc": "けわしい峡谷に すむ。でんせつに うたわれる りゅうの すえ。でんぱで なかまと はなしを する。",
+   "desc": "いにしえの遺跡に すむ。うろこは どんな やいばも とおさない。ふれると ピリッと しびれる。",
    "sprite": {
-    "seed": 360937108,
+    "seed": 803922484,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/280.webp?v=3",
-    "back": "img/mon/280_b.webp?v=3",
-    "shiny": "img/mon/280_s.webp?v=3",
-    "shinyBack": "img/mon/280_sb.webp?v=3"
+    "image": "img/mon/280.webp?v=4",
+    "back": "img/mon/280_b.webp?v=4",
+    "shiny": "img/mon/280_s.webp?v=4",
+    "shinyBack": "img/mon/280_sb.webp?v=4"
    },
    "expYield": 36
   },
   {
    "id": "m281",
-   "no": 281,
+   "no": 266,
    "name": "ミズカガミ",
    "types": [
     "water",
     "psychic"
    ],
-   "rarity": 5,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 83,
-    "atk": 91,
-    "def": 101,
-    "spd": 93
+    "hp": 99,
+    "atk": 77,
+    "def": 102,
+    "spd": 80
    },
    "evo": null,
    "stage": 1,
@@ -35827,46 +35078,43 @@ window.FM_DATA = {
     "psychic_07",
     "psychic_08",
     "normal_03",
-    "normal_04",
-    "normal_02",
-    "dark_08",
-    "dark_07",
-    "rock_03",
-    "rock_02",
-    "grass_09",
+    "normal_01",
+    "normal_06",
+    "fighting_01",
+    "fighting_05",
+    "grass_02",
     "grass_06",
-    "water_x01",
-    "water_x15",
-    "water_x09",
-    "water_x13",
-    "water_x10",
-    "water_x14",
-    "water_x07",
+    "bug_08",
+    "bug_01",
     "water_x04",
-    "psychic_x08",
-    "psychic_x02",
-    "psychic_x10",
-    "psychic_x03",
+    "water_x09",
+    "water_x16",
+    "water_x07",
+    "water_x11",
     "psychic_x09",
-    "psychic_x12",
-    "ghost_x16",
-    "ghost_x07"
+    "psychic_x13",
+    "psychic_x07",
+    "psychic_x05",
+    "psychic_x16",
+    "psychic_x02",
+    "dark_x17",
+    "dark_x08"
    ],
-   "desc": "みずうみに すむ。みずを はじく つやつやの ひふ。めを とじて めいそうを する。",
+   "desc": "いずみの底に すむ。くちから すいてきを とばして えものを とる。すこし さきの みらいが みえる。",
    "sprite": {
-    "seed": 1364468733,
-    "plan": "blob",
+    "seed": 1204990460,
+    "plan": "serpent",
     "size": 2,
-    "image": "img/mon/281.webp?v=3",
-    "back": "img/mon/281_b.webp?v=3",
-    "shiny": "img/mon/281_s.webp?v=3",
-    "shinyBack": "img/mon/281_sb.webp?v=3"
+    "image": "img/mon/281.webp?v=4",
+    "back": "img/mon/281_b.webp?v=4",
+    "shiny": "img/mon/281_s.webp?v=4",
+    "shinyBack": "img/mon/281_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 36
   },
   {
    "id": "m282",
-   "no": 282,
+   "no": 267,
    "name": "ヒトツメン",
    "types": [
     "ghost",
@@ -35875,10 +35123,10 @@ window.FM_DATA = {
    "rarity": 5,
    "legendary": false,
    "base": {
-    "hp": 99,
-    "atk": 100,
-    "def": 86,
-    "spd": 83
+    "hp": 74,
+    "atk": 95,
+    "def": 102,
+    "spd": 108
    },
    "evo": null,
    "stage": 1,
@@ -35898,46 +35146,42 @@ window.FM_DATA = {
     "rock_05",
     "rock_06",
     "rock_07",
-    "normal_10",
-    "normal_09",
+    "normal_05",
+    "normal_02",
     "normal_03",
-    "steel_04",
-    "steel_05",
-    "dragon_02",
-    "dragon_04",
-    "ghost_x09",
+    "fire_06",
+    "fire_04",
+    "ghost_x08",
+    "ghost_x17",
     "ghost_x03",
-    "ghost_x02",
+    "ghost_x05",
     "ghost_x01",
     "ghost_x14",
-    "ghost_x08",
-    "ghost_x07",
-    "rock_x04",
+    "ghost_x11",
+    "ghost_x16",
     "rock_x05",
-    "rock_x13",
-    "rock_x10",
-    "rock_x08",
     "rock_x14",
-    "rock_x16",
-    "rock_x11",
-    "psychic_x06",
-    "psychic_x05"
+    "rock_x12",
+    "rock_x06",
+    "rock_x15",
+    "dark_x11",
+    "dark_x17"
    ],
-   "desc": "よるの遺跡に すむ。ふしぎな わらいごえが きこえる。いわを たべて おおきくなる。",
+   "desc": "きりの深い森に すむ。うしろに たっていても きづかない。いわを たべて おおきくなる。",
    "sprite": {
-    "seed": 718744856,
-    "plan": "floaty",
+    "seed": 338969032,
+    "plan": "blob",
     "size": 2,
-    "image": "img/mon/282.webp?v=3",
-    "back": "img/mon/282_b.webp?v=3",
-    "shiny": "img/mon/282_s.webp?v=3",
-    "shinyBack": "img/mon/282_sb.webp?v=3"
+    "image": "img/mon/282.webp?v=4",
+    "back": "img/mon/282_b.webp?v=4",
+    "shiny": "img/mon/282_s.webp?v=4",
+    "shinyBack": "img/mon/282_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 38
   },
   {
    "id": "m283",
-   "no": 283,
+   "no": 268,
    "name": "アマグリ",
    "types": [
     "grass",
@@ -35946,10 +35190,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 117,
-    "atk": 91,
-    "def": 87,
-    "spd": 71
+    "hp": 108,
+    "atk": 81,
+    "def": 81,
+    "spd": 76
    },
    "evo": null,
    "stage": 1,
@@ -35973,53 +35217,54 @@ window.FM_DATA = {
     "normal_08",
     "normal_09",
     "normal_10",
-    "water_03",
-    "water_08",
-    "ghost_01",
-    "ghost_05",
-    "grass_x07",
-    "grass_x10",
-    "grass_x05",
-    "grass_x13",
-    "grass_x03",
+    "bug_04",
+    "bug_08",
+    "ice_05",
+    "ice_07",
+    "grass_x09",
     "grass_x16",
-    "grass_x06",
-    "normal_x08",
-    "normal_x14",
-    "normal_x13",
-    "normal_x06",
-    "normal_x04",
-    "normal_x02",
-    "rock_x10",
-    "rock_x04"
+    "grass_x15",
+    "grass_x08",
+    "grass_x02",
+    "grass_x11",
+    "grass_x07",
+    "grass_x05",
+    "normal_x01",
+    "normal_x09",
+    "normal_x12",
+    "normal_x16",
+    "normal_x03",
+    "normal_x07",
+    "fire_x01",
+    "fire_x17"
    ],
-   "desc": "こけむした林に すむ。せなかの はっぱで ひかりを たべる。まるい からだで ころがって いどうする。",
+   "desc": "ふかい森に すむ。ねむると からだから あまい においが する。なにを たべても げんき。",
    "sprite": {
-    "seed": 1152552573,
-    "plan": "blob",
+    "seed": 521293036,
+    "plan": "biped",
     "size": 2,
-    "image": "img/mon/283.webp?v=3",
-    "back": "img/mon/283_b.webp?v=3",
-    "shiny": "img/mon/283_s.webp?v=3",
-    "shinyBack": "img/mon/283_sb.webp?v=3"
+    "image": "img/mon/283.webp?v=4",
+    "back": "img/mon/283_b.webp?v=4",
+    "shiny": "img/mon/283_s.webp?v=4",
+    "shinyBack": "img/mon/283_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 35
   },
   {
    "id": "m284",
-   "no": 284,
+   "no": 269,
    "name": "ユキコン",
    "types": [
     "ice",
     "fairy"
    ],
-   "rarity": 5,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 93,
-    "atk": 92,
-    "def": 108,
-    "spd": 82
+    "hp": 76,
+    "atk": 88,
+    "def": 101,
+    "spd": 91
    },
    "evo": null,
    "stage": 1,
@@ -36039,56 +35284,57 @@ window.FM_DATA = {
     "fairy_05",
     "fairy_06",
     "fairy_07",
-    "normal_05",
-    "normal_09",
-    "normal_03",
-    "psychic_08",
-    "psychic_05",
-    "fighting_02",
-    "fighting_01",
-    "ice_x12",
-    "ice_x13",
-    "ice_x08",
+    "normal_04",
+    "normal_06",
+    "normal_02",
+    "psychic_04",
+    "psychic_07",
+    "ground_04",
+    "ground_03",
+    "ice_x06",
+    "ice_x16",
     "ice_x14",
+    "ice_x04",
+    "ice_x12",
+    "ice_x01",
     "ice_x05",
-    "ice_x09",
-    "ice_x10",
+    "ice_x08",
+    "fairy_x01",
     "fairy_x15",
-    "fairy_x16",
-    "fairy_x07",
-    "fairy_x13",
     "fairy_x02",
-    "fairy_x12",
-    "dark_x07",
-    "dark_x03"
+    "fairy_x07",
+    "fairy_x08",
+    "fairy_x11",
+    "normal_x17",
+    "normal_x04"
    ],
-   "desc": "こおった湖に すむ。あたたかい ばしょが にがて。つきの ひかりを あびて おどる。",
+   "desc": "つめたい洞窟に すむ。あたたかい ばしょが にがて。つきの ひかりを あびて おどる。",
    "sprite": {
-    "seed": 70938063,
-    "plan": "floaty",
+    "seed": 826535291,
+    "plan": "quad",
     "size": 2,
-    "image": "img/mon/284.webp?v=3",
-    "back": "img/mon/284_b.webp?v=3",
-    "shiny": "img/mon/284_s.webp?v=3",
-    "shinyBack": "img/mon/284_sb.webp?v=3"
+    "image": "img/mon/284.webp?v=4",
+    "back": "img/mon/284_b.webp?v=4",
+    "shiny": "img/mon/284_s.webp?v=4",
+    "shinyBack": "img/mon/284_sb.webp?v=4"
    },
-   "expYield": 38
+   "expYield": 36
   },
   {
    "id": "m285",
-   "no": 285,
+   "no": 270,
    "name": "ライホタル",
    "types": [
     "electric",
     "bug"
    ],
-   "rarity": 5,
+   "rarity": 3,
    "legendary": false,
    "base": {
-    "hp": 83,
-    "atk": 94,
-    "def": 89,
-    "spd": 113
+    "hp": 70,
+    "atk": 82,
+    "def": 83,
+    "spd": 95
    },
    "evo": null,
    "stage": 1,
@@ -36109,53 +35355,59 @@ window.FM_DATA = {
     "bug_06",
     "bug_07",
     "bug_08",
-    "normal_05",
     "normal_02",
-    "normal_09",
-    "dark_02",
-    "dark_01",
-    "electric_x14",
+    "normal_10",
+    "normal_03",
+    "poison_02",
+    "poison_04",
+    "grass_02",
+    "grass_06",
+    "electric_x09",
+    "electric_x11",
     "electric_x03",
-    "electric_x10",
-    "electric_x17",
+    "electric_x12",
+    "electric_x01",
     "electric_x15",
-    "electric_x16",
-    "bug_x07",
+    "electric_x17",
+    "electric_x02",
+    "bug_x02",
     "bug_x12",
-    "bug_x14",
+    "bug_x09",
+    "bug_x05",
+    "bug_x15",
     "bug_x16",
-    "bug_x04",
     "bug_x03",
-    "dragon_x10",
-    "dragon_x16"
+    "bug_x10",
+    "dark_x10",
+    "dark_x03"
    ],
-   "desc": "でんせんの上に すむ。でんぱで なかまと はなしを する。じゅえきを もとめて あつまる。",
+   "desc": "でんせんの上に すむ。ほおぶくろに でんきを ためる。なんども だっぴを くりかえす。",
    "sprite": {
-    "seed": 1552980916,
+    "seed": 461056005,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/285.webp?v=3",
-    "back": "img/mon/285_b.webp?v=3",
-    "shiny": "img/mon/285_s.webp?v=3",
-    "shinyBack": "img/mon/285_sb.webp?v=3"
+    "image": "img/mon/285.webp?v=4",
+    "back": "img/mon/285_b.webp?v=4",
+    "shiny": "img/mon/285_s.webp?v=4",
+    "shinyBack": "img/mon/285_sb.webp?v=4"
    },
-   "expYield": 38
+   "expYield": 33
   },
   {
    "id": "m286",
-   "no": 286,
+   "no": 271,
    "name": "シオハサミ",
    "types": [
     "water",
     "ground"
    ],
-   "rarity": 5,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 80,
-    "atk": 96,
-    "def": 108,
-    "spd": 87
+    "hp": 92,
+    "atk": 92,
+    "def": 88,
+    "spd": 75
    },
    "evo": null,
    "stage": 1,
@@ -36175,45 +35427,45 @@ window.FM_DATA = {
     "ground_05",
     "ground_06",
     "ground_07",
-    "normal_03",
-    "normal_02",
-    "normal_04",
-    "steel_07",
-    "steel_05",
-    "poison_02",
-    "poison_07",
-    "electric_03",
-    "electric_07",
-    "water_x09",
-    "water_x17",
-    "water_x07",
+    "normal_01",
+    "normal_05",
+    "normal_06",
+    "fire_03",
+    "fire_08",
+    "ice_07",
+    "ice_03",
+    "water_x02",
+    "water_x08",
     "water_x04",
-    "water_x16",
-    "water_x05",
-    "water_x11",
-    "ground_x12",
-    "ground_x08",
-    "ground_x14",
-    "ground_x11",
+    "water_x01",
+    "water_x17",
+    "water_x15",
+    "water_x03",
     "ground_x07",
-    "bug_x03",
-    "bug_x17"
+    "ground_x03",
+    "ground_x10",
+    "ground_x06",
+    "ground_x01",
+    "ground_x02",
+    "ground_x14",
+    "fighting_x05",
+    "fighting_x04"
    ],
-   "desc": "きよらかな川に すむ。みずを はじく つやつやの ひふ。ほねを だいじに もちあるく。",
+   "desc": "みずうみに すむ。ひとばんで みずうみを ひとまわり およぐ。じしんを よちできる という。",
    "sprite": {
-    "seed": 1512271089,
-    "plan": "blob",
+    "seed": 476946810,
+    "plan": "fish",
     "size": 2,
-    "image": "img/mon/286.webp?v=3",
-    "back": "img/mon/286_b.webp?v=3",
-    "shiny": "img/mon/286_s.webp?v=3",
-    "shinyBack": "img/mon/286_sb.webp?v=3"
+    "image": "img/mon/286.webp?v=4",
+    "back": "img/mon/286_b.webp?v=4",
+    "shiny": "img/mon/286_s.webp?v=4",
+    "shinyBack": "img/mon/286_sb.webp?v=4"
    },
-   "expYield": 37
+   "expYield": 35
   },
   {
    "id": "m287",
-   "no": 287,
+   "no": 272,
    "name": "オボロメ",
    "types": [
     "ghost",
@@ -36222,10 +35474,10 @@ window.FM_DATA = {
    "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 87,
-    "atk": 80,
-    "def": 86,
-    "spd": 106
+    "hp": 73,
+    "atk": 93,
+    "def": 80,
+    "spd": 110
    },
    "evo": null,
    "stage": 1,
@@ -36246,56 +35498,56 @@ window.FM_DATA = {
     "psychic_06",
     "psychic_07",
     "psychic_08",
-    "normal_01",
-    "normal_05",
-    "normal_08",
-    "dragon_02",
-    "dragon_05",
-    "ghost_x13",
-    "ghost_x17",
+    "normal_02",
+    "normal_03",
+    "normal_09",
+    "fighting_06",
+    "fighting_04",
+    "flying_05",
+    "flying_03",
+    "fairy_04",
+    "fairy_03",
+    "ghost_x09",
+    "ghost_x05",
     "ghost_x04",
-    "ghost_x06",
-    "ghost_x01",
-    "ghost_x11",
-    "ghost_x10",
-    "psychic_x17",
-    "psychic_x04",
+    "ghost_x16",
+    "ghost_x12",
+    "ghost_x03",
+    "psychic_x15",
+    "psychic_x14",
+    "psychic_x08",
     "psychic_x01",
-    "psychic_x11",
-    "psychic_x05",
-    "psychic_x12",
-    "psychic_x02",
-    "psychic_x13",
-    "grass_x12",
-    "grass_x05"
+    "psychic_x16",
+    "fighting_x07",
+    "fighting_x08"
    ],
-   "desc": "きりの深い森に すむ。さわろうとすると すりぬける。ひとの ゆめに はいりこむ。",
+   "desc": "よるの遺跡に すむ。ふしぎな わらいごえが きこえる。ねんりきで ものを うかせる。",
    "sprite": {
-    "seed": 1607556785,
+    "seed": 618230377,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/287.webp?v=3",
-    "back": "img/mon/287_b.webp?v=3",
-    "shiny": "img/mon/287_s.webp?v=3",
-    "shinyBack": "img/mon/287_sb.webp?v=3"
+    "image": "img/mon/287.webp?v=4",
+    "back": "img/mon/287_b.webp?v=4",
+    "shiny": "img/mon/287_s.webp?v=4",
+    "shinyBack": "img/mon/287_sb.webp?v=4"
    },
    "expYield": 36
   },
   {
    "id": "m288",
-   "no": 288,
+   "no": 273,
    "name": "テツハシ",
    "types": [
     "steel",
     "flying"
    ],
-   "rarity": 3,
+   "rarity": 4,
    "legendary": false,
    "base": {
-    "hp": 81,
-    "atk": 81,
-    "def": 106,
-    "spd": 73
+    "hp": 66,
+    "atk": 95,
+    "def": 104,
+    "spd": 77
    },
    "evo": null,
    "stage": 1,
@@ -36314,58 +35566,58 @@ window.FM_DATA = {
     "flying_05",
     "flying_06",
     "flying_07",
-    "normal_08",
     "normal_02",
-    "normal_03",
+    "normal_09",
+    "normal_01",
+    "ghost_02",
     "ghost_08",
-    "ghost_07",
-    "dark_08",
-    "dark_02",
-    "fighting_01",
-    "fighting_04",
-    "steel_x11",
-    "steel_x10",
+    "poison_03",
+    "poison_01",
+    "fighting_05",
+    "fighting_08",
     "steel_x06",
     "steel_x03",
+    "steel_x04",
     "steel_x12",
-    "steel_x13",
-    "steel_x14",
-    "flying_x02",
-    "flying_x14",
+    "steel_x17",
+    "flying_x07",
+    "flying_x15",
+    "flying_x05",
+    "flying_x08",
     "flying_x06",
-    "flying_x17",
-    "flying_x04",
-    "flying_x09",
-    "ice_x16",
-    "ice_x04"
+    "flying_x02",
+    "flying_x12",
+    "flying_x10",
+    "fire_x08",
+    "fire_x13"
    ],
-   "desc": "ふるい線路に すむ。じしゃくに すいよせられる。かぜを よんで そらを まう。",
+   "desc": "てっこうざんに すむ。さびないように ていれを かかさない。わたりの きせつに なると むれを つくる。",
    "sprite": {
-    "seed": 1574329520,
+    "seed": 619506457,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/288.webp?v=3",
-    "back": "img/mon/288_b.webp?v=3",
-    "shiny": "img/mon/288_s.webp?v=3",
-    "shinyBack": "img/mon/288_sb.webp?v=3"
+    "image": "img/mon/288.webp?v=4",
+    "back": "img/mon/288_b.webp?v=4",
+    "shiny": "img/mon/288_s.webp?v=4",
+    "shinyBack": "img/mon/288_sb.webp?v=4"
    },
    "expYield": 34
   },
   {
    "id": "m289",
-   "no": 289,
+   "no": 274,
    "name": "ハナマネ",
    "types": [
     "fairy",
     "poison"
    ],
-   "rarity": 4,
+   "rarity": 5,
    "legendary": false,
    "base": {
-    "hp": 102,
-    "atk": 88,
-    "def": 82,
-    "spd": 83
+    "hp": 85,
+    "atk": 93,
+    "def": 100,
+    "spd": 100
    },
    "evo": null,
    "stage": 1,
@@ -36384,54 +35636,60 @@ window.FM_DATA = {
     "poison_05",
     "poison_06",
     "poison_07",
-    "normal_02",
     "normal_10",
-    "normal_04",
-    "ice_08",
-    "ice_05",
+    "normal_01",
+    "normal_05",
+    "steel_02",
+    "steel_04",
+    "dragon_03",
+    "dragon_04",
+    "rock_03",
+    "rock_07",
+    "fairy_x06",
     "fairy_x13",
-    "fairy_x07",
-    "fairy_x11",
-    "fairy_x08",
-    "fairy_x04",
+    "fairy_x14",
+    "fairy_x10",
+    "fairy_x12",
+    "fairy_x01",
+    "fairy_x15",
     "poison_x17",
-    "poison_x06",
-    "poison_x10",
     "poison_x13",
-    "poison_x07",
-    "poison_x11",
-    "poison_x12",
-    "poison_x02",
-    "grass_x08",
-    "grass_x17"
+    "poison_x04",
+    "poison_x15",
+    "poison_x16",
+    "poison_x14",
+    "poison_x09",
+    "poison_x01",
+    "ice_x09",
+    "ice_x13"
    ],
-   "desc": "にじのふもとに すむ。みたものを しあわせに する。ふれた くさが たちまち かれる。",
+   "desc": "ようせいの泉に すむ。みたものを しあわせに する。からだの もようは もうどくの しるし。",
    "sprite": {
-    "seed": 1271492391,
+    "seed": 666292681,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/289.webp?v=3",
-    "back": "img/mon/289_b.webp?v=3",
-    "shiny": "img/mon/289_s.webp?v=3",
-    "shinyBack": "img/mon/289_sb.webp?v=3"
+    "image": "img/mon/289.webp?v=4",
+    "back": "img/mon/289_b.webp?v=4",
+    "shiny": "img/mon/289_s.webp?v=4",
+    "shinyBack": "img/mon/289_sb.webp?v=4"
    },
-   "expYield": 36
+   "expYield": 38
   },
   {
    "id": "m290",
-   "no": 290,
+   "no": 275,
    "name": "ドウホウ",
    "types": [
     "fire",
     "steel"
    ],
-   "rarity": 3,
+   "rarity": 5,
    "legendary": false,
    "base": {
-    "hp": 87,
-    "atk": 96,
-    "def": 69,
-    "spd": 82
+    "hp": 83,
+    "atk": 87,
+    "def": 103,
+    "spd": 95
    },
    "evo": null,
    "stage": 1,
@@ -36452,48 +35710,43 @@ window.FM_DATA = {
     "steel_05",
     "steel_06",
     "steel_07",
-    "normal_05",
-    "normal_06",
+    "normal_02",
+    "normal_10",
     "normal_04",
-    "water_05",
-    "water_07",
-    "bug_08",
-    "bug_07",
-    "ice_01",
-    "ice_05",
-    "fire_x06",
-    "fire_x13",
-    "fire_x04",
-    "fire_x05",
-    "fire_x01",
+    "fighting_06",
+    "fighting_04",
+    "psychic_08",
+    "psychic_04",
     "fire_x14",
-    "fire_x03",
     "fire_x12",
-    "steel_x09",
-    "steel_x02",
-    "steel_x06",
-    "steel_x10",
-    "steel_x03",
+    "fire_x17",
+    "fire_x05",
+    "fire_x02",
+    "fire_x13",
+    "fire_x01",
     "steel_x16",
+    "steel_x13",
+    "steel_x10",
     "steel_x17",
-    "bug_x09",
-    "bug_x12"
+    "steel_x14",
+    "ghost_x09",
+    "ghost_x13"
    ],
-   "desc": "かざんのふもとに すむ。おこると からだが まっかに もえあがる。さびないように ていれを かかさない。",
+   "desc": "たき火のそばに すむ。ひばなを ちらして なわばりを しめす。さびないように ていれを かかさない。",
    "sprite": {
-    "seed": 2002357192,
-    "plan": "biped",
+    "seed": 532451178,
+    "plan": "blob",
     "size": 2,
-    "image": "img/mon/290.webp?v=3",
-    "back": "img/mon/290_b.webp?v=3",
-    "shiny": "img/mon/290_s.webp?v=3",
-    "shinyBack": "img/mon/290_sb.webp?v=3"
+    "image": "img/mon/290.webp?v=4",
+    "back": "img/mon/290_b.webp?v=4",
+    "shiny": "img/mon/290_s.webp?v=4",
+    "shinyBack": "img/mon/290_sb.webp?v=4"
    },
-   "expYield": 33
+   "expYield": 37
   },
   {
    "id": "m291",
-   "no": 291,
+   "no": 276,
    "name": "ソルガレイア",
    "types": [
     "fire",
@@ -36502,10 +35755,10 @@ window.FM_DATA = {
    "rarity": 5,
    "legendary": true,
    "base": {
-    "hp": 94,
+    "hp": 107,
     "atk": 121,
-    "def": 103,
-    "spd": 142
+    "def": 86,
+    "spd": 140
    },
    "evo": null,
    "stage": 1,
@@ -36526,45 +35779,43 @@ window.FM_DATA = {
     "flying_05",
     "flying_06",
     "flying_07",
-    "normal_05",
-    "normal_01",
-    "normal_10",
-    "steel_02",
-    "steel_01",
-    "poison_02",
-    "poison_06",
-    "fire_x10",
-    "fire_x01",
-    "fire_x09",
-    "fire_x02",
+    "normal_02",
+    "normal_03",
+    "normal_09",
+    "psychic_05",
+    "psychic_01",
+    "electric_04",
+    "electric_07",
     "fire_x05",
-    "fire_x03",
-    "fire_x04",
-    "fire_x12",
-    "flying_x16",
-    "flying_x11",
+    "fire_x15",
+    "fire_x10",
+    "fire_x17",
+    "fire_x14",
+    "flying_x12",
+    "flying_x10",
+    "flying_x09",
     "flying_x05",
+    "flying_x04",
+    "flying_x15",
     "flying_x17",
-    "flying_x08",
-    "flying_x06",
-    "poison_x02",
-    "poison_x03"
+    "bug_x05",
+    "bug_x13"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。しっぽの ほのおは きもちで いろが かわる。",
+   "desc": "いにしえより かたりつがれる でんせつの ファイモン。たいおんは 400ど いじょう。",
    "sprite": {
-    "seed": 1030339972,
+    "seed": 2128467257,
     "plan": "blob",
     "size": 4,
-    "image": "img/mon/291.webp?v=3",
-    "back": "img/mon/291_b.webp?v=3",
-    "shiny": "img/mon/291_s.webp?v=3",
-    "shinyBack": "img/mon/291_sb.webp?v=3"
+    "image": "img/mon/291.webp?v=4",
+    "back": "img/mon/291_b.webp?v=4",
+    "shiny": "img/mon/291_s.webp?v=4",
+    "shinyBack": "img/mon/291_sb.webp?v=4"
    },
-   "expYield": 46
+   "expYield": 45
   },
   {
    "id": "m292",
-   "no": 292,
+   "no": 277,
    "name": "ルナヴェール",
    "types": [
     "ghost",
@@ -36573,10 +35824,10 @@ window.FM_DATA = {
    "rarity": 5,
    "legendary": true,
    "base": {
-    "hp": 139,
-    "atk": 109,
-    "def": 103,
-    "spd": 121
+    "hp": 93,
+    "atk": 134,
+    "def": 95,
+    "spd": 132
    },
    "evo": null,
    "stage": 1,
@@ -36596,48 +35847,45 @@ window.FM_DATA = {
     "fairy_05",
     "fairy_06",
     "fairy_07",
-    "normal_06",
     "normal_09",
     "normal_05",
-    "ice_02",
-    "ice_03",
-    "water_02",
-    "water_04",
-    "fire_05",
+    "normal_03",
+    "poison_02",
+    "poison_03",
+    "dragon_01",
+    "dragon_05",
+    "fire_06",
     "fire_03",
-    "ghost_x04",
-    "ghost_x09",
-    "ghost_x08",
+    "ghost_x11",
     "ghost_x05",
-    "ghost_x17",
-    "ghost_x01",
-    "ghost_x02",
-    "ghost_x10",
-    "fairy_x06",
-    "fairy_x08",
+    "ghost_x13",
+    "ghost_x04",
+    "ghost_x07",
+    "ghost_x06",
     "fairy_x04",
-    "fairy_x14",
-    "fairy_x02",
-    "fairy_x16",
+    "fairy_x11",
     "fairy_x10",
-    "ice_x12",
-    "ice_x09"
+    "fairy_x17",
+    "fairy_x06",
+    "fairy_x16",
+    "bug_x07",
+    "bug_x08"
    ],
    "desc": "いにしえより かたりつがれる でんせつの ファイモン。うしろに たっていても きづかない。",
    "sprite": {
-    "seed": 1465423925,
-    "plan": "blob",
+    "seed": 2146471731,
+    "plan": "floaty",
     "size": 4,
-    "image": "img/mon/292.webp?v=3",
-    "back": "img/mon/292_b.webp?v=3",
-    "shiny": "img/mon/292_s.webp?v=3",
-    "shinyBack": "img/mon/292_sb.webp?v=3"
+    "image": "img/mon/292.webp?v=4",
+    "back": "img/mon/292_b.webp?v=4",
+    "shiny": "img/mon/292_s.webp?v=4",
+    "shinyBack": "img/mon/292_sb.webp?v=4"
    },
-   "expYield": 47
+   "expYield": 45
   },
   {
    "id": "m293",
-   "no": 293,
+   "no": 278,
    "name": "カイオルディア",
    "types": [
     "water",
@@ -36646,10 +35894,10 @@ window.FM_DATA = {
    "rarity": 5,
    "legendary": true,
    "base": {
-    "hp": 115,
-    "atk": 134,
-    "def": 117,
-    "spd": 102
+    "hp": 136,
+    "atk": 107,
+    "def": 126,
+    "spd": 103
    },
    "evo": null,
    "stage": 1,
@@ -36669,46 +35917,48 @@ window.FM_DATA = {
     "dragon_05",
     "dragon_06",
     "dragon_07",
-    "normal_02",
+    "normal_08",
+    "normal_03",
     "normal_05",
-    "normal_04",
-    "poison_01",
-    "poison_02",
-    "electric_07",
-    "electric_04",
+    "fighting_08",
+    "fighting_04",
+    "steel_01",
+    "steel_03",
+    "fire_06",
+    "fire_08",
     "water_x08",
-    "water_x01",
+    "water_x15",
+    "water_x17",
+    "water_x07",
+    "water_x13",
+    "water_x02",
     "water_x16",
-    "water_x04",
-    "water_x12",
-    "water_x03",
-    "water_x06",
-    "dragon_x13",
-    "dragon_x10",
-    "dragon_x09",
-    "dragon_x08",
+    "dragon_x06",
     "dragon_x17",
-    "dragon_x04",
+    "dragon_x07",
     "dragon_x02",
-    "dragon_x12",
-    "psychic_x12",
-    "psychic_x02"
+    "dragon_x10",
+    "dragon_x13",
+    "dragon_x03",
+    "dragon_x04",
+    "poison_x16",
+    "poison_x09"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。くちから すいてきを とばして えものを とる。",
+   "desc": "いにしえより かたりつがれる でんせつの ファイモン。ひとばんで みずうみを ひとまわり およぐ。",
    "sprite": {
-    "seed": 2114458252,
-    "plan": "fish",
+    "seed": 1143261558,
+    "plan": "blob",
     "size": 4,
-    "image": "img/mon/293.webp?v=3",
-    "back": "img/mon/293_b.webp?v=3",
-    "shiny": "img/mon/293_s.webp?v=3",
-    "shinyBack": "img/mon/293_sb.webp?v=3"
+    "image": "img/mon/293.webp?v=4",
+    "back": "img/mon/293_b.webp?v=4",
+    "shiny": "img/mon/293_s.webp?v=4",
+    "shinyBack": "img/mon/293_sb.webp?v=4"
    },
    "expYield": 47
   },
   {
    "id": "m294",
-   "no": 294,
+   "no": 279,
    "name": "ガイアグラン",
    "types": [
     "ground",
@@ -36717,10 +35967,10 @@ window.FM_DATA = {
    "rarity": 5,
    "legendary": true,
    "base": {
-    "hp": 124,
-    "atk": 104,
-    "def": 125,
-    "spd": 98
+    "hp": 123,
+    "atk": 128,
+    "def": 109,
+    "spd": 102
    },
    "evo": null,
    "stage": 1,
@@ -36742,43 +35992,44 @@ window.FM_DATA = {
     "grass_08",
     "grass_09",
     "normal_05",
-    "normal_06",
-    "normal_08",
-    "poison_04",
-    "poison_07",
-    "ground_x08",
-    "ground_x16",
-    "ground_x12",
-    "ground_x09",
-    "ground_x04",
-    "ground_x01",
+    "normal_09",
+    "normal_02",
+    "steel_04",
+    "steel_03",
+    "fighting_02",
+    "fighting_05",
+    "ground_x07",
+    "ground_x06",
     "ground_x17",
-    "ground_x02",
-    "grass_x01",
-    "grass_x06",
-    "grass_x12",
-    "grass_x03",
-    "grass_x15",
-    "grass_x10",
+    "ground_x10",
+    "ground_x16",
+    "ground_x11",
+    "ground_x05",
+    "grass_x13",
+    "grass_x08",
+    "grass_x09",
+    "grass_x05",
     "grass_x11",
-    "psychic_x04",
-    "psychic_x10"
+    "grass_x10",
+    "grass_x01",
+    "ghost_x11",
+    "ghost_x04"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。ほねを だいじに もちあるく。",
+   "desc": "いにしえより かたりつがれる でんせつの ファイモン。すなを まきあげて てきを まどわす。",
    "sprite": {
-    "seed": 762258317,
-    "plan": "quad",
+    "seed": 85788102,
+    "plan": "biped",
     "size": 4,
-    "image": "img/mon/294.webp?v=3",
-    "back": "img/mon/294_b.webp?v=3",
-    "shiny": "img/mon/294_s.webp?v=3",
-    "shinyBack": "img/mon/294_sb.webp?v=3"
+    "image": "img/mon/294.webp?v=4",
+    "back": "img/mon/294_b.webp?v=4",
+    "shiny": "img/mon/294_s.webp?v=4",
+    "shinyBack": "img/mon/294_sb.webp?v=4"
    },
-   "expYield": 45
+   "expYield": 46
   },
   {
    "id": "m295",
-   "no": 295,
+   "no": 280,
    "name": "テンライジン",
    "types": [
     "electric",
@@ -36787,10 +36038,10 @@ window.FM_DATA = {
    "rarity": 5,
    "legendary": true,
    "base": {
-    "hp": 114,
-    "atk": 111,
-    "def": 116,
-    "spd": 101
+    "hp": 88,
+    "atk": 135,
+    "def": 125,
+    "spd": 131
    },
    "evo": null,
    "stage": 1,
@@ -36810,42 +36061,44 @@ window.FM_DATA = {
     "steel_05",
     "steel_06",
     "steel_07",
+    "normal_01",
     "normal_06",
-    "normal_03",
-    "normal_02",
-    "fire_06",
-    "fire_04",
-    "electric_x12",
-    "electric_x11",
-    "electric_x01",
-    "electric_x08",
-    "electric_x04",
+    "normal_04",
+    "bug_01",
+    "bug_02",
+    "fighting_08",
+    "fighting_01",
+    "electric_x10",
     "electric_x05",
+    "electric_x03",
+    "electric_x16",
     "electric_x07",
-    "electric_x17",
-    "steel_x11",
+    "electric_x13",
+    "electric_x04",
+    "electric_x06",
     "steel_x13",
+    "steel_x04",
+    "steel_x01",
+    "steel_x11",
     "steel_x05",
-    "steel_x14",
-    "steel_x07",
-    "dragon_x12",
-    "dragon_x02"
+    "grass_x17",
+    "grass_x13"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。ふれると ピリッと しびれる。",
+   "desc": "いにしえより かたりつがれる でんせつの ファイモン。でんぱで なかまと はなしを する。",
    "sprite": {
-    "seed": 779430315,
+    "seed": 1698483960,
     "plan": "blob",
     "size": 4,
-    "image": "img/mon/295.webp?v=3",
-    "back": "img/mon/295_b.webp?v=3",
-    "shiny": "img/mon/295_s.webp?v=3",
-    "shinyBack": "img/mon/295_sb.webp?v=3"
+    "image": "img/mon/295.webp?v=4",
+    "back": "img/mon/295_b.webp?v=4",
+    "shiny": "img/mon/295_s.webp?v=4",
+    "shinyBack": "img/mon/295_sb.webp?v=4"
    },
-   "expYield": 44
+   "expYield": 48
   },
   {
    "id": "m296",
-   "no": 296,
+   "no": 281,
    "name": "ヒョウセレネ",
    "types": [
     "ice",
@@ -36854,10 +36107,10 @@ window.FM_DATA = {
    "rarity": 5,
    "legendary": true,
    "base": {
-    "hp": 109,
-    "atk": 110,
-    "def": 135,
-    "spd": 98
+    "hp": 122,
+    "atk": 101,
+    "def": 115,
+    "spd": 132
    },
    "evo": null,
    "stage": 1,
@@ -36878,41 +36131,45 @@ window.FM_DATA = {
     "psychic_06",
     "psychic_07",
     "psychic_08",
-    "normal_09",
     "normal_02",
-    "normal_05",
-    "electric_08",
-    "electric_04",
-    "fighting_04",
-    "fighting_03",
-    "ice_x06",
+    "normal_01",
+    "normal_04",
+    "water_04",
+    "water_03",
+    "ground_02",
+    "ground_05",
+    "ice_x04",
     "ice_x10",
     "ice_x05",
-    "ice_x07",
-    "ice_x01",
-    "psychic_x10",
-    "psychic_x06",
-    "psychic_x08",
+    "ice_x14",
+    "ice_x12",
+    "ice_x11",
+    "ice_x06",
+    "psychic_x12",
+    "psychic_x05",
     "psychic_x17",
+    "psychic_x15",
+    "psychic_x03",
+    "psychic_x13",
     "psychic_x01",
-    "bug_x04",
-    "bug_x02"
+    "dark_x06",
+    "dark_x02"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。あたたかい ばしょが にがて。",
+   "desc": "いにしえより かたりつがれる でんせつの ファイモン。からだの けっしょうは とけない。",
    "sprite": {
-    "seed": 1465623387,
+    "seed": 84185918,
     "plan": "quad",
     "size": 4,
-    "image": "img/mon/296.webp?v=3",
-    "back": "img/mon/296_b.webp?v=3",
-    "shiny": "img/mon/296_s.webp?v=3",
-    "shinyBack": "img/mon/296_sb.webp?v=3"
+    "image": "img/mon/296.webp?v=4",
+    "back": "img/mon/296_b.webp?v=4",
+    "shiny": "img/mon/296_s.webp?v=4",
+    "shinyBack": "img/mon/296_sb.webp?v=4"
    },
-   "expYield": 45
+   "expYield": 47
   },
   {
    "id": "m297",
-   "no": 297,
+   "no": 282,
    "name": "ヨミノヴァ",
    "types": [
     "dark",
@@ -36921,10 +36178,10 @@ window.FM_DATA = {
    "rarity": 5,
    "legendary": true,
    "base": {
-    "hp": 127,
-    "atk": 120,
-    "def": 88,
-    "spd": 117
+    "hp": 98,
+    "atk": 119,
+    "def": 106,
+    "spd": 125
    },
    "evo": null,
    "stage": 1,
@@ -36945,44 +36202,45 @@ window.FM_DATA = {
     "ghost_06",
     "ghost_07",
     "ghost_08",
-    "normal_06",
     "normal_09",
-    "normal_05",
-    "dragon_01",
-    "dragon_05",
+    "normal_06",
+    "normal_01",
+    "steel_07",
     "steel_02",
-    "steel_05",
-    "dark_x10",
-    "dark_x02",
-    "dark_x12",
+    "fire_03",
+    "fire_06",
+    "dark_x17",
     "dark_x06",
-    "dark_x03",
-    "dark_x01",
-    "ghost_x11",
-    "ghost_x01",
-    "ghost_x08",
-    "ghost_x16",
-    "ghost_x09",
-    "ghost_x14",
+    "dark_x14",
+    "dark_x04",
+    "dark_x12",
+    "dark_x02",
     "ghost_x07",
-    "fairy_x01",
-    "fairy_x05"
+    "ghost_x15",
+    "ghost_x04",
+    "ghost_x17",
+    "ghost_x09",
+    "ghost_x13",
+    "ghost_x03",
+    "ghost_x10",
+    "rock_x11",
+    "rock_x17"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。ひとの ものを こっそり もちさる。",
+   "desc": "いにしえより かたりつがれる でんせつの ファイモン。つきのない よるに かりを する。",
    "sprite": {
-    "seed": 1555328436,
-    "plan": "biped",
+    "seed": 1439092862,
+    "plan": "quad",
     "size": 4,
-    "image": "img/mon/297.webp?v=3",
-    "back": "img/mon/297_b.webp?v=3",
-    "shiny": "img/mon/297_s.webp?v=3",
-    "shinyBack": "img/mon/297_sb.webp?v=3"
+    "image": "img/mon/297.webp?v=4",
+    "back": "img/mon/297_b.webp?v=4",
+    "shiny": "img/mon/297_s.webp?v=4",
+    "shinyBack": "img/mon/297_sb.webp?v=4"
    },
    "expYield": 45
   },
   {
    "id": "m298",
-   "no": 298,
+   "no": 283,
    "name": "セイリュディア",
    "types": [
     "dragon",
@@ -36991,10 +36249,10 @@ window.FM_DATA = {
    "rarity": 5,
    "legendary": true,
    "base": {
-    "hp": 104,
-    "atk": 111,
-    "def": 122,
-    "spd": 103
+    "hp": 111,
+    "atk": 130,
+    "def": 121,
+    "spd": 107
    },
    "evo": null,
    "stage": 1,
@@ -37013,42 +36271,46 @@ window.FM_DATA = {
     "fairy_05",
     "fairy_06",
     "fairy_07",
-    "normal_09",
-    "normal_01",
-    "normal_06",
-    "steel_01",
-    "steel_03",
-    "dragon_x09",
-    "dragon_x03",
-    "dragon_x10",
+    "normal_10",
+    "normal_02",
+    "normal_03",
+    "rock_07",
+    "rock_02",
+    "dark_01",
+    "dark_04",
+    "fighting_02",
+    "fighting_05",
+    "dragon_x04",
+    "dragon_x15",
+    "dragon_x16",
+    "dragon_x08",
     "dragon_x12",
-    "dragon_x17",
-    "dragon_x13",
-    "dragon_x02",
-    "dragon_x07",
     "fairy_x06",
+    "fairy_x13",
     "fairy_x04",
-    "fairy_x08",
     "fairy_x05",
-    "fairy_x09",
-    "ground_x02",
-    "ground_x06"
+    "fairy_x01",
+    "fairy_x14",
+    "fairy_x03",
+    "fairy_x12",
+    "psychic_x11",
+    "psychic_x13"
    ],
    "desc": "いにしえより かたりつがれる でんせつの ファイモン。くもを つきやぶって とぶ。",
    "sprite": {
-    "seed": 2068262803,
-    "plan": "serpent",
+    "seed": 1595634159,
+    "plan": "quad",
     "size": 4,
-    "image": "img/mon/298.webp?v=3",
-    "back": "img/mon/298_b.webp?v=3",
-    "shiny": "img/mon/298_s.webp?v=3",
-    "shinyBack": "img/mon/298_sb.webp?v=3"
+    "image": "img/mon/298.webp?v=4",
+    "back": "img/mon/298_b.webp?v=4",
+    "shiny": "img/mon/298_s.webp?v=4",
+    "shinyBack": "img/mon/298_sb.webp?v=4"
    },
-   "expYield": 44
+   "expYield": 47
   },
   {
    "id": "m299",
-   "no": 299,
+   "no": 284,
    "name": "コンゴウザン",
    "types": [
     "rock",
@@ -37057,10 +36319,10 @@ window.FM_DATA = {
    "rarity": 5,
    "legendary": true,
    "base": {
-    "hp": 119,
-    "atk": 114,
-    "def": 122,
-    "spd": 103
+    "hp": 93,
+    "atk": 123,
+    "def": 156,
+    "spd": 94
    },
    "evo": null,
    "stage": 1,
@@ -37081,45 +36343,43 @@ window.FM_DATA = {
     "fighting_07",
     "fighting_08",
     "normal_02",
-    "normal_05",
-    "normal_01",
-    "ice_07",
+    "normal_10",
+    "normal_04",
     "ice_08",
-    "dark_08",
-    "dark_01",
-    "psychic_05",
-    "psychic_04",
-    "rock_x04",
+    "ice_05",
+    "rock_x02",
+    "rock_x12",
+    "rock_x10",
+    "rock_x03",
+    "rock_x17",
+    "rock_x09",
     "rock_x06",
-    "rock_x11",
-    "rock_x01",
-    "rock_x07",
-    "fighting_x11",
-    "fighting_x16",
     "fighting_x10",
+    "fighting_x01",
+    "fighting_x09",
     "fighting_x02",
-    "fighting_x13",
-    "fighting_x08",
-    "fighting_x07",
+    "fighting_x05",
+    "fighting_x03",
+    "fighting_x04",
     "fighting_x12",
-    "poison_x17",
-    "poison_x16"
+    "ice_x08",
+    "ice_x13"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。なんぜんねんも ねむっていた。",
+   "desc": "いにしえより かたりつがれる でんせつの ファイモン。いわを たべて おおきくなる。",
    "sprite": {
-    "seed": 1474444579,
-    "plan": "blob",
+    "seed": 1209124063,
+    "plan": "biped",
     "size": 4,
-    "image": "img/mon/299.webp?v=3",
-    "back": "img/mon/299_b.webp?v=3",
-    "shiny": "img/mon/299_s.webp?v=3",
-    "shinyBack": "img/mon/299_sb.webp?v=3"
+    "image": "img/mon/299.webp?v=4",
+    "back": "img/mon/299_b.webp?v=4",
+    "shiny": "img/mon/299_s.webp?v=4",
+    "shinyBack": "img/mon/299_sb.webp?v=4"
    },
-   "expYield": 46
+   "expYield": 47
   },
   {
    "id": "m300",
-   "no": 300,
+   "no": 285,
    "name": "トキノアーク",
    "types": [
     "psychic",
@@ -37128,10 +36388,10 @@ window.FM_DATA = {
    "rarity": 5,
    "legendary": true,
    "base": {
-    "hp": 110,
-    "atk": 130,
-    "def": 115,
-    "spd": 106
+    "hp": 116,
+    "atk": 124,
+    "def": 93,
+    "spd": 110
    },
    "evo": null,
    "stage": 1,
@@ -37151,40 +36411,42 @@ window.FM_DATA = {
     "steel_05",
     "steel_06",
     "steel_07",
-    "normal_08",
-    "normal_01",
-    "normal_05",
-    "poison_02",
+    "normal_04",
+    "normal_10",
+    "normal_03",
     "poison_01",
-    "water_02",
-    "water_03",
-    "psychic_x02",
+    "poison_06",
+    "fairy_02",
+    "fairy_06",
+    "psychic_x09",
+    "psychic_x16",
     "psychic_x15",
+    "psychic_x06",
+    "psychic_x04",
+    "psychic_x02",
     "psychic_x03",
-    "psychic_x13",
-    "psychic_x10",
-    "steel_x11",
-    "steel_x05",
-    "steel_x06",
-    "steel_x16",
-    "steel_x08",
     "steel_x04",
+    "steel_x09",
+    "steel_x08",
+    "steel_x05",
+    "steel_x17",
+    "steel_x01",
     "steel_x02",
-    "steel_x13",
-    "ghost_x09",
-    "ghost_x07"
+    "steel_x10",
+    "flying_x16",
+    "flying_x17"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。めを とじて めいそうを する。",
+   "desc": "いにしえより かたりつがれる でんせつの ファイモン。すこし さきの みらいが みえる。",
    "sprite": {
-    "seed": 335457771,
+    "seed": 2002357192,
     "plan": "biped",
     "size": 4,
-    "image": "img/mon/300.webp?v=3",
-    "back": "img/mon/300_b.webp?v=3",
-    "shiny": "img/mon/300_s.webp?v=3",
-    "shinyBack": "img/mon/300_sb.webp?v=3"
+    "image": "img/mon/300.webp?v=4",
+    "back": "img/mon/300_b.webp?v=4",
+    "shiny": "img/mon/300_s.webp?v=4",
+    "shinyBack": "img/mon/300_sb.webp?v=4"
    },
-   "expYield": 46
+   "expYield": 44
   }
  ],
  "items": [
@@ -37680,6 +36942,79 @@ window.FM_DATA = {
    }
   },
   {
+   "id": "dope_hp",
+   "name": "タフネスのみ",
+   "cat": "special",
+   "price": 2500,
+   "desc": "ファイモン1体の たいりょくが ずっと 4 あがる",
+   "shop": true,
+   "rarity": 3,
+   "effect": {
+    "dope": {
+     "hp": 4
+    }
+   }
+  },
+  {
+   "id": "dope_atk",
+   "name": "パワーのみ",
+   "cat": "special",
+   "price": 2500,
+   "desc": "ファイモン1体の こうげきが ずっと 2 あがる",
+   "shop": true,
+   "rarity": 3,
+   "effect": {
+    "dope": {
+     "atk": 2
+    }
+   }
+  },
+  {
+   "id": "dope_def",
+   "name": "ガードのみ",
+   "cat": "special",
+   "price": 2500,
+   "desc": "ファイモン1体の ぼうぎょが ずっと 2 あがる",
+   "shop": true,
+   "rarity": 3,
+   "effect": {
+    "dope": {
+     "def": 2
+    }
+   }
+  },
+  {
+   "id": "dope_spd",
+   "name": "スピードのみ",
+   "cat": "special",
+   "price": 2500,
+   "desc": "ファイモン1体の すばやさが ずっと 2 あがる",
+   "shop": true,
+   "rarity": 3,
+   "effect": {
+    "dope": {
+     "spd": 2
+    }
+   }
+  },
+  {
+   "id": "dope_all",
+   "name": "きせきのみ",
+   "cat": "special",
+   "price": 9000,
+   "desc": "ファイモン1体の すべての のうりょくが ずっと あがる",
+   "shop": false,
+   "rarity": 5,
+   "effect": {
+    "dope": {
+     "hp": 4,
+     "atk": 2,
+     "def": 2,
+     "spd": 2
+    }
+   }
+  },
+  {
    "id": "tm",
    "name": "わざのひでんしょ",
    "cat": "special",
@@ -38137,15 +37472,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 376299001,
-    "image": "img/people/hero_normal_face.webp?v=3",
-    "full": "img/people/hero_normal_full.webp?v=3",
-    "back": "img/people/hero_normal_back.webp?v=3",
-    "walk": "img/people/hero_normal_walk.webp?v=3",
+    "seed": 1511832536,
+    "image": "img/people/hero_normal_face.webp?v=4",
+    "full": "img/people/hero_normal_full.webp?v=4",
+    "back": "img/people/hero_normal_back.webp?v=4",
+    "walk": "img/people/hero_normal_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_normal_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38170,15 +37507,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 1570712814,
-    "image": "img/people/hero_fire_face.webp?v=3",
-    "full": "img/people/hero_fire_full.webp?v=3",
-    "back": "img/people/hero_fire_back.webp?v=3",
-    "walk": "img/people/hero_fire_walk.webp?v=3",
+    "seed": 1772023327,
+    "image": "img/people/hero_fire_face.webp?v=4",
+    "full": "img/people/hero_fire_full.webp?v=4",
+    "back": "img/people/hero_fire_back.webp?v=4",
+    "walk": "img/people/hero_fire_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_fire_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38202,15 +37541,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 1797001973,
-    "image": "img/people/hero_water_face.webp?v=3",
-    "full": "img/people/hero_water_full.webp?v=3",
-    "back": "img/people/hero_water_back.webp?v=3",
-    "walk": "img/people/hero_water_walk.webp?v=3",
+    "seed": 1518483155,
+    "image": "img/people/hero_water_face.webp?v=4",
+    "full": "img/people/hero_water_full.webp?v=4",
+    "back": "img/people/hero_water_back.webp?v=4",
+    "walk": "img/people/hero_water_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_water_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38234,15 +37575,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 2023902501,
-    "image": "img/people/hero_grass_face.webp?v=3",
-    "full": "img/people/hero_grass_full.webp?v=3",
-    "back": "img/people/hero_grass_back.webp?v=3",
-    "walk": "img/people/hero_grass_walk.webp?v=3",
+    "seed": 156104451,
+    "image": "img/people/hero_grass_face.webp?v=4",
+    "full": "img/people/hero_grass_full.webp?v=4",
+    "back": "img/people/hero_grass_back.webp?v=4",
+    "walk": "img/people/hero_grass_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_grass_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38267,15 +37610,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 1016971232,
-    "image": "img/people/hero_electric_face.webp?v=3",
-    "full": "img/people/hero_electric_full.webp?v=3",
-    "back": "img/people/hero_electric_back.webp?v=3",
-    "walk": "img/people/hero_electric_walk.webp?v=3",
+    "seed": 1098832738,
+    "image": "img/people/hero_electric_face.webp?v=4",
+    "full": "img/people/hero_electric_full.webp?v=4",
+    "back": "img/people/hero_electric_back.webp?v=4",
+    "walk": "img/people/hero_electric_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_electric_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38300,15 +37645,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 1429128656,
-    "image": "img/people/hero_ice_face.webp?v=3",
-    "full": "img/people/hero_ice_full.webp?v=3",
-    "back": "img/people/hero_ice_back.webp?v=3",
-    "walk": "img/people/hero_ice_walk.webp?v=3",
+    "seed": 1976449694,
+    "image": "img/people/hero_ice_face.webp?v=4",
+    "full": "img/people/hero_ice_full.webp?v=4",
+    "back": "img/people/hero_ice_back.webp?v=4",
+    "walk": "img/people/hero_ice_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_ice_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38332,15 +37679,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 1068713695,
-    "image": "img/people/hero_fighting_face.webp?v=3",
-    "full": "img/people/hero_fighting_full.webp?v=3",
-    "back": "img/people/hero_fighting_back.webp?v=3",
-    "walk": "img/people/hero_fighting_walk.webp?v=3",
+    "seed": 1377928032,
+    "image": "img/people/hero_fighting_face.webp?v=4",
+    "full": "img/people/hero_fighting_full.webp?v=4",
+    "back": "img/people/hero_fighting_back.webp?v=4",
+    "walk": "img/people/hero_fighting_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_fighting_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -38365,15 +37714,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 554418869,
-    "image": "img/people/hero_poison_face.webp?v=3",
-    "full": "img/people/hero_poison_full.webp?v=3",
-    "back": "img/people/hero_poison_back.webp?v=3",
-    "walk": "img/people/hero_poison_walk.webp?v=3",
+    "seed": 1030339972,
+    "image": "img/people/hero_poison_face.webp?v=4",
+    "full": "img/people/hero_poison_full.webp?v=4",
+    "back": "img/people/hero_poison_back.webp?v=4",
+    "walk": "img/people/hero_poison_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_poison_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38398,15 +37749,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 270247310,
-    "image": "img/people/hero_ground_face.webp?v=3",
-    "full": "img/people/hero_ground_full.webp?v=3",
-    "back": "img/people/hero_ground_back.webp?v=3",
-    "walk": "img/people/hero_ground_walk.webp?v=3",
+    "seed": 695119593,
+    "image": "img/people/hero_ground_face.webp?v=4",
+    "full": "img/people/hero_ground_full.webp?v=4",
+    "back": "img/people/hero_ground_back.webp?v=4",
+    "walk": "img/people/hero_ground_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_ground_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38430,15 +37783,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 2026107487,
-    "image": "img/people/hero_flying_face.webp?v=3",
-    "full": "img/people/hero_flying_full.webp?v=3",
-    "back": "img/people/hero_flying_back.webp?v=3",
-    "walk": "img/people/hero_flying_walk.webp?v=3",
+    "seed": 552891049,
+    "image": "img/people/hero_flying_face.webp?v=4",
+    "full": "img/people/hero_flying_full.webp?v=4",
+    "back": "img/people/hero_flying_back.webp?v=4",
+    "walk": "img/people/hero_flying_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_flying_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38462,15 +37817,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 502600603,
-    "image": "img/people/hero_psychic_face.webp?v=3",
-    "full": "img/people/hero_psychic_full.webp?v=3",
-    "back": "img/people/hero_psychic_back.webp?v=3",
-    "walk": "img/people/hero_psychic_walk.webp?v=3",
+    "seed": 606543427,
+    "image": "img/people/hero_psychic_face.webp?v=4",
+    "full": "img/people/hero_psychic_full.webp?v=4",
+    "back": "img/people/hero_psychic_back.webp?v=4",
+    "walk": "img/people/hero_psychic_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_psychic_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38494,15 +37851,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 652916284,
-    "image": "img/people/hero_bug_face.webp?v=3",
-    "full": "img/people/hero_bug_full.webp?v=3",
-    "back": "img/people/hero_bug_back.webp?v=3",
-    "walk": "img/people/hero_bug_walk.webp?v=3",
+    "seed": 838357797,
+    "image": "img/people/hero_bug_face.webp?v=4",
+    "full": "img/people/hero_bug_full.webp?v=4",
+    "back": "img/people/hero_bug_back.webp?v=4",
+    "walk": "img/people/hero_bug_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_bug_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38526,15 +37885,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 1901169374,
-    "image": "img/people/hero_rock_face.webp?v=3",
-    "full": "img/people/hero_rock_full.webp?v=3",
-    "back": "img/people/hero_rock_back.webp?v=3",
-    "walk": "img/people/hero_rock_walk.webp?v=3",
+    "seed": 375446169,
+    "image": "img/people/hero_rock_face.webp?v=4",
+    "full": "img/people/hero_rock_full.webp?v=4",
+    "back": "img/people/hero_rock_back.webp?v=4",
+    "walk": "img/people/hero_rock_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_rock_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38558,15 +37919,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 1075711368,
-    "image": "img/people/hero_ghost_face.webp?v=3",
-    "full": "img/people/hero_ghost_full.webp?v=3",
-    "back": "img/people/hero_ghost_back.webp?v=3",
-    "walk": "img/people/hero_ghost_walk.webp?v=3",
+    "seed": 1295271669,
+    "image": "img/people/hero_ghost_face.webp?v=4",
+    "full": "img/people/hero_ghost_full.webp?v=4",
+    "back": "img/people/hero_ghost_back.webp?v=4",
+    "walk": "img/people/hero_ghost_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_ghost_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -38590,15 +37953,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 22252421,
-    "image": "img/people/hero_dragon_face.webp?v=3",
-    "full": "img/people/hero_dragon_full.webp?v=3",
-    "back": "img/people/hero_dragon_back.webp?v=3",
-    "walk": "img/people/hero_dragon_walk.webp?v=3",
+    "seed": 998613879,
+    "image": "img/people/hero_dragon_face.webp?v=4",
+    "full": "img/people/hero_dragon_full.webp?v=4",
+    "back": "img/people/hero_dragon_back.webp?v=4",
+    "walk": "img/people/hero_dragon_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_dragon_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38622,15 +37987,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 1549522482,
-    "image": "img/people/hero_dark_face.webp?v=3",
-    "full": "img/people/hero_dark_full.webp?v=3",
-    "back": "img/people/hero_dark_back.webp?v=3",
-    "walk": "img/people/hero_dark_walk.webp?v=3",
+    "seed": 1744658658,
+    "image": "img/people/hero_dark_face.webp?v=4",
+    "full": "img/people/hero_dark_full.webp?v=4",
+    "back": "img/people/hero_dark_back.webp?v=4",
+    "walk": "img/people/hero_dark_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_dark_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38657,15 +38024,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 2069265290,
-    "image": "img/people/hero_steel_face.webp?v=3",
-    "full": "img/people/hero_steel_full.webp?v=3",
-    "back": "img/people/hero_steel_back.webp?v=3",
-    "walk": "img/people/hero_steel_walk.webp?v=3",
+    "seed": 1583186797,
+    "image": "img/people/hero_steel_face.webp?v=4",
+    "full": "img/people/hero_steel_full.webp?v=4",
+    "back": "img/people/hero_steel_back.webp?v=4",
+    "walk": "img/people/hero_steel_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_steel_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38689,15 +38058,17 @@ window.FM_DATA = {
     ]
    },
    "portrait": {
-    "seed": 550516397,
-    "image": "img/people/hero_fairy_face.webp?v=3",
-    "full": "img/people/hero_fairy_full.webp?v=3",
-    "back": "img/people/hero_fairy_back.webp?v=3",
-    "walk": "img/people/hero_fairy_walk.webp?v=3",
+    "seed": 166372557,
+    "image": "img/people/hero_fairy_face.webp?v=4",
+    "full": "img/people/hero_fairy_full.webp?v=4",
+    "back": "img/people/hero_fairy_back.webp?v=4",
+    "walk": "img/people/hero_fairy_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/hero_fairy_foe.webp?v=4",
+    "foeFlip": false
    }
   }
  ],
@@ -38724,22 +38095,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m190",
     "m283",
-    "m018"
+    "m256",
+    "m072"
    ],
    "intro": "ふつうが いちばん つよいって ことを おしえてあげよう！",
    "lose": "まいった！ きみの ふつうは とくべつだったね。",
    "portrait": {
-    "seed": 2053278964,
-    "image": "img/people/gym_normal_face.webp?v=3",
-    "full": "img/people/gym_normal_full.webp?v=3",
-    "back": "img/people/gym_normal_back.webp?v=3",
-    "walk": "img/people/gym_normal_walk.webp?v=3",
+    "seed": 165614839,
+    "image": "img/people/gym_normal_face.webp?v=4",
+    "full": "img/people/gym_normal_full.webp?v=4",
+    "back": "img/people/gym_normal_back.webp?v=4",
+    "walk": "img/people/gym_normal_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_normal_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38765,22 +38138,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m091",
-    "m037",
-    "m073"
+    "m223",
+    "m073",
+    "m290"
    ],
    "intro": "あたしの ほのおで まるこげに してあげる！",
    "lose": "あっつい バトルだったわ… みとめてあげる！",
    "portrait": {
-    "seed": 899833830,
-    "image": "img/people/gym_fire_face.webp?v=3",
-    "full": "img/people/gym_fire_full.webp?v=3",
-    "back": "img/people/gym_fire_back.webp?v=3",
-    "walk": "img/people/gym_fire_walk.webp?v=3",
+    "seed": 826080017,
+    "image": "img/people/gym_fire_face.webp?v=4",
+    "full": "img/people/gym_fire_full.webp?v=4",
+    "back": "img/people/gym_fire_back.webp?v=4",
+    "walk": "img/people/gym_fire_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_fire_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38805,22 +38180,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m271",
-    "m056",
-    "m211"
+    "m211",
+    "m020",
+    "m158"
    ],
    "intro": "おおなみの ような パワーを みせてやるぜ！",
    "lose": "なみに のまれたのは おれの ほうだったか！",
    "portrait": {
-    "seed": 1803234261,
-    "image": "img/people/gym_water_face.webp?v=3",
-    "full": "img/people/gym_water_full.webp?v=3",
-    "back": "img/people/gym_water_back.webp?v=3",
-    "walk": "img/people/gym_water_walk.webp?v=3",
+    "seed": 56634838,
+    "image": "img/people/gym_water_face.webp?v=4",
+    "full": "img/people/gym_water_full.webp?v=4",
+    "back": "img/people/gym_water_back.webp?v=4",
+    "walk": "img/people/gym_water_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_water_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38845,22 +38222,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
+    "m232",
     "m003",
-    "m021",
-    "m090"
+    "m198"
    ],
    "intro": "もりの ちからを あなどらないでね。",
    "lose": "うふふ… わかい めが よく そだっているわ。",
    "portrait": {
-    "seed": 892742671,
-    "image": "img/people/gym_grass_face.webp?v=3",
-    "full": "img/people/gym_grass_full.webp?v=3",
-    "back": "img/people/gym_grass_back.webp?v=3",
-    "walk": "img/people/gym_grass_walk.webp?v=3",
+    "seed": 755743297,
+    "image": "img/people/gym_grass_face.webp?v=4",
+    "full": "img/people/gym_grass_full.webp?v=4",
+    "back": "img/people/gym_grass_back.webp?v=4",
+    "walk": "img/people/gym_grass_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_grass_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38884,22 +38263,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m040",
-    "m058",
-    "m280"
+    "m022",
+    "m280",
+    "m040"
    ],
    "intro": "シビれる バトルに しようぜ！",
    "lose": "くぅ〜っ！ さいこうに シビれた！",
    "portrait": {
-    "seed": 15516292,
-    "image": "img/people/gym_electric_face.webp?v=3",
-    "full": "img/people/gym_electric_full.webp?v=3",
-    "back": "img/people/gym_electric_back.webp?v=3",
-    "walk": "img/people/gym_electric_walk.webp?v=3",
+    "seed": 1533199756,
+    "image": "img/people/gym_electric_face.webp?v=4",
+    "full": "img/people/gym_electric_full.webp?v=4",
+    "back": "img/people/gym_electric_back.webp?v=4",
+    "walk": "img/people/gym_electric_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_electric_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38925,22 +38306,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m220",
-    "m166",
-    "m041"
+    "m196",
+    "m041",
+    "m250"
    ],
    "intro": "こおりの ように つめたく いかせてもらう。",
    "lose": "わたしの こころまで とかされるとは…",
    "portrait": {
-    "seed": 1426224347,
-    "image": "img/people/gym_ice_face.webp?v=3",
-    "full": "img/people/gym_ice_full.webp?v=3",
-    "back": "img/people/gym_ice_back.webp?v=3",
-    "walk": "img/people/gym_ice_walk.webp?v=3",
+    "seed": 558968022,
+    "image": "img/people/gym_ice_face.webp?v=4",
+    "full": "img/people/gym_ice_full.webp?v=4",
+    "back": "img/people/gym_ice_back.webp?v=4",
+    "walk": "img/people/gym_ice_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_ice_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -38965,22 +38348,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m121",
+    "m024",
     "m006",
-    "m060"
+    "m168"
    ],
    "intro": "おす！ ちからと ちからの ぶつかりあいだ！",
    "lose": "おす… きみの きあい、ほんものだ！",
    "portrait": {
-    "seed": 268276234,
-    "image": "img/people/gym_fighting_face.webp?v=3",
-    "full": "img/people/gym_fighting_full.webp?v=3",
-    "back": "img/people/gym_fighting_back.webp?v=3",
-    "walk": "img/people/gym_fighting_walk.webp?v=3",
+    "seed": 24383123,
+    "image": "img/people/gym_fighting_face.webp?v=4",
+    "full": "img/people/gym_fighting_full.webp?v=4",
+    "back": "img/people/gym_fighting_back.webp?v=4",
+    "walk": "img/people/gym_fighting_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_fighting_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39006,22 +38391,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m124",
-    "m259",
-    "m097"
+    "m007",
+    "m229",
+    "m170"
    ],
    "intro": "じわじわと くるしめて さしあげましょう。",
    "lose": "どくが まわったのは わたしの ほうでしたか…",
    "portrait": {
-    "seed": 1159951158,
-    "image": "img/people/gym_poison_face.webp?v=3",
-    "full": "img/people/gym_poison_full.webp?v=3",
-    "back": "img/people/gym_poison_back.webp?v=3",
-    "walk": "img/people/gym_poison_walk.webp?v=3",
+    "seed": 2093181995,
+    "image": "img/people/gym_poison_face.webp?v=4",
+    "full": "img/people/gym_poison_full.webp?v=4",
+    "back": "img/people/gym_poison_back.webp?v=4",
+    "walk": "img/people/gym_poison_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_poison_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39047,22 +38434,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m220",
-    "m093",
-    "m098"
+    "m232",
+    "m200",
+    "m286"
    ],
    "intro": "だいちの ように どっしりと うけとめてやる！",
    "lose": "じひびきが するほどの つよさだ！",
    "portrait": {
-    "seed": 452496407,
-    "image": "img/people/gym_ground_face.webp?v=3",
-    "full": "img/people/gym_ground_full.webp?v=3",
-    "back": "img/people/gym_ground_back.webp?v=3",
-    "walk": "img/people/gym_ground_walk.webp?v=3",
+    "seed": 1507971296,
+    "image": "img/people/gym_ground_face.webp?v=4",
+    "full": "img/people/gym_ground_full.webp?v=4",
+    "back": "img/people/gym_ground_back.webp?v=4",
+    "walk": "img/people/gym_ground_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_ground_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39088,22 +38477,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m130",
-    "m091",
-    "m099"
+    "m262",
+    "m063",
+    "m223"
    ],
    "intro": "おおぞらの したで いざ しょうぶ！",
    "lose": "きみは もっと たかく とべる！",
    "portrait": {
-    "seed": 1587745963,
-    "image": "img/people/gym_flying_face.webp?v=3",
-    "full": "img/people/gym_flying_full.webp?v=3",
-    "back": "img/people/gym_flying_back.webp?v=3",
-    "walk": "img/people/gym_flying_walk.webp?v=3",
+    "seed": 328266010,
+    "image": "img/people/gym_flying_face.webp?v=4",
+    "full": "img/people/gym_flying_full.webp?v=4",
+    "back": "img/people/gym_flying_back.webp?v=4",
+    "walk": "img/people/gym_flying_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_flying_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39129,22 +38520,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m046",
-    "m176",
-    "m265"
+    "m281",
+    "m265",
+    "m064"
    ],
    "intro": "あなたの まけは もう みえているわ。",
    "lose": "みらいが… かわった…？",
    "portrait": {
-    "seed": 1140384885,
-    "image": "img/people/gym_psychic_face.webp?v=3",
-    "full": "img/people/gym_psychic_full.webp?v=3",
-    "back": "img/people/gym_psychic_back.webp?v=3",
-    "walk": "img/people/gym_psychic_walk.webp?v=3",
+    "seed": 1286443163,
+    "image": "img/people/gym_psychic_face.webp?v=4",
+    "full": "img/people/gym_psychic_full.webp?v=4",
+    "back": "img/people/gym_psychic_back.webp?v=4",
+    "walk": "img/people/gym_psychic_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_psychic_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39169,22 +38562,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m285",
     "m029",
-    "m065"
+    "m178",
+    "m205"
    ],
    "intro": "むしは ちいさいけど すごいんだぞ！",
    "lose": "むしの ように ねばりづよいね、きみ！",
    "portrait": {
-    "seed": 838251814,
-    "image": "img/people/gym_bug_face.webp?v=3",
-    "full": "img/people/gym_bug_full.webp?v=3",
-    "back": "img/people/gym_bug_back.webp?v=3",
-    "walk": "img/people/gym_bug_walk.webp?v=3",
+    "seed": 1869646479,
+    "image": "img/people/gym_bug_face.webp?v=4",
+    "full": "img/people/gym_bug_full.webp?v=4",
+    "back": "img/people/gym_bug_back.webp?v=4",
+    "walk": "img/people/gym_bug_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_bug_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39209,22 +38604,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m192",
-    "m282",
-    "m030"
+    "m030",
+    "m217",
+    "m244"
    ],
    "intro": "おれの いわの かべは くずせんぞ！",
    "lose": "がははっ！ いわを くだくとはな！",
    "portrait": {
-    "seed": 1503629758,
-    "image": "img/people/gym_rock_face.webp?v=3",
-    "full": "img/people/gym_rock_full.webp?v=3",
-    "back": "img/people/gym_rock_back.webp?v=3",
-    "walk": "img/people/gym_rock_walk.webp?v=3",
+    "seed": 933237043,
+    "image": "img/people/gym_rock_face.webp?v=4",
+    "full": "img/people/gym_rock_full.webp?v=4",
+    "back": "img/people/gym_rock_back.webp?v=4",
+    "walk": "img/people/gym_rock_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_rock_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -39249,22 +38646,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m067",
     "m180",
-    "m287"
+    "m198",
+    "m013"
    ],
    "intro": "ふふふ… いっしょに あそびましょう…",
    "lose": "おや… つれていかれるのは わたしの ほうですか…",
    "portrait": {
-    "seed": 872989908,
-    "image": "img/people/gym_ghost_face.webp?v=3",
-    "full": "img/people/gym_ghost_full.webp?v=3",
-    "back": "img/people/gym_ghost_back.webp?v=3",
-    "walk": "img/people/gym_ghost_walk.webp?v=3",
+    "seed": 1125608327,
+    "image": "img/people/gym_ghost_face.webp?v=4",
+    "full": "img/people/gym_ghost_full.webp?v=4",
+    "back": "img/people/gym_ghost_back.webp?v=4",
+    "walk": "img/people/gym_ghost_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_ghost_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39289,22 +38688,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m145",
-    "m068",
-    "m014"
+    "m238",
+    "m100",
+    "m068"
    ],
    "intro": "りゅうの いかりに ふれる かくごは ある？",
    "lose": "りゅうが あなたを みとめたようね。",
    "portrait": {
-    "seed": 2012772672,
-    "image": "img/people/gym_dragon_face.webp?v=3",
-    "full": "img/people/gym_dragon_full.webp?v=3",
-    "back": "img/people/gym_dragon_back.webp?v=3",
-    "walk": "img/people/gym_dragon_walk.webp?v=3",
+    "seed": 929706605,
+    "image": "img/people/gym_dragon_face.webp?v=4",
+    "full": "img/people/gym_dragon_full.webp?v=4",
+    "back": "img/people/gym_dragon_back.webp?v=4",
+    "walk": "img/people/gym_dragon_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_dragon_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -39329,22 +38730,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m268",
-    "m148",
-    "m202"
+    "m202",
+    "m033",
+    "m184"
    ],
    "intro": "ルールなんて しったこっちゃ ねえ！",
    "lose": "ちっ… やるじゃねえか。",
    "portrait": {
-    "seed": 1262147480,
-    "image": "img/people/gym_dark_face.webp?v=3",
-    "full": "img/people/gym_dark_full.webp?v=3",
-    "back": "img/people/gym_dark_back.webp?v=3",
-    "walk": "img/people/gym_dark_walk.webp?v=3",
+    "seed": 1166764677,
+    "image": "img/people/gym_dark_face.webp?v=4",
+    "full": "img/people/gym_dark_full.webp?v=4",
+    "back": "img/people/gym_dark_back.webp?v=4",
+    "walk": "img/people/gym_dark_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_dark_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39379,22 +38782,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m070",
-    "m151",
-    "m211"
+    "m211",
+    "m274",
+    "m186"
    ],
    "intro": "はがねの いしで うけとめるわ。",
    "lose": "わたしの よろいに ひびが はいるなんて…",
    "portrait": {
-    "seed": 439762169,
-    "image": "img/people/gym_steel_face.webp?v=3",
-    "full": "img/people/gym_steel_full.webp?v=3",
-    "back": "img/people/gym_steel_back.webp?v=3",
-    "walk": "img/people/gym_steel_walk.webp?v=3",
+    "seed": 962256094,
+    "image": "img/people/gym_steel_face.webp?v=4",
+    "full": "img/people/gym_steel_full.webp?v=4",
+    "back": "img/people/gym_steel_back.webp?v=4",
+    "walk": "img/people/gym_steel_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_steel_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -39420,22 +38825,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m205",
-    "m188",
-    "m035"
+    "m017",
+    "m289",
+    "m253"
    ],
    "intro": "かわいさも つよさの うちよ♪",
    "lose": "まけちゃった… でも たのしかった♪",
    "portrait": {
-    "seed": 522041867,
-    "image": "img/people/gym_fairy_face.webp?v=3",
-    "full": "img/people/gym_fairy_full.webp?v=3",
-    "back": "img/people/gym_fairy_back.webp?v=3",
-    "walk": "img/people/gym_fairy_walk.webp?v=3",
+    "seed": 1533013107,
+    "image": "img/people/gym_fairy_face.webp?v=4",
+    "full": "img/people/gym_fairy_full.webp?v=4",
+    "back": "img/people/gym_fairy_back.webp?v=4",
+    "walk": "img/people/gym_fairy_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/gym_fairy_foe.webp?v=4",
+    "foeFlip": false
    }
   }
  ],
@@ -39466,22 +38873,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m168",
-    "m226",
+    "m045",
+    "m063",
     "m036"
    ],
    "intro": "ようこそ してんのうの まへ。ノーマルタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 841280079,
-    "image": "img/people/elite_normal_face.webp?v=3",
-    "full": "img/people/elite_normal_full.webp?v=3",
-    "back": "img/people/elite_normal_back.webp?v=3",
-    "walk": "img/people/elite_normal_walk.webp?v=3",
+    "seed": 92014494,
+    "image": "img/people/elite_normal_face.webp?v=4",
+    "full": "img/people/elite_normal_full.webp?v=4",
+    "back": "img/people/elite_normal_back.webp?v=4",
+    "walk": "img/people/elite_normal_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_normal_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39511,22 +38920,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m256",
-    "m106",
-    "m055"
+    "m238",
+    "m265",
+    "m280"
    ],
    "intro": "ようこそ してんのうの まへ。ほのおタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 1016321651,
-    "image": "img/people/elite_fire_face.webp?v=3",
-    "full": "img/people/elite_fire_full.webp?v=3",
-    "back": "img/people/elite_fire_back.webp?v=3",
-    "walk": "img/people/elite_fire_walk.webp?v=3",
+    "seed": 1791559186,
+    "image": "img/people/elite_fire_face.webp?v=4",
+    "full": "img/people/elite_fire_full.webp?v=4",
+    "back": "img/people/elite_fire_back.webp?v=4",
+    "walk": "img/people/elite_fire_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_fire_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39555,22 +38966,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m015",
-    "m074",
-    "m158"
+    "m041",
+    "m092",
+    "m074"
    ],
    "intro": "ようこそ してんのうの まへ。みずタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 743070694,
-    "image": "img/people/elite_water_face.webp?v=3",
-    "full": "img/people/elite_water_full.webp?v=3",
-    "back": "img/people/elite_water_back.webp?v=3",
-    "walk": "img/people/elite_water_walk.webp?v=3",
+    "seed": 1108447689,
+    "image": "img/people/elite_water_face.webp?v=4",
+    "full": "img/people/elite_water_full.webp?v=4",
+    "back": "img/people/elite_water_back.webp?v=4",
+    "walk": "img/people/elite_water_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_water_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39599,22 +39012,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m262",
-    "m011",
-    "m283"
+    "m283",
+    "m017",
+    "m268"
    ],
    "intro": "ようこそ してんのうの まへ。くさタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 1388842637,
-    "image": "img/people/elite_grass_face.webp?v=3",
-    "full": "img/people/elite_grass_full.webp?v=3",
-    "back": "img/people/elite_grass_back.webp?v=3",
-    "walk": "img/people/elite_grass_walk.webp?v=3",
+    "seed": 866162685,
+    "image": "img/people/elite_grass_face.webp?v=4",
+    "full": "img/people/elite_grass_full.webp?v=4",
+    "back": "img/people/elite_grass_back.webp?v=4",
+    "walk": "img/people/elite_grass_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_grass_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39642,22 +39057,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m072",
-    "m094",
-    "m285"
+    "m022",
+    "m217",
+    "m058"
    ],
    "intro": "ようこそ してんのうの まへ。でんきタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 1853039545,
-    "image": "img/people/elite_electric_face.webp?v=3",
-    "full": "img/people/elite_electric_full.webp?v=3",
-    "back": "img/people/elite_electric_back.webp?v=3",
-    "walk": "img/people/elite_electric_walk.webp?v=3",
+    "seed": 1016321651,
+    "image": "img/people/elite_electric_face.webp?v=4",
+    "full": "img/people/elite_electric_full.webp?v=4",
+    "back": "img/people/elite_electric_back.webp?v=4",
+    "walk": "img/people/elite_electric_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_electric_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39687,22 +39104,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m118",
-    "m158",
-    "m250"
+    "m046",
+    "m196",
+    "m220"
    ],
    "intro": "ようこそ してんのうの まへ。こおりタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 1785661600,
-    "image": "img/people/elite_ice_face.webp?v=3",
-    "full": "img/people/elite_ice_full.webp?v=3",
-    "back": "img/people/elite_ice_back.webp?v=3",
-    "walk": "img/people/elite_ice_walk.webp?v=3",
+    "seed": 2024337444,
+    "image": "img/people/elite_ice_face.webp?v=4",
+    "full": "img/people/elite_ice_full.webp?v=4",
+    "back": "img/people/elite_ice_back.webp?v=4",
+    "walk": "img/people/elite_ice_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_ice_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39731,22 +39150,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m226",
-    "m034",
-    "m250"
+    "m069",
+    "m168",
+    "m051"
    ],
    "intro": "ようこそ してんのうの まへ。かくとうタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 524171368,
-    "image": "img/people/elite_fighting_face.webp?v=3",
-    "full": "img/people/elite_fighting_full.webp?v=3",
-    "back": "img/people/elite_fighting_back.webp?v=3",
-    "walk": "img/people/elite_fighting_walk.webp?v=3",
+    "seed": 1544992212,
+    "image": "img/people/elite_fighting_face.webp?v=4",
+    "full": "img/people/elite_fighting_full.webp?v=4",
+    "back": "img/people/elite_fighting_back.webp?v=4",
+    "walk": "img/people/elite_fighting_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_fighting_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39776,22 +39197,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m061",
-    "m011",
-    "m289"
+    "m202",
+    "m097",
+    "m247"
    ],
    "intro": "ようこそ してんのうの まへ。どくタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 678291610,
-    "image": "img/people/elite_poison_face.webp?v=3",
-    "full": "img/people/elite_poison_full.webp?v=3",
-    "back": "img/people/elite_poison_back.webp?v=3",
-    "walk": "img/people/elite_poison_walk.webp?v=3",
+    "seed": 710776496,
+    "image": "img/people/elite_poison_face.webp?v=4",
+    "full": "img/people/elite_poison_full.webp?v=4",
+    "back": "img/people/elite_poison_back.webp?v=4",
+    "walk": "img/people/elite_poison_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_poison_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -39821,22 +39244,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m259",
-    "m217",
-    "m044"
+    "m280",
+    "m182",
+    "m014"
    ],
    "intro": "ようこそ してんのうの まへ。じめんタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 699323891,
-    "image": "img/people/elite_ground_face.webp?v=3",
-    "full": "img/people/elite_ground_full.webp?v=3",
-    "back": "img/people/elite_ground_back.webp?v=3",
-    "walk": "img/people/elite_ground_walk.webp?v=3",
+    "seed": 342069987,
+    "image": "img/people/elite_ground_face.webp?v=4",
+    "full": "img/people/elite_ground_full.webp?v=4",
+    "back": "img/people/elite_ground_back.webp?v=4",
+    "walk": "img/people/elite_ground_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_ground_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -39866,22 +39291,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m280",
-    "m214",
-    "m238"
+    "m262",
+    "m223",
+    "m069"
    ],
    "intro": "ようこそ してんのうの まへ。ひこうタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 1313810111,
-    "image": "img/people/elite_flying_face.webp?v=3",
-    "full": "img/people/elite_flying_full.webp?v=3",
-    "back": "img/people/elite_flying_back.webp?v=3",
-    "walk": "img/people/elite_flying_walk.webp?v=3",
+    "seed": 242404566,
+    "image": "img/people/elite_flying_face.webp?v=4",
+    "full": "img/people/elite_flying_full.webp?v=4",
+    "back": "img/people/elite_flying_back.webp?v=4",
+    "walk": "img/people/elite_flying_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_flying_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39911,22 +39338,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m091",
-    "m241",
-    "m009"
+    "m035",
+    "m265",
+    "m064"
    ],
    "intro": "ようこそ してんのうの まへ。エスパータイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 113736597,
-    "image": "img/people/elite_psychic_face.webp?v=3",
-    "full": "img/people/elite_psychic_full.webp?v=3",
-    "back": "img/people/elite_psychic_back.webp?v=3",
-    "walk": "img/people/elite_psychic_walk.webp?v=3",
+    "seed": 749603367,
+    "image": "img/people/elite_psychic_face.webp?v=4",
+    "full": "img/people/elite_psychic_full.webp?v=4",
+    "back": "img/people/elite_psychic_back.webp?v=4",
+    "walk": "img/people/elite_psychic_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_psychic_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39955,22 +39384,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m009",
-    "m065",
-    "m178"
+    "m208",
+    "m170",
+    "m259"
    ],
    "intro": "ようこそ してんのうの まへ。むしタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 661712117,
-    "image": "img/people/elite_bug_face.webp?v=3",
-    "full": "img/people/elite_bug_full.webp?v=3",
-    "back": "img/people/elite_bug_back.webp?v=3",
-    "walk": "img/people/elite_bug_walk.webp?v=3",
+    "seed": 161221299,
+    "image": "img/people/elite_bug_face.webp?v=4",
+    "full": "img/people/elite_bug_full.webp?v=4",
+    "back": "img/people/elite_bug_back.webp?v=4",
+    "walk": "img/people/elite_bug_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_bug_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -39999,22 +39430,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m172",
-    "m012",
-    "m286"
+    "m244",
+    "m098",
+    "m271"
    ],
    "intro": "ようこそ してんのうの まへ。いわタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 2073812698,
-    "image": "img/people/elite_rock_face.webp?v=3",
-    "full": "img/people/elite_rock_full.webp?v=3",
-    "back": "img/people/elite_rock_back.webp?v=3",
-    "walk": "img/people/elite_rock_walk.webp?v=3",
+    "seed": 7329876,
+    "image": "img/people/elite_rock_face.webp?v=4",
+    "full": "img/people/elite_rock_full.webp?v=4",
+    "back": "img/people/elite_rock_back.webp?v=4",
+    "walk": "img/people/elite_rock_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_rock_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -40043,22 +39476,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m265",
+    "m202",
     "m031",
-    "m001"
+    "m287"
    ],
    "intro": "ようこそ してんのうの まへ。ゴーストタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 437084482,
-    "image": "img/people/elite_ghost_face.webp?v=3",
-    "full": "img/people/elite_ghost_full.webp?v=3",
-    "back": "img/people/elite_ghost_back.webp?v=3",
-    "walk": "img/people/elite_ghost_walk.webp?v=3",
+    "seed": 965025317,
+    "image": "img/people/elite_ghost_face.webp?v=4",
+    "full": "img/people/elite_ghost_full.webp?v=4",
+    "back": "img/people/elite_ghost_back.webp?v=4",
+    "walk": "img/people/elite_ghost_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_ghost_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40087,22 +39522,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m271",
-    "m086",
-    "m032"
+    "m068",
+    "m014",
+    "m174"
    ],
    "intro": "ようこそ してんのうの まへ。ドラゴンタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 200765144,
-    "image": "img/people/elite_dragon_face.webp?v=3",
-    "full": "img/people/elite_dragon_full.webp?v=3",
-    "back": "img/people/elite_dragon_back.webp?v=3",
-    "walk": "img/people/elite_dragon_walk.webp?v=3",
+    "seed": 176341512,
+    "image": "img/people/elite_dragon_face.webp?v=4",
+    "full": "img/people/elite_dragon_full.webp?v=4",
+    "back": "img/people/elite_dragon_back.webp?v=4",
+    "walk": "img/people/elite_dragon_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_dragon_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40131,22 +39568,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m033",
     "m051",
-    "m226"
+    "m198",
+    "m031"
    ],
    "intro": "ようこそ してんのうの まへ。あくタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 551258718,
-    "image": "img/people/elite_dark_face.webp?v=3",
-    "full": "img/people/elite_dark_full.webp?v=3",
-    "back": "img/people/elite_dark_back.webp?v=3",
-    "walk": "img/people/elite_dark_walk.webp?v=3",
+    "seed": 1587201338,
+    "image": "img/people/elite_dark_face.webp?v=4",
+    "full": "img/people/elite_dark_full.webp?v=4",
+    "back": "img/people/elite_dark_back.webp?v=4",
+    "walk": "img/people/elite_dark_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_dark_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40185,22 +39624,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m265",
-    "m133",
-    "m281"
+    "m285",
+    "m034",
+    "m186"
    ],
    "intro": "ようこそ してんのうの まへ。はがねタイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 1333528429,
-    "image": "img/people/elite_steel_face.webp?v=3",
-    "full": "img/people/elite_steel_full.webp?v=3",
-    "back": "img/people/elite_steel_back.webp?v=3",
-    "walk": "img/people/elite_steel_walk.webp?v=3",
+    "seed": 1918588536,
+    "image": "img/people/elite_steel_face.webp?v=4",
+    "full": "img/people/elite_steel_full.webp?v=4",
+    "back": "img/people/elite_steel_back.webp?v=4",
+    "walk": "img/people/elite_steel_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_steel_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40230,22 +39671,24 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m288",
-    "m017",
-    "m130"
+    "m205",
+    "m289",
+    "m256"
    ],
    "intro": "ようこそ してんのうの まへ。フェアリータイプの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
-    "seed": 1987006988,
-    "image": "img/people/elite_fairy_face.webp?v=3",
-    "full": "img/people/elite_fairy_full.webp?v=3",
-    "back": "img/people/elite_fairy_back.webp?v=3",
-    "walk": "img/people/elite_fairy_walk.webp?v=3",
+    "seed": 1586377213,
+    "image": "img/people/elite_fairy_face.webp?v=4",
+    "full": "img/people/elite_fairy_full.webp?v=4",
+    "back": "img/people/elite_fairy_back.webp?v=4",
+    "walk": "img/people/elite_fairy_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/elite_fairy_foe.webp?v=4",
+    "foeFlip": false
    }
   }
  ],
@@ -40276,23 +39719,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m036",
-    "m007",
-    "m079",
-    "m229"
+    "m205",
+    "m262",
+    "m065",
+    "m178"
    ],
    "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
    "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
    "portrait": {
-    "seed": 876940777,
-    "image": "img/people/champ_normal_face.webp?v=3",
-    "full": "img/people/champ_normal_full.webp?v=3",
-    "back": "img/people/champ_normal_back.webp?v=3",
-    "walk": "img/people/champ_normal_walk.webp?v=3",
+    "seed": 1630478510,
+    "image": "img/people/champ_normal_face.webp?v=4",
+    "full": "img/people/champ_normal_full.webp?v=4",
+    "back": "img/people/champ_normal_back.webp?v=4",
+    "walk": "img/people/champ_normal_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_normal_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40323,22 +39768,24 @@ window.FM_DATA = {
    },
    "team": [
     "m244",
-    "m265",
-    "m192",
-    "m030"
+    "m182",
+    "m290",
+    "m054"
    ],
    "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
    "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
    "portrait": {
-    "seed": 558968022,
-    "image": "img/people/champ_fire_face.webp?v=3",
-    "full": "img/people/champ_fire_full.webp?v=3",
-    "back": "img/people/champ_fire_back.webp?v=3",
-    "walk": "img/people/champ_fire_walk.webp?v=3",
+    "seed": 1289935821,
+    "image": "img/people/champ_fire_face.webp?v=4",
+    "full": "img/people/champ_fire_full.webp?v=4",
+    "back": "img/people/champ_fire_back.webp?v=4",
+    "walk": "img/people/champ_fire_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_fire_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40367,23 +39814,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m118",
-    "m059",
-    "m211",
-    "m098"
+    "m284",
+    "m253",
+    "m071",
+    "m202"
    ],
    "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
    "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
    "portrait": {
-    "seed": 1166946795,
-    "image": "img/people/champ_water_face.webp?v=3",
-    "full": "img/people/champ_water_full.webp?v=3",
-    "back": "img/people/champ_water_back.webp?v=3",
-    "walk": "img/people/champ_water_walk.webp?v=3",
+    "seed": 1783359548,
+    "image": "img/people/champ_water_face.webp?v=4",
+    "full": "img/people/champ_water_full.webp?v=4",
+    "back": "img/people/champ_water_back.webp?v=4",
+    "walk": "img/people/champ_water_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_water_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -40412,23 +39861,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m208",
-    "m075",
-    "m205",
-    "m156"
+    "m039",
+    "m004",
+    "m241",
+    "m217"
    ],
    "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
    "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
    "portrait": {
-    "seed": 667523310,
-    "image": "img/people/champ_grass_face.webp?v=3",
-    "full": "img/people/champ_grass_full.webp?v=3",
-    "back": "img/people/champ_grass_back.webp?v=3",
-    "walk": "img/people/champ_grass_walk.webp?v=3",
+    "seed": 956080041,
+    "image": "img/people/champ_grass_face.webp?v=4",
+    "full": "img/people/champ_grass_full.webp?v=4",
+    "back": "img/people/champ_grass_back.webp?v=4",
+    "walk": "img/people/champ_grass_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_grass_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40456,23 +39907,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m061",
-    "m058",
-    "m288",
-    "m070"
+    "m192",
+    "m186",
+    "m030",
+    "m094"
    ],
    "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
    "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
    "portrait": {
-    "seed": 1345465121,
-    "image": "img/people/champ_electric_face.webp?v=3",
-    "full": "img/people/champ_electric_full.webp?v=3",
-    "back": "img/people/champ_electric_back.webp?v=3",
-    "walk": "img/people/champ_electric_walk.webp?v=3",
+    "seed": 321405363,
+    "image": "img/people/champ_electric_face.webp?v=4",
+    "full": "img/people/champ_electric_full.webp?v=4",
+    "back": "img/people/champ_electric_back.webp?v=4",
+    "walk": "img/people/champ_electric_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_electric_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40502,23 +39955,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m250",
-    "m077",
-    "m253",
-    "m154"
+    "m271",
+    "m023",
+    "m095",
+    "m250"
    ],
    "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
    "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
    "portrait": {
-    "seed": 579789704,
-    "image": "img/people/champ_ice_face.webp?v=3",
-    "full": "img/people/champ_ice_full.webp?v=3",
-    "back": "img/people/champ_ice_back.webp?v=3",
-    "walk": "img/people/champ_ice_walk.webp?v=3",
+    "seed": 518219445,
+    "image": "img/people/champ_ice_face.webp?v=4",
+    "full": "img/people/champ_ice_full.webp?v=4",
+    "back": "img/people/champ_ice_back.webp?v=4",
+    "walk": "img/people/champ_ice_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_ice_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40547,23 +40002,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m281",
-    "m066",
-    "m012",
-    "m010"
+    "m024",
+    "m220",
+    "m008",
+    "m044"
    ],
    "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
    "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
    "portrait": {
-    "seed": 1057929927,
-    "image": "img/people/champ_fighting_face.webp?v=3",
-    "full": "img/people/champ_fighting_full.webp?v=3",
-    "back": "img/people/champ_fighting_back.webp?v=3",
-    "walk": "img/people/champ_fighting_walk.webp?v=3",
+    "seed": 474413813,
+    "image": "img/people/champ_fighting_face.webp?v=4",
+    "full": "img/people/champ_fighting_full.webp?v=4",
+    "back": "img/people/champ_fighting_back.webp?v=4",
+    "walk": "img/people/champ_fighting_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_fighting_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40594,22 +40051,24 @@ window.FM_DATA = {
    },
    "team": [
     "m289",
-    "m067",
-    "m054",
-    "m018"
+    "m016",
+    "m007",
+    "m290"
    ],
    "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
    "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
    "portrait": {
-    "seed": 129039606,
-    "image": "img/people/champ_poison_face.webp?v=3",
-    "full": "img/people/champ_poison_full.webp?v=3",
-    "back": "img/people/champ_poison_back.webp?v=3",
-    "walk": "img/people/champ_poison_walk.webp?v=3",
+    "seed": 1549396935,
+    "image": "img/people/champ_poison_face.webp?v=4",
+    "full": "img/people/champ_poison_full.webp?v=4",
+    "back": "img/people/champ_poison_back.webp?v=4",
+    "walk": "img/people/champ_poison_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_poison_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -40639,23 +40098,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m030",
-    "m084",
-    "m008",
-    "m217"
+    "m052",
+    "m005",
+    "m070",
+    "m034"
    ],
    "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
    "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
    "portrait": {
-    "seed": 1912387767,
-    "image": "img/people/champ_ground_face.webp?v=3",
-    "full": "img/people/champ_ground_full.webp?v=3",
-    "back": "img/people/champ_ground_back.webp?v=3",
-    "walk": "img/people/champ_ground_walk.webp?v=3",
+    "seed": 40922266,
+    "image": "img/people/champ_ground_face.webp?v=4",
+    "full": "img/people/champ_ground_full.webp?v=4",
+    "back": "img/people/champ_ground_back.webp?v=4",
+    "walk": "img/people/champ_ground_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_ground_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40685,23 +40146,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m256",
-    "m289",
-    "m025",
-    "m007"
+    "m073",
+    "m290",
+    "m045",
+    "m011"
    ],
    "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
    "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
    "portrait": {
-    "seed": 823852523,
-    "image": "img/people/champ_flying_face.webp?v=3",
-    "full": "img/people/champ_flying_full.webp?v=3",
-    "back": "img/people/champ_flying_back.webp?v=3",
-    "walk": "img/people/champ_flying_walk.webp?v=3",
+    "seed": 970693918,
+    "image": "img/people/champ_flying_face.webp?v=4",
+    "full": "img/people/champ_flying_full.webp?v=4",
+    "back": "img/people/champ_flying_back.webp?v=4",
+    "walk": "img/people/champ_flying_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_flying_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40731,23 +40194,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m046",
-    "m031",
-    "m082",
-    "m086"
+    "m284",
+    "m287",
+    "m030",
+    "m188"
    ],
    "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
    "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
    "portrait": {
-    "seed": 735750797,
-    "image": "img/people/champ_psychic_face.webp?v=3",
-    "full": "img/people/champ_psychic_full.webp?v=3",
-    "back": "img/people/champ_psychic_back.webp?v=3",
-    "walk": "img/people/champ_psychic_walk.webp?v=3",
+    "seed": 287773484,
+    "image": "img/people/champ_psychic_face.webp?v=4",
+    "full": "img/people/champ_psychic_full.webp?v=4",
+    "back": "img/people/champ_psychic_back.webp?v=4",
+    "walk": "img/people/champ_psychic_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_psychic_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40776,23 +40241,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m285",
-    "m223",
-    "m288",
+    "m186",
+    "m046",
+    "m274",
     "m196"
    ],
    "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
    "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
    "portrait": {
-    "seed": 496171094,
-    "image": "img/people/champ_bug_face.webp?v=3",
-    "full": "img/people/champ_bug_full.webp?v=3",
-    "back": "img/people/champ_bug_back.webp?v=3",
-    "walk": "img/people/champ_bug_walk.webp?v=3",
+    "seed": 2027567714,
+    "image": "img/people/champ_bug_face.webp?v=4",
+    "full": "img/people/champ_bug_full.webp?v=4",
+    "back": "img/people/champ_bug_back.webp?v=4",
+    "walk": "img/people/champ_bug_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_bug_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40821,23 +40288,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m012",
-    "m229",
-    "m124",
-    "m274"
+    "m286",
+    "m194",
+    "m020",
+    "m271"
    ],
    "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
    "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
    "portrait": {
-    "seed": 1339817852,
-    "image": "img/people/champ_rock_face.webp?v=3",
-    "full": "img/people/champ_rock_full.webp?v=3",
-    "back": "img/people/champ_rock_back.webp?v=3",
-    "walk": "img/people/champ_rock_walk.webp?v=3",
+    "seed": 613873177,
+    "image": "img/people/champ_rock_face.webp?v=4",
+    "full": "img/people/champ_rock_full.webp?v=4",
+    "back": "img/people/champ_rock_back.webp?v=4",
+    "walk": "img/people/champ_rock_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_rock_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -40866,23 +40335,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m205",
-    "m247",
-    "m188",
-    "m268"
+    "m282",
+    "m055",
+    "m022",
+    "m091"
    ],
    "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
    "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
    "portrait": {
-    "seed": 1550283298,
-    "image": "img/people/champ_ghost_face.webp?v=3",
-    "full": "img/people/champ_ghost_full.webp?v=3",
-    "back": "img/people/champ_ghost_back.webp?v=3",
-    "walk": "img/people/champ_ghost_walk.webp?v=3",
+    "seed": 1707960497,
+    "image": "img/people/champ_ghost_face.webp?v=4",
+    "full": "img/people/champ_ghost_full.webp?v=4",
+    "back": "img/people/champ_ghost_back.webp?v=4",
+    "walk": "img/people/champ_ghost_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_ghost_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40911,23 +40382,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m067",
-    "m247",
-    "m068",
-    "m280"
+    "m047",
+    "m065",
+    "m262",
+    "m196"
    ],
    "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
    "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
    "portrait": {
-    "seed": 637516813,
-    "image": "img/people/champ_dragon_face.webp?v=3",
-    "full": "img/people/champ_dragon_full.webp?v=3",
-    "back": "img/people/champ_dragon_back.webp?v=3",
-    "walk": "img/people/champ_dragon_walk.webp?v=3",
+    "seed": 1028907305,
+    "image": "img/people/champ_dragon_face.webp?v=4",
+    "full": "img/people/champ_dragon_full.webp?v=4",
+    "back": "img/people/champ_dragon_back.webp?v=4",
+    "walk": "img/people/champ_dragon_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_dragon_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -40956,23 +40429,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m288",
-    "m174",
-    "m214",
-    "m274"
+    "m033",
+    "m268",
+    "m027",
+    "m045"
    ],
    "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
    "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
    "portrait": {
-    "seed": 1218650634,
-    "image": "img/people/champ_dark_face.webp?v=3",
-    "full": "img/people/champ_dark_full.webp?v=3",
-    "back": "img/people/champ_dark_back.webp?v=3",
-    "walk": "img/people/champ_dark_walk.webp?v=3",
+    "seed": 608164130,
+    "image": "img/people/champ_dark_face.webp?v=4",
+    "full": "img/people/champ_dark_full.webp?v=4",
+    "back": "img/people/champ_dark_back.webp?v=4",
+    "walk": "img/people/champ_dark_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_dark_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -41011,23 +40486,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m033",
-    "m250",
-    "m274",
-    "m082"
+    "m052",
+    "m070",
+    "m211",
+    "m063"
    ],
    "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
    "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
    "portrait": {
-    "seed": 1759120136,
-    "image": "img/people/champ_steel_face.webp?v=3",
-    "full": "img/people/champ_steel_full.webp?v=3",
-    "back": "img/people/champ_steel_back.webp?v=3",
-    "walk": "img/people/champ_steel_walk.webp?v=3",
+    "seed": 1955855796,
+    "image": "img/people/champ_steel_face.webp?v=4",
+    "full": "img/people/champ_steel_full.webp?v=4",
+    "back": "img/people/champ_steel_back.webp?v=4",
+    "walk": "img/people/champ_steel_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_steel_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -41057,23 +40534,25 @@ window.FM_DATA = {
     ]
    },
    "team": [
-    "m066",
-    "m174",
-    "m154",
-    "m035"
+    "m253",
+    "m176",
+    "m072",
+    "m071"
    ],
    "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
    "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
    "portrait": {
-    "seed": 123918482,
-    "image": "img/people/champ_fairy_face.webp?v=3",
-    "full": "img/people/champ_fairy_full.webp?v=3",
-    "back": "img/people/champ_fairy_back.webp?v=3",
-    "walk": "img/people/champ_fairy_walk.webp?v=3",
+    "seed": 197170075,
+    "image": "img/people/champ_fairy_face.webp?v=4",
+    "full": "img/people/champ_fairy_full.webp?v=4",
+    "back": "img/people/champ_fairy_back.webp?v=4",
+    "walk": "img/people/champ_fairy_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/champ_fairy_foe.webp?v=4",
+    "foeFlip": false
    }
   }
  ],
@@ -41085,14 +40564,16 @@ window.FM_DATA = {
   "type": "psychic",
   "portrait": {
    "seed": 777,
-   "image": "img/people/prof_face.webp?v=3",
-   "full": "img/people/prof_full.webp?v=3",
-   "back": "img/people/prof_back.webp?v=3",
-   "walk": "img/people/prof_walk.webp?v=3",
+   "image": "img/people/prof_face.webp?v=4",
+   "full": "img/people/prof_full.webp?v=4",
+   "back": "img/people/prof_back.webp?v=4",
+   "walk": "img/people/prof_walk.webp?v=4",
    "walkCell": [
     64,
     88
-   ]
+   ],
+   "foe": "img/people/prof_foe.webp?v=4",
+   "foeFlip": false
   }
  },
  "evilOrgs": [
@@ -41125,24 +40606,26 @@ window.FM_DATA = {
      ]
     },
     "team": [
-     "m289",
-     "m007",
-     "m170"
+     "m229",
+     "m184",
+     "m259"
     ],
     "intro": "われわれ ダスク団の けいかくの じゃまは させない！",
     "lose": "くっ… おぼえていろ！",
     "intro2": "また おまえか！ こんどこそ ここで おわりだ！",
     "lose2": "そんな… ボス、あとは たのみます…！",
     "portrait": {
-     "seed": 1666530880,
-     "image": "img/people/evilexec2_face.webp?v=3",
-     "full": "img/people/evilexec2_full.webp?v=3",
-     "back": "img/people/evilexec2_back.webp?v=3",
-     "walk": "img/people/evilexec2_walk.webp?v=3",
+     "seed": 998417985,
+     "image": "img/people/evilexec2_face.webp?v=4",
+     "full": "img/people/evilexec2_full.webp?v=4",
+     "back": "img/people/evilexec2_back.webp?v=4",
+     "walk": "img/people/evilexec2_walk.webp?v=4",
      "walkCell": [
       64,
       88
-     ]
+     ],
+     "foe": "img/people/evilexec2_foe.webp?v=4",
+     "foeFlip": false
     }
    },
    "exec2": {
@@ -41167,51 +40650,57 @@ window.FM_DATA = {
      ]
     },
     "team": [
-     "m051",
-     "m268",
-     "m202"
+     "m025",
+     "m247",
+     "m170"
     ],
     "intro": "ここまで きたか。わたしは ダスク団 かんぶ クロギ。ぎしきの じゃまは させない！",
     "lose": "ばかな… ボス、あとは たのみます…！",
     "portrait": {
-     "seed": 1846572123,
-     "image": "img/people/evilexec1_face.webp?v=3",
-     "full": "img/people/evilexec1_full.webp?v=3",
-     "back": "img/people/evilexec1_back.webp?v=3",
-     "walk": "img/people/evilexec1_walk.webp?v=3",
+     "seed": 2089930414,
+     "image": "img/people/evilexec1_face.webp?v=4",
+     "full": "img/people/evilexec1_full.webp?v=4",
+     "back": "img/people/evilexec1_back.webp?v=4",
+     "walk": "img/people/evilexec1_walk.webp?v=4",
      "walkCell": [
       64,
       88
-     ]
+     ],
+     "foe": "img/people/evilexec1_foe.webp?v=4",
+     "foeFlip": false
     }
    },
    "grunts": [
     {
      "gender": "m",
      "portrait": {
-      "seed": 762939618,
-      "image": "img/people/grunt1_face.webp?v=3",
-      "full": "img/people/grunt1_full.webp?v=3",
-      "back": "img/people/grunt1_back.webp?v=3",
-      "walk": "img/people/grunt1_walk.webp?v=3",
+      "seed": 650816430,
+      "image": "img/people/grunt1_face.webp?v=4",
+      "full": "img/people/grunt1_full.webp?v=4",
+      "back": "img/people/grunt1_back.webp?v=4",
+      "walk": "img/people/grunt1_walk.webp?v=4",
       "walkCell": [
        64,
        88
-      ]
+      ],
+      "foe": "img/people/grunt1_foe.webp?v=4",
+      "foeFlip": false
      }
     },
     {
      "gender": "f",
      "portrait": {
-      "seed": 2142900137,
-      "image": "img/people/grunt2_face.webp?v=3",
-      "full": "img/people/grunt2_full.webp?v=3",
-      "back": "img/people/grunt2_back.webp?v=3",
-      "walk": "img/people/grunt2_walk.webp?v=3",
+      "seed": 1155163523,
+      "image": "img/people/grunt2_face.webp?v=4",
+      "full": "img/people/grunt2_full.webp?v=4",
+      "back": "img/people/grunt2_back.webp?v=4",
+      "walk": "img/people/grunt2_walk.webp?v=4",
       "walkCell": [
        64,
        88
-      ]
+      ],
+      "foe": "img/people/grunt2_foe.webp?v=4",
+      "foeFlip": false
      }
     }
    ],
@@ -41240,23 +40729,25 @@ window.FM_DATA = {
      ]
     },
     "team": [
-     "m289",
-     "m025",
      "m097",
-     "m007"
+     "m170",
+     "m259",
+     "m184"
     ],
     "intro": "わたしこそが ダスク団の ボス。でんせつの ファイモンの ちからで せかいを えいえんの よるで つつむのだ！",
     "lose": "ばかな… わたしの けいかくが… こんな こどもに…！",
     "portrait": {
-     "seed": 330657030,
-     "image": "img/people/evilboss1_face.webp?v=3",
-     "full": "img/people/evilboss1_full.webp?v=3",
-     "back": "img/people/evilboss1_back.webp?v=3",
-     "walk": "img/people/evilboss1_walk.webp?v=3",
+     "seed": 1506319863,
+     "image": "img/people/evilboss1_face.webp?v=4",
+     "full": "img/people/evilboss1_full.webp?v=4",
+     "back": "img/people/evilboss1_back.webp?v=4",
+     "walk": "img/people/evilboss1_walk.webp?v=4",
      "walkCell": [
       64,
       88
-     ]
+     ],
+     "foe": "img/people/evilboss1_foe.webp?v=4",
+     "foeFlip": false
     }
    }
   },
@@ -41288,24 +40779,26 @@ window.FM_DATA = {
      ]
     },
     "team": [
-     "m112",
-     "m022",
-     "m226"
+     "m070",
+     "m058",
+     "m290"
     ],
     "intro": "われわれ ギア・コンツェルンの けいかくの じゃまは させない！",
     "lose": "くっ… おぼえていろ！",
     "intro2": "また おまえか！ こんどこそ ここで おわりだ！",
     "lose2": "そんな… ボス、あとは たのみます…！",
     "portrait": {
-     "seed": 1718125576,
-     "image": "img/people/evilexec5_face.webp?v=3",
-     "full": "img/people/evilexec5_full.webp?v=3",
-     "back": "img/people/evilexec5_back.webp?v=3",
-     "walk": "img/people/evilexec5_walk.webp?v=3",
+     "seed": 872989908,
+     "image": "img/people/evilexec5_face.webp?v=4",
+     "full": "img/people/evilexec5_full.webp?v=4",
+     "back": "img/people/evilexec5_back.webp?v=4",
+     "walk": "img/people/evilexec5_walk.webp?v=4",
      "walkCell": [
       64,
       88
-     ]
+     ],
+     "foe": "img/people/evilexec5_foe.webp?v=4",
+     "foeFlip": false
     }
    },
    "exec2": {
@@ -41339,51 +40832,57 @@ window.FM_DATA = {
      ]
     },
     "team": [
-     "m088",
-     "m094",
-     "m076"
+     "m217",
+     "m004",
+     "m200"
     ],
     "intro": "ここまで きたか。わたしは ギア・コンツェルン かんぶ ジーン。ぎしきの じゃまは させない！",
     "lose": "ばかな… ボス、あとは たのみます…！",
     "portrait": {
-     "seed": 1003434249,
-     "image": "img/people/evilexec4_face.webp?v=3",
-     "full": "img/people/evilexec4_full.webp?v=3",
-     "back": "img/people/evilexec4_back.webp?v=3",
-     "walk": "img/people/evilexec4_walk.webp?v=3",
+     "seed": 1775623473,
+     "image": "img/people/evilexec4_face.webp?v=4",
+     "full": "img/people/evilexec4_full.webp?v=4",
+     "back": "img/people/evilexec4_back.webp?v=4",
+     "walk": "img/people/evilexec4_walk.webp?v=4",
      "walkCell": [
       64,
       88
-     ]
+     ],
+     "foe": "img/people/evilexec4_foe.webp?v=4",
+     "foeFlip": true
     }
    },
    "grunts": [
     {
      "gender": "m",
      "portrait": {
-      "seed": 572631875,
-      "image": "img/people/grunt1_face.webp?v=3",
-      "full": "img/people/grunt1_full.webp?v=3",
-      "back": "img/people/grunt1_back.webp?v=3",
-      "walk": "img/people/grunt1_walk.webp?v=3",
+      "seed": 1784451736,
+      "image": "img/people/grunt1_face.webp?v=4",
+      "full": "img/people/grunt1_full.webp?v=4",
+      "back": "img/people/grunt1_back.webp?v=4",
+      "walk": "img/people/grunt1_walk.webp?v=4",
       "walkCell": [
        64,
        88
-      ]
+      ],
+      "foe": "img/people/grunt1_foe.webp?v=4",
+      "foeFlip": false
      }
     },
     {
      "gender": "f",
      "portrait": {
-      "seed": 1315921276,
-      "image": "img/people/grunt2_face.webp?v=3",
-      "full": "img/people/grunt2_full.webp?v=3",
-      "back": "img/people/grunt2_back.webp?v=3",
-      "walk": "img/people/grunt2_walk.webp?v=3",
+      "seed": 1865819038,
+      "image": "img/people/grunt2_face.webp?v=4",
+      "full": "img/people/grunt2_full.webp?v=4",
+      "back": "img/people/grunt2_back.webp?v=4",
+      "walk": "img/people/grunt2_walk.webp?v=4",
       "walkCell": [
        64,
        88
-      ]
+      ],
+      "foe": "img/people/grunt2_foe.webp?v=4",
+      "foeFlip": false
      }
     }
    ],
@@ -41422,23 +40921,25 @@ window.FM_DATA = {
      ]
     },
     "team": [
-     "m274",
-     "m164",
-     "m016",
-     "m285"
+     "m200",
+     "m288",
+     "m250",
+     "m226"
     ],
     "intro": "わたしこそが ギア・コンツェルンの ボス。でんせつの ファイモンの ちからで すべての ファイモンを きかいで しはいするのだ！",
     "lose": "ばかな… わたしの けいかくが… こんな こどもに…！",
     "portrait": {
-     "seed": 974176024,
-     "image": "img/people/evilboss4_face.webp?v=3",
-     "full": "img/people/evilboss4_full.webp?v=3",
-     "back": "img/people/evilboss4_back.webp?v=3",
-     "walk": "img/people/evilboss4_walk.webp?v=3",
+     "seed": 971241728,
+     "image": "img/people/evilboss4_face.webp?v=4",
+     "full": "img/people/evilboss4_full.webp?v=4",
+     "back": "img/people/evilboss4_back.webp?v=4",
+     "walk": "img/people/evilboss4_walk.webp?v=4",
      "walkCell": [
       64,
       88
-     ]
+     ],
+     "foe": "img/people/evilboss4_foe.webp?v=4",
+     "foeFlip": false
     }
    }
   },
@@ -41472,24 +40973,26 @@ window.FM_DATA = {
      ]
     },
     "team": [
-     "m073",
-     "m001",
-     "m200"
+     "m259",
+     "m286",
+     "m172"
     ],
     "intro": "われわれ ブレイズ教団の けいかくの じゃまは させない！",
     "lose": "くっ… おぼえていろ！",
     "intro2": "また おまえか！ こんどこそ ここで おわりだ！",
     "lose2": "そんな… ボス、あとは たのみます…！",
     "portrait": {
-     "seed": 1971879178,
-     "image": "img/people/evilexec3_face.webp?v=3",
-     "full": "img/people/evilexec3_full.webp?v=3",
-     "back": "img/people/evilexec3_back.webp?v=3",
-     "walk": "img/people/evilexec3_walk.webp?v=3",
+     "seed": 1713637569,
+     "image": "img/people/evilexec3_face.webp?v=4",
+     "full": "img/people/evilexec3_full.webp?v=4",
+     "back": "img/people/evilexec3_back.webp?v=4",
+     "walk": "img/people/evilexec3_walk.webp?v=4",
      "walkCell": [
       64,
       88
-     ]
+     ],
+     "foe": "img/people/evilexec3_foe.webp?v=4",
+     "foeFlip": false
     }
    },
    "exec2": {
@@ -41514,51 +41017,57 @@ window.FM_DATA = {
      ]
     },
     "team": [
-     "m200",
-     "m091",
-     "m080"
+     "m172",
+     "m192",
+     "m091"
     ],
     "intro": "ここまで きたか。わたしは ブレイズ教団 かんぶ ヒムロ。ぎしきの じゃまは させない！",
     "lose": "ばかな… ボス、あとは たのみます…！",
     "portrait": {
-     "seed": 540736025,
-     "image": "img/people/evilexec8_face.webp?v=3",
-     "full": "img/people/evilexec8_full.webp?v=3",
-     "back": "img/people/evilexec8_back.webp?v=3",
-     "walk": "img/people/evilexec8_walk.webp?v=3",
+     "seed": 707505255,
+     "image": "img/people/evilexec8_face.webp?v=4",
+     "full": "img/people/evilexec8_full.webp?v=4",
+     "back": "img/people/evilexec8_back.webp?v=4",
+     "walk": "img/people/evilexec8_walk.webp?v=4",
      "walkCell": [
       64,
       88
-     ]
+     ],
+     "foe": "img/people/evilexec8_foe.webp?v=4",
+     "foeFlip": false
     }
    },
    "grunts": [
     {
      "gender": "m",
      "portrait": {
-      "seed": 1795431729,
-      "image": "img/people/grunt1_face.webp?v=3",
-      "full": "img/people/grunt1_full.webp?v=3",
-      "back": "img/people/grunt1_back.webp?v=3",
-      "walk": "img/people/grunt1_walk.webp?v=3",
+      "seed": 447155808,
+      "image": "img/people/grunt1_face.webp?v=4",
+      "full": "img/people/grunt1_full.webp?v=4",
+      "back": "img/people/grunt1_back.webp?v=4",
+      "walk": "img/people/grunt1_walk.webp?v=4",
       "walkCell": [
        64,
        88
-      ]
+      ],
+      "foe": "img/people/grunt1_foe.webp?v=4",
+      "foeFlip": false
      }
     },
     {
      "gender": "f",
      "portrait": {
-      "seed": 273880153,
-      "image": "img/people/grunt2_face.webp?v=3",
-      "full": "img/people/grunt2_full.webp?v=3",
-      "back": "img/people/grunt2_back.webp?v=3",
-      "walk": "img/people/grunt2_walk.webp?v=3",
+      "seed": 944401654,
+      "image": "img/people/grunt2_face.webp?v=4",
+      "full": "img/people/grunt2_full.webp?v=4",
+      "back": "img/people/grunt2_back.webp?v=4",
+      "walk": "img/people/grunt2_walk.webp?v=4",
       "walkCell": [
        64,
        88
-      ]
+      ],
+      "foe": "img/people/grunt2_foe.webp?v=4",
+      "foeFlip": false
      }
     }
    ],
@@ -41588,23 +41097,25 @@ window.FM_DATA = {
      ]
     },
     "team": [
-     "m001",
-     "m265",
-     "m073",
-     "m026"
+     "m093",
+     "m044",
+     "m055",
+     "m290"
     ],
     "intro": "わたしこそが ブレイズ教団の ボス。でんせつの ファイモンの ちからで だいちを ほのおで やきつくし つくりなおすのだ！",
     "lose": "ばかな… わたしの けいかくが… こんな こどもに…！",
     "portrait": {
-     "seed": 1158103312,
-     "image": "img/people/evilboss3_face.webp?v=3",
-     "full": "img/people/evilboss3_full.webp?v=3",
-     "back": "img/people/evilboss3_back.webp?v=3",
-     "walk": "img/people/evilboss3_walk.webp?v=3",
+     "seed": 651731546,
+     "image": "img/people/evilboss3_face.webp?v=4",
+     "full": "img/people/evilboss3_full.webp?v=4",
+     "back": "img/people/evilboss3_back.webp?v=4",
+     "walk": "img/people/evilboss3_walk.webp?v=4",
      "walkCell": [
       64,
       88
-     ]
+     ],
+     "foe": "img/people/evilboss3_foe.webp?v=4",
+     "foeFlip": false
     }
    }
   },
@@ -41638,24 +41149,26 @@ window.FM_DATA = {
      ]
     },
     "team": [
-     "m085",
-     "m031",
-     "m142"
+     "m247",
+     "m067",
+     "m271"
     ],
     "intro": "われわれ アビス・シンジケートの けいかくの じゃまは させない！",
     "lose": "くっ… おぼえていろ！",
     "intro2": "また おまえか！ こんどこそ ここで おわりだ！",
     "lose2": "そんな… ボス、あとは たのみます…！",
     "portrait": {
-     "seed": 1447201274,
-     "image": "img/people/evilexec6_face.webp?v=3",
-     "full": "img/people/evilexec6_full.webp?v=3",
-     "back": "img/people/evilexec6_back.webp?v=3",
-     "walk": "img/people/evilexec6_walk.webp?v=3",
+     "seed": 541598775,
+     "image": "img/people/evilexec6_face.webp?v=4",
+     "full": "img/people/evilexec6_full.webp?v=4",
+     "back": "img/people/evilexec6_back.webp?v=4",
+     "walk": "img/people/evilexec6_walk.webp?v=4",
      "walkCell": [
       64,
       88
-     ]
+     ],
+     "foe": "img/people/evilexec6_foe.webp?v=4",
+     "foeFlip": false
     }
    },
    "exec2": {
@@ -41679,51 +41192,57 @@ window.FM_DATA = {
      ]
     },
     "team": [
-     "m282",
-     "m067",
-     "m082"
+     "m247",
+     "m211",
+     "m002"
     ],
     "intro": "ここまで きたか。わたしは アビス・シンジケート かんぶ ドレイク。ぎしきの じゃまは させない！",
     "lose": "ばかな… ボス、あとは たのみます…！",
     "portrait": {
-     "seed": 565259033,
-     "image": "img/people/evilexec7_face.webp?v=3",
-     "full": "img/people/evilexec7_full.webp?v=3",
-     "back": "img/people/evilexec7_back.webp?v=3",
-     "walk": "img/people/evilexec7_walk.webp?v=3",
+     "seed": 598593280,
+     "image": "img/people/evilexec7_face.webp?v=4",
+     "full": "img/people/evilexec7_full.webp?v=4",
+     "back": "img/people/evilexec7_back.webp?v=4",
+     "walk": "img/people/evilexec7_walk.webp?v=4",
      "walkCell": [
       64,
       88
-     ]
+     ],
+     "foe": "img/people/evilexec7_foe.webp?v=4",
+     "foeFlip": false
     }
    },
    "grunts": [
     {
      "gender": "m",
      "portrait": {
-      "seed": 264587304,
-      "image": "img/people/grunt1_face.webp?v=3",
-      "full": "img/people/grunt1_full.webp?v=3",
-      "back": "img/people/grunt1_back.webp?v=3",
-      "walk": "img/people/grunt1_walk.webp?v=3",
+      "seed": 238541899,
+      "image": "img/people/grunt1_face.webp?v=4",
+      "full": "img/people/grunt1_full.webp?v=4",
+      "back": "img/people/grunt1_back.webp?v=4",
+      "walk": "img/people/grunt1_walk.webp?v=4",
       "walkCell": [
        64,
        88
-      ]
+      ],
+      "foe": "img/people/grunt1_foe.webp?v=4",
+      "foeFlip": false
      }
     },
     {
      "gender": "f",
      "portrait": {
-      "seed": 735486061,
-      "image": "img/people/grunt2_face.webp?v=3",
-      "full": "img/people/grunt2_full.webp?v=3",
-      "back": "img/people/grunt2_back.webp?v=3",
-      "walk": "img/people/grunt2_walk.webp?v=3",
+      "seed": 1100173559,
+      "image": "img/people/grunt2_face.webp?v=4",
+      "full": "img/people/grunt2_full.webp?v=4",
+      "back": "img/people/grunt2_back.webp?v=4",
+      "walk": "img/people/grunt2_walk.webp?v=4",
       "walkCell": [
        64,
        88
-      ]
+      ],
+      "foe": "img/people/grunt2_foe.webp?v=4",
+      "foeFlip": false
      }
     }
    ],
@@ -41752,23 +41271,25 @@ window.FM_DATA = {
      ]
     },
     "team": [
-     "m031",
-     "m067",
-     "m247",
-     "m158"
+     "m092",
+     "m214",
+     "m010",
+     "m265"
     ],
     "intro": "わたしこそが アビス・シンジケートの ボス。でんせつの ファイモンの ちからで うみの そこに ねむる ちからで せかいを しずめるのだ！",
     "lose": "ばかな… わたしの けいかくが… こんな こどもに…！",
     "portrait": {
-     "seed": 1130328290,
-     "image": "img/people/evilboss2_face.webp?v=3",
-     "full": "img/people/evilboss2_full.webp?v=3",
-     "back": "img/people/evilboss2_back.webp?v=3",
-     "walk": "img/people/evilboss2_walk.webp?v=3",
+     "seed": 1824513948,
+     "image": "img/people/evilboss2_face.webp?v=4",
+     "full": "img/people/evilboss2_full.webp?v=4",
+     "back": "img/people/evilboss2_back.webp?v=4",
+     "walk": "img/people/evilboss2_walk.webp?v=4",
      "walkCell": [
       64,
       88
-     ]
+     ],
+     "foe": "img/people/evilboss2_foe.webp?v=4",
+     "foeFlip": false
     }
    }
   }
@@ -41777,25 +41298,25 @@ window.FM_DATA = {
   {
    "id": "seed_001",
    "name": "ほしぞらのネネ",
-   "hero": "hero_ice",
+   "hero": "hero_steel",
    "party": [
-    {
-     "sp": "m229",
-     "lv": 53,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m268",
-     "lv": 53,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
     {
      "sp": "m043",
      "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m057",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m039",
+     "lv": 53,
      "moves": null,
      "shiny": false,
      "held": null
@@ -41806,72 +41327,402 @@ window.FM_DATA = {
   },
   {
    "id": "seed_002",
-   "name": "サイコロカナ",
+   "name": "やみのアヤ",
    "hero": "hero_dark",
    "party": [
     {
-     "sp": "m130",
-     "lv": 59,
+     "sp": "m158",
+     "lv": 57,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m283",
-     "lv": 59,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m277",
-     "lv": 62,
-     "moves": null,
-     "shiny": true,
-     "held": null
-    }
-   ],
-   "floor": 14,
-   "rate": 1854
-  },
-  {
-   "id": "seed_003",
-   "name": "みなとのソウタ",
-   "hero": "hero_poison",
-   "party": [
-    {
-     "sp": "m071",
-     "lv": 60,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m172",
+     "sp": "m299",
      "lv": 61,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m080",
+     "sp": "m282",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 6,
+   "rate": 1294
+  },
+  {
+   "id": "seed_003",
+   "name": "はやてのゴロウ",
+   "hero": "hero_electric",
+   "party": [
+    {
+     "sp": "m202",
+     "lv": 68,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m281",
+     "lv": 67,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m020",
+     "lv": 69,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 25,
+   "rate": 2938
+  },
+  {
+   "id": "seed_004",
+   "name": "もふもふユウナ",
+   "hero": "hero_grass",
+   "party": [
+    {
+     "sp": "m096",
+     "lv": 63,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m075",
+     "lv": 60,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m002",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 13,
+   "rate": 1774
+  },
+  {
+   "id": "seed_005",
+   "name": "さすらいのチエ",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m057",
+     "lv": 67,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m035",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m021",
+     "lv": 67,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 18,
+   "rate": 2206
+  },
+  {
+   "id": "seed_006",
+   "name": "まよなかのキョウコ",
+   "hero": "hero_bug",
+   "party": [
+    {
+     "sp": "m001",
+     "lv": 64,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m164",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m073",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 15,
+   "rate": 1938
+  },
+  {
+   "id": "seed_007",
+   "name": "あかつきのチエ",
+   "hero": "hero_grass",
+   "party": [
+    {
+     "sp": "m208",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m200",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m202",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 17,
+   "rate": 2114
+  },
+  {
+   "id": "seed_008",
+   "name": "ほしぞらのユウナ",
+   "hero": "hero_poison",
+   "party": [
+    {
+     "sp": "m010",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m097",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m017",
      "lv": 59,
      "moves": null,
      "shiny": false,
      "held": null
     }
    ],
-   "floor": 11,
-   "rate": 1622
+   "floor": 19,
+   "rate": 2302
   },
   {
-   "id": "seed_004",
-   "name": "もふもふエリ",
-   "hero": "hero_grass",
+   "id": "seed_009",
+   "name": "ねっけつテツ",
+   "hero": "hero_rock",
    "party": [
     {
-     "sp": "m064",
+     "sp": "m277",
+     "lv": 61,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m190",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m284",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 12,
+   "rate": 1696
+  },
+  {
+   "id": "seed_010",
+   "name": "てつのヒロ",
+   "hero": "hero_ghost",
+   "party": [
+    {
+     "sp": "m229",
      "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m068",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m042",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 21,
+   "rate": 2502
+  },
+  {
+   "id": "seed_011",
+   "name": "ねっけつシズカ",
+   "hero": "hero_electric",
+   "party": [
+    {
+     "sp": "m286",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m235",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m058",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 7,
+   "rate": 1354
+  },
+  {
+   "id": "seed_012",
+   "name": "てつのミドリ",
+   "hero": "hero_normal",
+   "party": [
+    {
+     "sp": "m176",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m277",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m057",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 6,
+   "rate": 1294
+  },
+  {
+   "id": "seed_013",
+   "name": "もりのカイ",
+   "hero": "hero_electric",
+   "party": [
+    {
+     "sp": "m096",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m241",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m220",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 9,
+   "rate": 1482
+  },
+  {
+   "id": "seed_014",
+   "name": "やみのミキ",
+   "hero": "hero_flying",
+   "party": [
+    {
+     "sp": "m196",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m037",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m032",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 10,
+   "rate": 1550
+  },
+  {
+   "id": "seed_015",
+   "name": "ほのおのミナト",
+   "hero": "hero_ground",
+   "party": [
+    {
+     "sp": "m202",
+     "lv": 58,
      "moves": null,
      "shiny": false,
      "held": null
@@ -41884,98 +41735,8 @@ window.FM_DATA = {
      "held": null
     },
     {
-     "sp": "m026",
-     "lv": 61,
-     "moves": null,
-     "shiny": true,
-     "held": null
-    }
-   ],
-   "floor": 11,
-   "rate": 1622
-  },
-  {
-   "id": "seed_005",
-   "name": "ねっけつカオリ",
-   "hero": "hero_ghost",
-   "party": [
-    {
-     "sp": "m031",
-     "lv": 64,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m003",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m057",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 11,
-   "rate": 1622
-  },
-  {
-   "id": "seed_006",
-   "name": "ねっけつヨシオ",
-   "hero": "hero_ghost",
-   "party": [
-    {
-     "sp": "m093",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m259",
+     "sp": "m060",
      "lv": 60,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m182",
-     "lv": 62,
-     "moves": null,
-     "shiny": true,
-     "held": null
-    }
-   ],
-   "floor": 16,
-   "rate": 2024
-  },
-  {
-   "id": "seed_007",
-   "name": "かぜのソウタ",
-   "hero": "hero_bug",
-   "party": [
-    {
-     "sp": "m100",
-     "lv": 58,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m271",
-     "lv": 58,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m082",
-     "lv": 55,
      "moves": null,
      "shiny": false,
      "held": null
@@ -41985,296 +41746,26 @@ window.FM_DATA = {
    "rate": 1416
   },
   {
-   "id": "seed_008",
-   "name": "ぎんがのカズマ",
-   "hero": "hero_poison",
-   "party": [
-    {
-     "sp": "m296",
-     "lv": 59,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m022",
-     "lv": 60,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m014",
-     "lv": 59,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 11,
-   "rate": 1622
-  },
-  {
-   "id": "seed_009",
-   "name": "ねっけつテツ",
-   "hero": "hero_ice",
-   "party": [
-    {
-     "sp": "m268",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m186",
-     "lv": 61,
-     "moves": null,
-     "shiny": true,
-     "held": null
-    },
-    {
-     "sp": "m109",
-     "lv": 59,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 12,
-   "rate": 1696
-  },
-  {
-   "id": "seed_010",
-   "name": "こおりのカズマ",
-   "hero": "hero_rock",
-   "party": [
-    {
-     "sp": "m097",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m229",
-     "lv": 63,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m008",
-     "lv": 63,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 12,
-   "rate": 1696
-  },
-  {
-   "id": "seed_011",
-   "name": "ほのおのスズ",
-   "hero": "hero_poison",
-   "party": [
-    {
-     "sp": "m055",
-     "lv": 64,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m106",
-     "lv": 64,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m290",
-     "lv": 65,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 22,
-   "rate": 2606
-  },
-  {
-   "id": "seed_012",
-   "name": "やみのミナト",
-   "hero": "hero_steel",
-   "party": [
-    {
-     "sp": "m211",
-     "lv": 78,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m259",
-     "lv": 81,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m174",
-     "lv": 77,
-     "moves": null,
-     "shiny": true,
-     "held": null
-    }
-   ],
-   "floor": 55,
-   "rate": 7738
-  },
-  {
-   "id": "seed_013",
-   "name": "きんいろのノボル",
-   "hero": "hero_dark",
-   "party": [
-    {
-     "sp": "m291",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m064",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m109",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 15,
-   "rate": 1938
-  },
-  {
-   "id": "seed_014",
-   "name": "こおりのツバサ",
-   "hero": "hero_fire",
-   "party": [
-    {
-     "sp": "m229",
-     "lv": 71,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m214",
-     "lv": 68,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m294",
-     "lv": 68,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 25,
-   "rate": 2938
-  },
-  {
-   "id": "seed_015",
-   "name": "もふもふナツミ",
-   "hero": "hero_steel",
-   "party": [
-    {
-     "sp": "m100",
-     "lv": 65,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m083",
-     "lv": 64,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m192",
-     "lv": 65,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 23,
-   "rate": 2714
-  },
-  {
    "id": "seed_016",
-   "name": "ぎんがのミドリ",
-   "hero": "hero_ground",
-   "party": [
-    {
-     "sp": "m060",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m214",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m211",
-     "lv": 64,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 15,
-   "rate": 1938
-  },
-  {
-   "id": "seed_017",
    "name": "さすらいのマユ",
    "hero": "hero_steel",
    "party": [
     {
-     "sp": "m095",
+     "sp": "m174",
      "lv": 74,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m148",
+     "sp": "m223",
      "lv": 71,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m094",
+     "sp": "m172",
      "lv": 74,
      "moves": null,
      "shiny": false,
@@ -42285,7 +41776,7 @@ window.FM_DATA = {
    "rate": 4094
   },
   {
-   "id": "seed_018",
+   "id": "seed_017",
    "name": "かぜのハジメ",
    "hero": "hero_flying",
    "party": [
@@ -42297,14 +41788,14 @@ window.FM_DATA = {
      "held": null
     },
     {
-     "sp": "m083",
+     "sp": "m098",
      "lv": 54,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m196",
+     "sp": "m284",
      "lv": 54,
      "moves": null,
      "shiny": false,
@@ -42315,27 +41806,27 @@ window.FM_DATA = {
    "rate": 1086
   },
   {
-   "id": "seed_019",
+   "id": "seed_018",
    "name": "ゆめみるタマキ",
-   "hero": "hero_water",
+   "hero": "hero_ice",
    "party": [
     {
-     "sp": "m238",
-     "lv": 54,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m166",
-     "lv": 53,
+     "sp": "m247",
+     "lv": 55,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
      "sp": "m013",
-     "lv": 57,
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m220",
+     "lv": 56,
      "moves": null,
      "shiny": false,
      "held": null
@@ -42345,67 +41836,67 @@ window.FM_DATA = {
    "rate": 1184
   },
   {
-   "id": "seed_020",
-   "name": "かぜのソノコ",
-   "hero": "hero_steel",
+   "id": "seed_019",
+   "name": "きんいろのシゲル",
+   "hero": "hero_poison",
    "party": [
     {
-     "sp": "m121",
-     "lv": 65,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m056",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m040",
-     "lv": 65,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 18,
-   "rate": 2206
-  },
-  {
-   "id": "seed_021",
-   "name": "みなとのヨシオ",
-   "hero": "hero_fire",
-   "party": [
-    {
-     "sp": "m065",
+     "sp": "m092",
      "lv": 53,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m022",
-     "lv": 55,
+     "sp": "m200",
+     "lv": 57,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m293",
-     "lv": 51,
+     "sp": "m277",
+     "lv": 57,
      "moves": null,
      "shiny": false,
      "held": null
     }
    ],
-   "floor": 3,
-   "rate": 1134
+   "floor": 6,
+   "rate": 1294
   },
   {
-   "id": "seed_022",
+   "id": "seed_020",
+   "name": "こおりのチヒロ",
+   "hero": "hero_fire",
+   "party": [
+    {
+     "sp": "m023",
+     "lv": 66,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m010",
+     "lv": 66,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m039",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 27,
+   "rate": 3174
+  },
+  {
+   "id": "seed_021",
    "name": "かぜのハヤト",
    "hero": "hero_ground",
    "party": [
@@ -42417,14 +41908,14 @@ window.FM_DATA = {
      "held": null
     },
     {
-     "sp": "m168",
+     "sp": "m250",
      "lv": 57,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m076",
+     "sp": "m091",
      "lv": 59,
      "moves": null,
      "shiny": false,
@@ -42435,26 +41926,26 @@ window.FM_DATA = {
    "rate": 1134
   },
   {
-   "id": "seed_023",
+   "id": "seed_022",
    "name": "もふもふトモヤ",
    "hero": "hero_psychic",
    "party": [
     {
-     "sp": "m130",
-     "lv": 51,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m280",
-     "lv": 50,
+     "sp": "m205",
+     "lv": 52,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
      "sp": "m007",
+     "lv": 50,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m024",
      "lv": 54,
      "moves": null,
      "shiny": false,
@@ -42465,7 +41956,7 @@ window.FM_DATA = {
    "rate": 1042
   },
   {
-   "id": "seed_024",
+   "id": "seed_023",
    "name": "きんいろのナオキ",
    "hero": "hero_poison",
    "party": [
@@ -42484,7 +41975,7 @@ window.FM_DATA = {
      "held": null
     },
     {
-     "sp": "m156",
+     "sp": "m232",
      "lv": 54,
      "moves": null,
      "shiny": false,
@@ -42495,12 +41986,12 @@ window.FM_DATA = {
    "rate": 1184
   },
   {
-   "id": "seed_025",
+   "id": "seed_024",
    "name": "こおりのハヅキ",
    "hero": "hero_ghost",
    "party": [
     {
-     "sp": "m076",
+     "sp": "m091",
      "lv": 57,
      "moves": null,
      "shiny": false,
@@ -42525,12 +42016,12 @@ window.FM_DATA = {
    "rate": 1294
   },
   {
-   "id": "seed_026",
+   "id": "seed_025",
    "name": "みなとのリオ",
    "hero": "hero_bug",
    "party": [
     {
-     "sp": "m176",
+     "sp": "m262",
      "lv": 65,
      "moves": null,
      "shiny": false,
@@ -42555,26 +42046,26 @@ window.FM_DATA = {
    "rate": 3296
   },
   {
-   "id": "seed_027",
+   "id": "seed_026",
    "name": "さすらいのカイ",
-   "hero": "hero_rock",
+   "hero": "hero_steel",
    "party": [
     {
-     "sp": "m208",
-     "lv": 58,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m109",
+     "sp": "m293",
      "lv": 56,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m287",
+     "sp": "m190",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m196",
      "lv": 57,
      "moves": null,
      "shiny": false,
@@ -42585,86 +42076,116 @@ window.FM_DATA = {
    "rate": 1238
   },
   {
+   "id": "seed_027",
+   "name": "まよなかのクルミ",
+   "hero": "hero_steel",
+   "party": [
+    {
+     "sp": "m168",
+     "lv": 66,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m065",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m031",
+     "lv": 64,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    }
+   ],
+   "floor": 18,
+   "rate": 2206
+  },
+  {
    "id": "seed_028",
-   "name": "しずかなユウキ",
-   "hero": "hero_ice",
+   "name": "さすらいのカスミ",
+   "hero": "hero_grass",
    "party": [
     {
-     "sp": "m265",
-     "lv": 63,
+     "sp": "m092",
+     "lv": 53,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m024",
-     "lv": 63,
+     "sp": "m048",
+     "lv": 55,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m286",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 20,
-   "rate": 2400
-  },
-  {
-   "id": "seed_029",
-   "name": "ねっけつミツル",
-   "hero": "hero_flying",
-   "party": [
-    {
-     "sp": "m004",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m079",
-     "lv": 60,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m077",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 13,
-   "rate": 1774
-  },
-  {
-   "id": "seed_030",
-   "name": "さすらいのヒナタ",
-   "hero": "hero_dark",
-   "party": [
-    {
-     "sp": "m002",
+     "sp": "m277",
      "lv": 54,
      "moves": null,
      "shiny": true,
      "held": null
+    }
+   ],
+   "floor": 4,
+   "rate": 1184
+  },
+  {
+   "id": "seed_029",
+   "name": "こおりのタロウ",
+   "hero": "hero_ground",
+   "party": [
+    {
+     "sp": "m299",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
     },
     {
-     "sp": "m018",
+     "sp": "m290",
      "lv": 56,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m145",
+     "sp": "m174",
+     "lv": 55,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    }
+   ],
+   "floor": 0,
+   "rate": 1000
+  },
+  {
+   "id": "seed_030",
+   "name": "はやてのテツ",
+   "hero": "hero_steel",
+   "party": [
+    {
+     "sp": "m238",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m030",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m003",
      "lv": 56,
      "moves": null,
      "shiny": false,
@@ -42676,146 +42197,146 @@ window.FM_DATA = {
   },
   {
    "id": "seed_031",
-   "name": "さすらいのヒカル",
-   "hero": "hero_ice",
-   "party": [
-    {
-     "sp": "m288",
-     "lv": 53,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m294",
-     "lv": 53,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m030",
-     "lv": 55,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 4,
-   "rate": 1184
-  },
-  {
-   "id": "seed_032",
-   "name": "ゆめみるセイヤ",
-   "hero": "hero_ice",
-   "party": [
-    {
-     "sp": "m288",
-     "lv": 66,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m250",
-     "lv": 64,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m029",
-     "lv": 63,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 16,
-   "rate": 2024
-  },
-  {
-   "id": "seed_033",
-   "name": "ぎんがのゴロウ",
-   "hero": "hero_fairy",
-   "party": [
-    {
-     "sp": "m093",
-     "lv": 60,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m063",
-     "lv": 60,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m164",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 13,
-   "rate": 1774
-  },
-  {
-   "id": "seed_034",
-   "name": "ゆうしゃマユ",
+   "name": "かぜのカオリ",
    "hero": "hero_bug",
    "party": [
     {
-     "sp": "m294",
-     "lv": 55,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m217",
-     "lv": 59,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m046",
-     "lv": 55,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 1,
-   "rate": 1042
-  },
-  {
-   "id": "seed_035",
-   "name": "ぎんがのソウタ",
-   "hero": "hero_water",
-   "party": [
-    {
-     "sp": "m133",
+     "sp": "m029",
      "lv": 54,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m226",
-     "lv": 57,
+     "sp": "m205",
+     "lv": 55,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m244",
+     "sp": "m037",
      "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 2,
+   "rate": 1086
+  },
+  {
+   "id": "seed_032",
+   "name": "きんいろのミキ",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m040",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m023",
+     "lv": 50,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m055",
+     "lv": 50,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 0,
+   "rate": 1000
+  },
+  {
+   "id": "seed_033",
+   "name": "ねっけつフウカ",
+   "hero": "hero_ghost",
+   "party": [
+    {
+     "sp": "m032",
+     "lv": 80,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m268",
+     "lv": 82,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m280",
+     "lv": 83,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 60,
+   "rate": 8800
+  },
+  {
+   "id": "seed_034",
+   "name": "てつのナギサ",
+   "hero": "hero_psychic",
+   "party": [
+    {
+     "sp": "m008",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m176",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m196",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 11,
+   "rate": 1622
+  },
+  {
+   "id": "seed_035",
+   "name": "さすらいのハジメ",
+   "hero": "hero_flying",
+   "party": [
+    {
+     "sp": "m283",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m019",
+     "lv": 61,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m182",
+     "lv": 58,
      "moves": null,
      "shiny": false,
      "held": null
@@ -42826,176 +42347,56 @@ window.FM_DATA = {
   },
   {
    "id": "seed_036",
-   "name": "もふもふハヤト",
-   "hero": "hero_rock",
+   "name": "ほのおのヒカル",
+   "hero": "hero_ice",
    "party": [
     {
-     "sp": "m005",
-     "lv": 61,
+     "sp": "m208",
+     "lv": 63,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m066",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m154",
-     "lv": 57,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 13,
-   "rate": 1774
-  },
-  {
-   "id": "seed_037",
-   "name": "ねっけつゲン",
-   "hero": "hero_water",
-   "party": [
-    {
-     "sp": "m068",
-     "lv": 57,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m232",
-     "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m289",
-     "lv": 57,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 4,
-   "rate": 1184
-  },
-  {
-   "id": "seed_038",
-   "name": "しずかなワカバ",
-   "hero": "hero_fighting",
-   "party": [
-    {
-     "sp": "m044",
-     "lv": 57,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m065",
-     "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m188",
-     "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 1,
-   "rate": 1042
-  },
-  {
-   "id": "seed_039",
-   "name": "ねっけつヒカリ",
-   "hero": "hero_ghost",
-   "party": [
-    {
-     "sp": "m007",
-     "lv": 82,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m127",
-     "lv": 82,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m290",
-     "lv": 79,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 60,
-   "rate": 8800
-  },
-  {
-   "id": "seed_040",
-   "name": "あかつきのシオリ",
-   "hero": "hero_steel",
-   "party": [
-    {
-     "sp": "m088",
+     "sp": "m032",
      "lv": 60,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m073",
-     "lv": 58,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m099",
-     "lv": 58,
+     "sp": "m156",
+     "lv": 60,
      "moves": null,
      "shiny": false,
      "held": null
     }
    ],
-   "floor": 2,
-   "rate": 1086
+   "floor": 10,
+   "rate": 1550
   },
   {
-   "id": "seed_041",
-   "name": "ねっけつユウト",
-   "hero": "hero_dark",
+   "id": "seed_037",
+   "name": "しずかなミオ",
+   "hero": "hero_ghost",
    "party": [
     {
-     "sp": "m253",
+     "sp": "m241",
      "lv": 55,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m078",
+     "sp": "m018",
      "lv": 54,
      "moves": null,
-     "shiny": false,
+     "shiny": true,
      "held": null
     },
     {
-     "sp": "m259",
-     "lv": 57,
+     "sp": "m065",
+     "lv": 56,
      "moves": null,
      "shiny": true,
      "held": null
@@ -43005,117 +42406,27 @@ window.FM_DATA = {
    "rate": 1416
   },
   {
-   "id": "seed_042",
-   "name": "ゆめみるダイスケ",
-   "hero": "hero_steel",
+   "id": "seed_038",
+   "name": "みなとのヨシオ",
+   "hero": "hero_rock",
    "party": [
     {
-     "sp": "m081",
-     "lv": 55,
+     "sp": "m180",
+     "lv": 60,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m027",
-     "lv": 57,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m035",
-     "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 4,
-   "rate": 1184
-  },
-  {
-   "id": "seed_043",
-   "name": "もふもふミオ",
-   "hero": "hero_ghost",
-   "party": [
-    {
-     "sp": "m294",
+     "sp": "m051",
      "lv": 58,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m178",
+     "sp": "m029",
      "lv": 59,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m035",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 16,
-   "rate": 2024
-  },
-  {
-   "id": "seed_044",
-   "name": "てつのアスカ",
-   "hero": "hero_bug",
-   "party": [
-    {
-     "sp": "m154",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m064",
-     "lv": 60,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m099",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 16,
-   "rate": 2024
-  },
-  {
-   "id": "seed_045",
-   "name": "ねっけつホノカ",
-   "hero": "hero_rock",
-   "party": [
-    {
-     "sp": "m145",
-     "lv": 59,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m091",
-     "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m038",
-     "lv": 60,
      "moves": null,
      "shiny": false,
      "held": null
@@ -43125,80 +42436,110 @@ window.FM_DATA = {
    "rate": 1294
   },
   {
-   "id": "seed_046",
-   "name": "やみのレイナ",
-   "hero": "hero_rock",
+   "id": "seed_039",
+   "name": "ほのおのレン",
+   "hero": "hero_flying",
    "party": [
     {
-     "sp": "m069",
-     "lv": 52,
+     "sp": "m073",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m096",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m176",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 9,
+   "rate": 1482
+  },
+  {
+   "id": "seed_040",
+   "name": "はやてのシゲル",
+   "hero": "hero_flying",
+   "party": [
+    {
+     "sp": "m044",
+     "lv": 72,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m001",
+     "lv": 73,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m003",
+     "lv": 70,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 41,
+   "rate": 5162
+  },
+  {
+   "id": "seed_041",
+   "name": "サイコロゲン",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m091",
+     "lv": 50,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m064",
+     "lv": 50,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
      "sp": "m031",
-     "lv": 53,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m247",
-     "lv": 56,
+     "lv": 50,
      "moves": null,
      "shiny": false,
      "held": null
     }
    ],
-   "floor": 2,
-   "rate": 1086
+   "floor": 1,
+   "rate": 1042
   },
   {
-   "id": "seed_047",
-   "name": "ぎんがのチエ",
-   "hero": "hero_ice",
+   "id": "seed_042",
+   "name": "サイコロコハク",
+   "hero": "hero_ghost",
    "party": [
     {
-     "sp": "m298",
-     "lv": 55,
+     "sp": "m053",
+     "lv": 54,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m268",
-     "lv": 58,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m009",
-     "lv": 58,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 12,
-   "rate": 1696
-  },
-  {
-   "id": "seed_048",
-   "name": "ねっけつカスミ",
-   "hero": "hero_electric",
-   "party": [
-    {
-     "sp": "m080",
+     "sp": "m040",
      "lv": 57,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m226",
-     "lv": 58,
      "moves": null,
      "shiny": false,
      "held": null
@@ -43206,6 +42547,186 @@ window.FM_DATA = {
     {
      "sp": "m005",
      "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 8,
+   "rate": 1416
+  },
+  {
+   "id": "seed_043",
+   "name": "こおりのノボル",
+   "hero": "hero_dark",
+   "party": [
+    {
+     "sp": "m172",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m027",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m281",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 5,
+   "rate": 1238
+  },
+  {
+   "id": "seed_044",
+   "name": "あかつきのナナ",
+   "hero": "hero_electric",
+   "party": [
+    {
+     "sp": "m025",
+     "lv": 70,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m284",
+     "lv": 71,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m288",
+     "lv": 69,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 31,
+   "rate": 3682
+  },
+  {
+   "id": "seed_045",
+   "name": "はやてのユウト",
+   "hero": "hero_dragon",
+   "party": [
+    {
+     "sp": "m268",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m060",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m022",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 5,
+   "rate": 1238
+  },
+  {
+   "id": "seed_046",
+   "name": "ほしぞらのマリ",
+   "hero": "hero_normal",
+   "party": [
+    {
+     "sp": "m241",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m284",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m205",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 0,
+   "rate": 1000
+  },
+  {
+   "id": "seed_047",
+   "name": "もりのハルカ",
+   "hero": "hero_ghost",
+   "party": [
+    {
+     "sp": "m027",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m065",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m040",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 6,
+   "rate": 1294
+  },
+  {
+   "id": "seed_048",
+   "name": "ぎんがのスズ",
+   "hero": "hero_water",
+   "party": [
+    {
+     "sp": "m268",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m287",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m066",
+     "lv": 53,
      "moves": null,
      "shiny": false,
      "held": null
@@ -43216,536 +42737,116 @@ window.FM_DATA = {
   },
   {
    "id": "seed_049",
-   "name": "こおりのキョウ",
-   "hero": "hero_ground",
+   "name": "やみのニナ",
+   "hero": "hero_steel",
    "party": [
     {
-     "sp": "m042",
-     "lv": 86,
+     "sp": "m190",
+     "lv": 61,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m022",
-     "lv": 83,
+     "sp": "m071",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m170",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 14,
+   "rate": 1854
+  },
+  {
+   "id": "seed_050",
+   "name": "ゆめみるガクト",
+   "hero": "hero_bug",
+   "party": [
+    {
+     "sp": "m198",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m259",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m072",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 4,
+   "rate": 1184
+  },
+  {
+   "id": "seed_051",
+   "name": "ほしぞらのヒロ",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m232",
+     "lv": 55,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
      "sp": "m194",
-     "lv": 87,
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m178",
+     "lv": 54,
      "moves": null,
      "shiny": false,
      "held": null
     }
    ],
-   "floor": 57,
-   "rate": 8154
-  },
-  {
-   "id": "seed_050",
-   "name": "ぎんがのヒカル",
-   "hero": "hero_bug",
-   "party": [
-    {
-     "sp": "m182",
-     "lv": 65,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m030",
-     "lv": 68,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m289",
-     "lv": 68,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 32,
-   "rate": 3816
-  },
-  {
-   "id": "seed_051",
-   "name": "ぎんがのジン",
-   "hero": "hero_ground",
-   "party": [
-    {
-     "sp": "m039",
-     "lv": 57,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m256",
-     "lv": 55,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m023",
-     "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 4,
-   "rate": 1184
+   "floor": 0,
+   "rate": 1000
   },
   {
    "id": "seed_052",
-   "name": "はやてのエミ",
-   "hero": "hero_rock",
+   "name": "きんいろのリオ",
+   "hero": "hero_poison",
    "party": [
     {
-     "sp": "m192",
-     "lv": 51,
+     "sp": "m211",
+     "lv": 60,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m288",
-     "lv": 50,
+     "sp": "m028",
+     "lv": 57,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m062",
-     "lv": 52,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 0,
-   "rate": 1000
-  },
-  {
-   "id": "seed_053",
-   "name": "サイコロリン",
-   "hero": "hero_water",
-   "party": [
-    {
-     "sp": "m039",
-     "lv": 53,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m172",
+     "sp": "m018",
      "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m050",
-     "lv": 55,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 3,
-   "rate": 1134
-  },
-  {
-   "id": "seed_054",
-   "name": "ほのおのケンジ",
-   "hero": "hero_dragon",
-   "party": [
-    {
-     "sp": "m055",
-     "lv": 55,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m024",
-     "lv": 55,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m130",
-     "lv": 55,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 10,
-   "rate": 1550
-  },
-  {
-   "id": "seed_055",
-   "name": "ゆうしゃマサキ",
-   "hero": "hero_ground",
-   "party": [
-    {
-     "sp": "m287",
-     "lv": 67,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m088",
-     "lv": 70,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m067",
-     "lv": 67,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 30,
-   "rate": 3550
-  },
-  {
-   "id": "seed_056",
-   "name": "もりのフウカ",
-   "hero": "hero_fire",
-   "party": [
-    {
-     "sp": "m042",
-     "lv": 58,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m010",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m136",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 10,
-   "rate": 1550
-  },
-  {
-   "id": "seed_057",
-   "name": "さすらいのツムギ",
-   "hero": "hero_normal",
-   "party": [
-    {
-     "sp": "m049",
-     "lv": 58,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m025",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m188",
-     "lv": 58,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 5,
-   "rate": 1238
-  },
-  {
-   "id": "seed_058",
-   "name": "サイコロハナ",
-   "hero": "hero_electric",
-   "party": [
-    {
-     "sp": "m259",
-     "lv": 51,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m205",
-     "lv": 51,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m085",
-     "lv": 51,
-     "moves": null,
-     "shiny": true,
-     "held": null
-    }
-   ],
-   "floor": 0,
-   "rate": 1000
-  },
-  {
-   "id": "seed_059",
-   "name": "しずかなトオル",
-   "hero": "hero_poison",
-   "party": [
-    {
-     "sp": "m061",
-     "lv": 57,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m007",
-     "lv": 58,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m003",
-     "lv": 57,
-     "moves": null,
-     "shiny": true,
-     "held": null
-    }
-   ],
-   "floor": 4,
-   "rate": 1184
-  },
-  {
-   "id": "seed_060",
-   "name": "みなとのサトシ",
-   "hero": "hero_ice",
-   "party": [
-    {
-     "sp": "m158",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m174",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m223",
-     "lv": 65,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 17,
-   "rate": 2114
-  },
-  {
-   "id": "seed_061",
-   "name": "ゆめみるユキ",
-   "hero": "hero_rock",
-   "party": [
-    {
-     "sp": "m205",
-     "lv": 71,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m214",
-     "lv": 70,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m174",
-     "lv": 68,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 30,
-   "rate": 3550
-  },
-  {
-   "id": "seed_062",
-   "name": "ねっけつエリ",
-   "hero": "hero_bug",
-   "party": [
-    {
-     "sp": "m112",
-     "lv": 82,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m235",
-     "lv": 79,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m070",
-     "lv": 79,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 60,
-   "rate": 8800
-  },
-  {
-   "id": "seed_063",
-   "name": "あかつきのチヒロ",
-   "hero": "hero_bug",
-   "party": [
-    {
-     "sp": "m284",
-     "lv": 72,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m087",
-     "lv": 69,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m042",
-     "lv": 68,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 31,
-   "rate": 3682
-  },
-  {
-   "id": "seed_064",
-   "name": "ゆめみるユウキ",
-   "hero": "hero_psychic",
-   "party": [
-    {
-     "sp": "m081",
-     "lv": 55,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m145",
-     "lv": 57,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m094",
-     "lv": 57,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 9,
-   "rate": 1482
-  },
-  {
-   "id": "seed_065",
-   "name": "かぜのリン",
-   "hero": "hero_fire",
-   "party": [
-    {
-     "sp": "m005",
-     "lv": 66,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m190",
-     "lv": 66,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m168",
-     "lv": 67,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 23,
-   "rate": 2714
-  },
-  {
-   "id": "seed_066",
-   "name": "やみのトオル",
-   "hero": "hero_poison",
-   "party": [
-    {
-     "sp": "m277",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m076",
-     "lv": 58,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m166",
-     "lv": 62,
      "moves": null,
      "shiny": false,
      "held": null
@@ -43755,7 +42856,367 @@ window.FM_DATA = {
    "rate": 1622
   },
   {
-   "id": "seed_067",
+   "id": "seed_053",
+   "name": "あかつきのトワ",
+   "hero": "hero_electric",
+   "party": [
+    {
+     "sp": "m064",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m012",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m031",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 1,
+   "rate": 1042
+  },
+  {
+   "id": "seed_054",
+   "name": "もりのモモ",
+   "hero": "hero_water",
+   "party": [
+    {
+     "sp": "m058",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m026",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m069",
+     "lv": 62,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    }
+   ],
+   "floor": 14,
+   "rate": 1854
+  },
+  {
+   "id": "seed_055",
+   "name": "こおりのダイスケ",
+   "hero": "hero_dragon",
+   "party": [
+    {
+     "sp": "m004",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m010",
+     "lv": 51,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m008",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 1,
+   "rate": 1042
+  },
+  {
+   "id": "seed_056",
+   "name": "もりのナナ",
+   "hero": "hero_water",
+   "party": [
+    {
+     "sp": "m051",
+     "lv": 69,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m058",
+     "lv": 72,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m287",
+     "lv": 71,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 31,
+   "rate": 3682
+  },
+  {
+   "id": "seed_057",
+   "name": "やみのキョウコ",
+   "hero": "hero_ground",
+   "party": [
+    {
+     "sp": "m013",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m050",
+     "lv": 55,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m288",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 9,
+   "rate": 1482
+  },
+  {
+   "id": "seed_058",
+   "name": "もふもふリョウ",
+   "hero": "hero_poison",
+   "party": [
+    {
+     "sp": "m007",
+     "lv": 50,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m003",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m268",
+     "lv": 53,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    }
+   ],
+   "floor": 1,
+   "rate": 1042
+  },
+  {
+   "id": "seed_059",
+   "name": "みなとのサトシ",
+   "hero": "hero_ghost",
+   "party": [
+    {
+     "sp": "m300",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m259",
+     "lv": 66,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m232",
+     "lv": 66,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 17,
+   "rate": 2114
+  },
+  {
+   "id": "seed_060",
+   "name": "もりのノゾミ",
+   "hero": "hero_dark",
+   "party": [
+    {
+     "sp": "m192",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m012",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m035",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 8,
+   "rate": 1416
+  },
+  {
+   "id": "seed_061",
+   "name": "かぜのユウナ",
+   "hero": "hero_water",
+   "party": [
+    {
+     "sp": "m035",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m027",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m048",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 19,
+   "rate": 2302
+  },
+  {
+   "id": "seed_062",
+   "name": "ゆうしゃカイ",
+   "hero": "hero_fighting",
+   "party": [
+    {
+     "sp": "m174",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m096",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m282",
+     "lv": 67,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 20,
+   "rate": 2400
+  },
+  {
+   "id": "seed_063",
+   "name": "サイコロヨシオ",
+   "hero": "hero_fire",
+   "party": [
+    {
+     "sp": "m005",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m281",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m250",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 2,
+   "rate": 1086
+  },
+  {
+   "id": "seed_064",
+   "name": "やみのトオル",
+   "hero": "hero_poison",
+   "party": [
+    {
+     "sp": "m091",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m247",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m044",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 11,
+   "rate": 1622
+  },
+  {
+   "id": "seed_065",
    "name": "ぎんがのフウカ",
    "hero": "hero_electric",
    "party": [
@@ -43785,12 +43246,12 @@ window.FM_DATA = {
    "rate": 1238
   },
   {
-   "id": "seed_068",
+   "id": "seed_066",
    "name": "まよなかのチカ",
    "hero": "hero_rock",
    "party": [
     {
-     "sp": "m162",
+     "sp": "m241",
      "lv": 55,
      "moves": null,
      "shiny": false,
@@ -43815,27 +43276,27 @@ window.FM_DATA = {
    "rate": 1354
   },
   {
-   "id": "seed_069",
+   "id": "seed_067",
    "name": "きんいろのハルカ",
-   "hero": "hero_dark",
+   "hero": "hero_fairy",
    "party": [
     {
      "sp": "m002",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m244",
      "lv": 59,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m286",
+     "sp": "m067",
      "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m214",
+     "lv": 62,
      "moves": null,
      "shiny": false,
      "held": null
@@ -43845,107 +43306,100 @@ window.FM_DATA = {
    "rate": 1696
   },
   {
-   "id": "seed_070",
-   "name": "きんいろのフミヤ",
-   "hero": "hero_flying",
+   "id": "seed_068",
+   "name": "こおりのガクト",
+   "hero": "hero_fighting",
    "party": [
     {
-     "sp": "m232",
-     "lv": 55,
+     "sp": "m009",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m016",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m172",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 10,
+   "rate": 1550
+  },
+  {
+   "id": "seed_069",
+   "name": "こおりのリク",
+   "hero": "hero_ground",
+   "party": [
+    {
+     "sp": "m023",
+     "lv": 53,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m220",
+     "lv": 57,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
      "sp": "m045",
-     "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m229",
-     "lv": 59,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 9,
-   "rate": 1482
-  },
-  {
-   "id": "seed_071",
-   "name": "かぜのアオイ",
-   "hero": "hero_fairy",
-   "party": [
-    {
-     "sp": "m148",
-     "lv": 59,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m012",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m083",
-     "lv": 59,
-     "moves": null,
-     "shiny": true,
-     "held": null
-    }
-   ],
-   "floor": 11,
-   "rate": 1622
-  },
-  {
-   "id": "seed_072",
-   "name": "もりのナナ",
-   "hero": "hero_electric",
-   "party": [
-    {
-     "sp": "m262",
-     "lv": 51,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m071",
-     "lv": 55,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m192",
      "lv": 53,
      "moves": null,
      "shiny": false,
      "held": null
     }
    ],
-   "floor": 1,
-   "rate": 1042
+   "floor": 4,
+   "rate": 1184
   },
   {
-   "id": "seed_073",
-   "name": "ねっけつマリ",
-   "hero": "hero_water",
+   "id": "seed_070",
+   "name": "しずかなヤヨイ",
+   "hero": "hero_bug",
    "party": [
     {
-     "sp": "m091",
-     "lv": 56,
+     "sp": "m192",
+     "lv": 66,
      "moves": null,
      "shiny": false,
      "held": null
     },
+    {
+     "sp": "m030",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m282",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 24,
+   "rate": 2824
+  },
+  {
+   "id": "seed_071",
+   "name": "ほのおのシュン",
+   "hero": "hero_water",
+   "party": [
     {
      "sp": "m170",
      "lv": 57,
@@ -43954,247 +43408,14 @@ window.FM_DATA = {
      "held": null
     },
     {
-     "sp": "m029",
-     "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 1,
-   "rate": 1042
-  },
-  {
-   "id": "seed_074",
-   "name": "てつのテツ",
-   "hero": "hero_poison",
-   "party": [
-    {
-     "sp": "m016",
+     "sp": "m100",
      "lv": 57,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m241",
-     "lv": 53,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m017",
-     "lv": 57,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 0,
-   "rate": 1000
-  },
-  {
-   "id": "seed_075",
-   "name": "やみのマコト",
-   "hero": "hero_flying",
-   "party": [
-    {
-     "sp": "m115",
-     "lv": 76,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m027",
-     "lv": 75,
-     "moves": null,
-     "shiny": true,
-     "held": null
-    },
-    {
-     "sp": "m283",
-     "lv": 73,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 39,
-   "rate": 4842
-  },
-  {
-   "id": "seed_076",
-   "name": "みなとのゲン",
-   "hero": "hero_water",
-   "party": [
-    {
-     "sp": "m190",
-     "lv": 59,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m271",
-     "lv": 57,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m092",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 5,
-   "rate": 1238
-  },
-  {
-   "id": "seed_077",
-   "name": "てつのムサシ",
-   "hero": "hero_ghost",
-   "party": [
-    {
-     "sp": "m217",
-     "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m078",
-     "lv": 57,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m074",
-     "lv": 55,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 8,
-   "rate": 1416
-  },
-  {
-   "id": "seed_078",
-   "name": "ゆうしゃリン",
-   "hero": "hero_poison",
-   "party": [
-    {
-     "sp": "m045",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m156",
-     "lv": 59,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m220",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 13,
-   "rate": 1774
-  },
-  {
-   "id": "seed_079",
-   "name": "ほしぞらのモモ",
-   "hero": "hero_fairy",
-   "party": [
-    {
-     "sp": "m168",
-     "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m037",
-     "lv": 55,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m031",
-     "lv": 54,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 7,
-   "rate": 1354
-  },
-  {
-   "id": "seed_080",
-   "name": "ねっけつカイ",
-   "hero": "hero_rock",
-   "party": [
-    {
-     "sp": "m039",
-     "lv": 73,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m287",
-     "lv": 70,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m238",
-     "lv": 72,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 31,
-   "rate": 3682
-  },
-  {
-   "id": "seed_081",
-   "name": "かぜのレイナ",
-   "hero": "hero_flying",
-   "party": [
-    {
-     "sp": "m077",
-     "lv": 54,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m070",
-     "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m280",
+     "sp": "m268",
      "lv": 57,
      "moves": null,
      "shiny": false,
@@ -44205,417 +43426,117 @@ window.FM_DATA = {
    "rate": 1294
   },
   {
-   "id": "seed_082",
-   "name": "さすらいのマサト",
-   "hero": "hero_normal",
-   "party": [
-    {
-     "sp": "m001",
-     "lv": 73,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m065",
-     "lv": 72,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m298",
-     "lv": 72,
-     "moves": null,
-     "shiny": true,
-     "held": null
-    }
-   ],
-   "floor": 44,
-   "rate": 5664
-  },
-  {
-   "id": "seed_083",
-   "name": "ぎんがのソノコ",
-   "hero": "hero_psychic",
-   "party": [
-    {
-     "sp": "m235",
-     "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m186",
-     "lv": 55,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m121",
-     "lv": 52,
-     "moves": null,
-     "shiny": true,
-     "held": null
-    }
-   ],
-   "floor": 7,
-   "rate": 1354
-  },
-  {
-   "id": "seed_084",
-   "name": "ゆめみるアカネ",
-   "hero": "hero_dark",
-   "party": [
-    {
-     "sp": "m026",
-     "lv": 64,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m145",
-     "lv": 60,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m256",
-     "lv": 64,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 16,
-   "rate": 2024
-  },
-  {
-   "id": "seed_085",
-   "name": "てつのシゲル",
-   "hero": "hero_ice",
-   "party": [
-    {
-     "sp": "m017",
-     "lv": 52,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m186",
-     "lv": 52,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m035",
-     "lv": 53,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 0,
-   "rate": 1000
-  },
-  {
-   "id": "seed_086",
-   "name": "やみのハヤト",
-   "hero": "hero_fairy",
-   "party": [
-    {
-     "sp": "m039",
-     "lv": 54,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m286",
-     "lv": 53,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m053",
-     "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 1,
-   "rate": 1042
-  },
-  {
-   "id": "seed_087",
-   "name": "しずかなキョウコ",
-   "hero": "hero_fairy",
-   "party": [
-    {
-     "sp": "m214",
-     "lv": 79,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m071",
-     "lv": 78,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m259",
-     "lv": 77,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 41,
-   "rate": 5162
-  },
-  {
-   "id": "seed_088",
-   "name": "はやてのマサキ",
-   "hero": "hero_fire",
-   "party": [
-    {
-     "sp": "m211",
-     "lv": 63,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m005",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m297",
-     "lv": 63,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 13,
-   "rate": 1774
-  },
-  {
-   "id": "seed_089",
-   "name": "まよなかのテツ",
-   "hero": "hero_rock",
-   "party": [
-    {
-     "sp": "m235",
-     "lv": 58,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m297",
-     "lv": 56,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m220",
-     "lv": 58,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 13,
-   "rate": 1774
-  },
-  {
-   "id": "seed_090",
-   "name": "きんいろのミソラ",
+   "id": "seed_072",
+   "name": "やみのチカ",
    "hero": "hero_ghost",
    "party": [
     {
-     "sp": "m156",
-     "lv": 57,
+     "sp": "m003",
+     "lv": 58,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m247",
-     "lv": 60,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m015",
-     "lv": 60,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 8,
-   "rate": 1416
-  },
-  {
-   "id": "seed_091",
-   "name": "しずかなサトシ",
-   "hero": "hero_water",
-   "party": [
-    {
-     "sp": "m284",
-     "lv": 60,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m142",
+     "sp": "m253",
      "lv": 59,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m038",
+     "sp": "m280",
      "lv": 61,
      "moves": null,
      "shiny": false,
      "held": null
     }
    ],
-   "floor": 5,
-   "rate": 1238
+   "floor": 4,
+   "rate": 1184
   },
   {
-   "id": "seed_092",
-   "name": "さすらいのノブ",
-   "hero": "hero_fighting",
-   "party": [
-    {
-     "sp": "m050",
-     "lv": 54,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m066",
-     "lv": 51,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m048",
-     "lv": 50,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 1,
-   "rate": 1042
-  },
-  {
-   "id": "seed_093",
-   "name": "しずかなユキ",
+   "id": "seed_073",
+   "name": "もふもふスズ",
    "hero": "hero_steel",
    "party": [
     {
-     "sp": "m145",
-     "lv": 59,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m030",
-     "lv": 58,
-     "moves": null,
-     "shiny": true,
-     "held": null
-    },
-    {
-     "sp": "m059",
-     "lv": 60,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 11,
-   "rate": 1622
-  },
-  {
-   "id": "seed_094",
-   "name": "かぜのヒカリ",
-   "hero": "hero_fighting",
-   "party": [
-    {
-     "sp": "m042",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m196",
-     "lv": 62,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m186",
-     "lv": 59,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    }
-   ],
-   "floor": 15,
-   "rate": 1938
-  },
-  {
-   "id": "seed_095",
-   "name": "きんいろのアキラ",
-   "hero": "hero_flying",
-   "party": [
-    {
-     "sp": "m124",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m145",
-     "lv": 61,
+     "sp": "m068",
+     "lv": 64,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
      "sp": "m182",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m002",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 20,
+   "rate": 2400
+  },
+  {
+   "id": "seed_074",
+   "name": "まよなかのマサキ",
+   "hero": "hero_flying",
+   "party": [
+    {
+     "sp": "m211",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m005",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m051",
+     "lv": 51,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 1,
+   "rate": 1042
+  },
+  {
+   "id": "seed_075",
+   "name": "ほしぞらのリク",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m075",
      "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m284",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m065",
+     "lv": 56,
      "moves": null,
      "shiny": false,
      "held": null
@@ -44625,57 +43546,237 @@ window.FM_DATA = {
    "rate": 1354
   },
   {
-   "id": "seed_096",
-   "name": "ねっけつルナ",
-   "hero": "hero_dark",
+   "id": "seed_076",
+   "name": "こおりのマユ",
+   "hero": "hero_dragon",
    "party": [
     {
-     "sp": "m027",
+     "sp": "m268",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m054",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m176",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 2,
+   "rate": 1086
+  },
+  {
+   "id": "seed_077",
+   "name": "はやてのアヤ",
+   "hero": "hero_electric",
+   "party": [
+    {
+     "sp": "m098",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m238",
+     "lv": 56,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m071",
+     "lv": 53,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 1,
+   "rate": 1042
+  },
+  {
+   "id": "seed_078",
+   "name": "ゆめみるアオイ",
+   "hero": "hero_flying",
+   "party": [
+    {
+     "sp": "m158",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m048",
      "lv": 62,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m277",
-     "lv": 61,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m020",
-     "lv": 63,
+     "sp": "m280",
+     "lv": 64,
      "moves": null,
      "shiny": false,
      "held": null
     }
    ],
-   "floor": 14,
-   "rate": 1854
+   "floor": 12,
+   "rate": 1696
   },
   {
-   "id": "seed_097",
-   "name": "もりのチエ",
-   "hero": "hero_rock",
+   "id": "seed_079",
+   "name": "しずかなメイ",
+   "hero": "hero_ice",
    "party": [
     {
-     "sp": "m284",
+     "sp": "m052",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m054",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m205",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 12,
+   "rate": 1696
+  },
+  {
+   "id": "seed_080",
+   "name": "ほのおのエリ",
+   "hero": "hero_normal",
+   "party": [
+    {
+     "sp": "m298",
+     "lv": 79,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m028",
+     "lv": 77,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m162",
+     "lv": 80,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 42,
+   "rate": 5326
+  },
+  {
+   "id": "seed_081",
+   "name": "みなとのアキラ",
+   "hero": "hero_flying",
+   "party": [
+    {
+     "sp": "m016",
+     "lv": 70,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m011",
+     "lv": 66,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m009",
+     "lv": 69,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 26,
+   "rate": 3054
+  },
+  {
+   "id": "seed_082",
+   "name": "きんいろのカナ",
+   "hero": "hero_electric",
+   "party": [
+    {
+     "sp": "m037",
+     "lv": 69,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m235",
+     "lv": 68,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m182",
+     "lv": 66,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 34,
+   "rate": 4094
+  },
+  {
+   "id": "seed_083",
+   "name": "サイコロリサ",
+   "hero": "hero_fighting",
+   "party": [
+    {
+     "sp": "m047",
+     "lv": 54,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m259",
      "lv": 53,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
-     "sp": "m172",
-     "lv": 51,
-     "moves": null,
-     "shiny": false,
-     "held": null
-    },
-    {
-     "sp": "m010",
-     "lv": 51,
+     "sp": "m160",
+     "lv": 57,
      "moves": null,
      "shiny": false,
      "held": null
@@ -44685,37 +43786,367 @@ window.FM_DATA = {
    "rate": 1134
   },
   {
-   "id": "seed_098",
-   "name": "しずかなキョウ",
+   "id": "seed_084",
+   "name": "かぜのミツル",
+   "hero": "hero_ground",
+   "party": [
+    {
+     "sp": "m022",
+     "lv": 50,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m093",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m198",
+     "lv": 52,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 3,
+   "rate": 1134
+  },
+  {
+   "id": "seed_085",
+   "name": "もりのトモヤ",
+   "hero": "hero_ghost",
+   "party": [
+    {
+     "sp": "m188",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m156",
+     "lv": 58,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m194",
+     "lv": 55,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    }
+   ],
+   "floor": 1,
+   "rate": 1042
+  },
+  {
+   "id": "seed_086",
+   "name": "ぎんがのチエ",
+   "hero": "hero_normal",
+   "party": [
+    {
+     "sp": "m001",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m198",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m256",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 2,
+   "rate": 1086
+  },
+  {
+   "id": "seed_087",
+   "name": "こおりのシゲル",
+   "hero": "hero_fire",
+   "party": [
+    {
+     "sp": "m024",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m265",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m040",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 7,
+   "rate": 1354
+  },
+  {
+   "id": "seed_088",
+   "name": "サイコロフミヤ",
+   "hero": "hero_electric",
+   "party": [
+    {
+     "sp": "m202",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m253",
+     "lv": 56,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m097",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 0,
+   "rate": 1000
+  },
+  {
+   "id": "seed_089",
+   "name": "てつのミキ",
+   "hero": "hero_ice",
+   "party": [
+    {
+     "sp": "m099",
+     "lv": 64,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m200",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m289",
+     "lv": 65,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 20,
+   "rate": 2400
+  },
+  {
+   "id": "seed_090",
+   "name": "はやてのエミ",
+   "hero": "hero_steel",
+   "party": [
+    {
+     "sp": "m211",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m030",
+     "lv": 61,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m051",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 15,
+   "rate": 1938
+  },
+  {
+   "id": "seed_091",
+   "name": "ゆめみるヤヨイ",
+   "hero": "hero_steel",
+   "party": [
+    {
+     "sp": "m223",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m050",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m005",
+     "lv": 63,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 17,
+   "rate": 2114
+  },
+  {
+   "id": "seed_092",
+   "name": "しずかなナギサ",
+   "hero": "hero_dark",
+   "party": [
+    {
+     "sp": "m002",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m065",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m052",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 5,
+   "rate": 1238
+  },
+  {
+   "id": "seed_093",
+   "name": "きんいろのケンジ",
+   "hero": "hero_poison",
+   "party": [
+    {
+     "sp": "m007",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m075",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m014",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 7,
+   "rate": 1354
+  },
+  {
+   "id": "seed_094",
+   "name": "かぜのシズカ",
+   "hero": "hero_poison",
+   "party": [
+    {
+     "sp": "m250",
+     "lv": 62,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m285",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m062",
+     "lv": 60,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 14,
+   "rate": 1854
+  },
+  {
+   "id": "seed_095",
+   "name": "あかつきのフミヤ",
    "hero": "hero_fighting",
    "party": [
     {
      "sp": "m055",
-     "lv": 64,
+     "lv": 56,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
      "sp": "m002",
-     "lv": 66,
+     "lv": 58,
      "moves": null,
      "shiny": false,
      "held": null
     },
     {
      "sp": "m074",
-     "lv": 64,
+     "lv": 56,
      "moves": null,
      "shiny": false,
      "held": null
     }
    ],
-   "floor": 18,
-   "rate": 2206
+   "floor": 2,
+   "rate": 1086
   },
   {
-   "id": "seed_099",
+   "id": "seed_096",
    "name": "ほしぞらのリン",
    "hero": "hero_poison",
    "party": [
@@ -44745,7 +44176,7 @@ window.FM_DATA = {
    "rate": 1000
   },
   {
-   "id": "seed_100",
+   "id": "seed_097",
    "name": "ねっけつトオル",
    "hero": "hero_water",
    "party": [
@@ -44757,7 +44188,7 @@ window.FM_DATA = {
      "held": null
     },
     {
-     "sp": "m093",
+     "sp": "m170",
      "lv": 70,
      "moves": null,
      "shiny": false,
@@ -44773,6 +44204,96 @@ window.FM_DATA = {
    ],
    "floor": 36,
    "rate": 4384
+  },
+  {
+   "id": "seed_098",
+   "name": "あかつきのレイナ",
+   "hero": "hero_flying",
+   "party": [
+    {
+     "sp": "m168",
+     "lv": 55,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m172",
+     "lv": 58,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m244",
+     "lv": 57,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 3,
+   "rate": 1134
+  },
+  {
+   "id": "seed_099",
+   "name": "ねっけつライト",
+   "hero": "hero_ground",
+   "party": [
+    {
+     "sp": "m039",
+     "lv": 59,
+     "moves": null,
+     "shiny": true,
+     "held": null
+    },
+    {
+     "sp": "m093",
+     "lv": 59,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m054",
+     "lv": 62,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 18,
+   "rate": 2206
+  },
+  {
+   "id": "seed_100",
+   "name": "あかつきのアカネ",
+   "hero": "hero_fighting",
+   "party": [
+    {
+     "sp": "m095",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m284",
+     "lv": 67,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    },
+    {
+     "sp": "m211",
+     "lv": 64,
+     "moves": null,
+     "shiny": false,
+     "held": null
+    }
+   ],
+   "floor": 24,
+   "rate": 2824
   }
  ],
  "online": {
@@ -44790,15 +44311,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 1893815833,
-    "image": "img/people/trainer01_face.webp?v=3",
-    "full": "img/people/trainer01_full.webp?v=3",
-    "back": "img/people/trainer01_back.webp?v=3",
-    "walk": "img/people/trainer01_walk.webp?v=3",
+    "seed": 1827535937,
+    "image": "img/people/trainer01_face.webp?v=4",
+    "full": "img/people/trainer01_full.webp?v=4",
+    "back": "img/people/trainer01_back.webp?v=4",
+    "walk": "img/people/trainer01_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer01_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -44811,15 +44334,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 1016992038,
-    "image": "img/people/trainer02_face.webp?v=3",
-    "full": "img/people/trainer02_full.webp?v=3",
-    "back": "img/people/trainer02_back.webp?v=3",
-    "walk": "img/people/trainer02_walk.webp?v=3",
+    "seed": 1944038285,
+    "image": "img/people/trainer02_face.webp?v=4",
+    "full": "img/people/trainer02_full.webp?v=4",
+    "back": "img/people/trainer02_back.webp?v=4",
+    "walk": "img/people/trainer02_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer02_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -44831,15 +44356,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 712443779,
-    "image": "img/people/trainer03_face.webp?v=3",
-    "full": "img/people/trainer03_full.webp?v=3",
-    "back": "img/people/trainer03_back.webp?v=3",
-    "walk": "img/people/trainer03_walk.webp?v=3",
+    "seed": 884893696,
+    "image": "img/people/trainer03_face.webp?v=4",
+    "full": "img/people/trainer03_full.webp?v=4",
+    "back": "img/people/trainer03_back.webp?v=4",
+    "walk": "img/people/trainer03_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer03_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -44850,15 +44377,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 918203169,
-    "image": "img/people/trainer04_face.webp?v=3",
-    "full": "img/people/trainer04_full.webp?v=3",
-    "back": "img/people/trainer04_back.webp?v=3",
-    "walk": "img/people/trainer04_walk.webp?v=3",
+    "seed": 1227937556,
+    "image": "img/people/trainer04_face.webp?v=4",
+    "full": "img/people/trainer04_full.webp?v=4",
+    "back": "img/people/trainer04_back.webp?v=4",
+    "walk": "img/people/trainer04_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer04_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -44869,15 +44398,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 912378141,
-    "image": "img/people/trainer05_face.webp?v=3",
-    "full": "img/people/trainer05_full.webp?v=3",
-    "back": "img/people/trainer05_back.webp?v=3",
-    "walk": "img/people/trainer05_walk.webp?v=3",
+    "seed": 1847947906,
+    "image": "img/people/trainer05_face.webp?v=4",
+    "full": "img/people/trainer05_full.webp?v=4",
+    "back": "img/people/trainer05_back.webp?v=4",
+    "walk": "img/people/trainer05_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer05_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -44890,15 +44421,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 576252768,
-    "image": "img/people/trainer06_face.webp?v=3",
-    "full": "img/people/trainer06_full.webp?v=3",
-    "back": "img/people/trainer06_back.webp?v=3",
-    "walk": "img/people/trainer06_walk.webp?v=3",
+    "seed": 1012402609,
+    "image": "img/people/trainer06_face.webp?v=4",
+    "full": "img/people/trainer06_full.webp?v=4",
+    "back": "img/people/trainer06_back.webp?v=4",
+    "walk": "img/people/trainer06_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer06_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -44909,15 +44442,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 1743354871,
-    "image": "img/people/trainer07_face.webp?v=3",
-    "full": "img/people/trainer07_full.webp?v=3",
-    "back": "img/people/trainer07_back.webp?v=3",
-    "walk": "img/people/trainer07_walk.webp?v=3",
+    "seed": 839965588,
+    "image": "img/people/trainer07_face.webp?v=4",
+    "full": "img/people/trainer07_full.webp?v=4",
+    "back": "img/people/trainer07_back.webp?v=4",
+    "walk": "img/people/trainer07_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer07_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -44928,15 +44463,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 604887944,
-    "image": "img/people/trainer08_face.webp?v=3",
-    "full": "img/people/trainer08_full.webp?v=3",
-    "back": "img/people/trainer08_back.webp?v=3",
-    "walk": "img/people/trainer08_walk.webp?v=3",
+    "seed": 482555333,
+    "image": "img/people/trainer08_face.webp?v=4",
+    "full": "img/people/trainer08_full.webp?v=4",
+    "back": "img/people/trainer08_back.webp?v=4",
+    "walk": "img/people/trainer08_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer08_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -44948,15 +44485,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 604259878,
-    "image": "img/people/trainer09_face.webp?v=3",
-    "full": "img/people/trainer09_full.webp?v=3",
-    "back": "img/people/trainer09_back.webp?v=3",
-    "walk": "img/people/trainer09_walk.webp?v=3",
+    "seed": 1205829888,
+    "image": "img/people/trainer09_face.webp?v=4",
+    "full": "img/people/trainer09_full.webp?v=4",
+    "back": "img/people/trainer09_back.webp?v=4",
+    "walk": "img/people/trainer09_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer09_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -44967,15 +44506,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 1435425929,
-    "image": "img/people/trainer10_face.webp?v=3",
-    "full": "img/people/trainer10_full.webp?v=3",
-    "back": "img/people/trainer10_back.webp?v=3",
-    "walk": "img/people/trainer10_walk.webp?v=3",
+    "seed": 40215137,
+    "image": "img/people/trainer10_face.webp?v=4",
+    "full": "img/people/trainer10_full.webp?v=4",
+    "back": "img/people/trainer10_back.webp?v=4",
+    "walk": "img/people/trainer10_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer10_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -44988,15 +44529,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 1686006258,
-    "image": "img/people/trainer11_face.webp?v=3",
-    "full": "img/people/trainer11_full.webp?v=3",
-    "back": "img/people/trainer11_back.webp?v=3",
-    "walk": "img/people/trainer11_walk.webp?v=3",
+    "seed": 789440859,
+    "image": "img/people/trainer11_face.webp?v=4",
+    "full": "img/people/trainer11_full.webp?v=4",
+    "back": "img/people/trainer11_back.webp?v=4",
+    "walk": "img/people/trainer11_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer11_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45008,15 +44551,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 38963825,
-    "image": "img/people/trainer12_face.webp?v=3",
-    "full": "img/people/trainer12_full.webp?v=3",
-    "back": "img/people/trainer12_back.webp?v=3",
-    "walk": "img/people/trainer12_walk.webp?v=3",
+    "seed": 633013799,
+    "image": "img/people/trainer12_face.webp?v=4",
+    "full": "img/people/trainer12_full.webp?v=4",
+    "back": "img/people/trainer12_back.webp?v=4",
+    "walk": "img/people/trainer12_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer12_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45028,15 +44573,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 1834791394,
-    "image": "img/people/trainer13_face.webp?v=3",
-    "full": "img/people/trainer13_full.webp?v=3",
-    "back": "img/people/trainer13_back.webp?v=3",
-    "walk": "img/people/trainer13_walk.webp?v=3",
+    "seed": 488780452,
+    "image": "img/people/trainer13_face.webp?v=4",
+    "full": "img/people/trainer13_full.webp?v=4",
+    "back": "img/people/trainer13_back.webp?v=4",
+    "walk": "img/people/trainer13_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer13_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45048,15 +44595,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 736088487,
-    "image": "img/people/trainer14_face.webp?v=3",
-    "full": "img/people/trainer14_full.webp?v=3",
-    "back": "img/people/trainer14_back.webp?v=3",
-    "walk": "img/people/trainer14_walk.webp?v=3",
+    "seed": 439762169,
+    "image": "img/people/trainer14_face.webp?v=4",
+    "full": "img/people/trainer14_full.webp?v=4",
+    "back": "img/people/trainer14_back.webp?v=4",
+    "walk": "img/people/trainer14_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer14_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45068,15 +44617,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 2137733035,
-    "image": "img/people/trainer15_face.webp?v=3",
-    "full": "img/people/trainer15_full.webp?v=3",
-    "back": "img/people/trainer15_back.webp?v=3",
-    "walk": "img/people/trainer15_walk.webp?v=3",
+    "seed": 697298402,
+    "image": "img/people/trainer15_face.webp?v=4",
+    "full": "img/people/trainer15_full.webp?v=4",
+    "back": "img/people/trainer15_back.webp?v=4",
+    "walk": "img/people/trainer15_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer15_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45088,15 +44639,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 1658553356,
-    "image": "img/people/trainer16_face.webp?v=3",
-    "full": "img/people/trainer16_full.webp?v=3",
-    "back": "img/people/trainer16_back.webp?v=3",
-    "walk": "img/people/trainer16_walk.webp?v=3",
+    "seed": 1809466603,
+    "image": "img/people/trainer16_face.webp?v=4",
+    "full": "img/people/trainer16_full.webp?v=4",
+    "back": "img/people/trainer16_back.webp?v=4",
+    "walk": "img/people/trainer16_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer16_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45108,15 +44661,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 999465413,
-    "image": "img/people/trainer17_face.webp?v=3",
-    "full": "img/people/trainer17_full.webp?v=3",
-    "back": "img/people/trainer17_back.webp?v=3",
-    "walk": "img/people/trainer17_walk.webp?v=3",
+    "seed": 278095767,
+    "image": "img/people/trainer17_face.webp?v=4",
+    "full": "img/people/trainer17_full.webp?v=4",
+    "back": "img/people/trainer17_back.webp?v=4",
+    "walk": "img/people/trainer17_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer17_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45128,15 +44683,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 1028941563,
-    "image": "img/people/trainer18_face.webp?v=3",
-    "full": "img/people/trainer18_full.webp?v=3",
-    "back": "img/people/trainer18_back.webp?v=3",
-    "walk": "img/people/trainer18_walk.webp?v=3",
+    "seed": 968471374,
+    "image": "img/people/trainer18_face.webp?v=4",
+    "full": "img/people/trainer18_full.webp?v=4",
+    "back": "img/people/trainer18_back.webp?v=4",
+    "walk": "img/people/trainer18_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer18_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45148,15 +44705,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 199798427,
-    "image": "img/people/trainer19_face.webp?v=3",
-    "full": "img/people/trainer19_full.webp?v=3",
-    "back": "img/people/trainer19_back.webp?v=3",
-    "walk": "img/people/trainer19_walk.webp?v=3",
+    "seed": 1400285148,
+    "image": "img/people/trainer19_face.webp?v=4",
+    "full": "img/people/trainer19_full.webp?v=4",
+    "back": "img/people/trainer19_back.webp?v=4",
+    "walk": "img/people/trainer19_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer19_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45168,15 +44727,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 1939471238,
-    "image": "img/people/trainer20_face.webp?v=3",
-    "full": "img/people/trainer20_full.webp?v=3",
-    "back": "img/people/trainer20_back.webp?v=3",
-    "walk": "img/people/trainer20_walk.webp?v=3",
+    "seed": 778313716,
+    "image": "img/people/trainer20_face.webp?v=4",
+    "full": "img/people/trainer20_full.webp?v=4",
+    "back": "img/people/trainer20_back.webp?v=4",
+    "walk": "img/people/trainer20_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer20_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45188,15 +44749,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 2118040660,
-    "image": "img/people/trainer21_face.webp?v=3",
-    "full": "img/people/trainer21_full.webp?v=3",
-    "back": "img/people/trainer21_back.webp?v=3",
-    "walk": "img/people/trainer21_walk.webp?v=3",
+    "seed": 182118712,
+    "image": "img/people/trainer21_face.webp?v=4",
+    "full": "img/people/trainer21_full.webp?v=4",
+    "back": "img/people/trainer21_back.webp?v=4",
+    "walk": "img/people/trainer21_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer21_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45208,15 +44771,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 63783145,
-    "image": "img/people/trainer22_face.webp?v=3",
-    "full": "img/people/trainer22_full.webp?v=3",
-    "back": "img/people/trainer22_back.webp?v=3",
-    "walk": "img/people/trainer22_walk.webp?v=3",
+    "seed": 1409720275,
+    "image": "img/people/trainer22_face.webp?v=4",
+    "full": "img/people/trainer22_full.webp?v=4",
+    "back": "img/people/trainer22_back.webp?v=4",
+    "walk": "img/people/trainer22_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer22_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45228,15 +44793,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 77718221,
-    "image": "img/people/trainer23_face.webp?v=3",
-    "full": "img/people/trainer23_full.webp?v=3",
-    "back": "img/people/trainer23_back.webp?v=3",
-    "walk": "img/people/trainer23_walk.webp?v=3",
+    "seed": 638790994,
+    "image": "img/people/trainer23_face.webp?v=4",
+    "full": "img/people/trainer23_full.webp?v=4",
+    "back": "img/people/trainer23_back.webp?v=4",
+    "walk": "img/people/trainer23_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer23_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -45249,15 +44816,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 1232861397,
-    "image": "img/people/trainer24_face.webp?v=3",
-    "full": "img/people/trainer24_full.webp?v=3",
-    "back": "img/people/trainer24_back.webp?v=3",
-    "walk": "img/people/trainer24_walk.webp?v=3",
+    "seed": 828408541,
+    "image": "img/people/trainer24_face.webp?v=4",
+    "full": "img/people/trainer24_full.webp?v=4",
+    "back": "img/people/trainer24_back.webp?v=4",
+    "walk": "img/people/trainer24_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer24_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45269,15 +44838,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 900633917,
-    "image": "img/people/trainer25_face.webp?v=3",
-    "full": "img/people/trainer25_full.webp?v=3",
-    "back": "img/people/trainer25_back.webp?v=3",
-    "walk": "img/people/trainer25_walk.webp?v=3",
+    "seed": 1860490476,
+    "image": "img/people/trainer25_face.webp?v=4",
+    "full": "img/people/trainer25_full.webp?v=4",
+    "back": "img/people/trainer25_back.webp?v=4",
+    "walk": "img/people/trainer25_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer25_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45289,15 +44860,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 1042875516,
-    "image": "img/people/trainer26_face.webp?v=3",
-    "full": "img/people/trainer26_full.webp?v=3",
-    "back": "img/people/trainer26_back.webp?v=3",
-    "walk": "img/people/trainer26_walk.webp?v=3",
+    "seed": 1179002529,
+    "image": "img/people/trainer26_face.webp?v=4",
+    "full": "img/people/trainer26_full.webp?v=4",
+    "back": "img/people/trainer26_back.webp?v=4",
+    "walk": "img/people/trainer26_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer26_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -45309,15 +44882,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 1393657986,
-    "image": "img/people/trainer27_face.webp?v=3",
-    "full": "img/people/trainer27_full.webp?v=3",
-    "back": "img/people/trainer27_back.webp?v=3",
-    "walk": "img/people/trainer27_walk.webp?v=3",
+    "seed": 577328029,
+    "image": "img/people/trainer27_face.webp?v=4",
+    "full": "img/people/trainer27_full.webp?v=4",
+    "back": "img/people/trainer27_back.webp?v=4",
+    "walk": "img/people/trainer27_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer27_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -45329,15 +44904,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 1433913838,
-    "image": "img/people/trainer28_face.webp?v=3",
-    "full": "img/people/trainer28_full.webp?v=3",
-    "back": "img/people/trainer28_back.webp?v=3",
-    "walk": "img/people/trainer28_walk.webp?v=3",
+    "seed": 1403465483,
+    "image": "img/people/trainer28_face.webp?v=4",
+    "full": "img/people/trainer28_full.webp?v=4",
+    "back": "img/people/trainer28_back.webp?v=4",
+    "walk": "img/people/trainer28_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer28_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45349,15 +44926,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 1059401037,
-    "image": "img/people/trainer29_face.webp?v=3",
-    "full": "img/people/trainer29_full.webp?v=3",
-    "back": "img/people/trainer29_back.webp?v=3",
-    "walk": "img/people/trainer29_walk.webp?v=3",
+    "seed": 253530707,
+    "image": "img/people/trainer29_face.webp?v=4",
+    "full": "img/people/trainer29_full.webp?v=4",
+    "back": "img/people/trainer29_back.webp?v=4",
+    "walk": "img/people/trainer29_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer29_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45368,15 +44947,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 1583111970,
-    "image": "img/people/trainer30_face.webp?v=3",
-    "full": "img/people/trainer30_full.webp?v=3",
-    "back": "img/people/trainer30_back.webp?v=3",
-    "walk": "img/people/trainer30_walk.webp?v=3",
+    "seed": 1864115115,
+    "image": "img/people/trainer30_face.webp?v=4",
+    "full": "img/people/trainer30_full.webp?v=4",
+    "back": "img/people/trainer30_back.webp?v=4",
+    "walk": "img/people/trainer30_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer30_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -45389,15 +44970,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 1497068326,
-    "image": "img/people/trainer31_face.webp?v=3",
-    "full": "img/people/trainer31_full.webp?v=3",
-    "back": "img/people/trainer31_back.webp?v=3",
-    "walk": "img/people/trainer31_walk.webp?v=3",
+    "seed": 2003129206,
+    "image": "img/people/trainer31_face.webp?v=4",
+    "full": "img/people/trainer31_full.webp?v=4",
+    "back": "img/people/trainer31_back.webp?v=4",
+    "walk": "img/people/trainer31_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer31_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45409,15 +44992,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 184766246,
-    "image": "img/people/trainer32_face.webp?v=3",
-    "full": "img/people/trainer32_full.webp?v=3",
-    "back": "img/people/trainer32_back.webp?v=3",
-    "walk": "img/people/trainer32_walk.webp?v=3",
+    "seed": 1821201375,
+    "image": "img/people/trainer32_face.webp?v=4",
+    "full": "img/people/trainer32_full.webp?v=4",
+    "back": "img/people/trainer32_back.webp?v=4",
+    "walk": "img/people/trainer32_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer32_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -45430,15 +45015,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 383253084,
-    "image": "img/people/trainer33_face.webp?v=3",
-    "full": "img/people/trainer33_full.webp?v=3",
-    "back": "img/people/trainer33_back.webp?v=3",
-    "walk": "img/people/trainer33_walk.webp?v=3",
+    "seed": 710432011,
+    "image": "img/people/trainer33_face.webp?v=4",
+    "full": "img/people/trainer33_full.webp?v=4",
+    "back": "img/people/trainer33_back.webp?v=4",
+    "walk": "img/people/trainer33_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer33_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45451,15 +45038,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 14409338,
-    "image": "img/people/trainer34_face.webp?v=3",
-    "full": "img/people/trainer34_full.webp?v=3",
-    "back": "img/people/trainer34_back.webp?v=3",
-    "walk": "img/people/trainer34_walk.webp?v=3",
+    "seed": 500365504,
+    "image": "img/people/trainer34_face.webp?v=4",
+    "full": "img/people/trainer34_full.webp?v=4",
+    "back": "img/people/trainer34_back.webp?v=4",
+    "walk": "img/people/trainer34_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer34_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -45471,15 +45060,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 1910840701,
-    "image": "img/people/trainer35_face.webp?v=3",
-    "full": "img/people/trainer35_full.webp?v=3",
-    "back": "img/people/trainer35_back.webp?v=3",
-    "walk": "img/people/trainer35_walk.webp?v=3",
+    "seed": 2017298801,
+    "image": "img/people/trainer35_face.webp?v=4",
+    "full": "img/people/trainer35_full.webp?v=4",
+    "back": "img/people/trainer35_back.webp?v=4",
+    "walk": "img/people/trainer35_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer35_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45491,15 +45082,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 1942759911,
-    "image": "img/people/trainer36_face.webp?v=3",
-    "full": "img/people/trainer36_full.webp?v=3",
-    "back": "img/people/trainer36_back.webp?v=3",
-    "walk": "img/people/trainer36_walk.webp?v=3",
+    "seed": 1094820865,
+    "image": "img/people/trainer36_face.webp?v=4",
+    "full": "img/people/trainer36_full.webp?v=4",
+    "back": "img/people/trainer36_back.webp?v=4",
+    "walk": "img/people/trainer36_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer36_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45511,15 +45104,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 600554562,
-    "image": "img/people/trainer37_face.webp?v=3",
-    "full": "img/people/trainer37_full.webp?v=3",
-    "back": "img/people/trainer37_back.webp?v=3",
-    "walk": "img/people/trainer37_walk.webp?v=3",
+    "seed": 223202640,
+    "image": "img/people/trainer37_face.webp?v=4",
+    "full": "img/people/trainer37_full.webp?v=4",
+    "back": "img/people/trainer37_back.webp?v=4",
+    "walk": "img/people/trainer37_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer37_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -45532,15 +45127,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 1626075416,
-    "image": "img/people/trainer38_face.webp?v=3",
-    "full": "img/people/trainer38_full.webp?v=3",
-    "back": "img/people/trainer38_back.webp?v=3",
-    "walk": "img/people/trainer38_walk.webp?v=3",
+    "seed": 1374139805,
+    "image": "img/people/trainer38_face.webp?v=4",
+    "full": "img/people/trainer38_full.webp?v=4",
+    "back": "img/people/trainer38_back.webp?v=4",
+    "walk": "img/people/trainer38_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer38_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45552,15 +45149,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 232337811,
-    "image": "img/people/trainer39_face.webp?v=3",
-    "full": "img/people/trainer39_full.webp?v=3",
-    "back": "img/people/trainer39_back.webp?v=3",
-    "walk": "img/people/trainer39_walk.webp?v=3",
+    "seed": 81126766,
+    "image": "img/people/trainer39_face.webp?v=4",
+    "full": "img/people/trainer39_full.webp?v=4",
+    "back": "img/people/trainer39_back.webp?v=4",
+    "walk": "img/people/trainer39_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer39_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45572,15 +45171,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 746984868,
-    "image": "img/people/trainer40_face.webp?v=3",
-    "full": "img/people/trainer40_full.webp?v=3",
-    "back": "img/people/trainer40_back.webp?v=3",
-    "walk": "img/people/trainer40_walk.webp?v=3",
+    "seed": 767544671,
+    "image": "img/people/trainer40_face.webp?v=4",
+    "full": "img/people/trainer40_full.webp?v=4",
+    "back": "img/people/trainer40_back.webp?v=4",
+    "walk": "img/people/trainer40_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer40_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45592,15 +45193,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 509132338,
-    "image": "img/people/trainer41_face.webp?v=3",
-    "full": "img/people/trainer41_full.webp?v=3",
-    "back": "img/people/trainer41_back.webp?v=3",
-    "walk": "img/people/trainer41_walk.webp?v=3",
+    "seed": 1164370779,
+    "image": "img/people/trainer41_face.webp?v=4",
+    "full": "img/people/trainer41_full.webp?v=4",
+    "back": "img/people/trainer41_back.webp?v=4",
+    "walk": "img/people/trainer41_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer41_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45613,15 +45216,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 484347118,
-    "image": "img/people/trainer42_face.webp?v=3",
-    "full": "img/people/trainer42_full.webp?v=3",
-    "back": "img/people/trainer42_back.webp?v=3",
-    "walk": "img/people/trainer42_walk.webp?v=3",
+    "seed": 1310563093,
+    "image": "img/people/trainer42_face.webp?v=4",
+    "full": "img/people/trainer42_full.webp?v=4",
+    "back": "img/people/trainer42_back.webp?v=4",
+    "walk": "img/people/trainer42_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer42_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45633,15 +45238,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 416804811,
-    "image": "img/people/trainer43_face.webp?v=3",
-    "full": "img/people/trainer43_full.webp?v=3",
-    "back": "img/people/trainer43_back.webp?v=3",
-    "walk": "img/people/trainer43_walk.webp?v=3",
+    "seed": 2086919409,
+    "image": "img/people/trainer43_face.webp?v=4",
+    "full": "img/people/trainer43_full.webp?v=4",
+    "back": "img/people/trainer43_back.webp?v=4",
+    "walk": "img/people/trainer43_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer43_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45653,15 +45260,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 1712393636,
-    "image": "img/people/trainer44_face.webp?v=3",
-    "full": "img/people/trainer44_full.webp?v=3",
-    "back": "img/people/trainer44_back.webp?v=3",
-    "walk": "img/people/trainer44_walk.webp?v=3",
+    "seed": 1072578091,
+    "image": "img/people/trainer44_face.webp?v=4",
+    "full": "img/people/trainer44_full.webp?v=4",
+    "back": "img/people/trainer44_back.webp?v=4",
+    "walk": "img/people/trainer44_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer44_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -45673,15 +45282,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 1082986246,
-    "image": "img/people/trainer45_face.webp?v=3",
-    "full": "img/people/trainer45_full.webp?v=3",
-    "back": "img/people/trainer45_back.webp?v=3",
-    "walk": "img/people/trainer45_walk.webp?v=3",
+    "seed": 1673123226,
+    "image": "img/people/trainer45_face.webp?v=4",
+    "full": "img/people/trainer45_full.webp?v=4",
+    "back": "img/people/trainer45_back.webp?v=4",
+    "walk": "img/people/trainer45_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer45_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45693,15 +45304,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 1526770308,
-    "image": "img/people/trainer46_face.webp?v=3",
-    "full": "img/people/trainer46_full.webp?v=3",
-    "back": "img/people/trainer46_back.webp?v=3",
-    "walk": "img/people/trainer46_walk.webp?v=3",
+    "seed": 1214486680,
+    "image": "img/people/trainer46_face.webp?v=4",
+    "full": "img/people/trainer46_full.webp?v=4",
+    "back": "img/people/trainer46_back.webp?v=4",
+    "walk": "img/people/trainer46_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer46_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45713,15 +45326,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 393327573,
-    "image": "img/people/trainer47_face.webp?v=3",
-    "full": "img/people/trainer47_full.webp?v=3",
-    "back": "img/people/trainer47_back.webp?v=3",
-    "walk": "img/people/trainer47_walk.webp?v=3",
+    "seed": 650598291,
+    "image": "img/people/trainer47_face.webp?v=4",
+    "full": "img/people/trainer47_full.webp?v=4",
+    "back": "img/people/trainer47_back.webp?v=4",
+    "walk": "img/people/trainer47_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer47_foe.webp?v=4",
+    "foeFlip": true
    }
   },
   {
@@ -45734,15 +45349,17 @@ window.FM_DATA = {
    ],
    "gender": "f",
    "portrait": {
-    "seed": 1367174922,
-    "image": "img/people/trainer48_face.webp?v=3",
-    "full": "img/people/trainer48_full.webp?v=3",
-    "back": "img/people/trainer48_back.webp?v=3",
-    "walk": "img/people/trainer48_walk.webp?v=3",
+    "seed": 140780443,
+    "image": "img/people/trainer48_face.webp?v=4",
+    "full": "img/people/trainer48_full.webp?v=4",
+    "back": "img/people/trainer48_back.webp?v=4",
+    "walk": "img/people/trainer48_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer48_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45754,15 +45371,17 @@ window.FM_DATA = {
    ],
    "gender": "m",
    "portrait": {
-    "seed": 1600527808,
-    "image": "img/people/trainer49_face.webp?v=3",
-    "full": "img/people/trainer49_full.webp?v=3",
-    "back": "img/people/trainer49_back.webp?v=3",
-    "walk": "img/people/trainer49_walk.webp?v=3",
+    "seed": 366419364,
+    "image": "img/people/trainer49_face.webp?v=4",
+    "full": "img/people/trainer49_full.webp?v=4",
+    "back": "img/people/trainer49_back.webp?v=4",
+    "walk": "img/people/trainer49_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer49_foe.webp?v=4",
+    "foeFlip": false
    }
   },
   {
@@ -45771,15 +45390,17 @@ window.FM_DATA = {
    "types": [],
    "gender": "f",
    "portrait": {
-    "seed": 2113946436,
-    "image": "img/people/trainer50_face.webp?v=3",
-    "full": "img/people/trainer50_full.webp?v=3",
-    "back": "img/people/trainer50_back.webp?v=3",
-    "walk": "img/people/trainer50_walk.webp?v=3",
+    "seed": 2097835744,
+    "image": "img/people/trainer50_face.webp?v=4",
+    "full": "img/people/trainer50_full.webp?v=4",
+    "back": "img/people/trainer50_back.webp?v=4",
+    "walk": "img/people/trainer50_walk.webp?v=4",
     "walkCell": [
      64,
      88
-    ]
+    ],
+    "foe": "img/people/trainer50_foe.webp?v=4",
+    "foeFlip": false
    }
   }
  ],

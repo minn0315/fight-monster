@@ -15,7 +15,7 @@ const Events = {
   list: [
     { id: 'shrine', w: 12, async run() {
       const run = Game.run;
-      const v = await Events.scene('ダイスの ほこら', 'ふるびた ほこらに おおきな サイコロが まつられている。「ふって みよ」と かかれている…', [{ label: 'サイコロを ふる', value: 1 }, { label: 'たちさる', value: 0, cls: 'cancel' }]);
+      const v = await Events.scene('ダイスの ほこら', 'ふるびた ほこらに おおきな サイコロが まつられている 「ふって みよ」と かかれている…', [{ label: 'サイコロを ふる', value: 1 }, { label: 'たちさる', value: 0, cls: 'cancel' }]);
       if (!v) return true;
       const die = UI.dieFace(1, 'bigdie rolling');
       const m = UI.modal(h('div', { class: 'shrine' }, die), { title: 'コロコロ…' });
@@ -26,13 +26,13 @@ const Events = {
       if (n === 1) { const lost = Math.floor(run.money * .15); run.money -= lost; await Game.say([`1の目… ばちが あたった！ ¥${lost} を おとしてしまった…`]); }
       else if (n === 2) { const p = U.pick(run.party.filter(p => p.hp > 0)); if (p) { p.hp = Math.max(1, Math.floor(p.hp * .6)); } await Game.say(['2の目… いしが おちてきた！ ファイモンが すこし けがを した…']); }
       else if (n <= 4) { const it = U.weighted(DB.data.items.filter(i => i.shop && i.rarity <= 2), x => 1); Game.giveItem(it.id); Sound.se('catch'); await Game.say([`${n}の目！ ほこらから ${it.name}が でてきた！`]); }
-      else if (n === 5) { const it = Events.rareItem(4); Game.giveItem(it.id); Sound.se('catch'); await Game.say([`5の目！ ほこらが ひかり、${it.name}を さずかった！`]); }
-      else { Game.giveItem('candy'); run.party.forEach(p => { p.hp = Eng.maxHp(p); p.status = null; }); Sound.se('fanfare'); await Game.say(['6の目！ だいきち！ ファイモンが ぜんかいふくし、' + DB.item('candy').name + 'を さずかった！']); }
+      else if (n === 5) { const it = Events.rareItem(4); Game.giveItem(it.id); Sound.se('catch'); await Game.say([`5の目！ ほこらが ひかり ${it.name}を さずかった！`]); }
+      else { Game.giveItem('candy'); run.party.forEach(p => { p.hp = Eng.maxHp(p); p.status = null; }); Sound.se('fanfare'); await Game.say(['6の目！ だいきち！ ファイモンが ぜんかいふくし ' + DB.item('candy').name + 'を さずかった！']); }
       return true;
     } },
     { id: 'berry', w: 10, async run() {
       const run = Game.run;
-      const v = await Events.scene('きのみの なる木', 'あまい においの する きのみが たくさん なっている。', [{ label: 'みんなで たべる（HP 35%かいふく）', value: 'eat' }, { label: `もちかえる（${DB.item('potion2').name} を てにいれる）`, value: 'take' }]);
+      const v = await Events.scene('きのみの なる木', 'あまい においの する きのみが たくさん なっている', [{ label: 'みんなで たべる（HP 35%かいふく）', value: 'eat' }, { label: `もちかえる（${DB.item('potion2').name} を てにいれる）`, value: 'take' }]);
       if (v === 'eat') { run.party.forEach(p => { if (p.hp > 0) p.hp = Math.min(Eng.maxHp(p), p.hp + Math.floor(Eng.maxHp(p) * .35)); }); Sound.se('heal'); await Game.say(['ファイモンたちは おいしそうに きのみを たべた！']); }
       else if (v === 'take') { Game.giveItem('potion2'); await Game.say([`${DB.item('potion2').name}を てにいれた！`]); }
       return true;
@@ -42,7 +42,7 @@ const Events = {
       const mon = Eng.pickWild(run.stage, prog, { rareBoost: .6 }); mon.lv = Math.max(2, mon.lv - 1); mon.hp = Eng.maxHp(mon);
       const sp = DB.mon(mon.sp);
       UI.setScreen(h('div', { class: 'eventscr' }, UI.monImg(mon, 140, 'bob'), h('h2', null, 'まいごの ファイモン')), 'scr-event');
-      const v = await UI.choose(`まいごの ${sp.name}（Lv${mon.lv}）が さみしそうに こちらを みている。なかまに する？`, [{ label: 'なかまに する', value: 1 }, { label: 'くわしく みる', value: 2 }, { label: 'そっと しておく', value: 0, cls: 'cancel' }], { cls: 'wide' });
+      const v = await UI.choose(`まいごの ${sp.name}（Lv${mon.lv}）が さみしそうに こちらを みている なかまに する？`, [{ label: 'なかまに する', value: 1 }, { label: 'くわしく みる', value: 2 }, { label: 'そっと しておく', value: 0, cls: 'cancel' }], { cls: 'wide' });
       if (v === 2) { await new Promise(r => { const m = Screens.monDetailPopup(mon); m.onclose = r; }); return Events.list.find(e => e.id === 'lostjoin').run(mon); }
       if (v === 1) { run.stats.caught++; await Game.addMon(mon); }
       return true;
@@ -63,7 +63,7 @@ const Events = {
       return true;
     } },
     { id: 'stone', w: 8, async run() {
-      const v = await Events.scene('わざの せきひ', 'いにしえの わざが きざまれた せきひだ。ファイモンが きょうみ しんしんに みている。', [{ label: 'ファイモンに みせる', value: 1 }, { label: 'たちさる', value: 0, cls: 'cancel' }]);
+      const v = await Events.scene('わざの せきひ', 'いにしえの わざが きざまれた せきひだ ファイモンが きょうみ しんしんに みている', [{ label: 'ファイモンに みせる', value: 1 }, { label: 'たちさる', value: 0, cls: 'cancel' }]);
       if (!v) return true;
       const p = await Events.pickMon('だれに みせる？');
       if (!p) return true;
@@ -75,7 +75,7 @@ const Events = {
       const run = Game.run;
       const it = Events.rareItem(run.stage + 2); const price = Math.round(it.price * .5 / 10) * 10;
       const box = 300 * run.stage;
-      const v = await Events.scene('あやしい しょうにん', `「ひっひっひ… ${it.name}を ¥${price}で ゆずって やろう。それとも ¥${box}の ミステリーボックスは どうだい？」`,
+      const v = await Events.scene('あやしい しょうにん', `「ひっひっひ… ${it.name}を ¥${price}で ゆずって やろう それとも ¥${box}の ミステリーボックスは どうだい？」`,
         [{ label: `${it.name}を かう（¥${price}）`, desc: it.desc, value: 'item', disabled: run.money < price }, { label: `ミステリーボックス（¥${box}）`, value: 'box', disabled: run.money < box }, { label: 'ことわる', value: 0, cls: 'cancel' }]);
       if (v === 'item') { run.money -= price; Game.giveItem(it.id); Sound.se('buy'); await Game.say([`${it.name}を てにいれた！`]); }
       if (v === 'box') {
@@ -99,7 +99,7 @@ const Events = {
     } },
     { id: 'fileus', w: 5, async run() {
       const run = Game.run; const cost = 400 * run.stage;
-      const v = await Events.scene('ファイルスの けんきゅうしゃ', `「ファイルスは けいけんちを 1.2ばいに する ふしぎな ウイルスなのです。¥${cost}で ワクチン… いえ、かんせん させて あげましょう！」`, [{ label: `おねがいする（¥${cost}）`, value: 1, disabled: run.money < cost || !run.party.some(p => !p.fileus) }, { label: 'ことわる', value: 0, cls: 'cancel' }]);
+      const v = await Events.scene('ファイルスの けんきゅうしゃ', `「ファイルスは けいけんちを 1.2ばいに する ふしぎな ウイルスなのです ¥${cost}で ワクチン… いえ かんせん させて あげましょう！」`, [{ label: `おねがいする（¥${cost}）`, value: 1, disabled: run.money < cost || !run.party.some(p => !p.fileus) }, { label: 'ことわる', value: 0, cls: 'cancel' }]);
       if (!v) return true;
       const p = await Events.pickMon('だれに？', p => !p.fileus);
       if (!p) return true;
@@ -118,7 +118,7 @@ const Events = {
         const pool = sp.learnset.filter(x => !p.moves.includes(x)).map(x => DB.move(x));
         const mv = pool.length ? U.weighted(pool, x => Eng.learnWeight(x.tier, p.lv)) : DB.move(U.pick(sp.learnset));
         p.moves[i] = mv.id; Sound.se('levelup');
-        await Game.say([`せいこう！ スロット${i + 1}の ミスが きえ、${mv.name}に なった！`]);
+        await Game.say([`せいこう！ スロット${i + 1}の ミスが きえ ${mv.name}に なった！`]);
       } else {
         const idx = p.moves.map((id, i) => id !== 'miss' ? i : -1).filter(i => i >= 0);
         if (idx.length > 1) { const i = U.pick(idx); p.moves[i] = 'miss'; }

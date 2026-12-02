@@ -276,7 +276,7 @@ const Battle = (() => {
     await msg(`${extraLabel || ''}${nameOf(b)}の ${mv.name}！`, 380);
     const fxName = mv.fx || 'hit';
     const fxColor = DB.type(mv.type).color;
-    const fxPlay = (targets, name = fxName, quick) => FX.play(name, b.img, targets.map(t => t.img), { color: fxColor, roll: n, spec: quick ? null : mv.fxs, moveName: mv.name, side: b.side });
+    const fxPlay = (targets, name = fxName, quick) => FX.play(name, b.img, targets.map(t => t.img), { color: fxColor, roll: n, spec: quick ? null : mv.fxs, moveName: mv.name, side: b.side, type: mv.type, kind: mv.kind, tier: mv.tier });
     if (mv.kind === 'attack') {
       let targets = pickTargets(b, mv.target, foeSide);
       if (!targets.length) return;
@@ -368,7 +368,7 @@ const Battle = (() => {
         applyStartStages(nb, 1);
         S.slots[1][t.slot] = nb;
         const el = slotEl(nb);
-        el.classList.add('enter');
+        el.classList.add('enter'); setTimeout(() => el.classList.remove('enter'), 600);
         t.el.replaceWith(el);
         refreshBench();
         await msg(`${S.trainer.name}は ${DB.mon(mon.sp).name}を くりだした！`, 600);
@@ -411,8 +411,24 @@ const Battle = (() => {
       let hp = Eng.sumEff(sideEff(side), 'turnHeal', 'pct', 0, 'add') + (he.turnHeal || 0);
       if (hp > 0 && b.hp < b.maxHp) await heal(b, Math.max(1, Math.floor(b.maxHp * hp)));
     }
+    // 長期戦：10ターン目から毎ターン 全員が最大HPの10%（以後1ターンごとに+5%）のダメージ
+    if (S.turn >= 10) {
+      const pct = .10 + .05 * (S.turn - 10);
+      Sound.se('weak');
+      await msg(`ながびく たたかいで みんな つかれている！（HP -${Math.round(pct * 100)}%）`, 600);
+      const hitList = [];
+      for (const side of [0, 1]) for (const b of field(side)) {
+        if (!alive(b)) continue;
+        hitList.push(b);
+        const d = Math.max(1, Math.floor(b.maxHp * pct));
+        b.hp = Math.max(0, b.hp - d); syncHp(b); refresh(b); popup(b, String(d), 'st'); anim(b.img, 'hit', 300);
+      }
+      await UI.bsleep(350);
+      for (const b of hitList) if (b.hp <= 0) await faint(b);
+    }
     S.turn++;
     S.turnEl.textContent = `ターン ${S.turn}`;
+    S.turnEl.classList.toggle('late', S.turn >= 10);
     S.turnEl.classList.remove('bump'); void S.turnEl.offsetWidth; S.turnEl.classList.add('bump');
   }
 
@@ -648,8 +664,12 @@ const Battle = (() => {
       hpMult: cfg.hpMult || 1, slots: [[null, null, null], [null, null, null]], bench: [], enemyAll: cfg.enemies.slice(),
       rerollLeft: Eng.sumEff(Eng.effList(hero), 'reroll', 'n', 0, 'add'), chooseLeft: Eng.sumEff(Eng.effList(hero), 'chooseDice', 'n', 0, 'add'),
       itemChoose: false, itemReroll: false,
-      eBag: cfg.trainer ? (cfg.trainer.bag || Eng.genTrainerBag(cfg.trainer, cfg.bagRank || (cfg.kind === 'boss' ? (cfg.bossKind || 'gym') : 'common'), run.stage)) : {},
+      eBag: cfg.resume && cfg.resume.eBag ? cfg.resume.eBag : cfg.noItems ? {} : cfg.trainer ? (cfg.trainer.bag || Eng.genTrainerBag(cfg.trainer, cfg.bagRank || (cfg.kind === 'boss' ? (cfg.bossKind || 'gym') : 'common'), run.stage)) : {},
     };
+    if (cfg.resume) {
+      S.turn = cfg.resume.turn || 1; S.defeated = cfg.resume.defeated || []; S.caught = cfg.resume.caught || [];
+      S.enemyAll = cfg.enemies.concat(S.defeated, S.caught);
+    }
     // 配置
     run.party.forEach(mon => { const b = mkBattler(mon, 0, mon.slot ?? 0); S.slots[0][b.slot] = b; });
     const en = cfg.enemies.slice();
@@ -701,7 +721,7 @@ const Battle = (() => {
     const heroImg = h('img', { class: 'ihero', src: Sprites.trainerURL(hero, true) });
     layer.appendChild(heroImg);
     let trImg = null;
-    if (S.trainer) { trImg = h('img', { class: 'itrainer', src: Sprites.trainerURL(S.trainer) }); layer.appendChild(trImg); }
+    if (S.trainer) { trImg = h('img', { class: 'itrainer' + (Sprites.foeFlip(S.trainer) ? ' flipx' : ''), src: Sprites.foeURL(S.trainer) }); layer.appendChild(trImg); }
     fieldEl.appendChild(layer);
     const show = (b, cls) => { b.el.classList.add('shown', cls); Sound.cry && Sound.cry(DB.mon(b.mon.sp)); if (b.mon.shiny) setTimeout(() => shinyFx(b), cls === 'pop-in' ? 420 : 1000); };
     const names = side => field(side).map(b => DB.mon(b.mon.sp).name).join('と ');
@@ -735,6 +755,22 @@ const Battle = (() => {
     if (S.eEff.some(e => e.k === 'startStage' || e.k === 'enemyStartStage')) await msg(`${S.trainer.name}の とくせい「${S.trainer.ability.name}」が はつどう！`, 600);
     [...field(0), ...field(1)].forEach(refresh);
 
+    // 戦闘の状態を保存（ターンの区切りごと）
+    const persist = () => {
+      const run = Game.run; if (!run || !run.battle) return;
+      const remain = [];
+      for (const b of field(1)) {
+        if (!alive(b)) continue;
+        const st = Eng.stats(b.mon).hp;
+        b.mon.hp = Math.max(1, Math.round(b.hp / b.maxHp * st));
+        remain.push(b.mon);
+      }
+      run.battle.state = { turn: S.turn, enemies: remain.concat(S.bench), defeated: S.defeated, caught: S.caught, eBag: S.eBag };
+      field(0).forEach(syncHp);
+      Game.save();
+    };
+    S.turnEl.textContent = `ターン ${S.turn}`;
+    persist();
     let result = null;
     let itemUsed = false;
     while (!result) {
@@ -744,7 +780,7 @@ const Battle = (() => {
       const canCatch = cfg.canCatch;
       const v = await setCmd([
         { label: '🎲 サイコロを ふる', value: 'roll', cls: 'primary big' },
-        { label: 'どうぐ', value: 'item', disabled: itemUsed, sub: itemUsed ? 'このターンは つかった' : '1ターン1かい' },
+        { label: 'どうぐ', value: 'item', disabled: itemUsed || cfg.noItems, sub: cfg.noItems ? 'とうでは つかえない' : itemUsed ? 'このターンは つかった' : '1ターン1かい' },
         canCatch ? { label: 'ホカクダイス', value: 'catch', cls: 'catch' } : null,
         cfg.canRun ? { label: 'にげる', value: 'run', cls: 'cancel' } : null,
       ]);
@@ -766,6 +802,7 @@ const Battle = (() => {
       if (result) break;
       await endOfTurn();
       result = checkEnd();
+      if (!result) persist();
       itemUsed = false; S.itemChoose = false; S.itemReroll = false;
     }
     hideTip();

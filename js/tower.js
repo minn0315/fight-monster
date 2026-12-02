@@ -15,6 +15,8 @@ const Tower = {
   },
 
   async start(run) {
+    // 塔に入る前に全回復
+    run.party.forEach(p => { p.hp = Eng.maxHp(p); p.status = null; });
     run.tower = { floor: 1, startAt: Date.now() };
     Game.run = run; Game.save();
     await Tower.askName();
@@ -58,7 +60,7 @@ const Tower = {
     return {
       name: e.name || 'トレーナー', title: `でんどういり トレーナー`, gender: hero.gender, type: hero.type,
       portrait: hero.portrait, portraitUrl: Sprites.portraitURL(hero), ability: hero.ability, effects: (hero.ability && hero.ability.effects) || [],
-      team, intro: U.pick(['てんどういりの ちから、みせてあげる！', 'この とうの うえで まっていたよ！', 'さあ、さいこうの バトルを しよう！', 'ここから さきへは いかせない！']),
+      team, intro: U.pick(['てんどういりの ちから みせてあげる！', 'この とうの うえで まっていたよ！', 'さあ さいこうの バトルを しよう！', 'ここから さきへは いかせない！']),
       lose: U.pick(['まけた… きみは ほんものだ！', 'つぎの かいでも がんばって！', 'くやしい！ でも たのしかった！']), fromOnline: !e.seed,
     };
   },
@@ -83,11 +85,10 @@ const Tower = {
           h('div', { class: 'tw-oteam' }, opp.team.map(m => h('div', null, UI.monImg(m, 48), h('small', null, `${DB.mon(m.sp).name}`)))),
           h('small', null, `あいての レベル ${L}` + (hm > 1 ? `・HP ×${hm.toFixed(2)}` : '')))),
       partyEl,
-      h('div', { class: 'tw-note' }, 'たいりょくは かいふく しません。バッグの どうぐで かいふく できます。'),
+      h('div', { class: 'tw-note' }, 'とうの なかでは たいりょくは かいふく せず どうぐも つかえません'),
       h('div', { class: 'tw-btns' },
         h('button', { class: 'btn primary big', disabled: !alive, onclick: () => Tower.fight(opp) }, `${t.floor}F に いどむ`),
         h('button', { class: 'btn', onclick: () => Screens.party('view').then(() => Tower.lobby()) }, 'てもち'),
-        h('button', { class: 'btn', onclick: () => Screens.bag().then(() => Tower.lobby()) }, 'バッグ'),
         h('button', { class: 'btn cancel', onclick: () => Tower.retire() }, 'リタイア'),
         h('button', { class: 'btn sm', onclick: () => { Game.save(); Game.run = null; Screens.title(); } }, 'セーブして おわる')),
       Tower.poolOnline ? null : h('div', { class: 'tw-off' }, Online.enabled() ? 'オンラインに つながりません（この端末の きろくで あそべます）' : 'オフライン：この端末の きろく＋ 100くみの トレーナー'));
@@ -100,31 +101,27 @@ const Tower = {
     Sound.se('cutin');
     await UI.sleep(1100);
     await UI.dialog([opp.intro], { name: opp.name, portrait: opp.portraitUrl });
-    const ok = await Game.battle({ kind: 'trainer', enemies: opp.team, trainer: opp, bgm: t.floor % 10 === 0 ? 'champion' : 'boss', tower: true, bagRank: t.floor >= 20 ? 'champ' : 'elite', hpMult: Tower.hpMultAt(t.floor) });
+    const ok = await Game.battle({ kind: 'trainer', enemies: opp.team, trainer: opp, bgm: t.floor % 10 === 0 ? 'champion' : 'boss', tower: true, noItems: true, hpMult: Tower.hpMultAt(t.floor) });
     if (!ok) return; // 負けは Game.battle → Tower.finish
     t.floor++;
-    // 数階ごとに道具
-    const every = DB.bal.towerItemEvery || 5;
-    if ((t.floor - 1) % every === 0) {
-      const id = U.pick(t.floor > 20 ? ['potion3', 'revive', 'potion_all', 'fullheal'] : ['potion2', 'revive', 'potion_all']);
-      if (DB.item(id)) { Game.giveItem(id); Sound.se('itemget'); await UI.dialog([`${t.floor - 1}かい とっぱ ボーナス！ ${DB.item(id).name}を てにいれた！`], {}); }
-    }
     Game.save();
     if (!run.party.some(p => p.hp > 0)) return Tower.finish(false);
     await Tower.lobby();
   },
 
   async retire() {
-    if (!await UI.confirm(`ここで リタイア しますか？ ${Game.run.tower.floor - 1}かい とっぱ で レートが けってい します。`)) return;
+    if (!await UI.confirm(`ここで リタイア しますか？ ${Game.run.tower.floor - 1}かい とっぱ で レートが けってい します`)) return;
     await Tower.finish(true);
   },
 
   async finish(retired) {
     const run = Game.run, t = run.tower;
     const cleared = t.floor - 1;
+    const coins = Coins.award(run);
     Save.clearRun();
     UI.setScreen(h('div', { class: 'tw-result' }, h('h1', null, '集計中…')), 'scr-towerres');
     const r = await Online.submitScore(run, cleared);
+    Online.submitHof(run, 'tower'); // 塔を終えたパーティも ほかの プレイヤーの 塔に 登場する
     Sound.playBgm(retired ? 'victory' : 'gameover');
     if (r.best) Sound.se('fanfare');
     const el = h('div', { class: 'tw-result' },
@@ -133,7 +130,8 @@ const Tower = {
         h('div', null, h('small', null, 'レート'), h('b', { class: 'big' }, r.rate)), h('div', null, h('small', null, 'じゅんい'), h('b', { class: 'big' }, `${r.rank}位`))),
       r.best ? h('div', { class: 'tw-new' }, 'じこベスト こうしん！') : h('div', { class: 'tw-sub' }, `じこベスト ${r.bestRate}`),
       h('div', { class: 'goparty' }, run.party.map(p => h('div', null, UI.monImg(p, 64), h('small', null, `${DB.mon(p.sp).name} Lv${p.lv}`)))),
-      h('div', { class: 'tw-off' }, Online.enabled() ? (r.online || !r.best ? 'ランキングに とうろく しました' : 'オンラインに つながらず、この端末に きろく しました') : 'オフライン：この端末の ランキングに きろく しました'),
+      coins ? h('div', { class: 'coinget' }, `🪙 ${coins} コインを てにいれた！`) : null,
+      h('div', { class: 'tw-off' }, Online.enabled() ? (r.online || !r.best ? 'ランキングに とうろく しました' : 'オンラインに つながらず この端末に きろく しました') : 'オフライン：この端末の ランキングに きろく しました'),
       h('div', { class: 'tw-btns' }, h('button', { class: 'btn primary big', onclick: () => Screens.ranking() }, 'ランキングを みる'), h('button', { class: 'btn big', onclick: () => { Game.run = null; Screens.title(); } }, 'タイトルへ')));
     UI.setScreen(el, 'scr-towerres');
     Game.run = null;

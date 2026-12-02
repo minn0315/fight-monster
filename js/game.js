@@ -33,7 +33,7 @@ const Game = {
 
   // ---------- 開始 ----------
   async newRun() {
-    if (Save.hasRun() && !(await UI.confirm('中断データが あります。けして はじめから あそびますか？'))) return;
+    if (Save.hasRun() && !(await UI.confirm('中断データが あります けして はじめから あそびますか？'))) return;
     Save.clearRun(); Game.busy = false;
     const d = DB.data;
     const types = d.types.map(t => t.id);
@@ -79,6 +79,7 @@ const Game = {
     r.party = r.party.filter(p => DB.mon(p.sp)); r.party.forEach(p => p.own = true);
     if (!r.party.length || (!r.map && !r.tower)) { UI.toast('データが こわれています'); Save.clearRun(); return; }
     Game.run = r; Game.busy = false;
+    if (r.battle) { Game.resumeBattle(); return; }
     if (r.tower) { Tower.lobby(); return; }
     Game.showMap();
   },
@@ -138,7 +139,7 @@ const Game = {
     if (v === 'set') Screens.settings(true);
     if (v === 'help') Screens.help();
     if (v === 'save') { Game.save(); Game.run = null; Screens.title(); }
-    if (v === 'quit' && await UI.confirm('ほんとうに あきらめますか？ 中断データは きえます。')) { Save.clearRun(); Game.run = null; Screens.title(); }
+    if (v === 'quit' && await UI.confirm('ほんとうに あきらめますか？ 中断データは きえます')) { Save.clearRun(); Game.run = null; Screens.title(); }
   },
 
   // このステージのボス情報
@@ -177,12 +178,34 @@ const Game = {
     return 'ボス';
   },
 
+  // 戦闘の途中から再開（リロード対策）
+  async resumeBattle() {
+    const run = Game.run, b = run.battle;
+    Game.busy = true;
+    try {
+      const st = b.state;
+      const cfg = Object.assign({}, b.cfg, { resume: st || null, enemies: st ? st.enemies : b.cfg.enemies });
+      UI.toast('たたかいの とちゅうから さいかい します', 2200);
+      Sound.playBgm(cfg.bgm || 'battle');
+      const ok = await Game.battle(cfg);
+      if (!ok) return;
+      if (cfg.tower && run.tower) { run.tower.floor++; Game.save(); Game.busy = false; return Tower.lobby(); }
+      const node = run.map && run.map.nodes[b.node];
+      if (node && node.type === 'boss' && !node.next.length) {
+        if (run.stage >= DB.data.stages.length) { await Game.ending(); return; }
+        await Game.startStage(run.stage + 1); return;
+      }
+      Game.showMap();
+    } finally { Game.busy = false; }
+  },
+
   // ---------- マス ----------
   async enterNode(node) {
     if (Game.busy) return; Game.busy = true;
     const run = Game.run;
     try {
       run.pos = node.id; run.path.push(node.id); node.done = true;
+      if (node.type === 'treasure' || node.type === 'event') Game.save(); // リロードで たからばこ・イベントを ひきなおせないように
       const prog = MapGen.progress(run, node);
       let ok = true;
       switch (node.type) {
@@ -208,14 +231,17 @@ const Game = {
     } finally { Game.busy = false; }
   },
 
+  DOPE_CAP: { hp: 40, atk: 20, def: 20, spd: 20 },
   async treasure() {
     const run = Game.run;
     const pool = DB.data.items.filter(i => i.id !== 'dice_master' && i.rarity <= run.stage + 2);
     const got = [];
     const n = U.ri(1, 2);
-    for (let i = 0; i < n; i++) { const it = U.weighted(pool, x => ({ 1: 6, 2: 6, 3: 4, 4: 2, 5: .5 }[x.rarity] || 1)); got.push(it); Game.giveItem(it.id); }
+    for (let i = 0; i < n; i++) { const it = U.weighted(pool, x => ({ 1: 6, 2: 6, 3: 4, 4: 2, 5: .5 }[x.rarity] || 1) * (x.effect && x.effect.dope ? 1.5 : 1)); got.push(it); Game.giveItem(it.id); }
+    if (Math.random() < .25) { const d = DB.item(U.pick(['dope_hp', 'dope_atk', 'dope_def', 'dope_spd'])); if (d) { got.push(d); Game.giveItem(d.id); } }
     const money = U.ri(80, 200) * run.stage;
     run.money += money;
+    Game.save();
     Sound.se('catch');
     const body = h('div', { class: 'treasure' }, h('div', { class: 'chest' }, h('img', { src: Sprites.icon('treasure') })),
       h('p', null, 'たからばこを あけた！'), got.map(it => h('div', { class: 'got' }, h('b', null, it.name), ' を てにいれた！', h('small', null, it.desc))), h('div', { class: 'got' }, `¥${money} を ひろった！`));
@@ -269,7 +295,7 @@ const Game = {
     else if (b.kind === 'elite') {
       const ei = st.bosses.slice(0, node.bossIdx).filter(x => x.kind === 'elite').length;
       t = Game.mkBoss(d.eliteFour.find(x => x.id === run.eliteIds[ei]) || d.eliteFour[ei], b.lv, missB);
-      if (ei === 0) await Game.say(['てんくうの せいでんに ついた…！', 'ここから さきは してんのうが まちうけている。かくごを きめよう！']);
+      if (ei === 0) await Game.say(['てんくうの せいでんに ついた…！', 'ここから さきは してんのうが まちうけている かくごを きめよう！']);
     }
     else if (b.kind === 'champ') { t = Game.mkBoss(d.champions.find(x => x.id === run.champId) || d.champions[0], b.lv, missB); bgm = 'champion'; }
     UI.setScreen(h('div', { class: 'vsscr boss' }, h('img', { class: 'vsp', src: Sprites.trainerURL(t) }), h('div', { class: 'vsname' }, h('small', null, t.title), t.name),
@@ -281,17 +307,21 @@ const Game = {
     // ボス連戦の合間は少し回復
     if (node.next.length) {
       run.party.forEach(p => { const mx = Eng.maxHp(p); p.hp = p.hp > 0 ? Math.min(mx, p.hp + Math.floor(mx * .5)) : Math.floor(mx * .25); p.status = null; });
-      await Game.say(['いきを ととのえた。（てもちの HPが 50% かいふくし、たおれた ファイモンも すこし げんきに なった）']);
+      await Game.say(['いきを ととのえた （てもちの HPが 50% かいふくし たおれた ファイモンも すこし げんきに なった）']);
     }
     return true;
   },
 
   async battle(cfg) {
     const run = Game.run;
-    run.stats.battles++;
+    if (!cfg.resume) run.stats.battles++;
+    // 戦闘中の状態を保存しておき、リロードしても戦闘の途中から再開する（戦闘前に戻ってやり直せないように）
+    if (!cfg.resume) { const c = Object.assign({}, cfg); delete c.resume; run.battle = { cfg: JSON.parse(JSON.stringify(c)), node: run.pos, state: null }; }
+    Game.save();
     const res = await Battle.start(cfg);
+    if (Game.run === run) delete run.battle;
     if (res.result === 'lose') { if (run.tower) await Tower.finish(false); else await Game.gameOver(); return false; }
-    if (res.result === 'ran') return true;
+    if (res.result === 'ran') { Game.save(); return true; }
     // トレーナーの負けセリフ
     if (cfg.trainer) {
       await UI.dialog([cfg.trainer.lose], { name: `${cfg.trainer.title} ${cfg.trainer.name}`, portrait: cfg.trainer.portraitUrl });
@@ -328,6 +358,9 @@ const Game = {
     run.money += money;
     // アイテム
     const items = [];
+    // トレーナーに勝つと たまに ドーピングアイテム（ボスは かならず）
+    if (cfg.kind === 'trainer' && !run.tower && Math.random() < .12) items.push(U.pick(['dope_hp', 'dope_atk', 'dope_def', 'dope_spd']));
+    if (cfg.kind === 'boss') items.push(Math.random() < .15 ? 'dope_all' : U.pick(['dope_hp', 'dope_atk', 'dope_def', 'dope_spd']));
     if (cfg.kind === 'trainer' && Math.random() < .3) items.push(U.weighted(DB.data.items.filter(i => i.shop && i.rarity <= run.stage + 1), x => ({ 1: 6, 2: 4, 3: 2 }[x.rarity] || .5)).id);
     if (cfg.kind === 'boss') {
       const pool = DB.data.items.filter(i => i.rarity >= 2 && i.id !== 'dice_master');
@@ -432,7 +465,7 @@ const Game = {
       const txt = h('p', null, `おや…？ ${sp.name}の ようすが…！`);
       const btns = h('div', { class: 'lbtns' });
       const body = h('div', { class: 'evolve' }, h('div', { class: 'rays' }), stage, txt, btns,
-        h('small', { class: 'muted' }, '進化すると つよくなるが、レベルアップに ひつような けいけんちが ふえる。'));
+        h('small', { class: 'muted' }, '進化すると つよくなるが レベルアップに ひつような けいけんちが ふえる'));
       const m = UI.modal(body, { title: 'しんか' });
       Sound.se('evolve');
       btns.append(
@@ -477,7 +510,7 @@ const Game = {
     }
     const all = run.party.concat([mon]);
     const pick = await new Promise(resolve => {
-      const body = h('div', { class: 'release' }, h('p', null, 'てもちが いっぱいです！ にがす ファイモンを 1体 えらんでください。'),
+      const body = h('div', { class: 'release' }, h('p', null, 'てもちが いっぱいです！ にがす ファイモンを 1体 えらんでください'),
         h('div', { class: 'relrow' }, all.map(p => h('button', { class: 'relcard' + (p === mon ? ' new' : ''), onclick: () => resolve(p) },
           p === mon ? h('span', { class: 'newtag' }, 'NEW') : null, UI.monImg(p, 80), h('b', null, DB.mon(p.sp).name), h('small', null, 'Lv' + p.lv), UI.moveStrip(p)))),
         h('button', { class: 'btn sm', onclick: () => Screens.monDetailPopup(mon) }, 'あたらしい ファイモンを くわしく みる'));
@@ -519,6 +552,7 @@ const Game = {
       else if (e.pct) ok = p.hp > 0 && p.hp < max;
       else if (e.cure) ok = e.cure.includes(p.status);
       else if (e.eraseMiss) ok = p.moves.includes('miss');
+      else if (e.dope) ok = Object.keys(e.dope).some(k => ((p.bonus || {})[k] || 0) < Game.DOPE_CAP[k]);
       return { label: `${DB.mon(p.sp).name} Lv${p.lv}  HP ${p.hp}/${max}${p.status ? ' ' + Eng.STATUS_JP[p.status] : ''}`, value: p.uid, disabled: !ok };
     }), { cancel: 'やめる' });
     if (!uid) return;
@@ -528,6 +562,16 @@ const Game = {
     if (e.cure && e.cure.includes(p.status)) { p.status = null; Sound.se('heal'); }
     Game.takeItem(id);
     if (e.levelUp) { await Game.addExp(p, Math.max(0, Eng.expToNext(p) - p.exp)); }
+    if (e.dope) {
+      p.bonus = p.bonus || {};
+      const ups = [];
+      for (const k in e.dope) {
+        const before = p.bonus[k] || 0, after = Math.min(Game.DOPE_CAP[k], before + e.dope[k]);
+        if (after > before) { p.bonus[k] = after; ups.push(`${Eng.STAT_JP[k]} +${after - before}`); if (k === 'hp') p.hp = Math.min(Eng.maxHp(p), p.hp + (after - before)); }
+      }
+      Sound.se('levelup');
+      await Game.say([ups.length ? `${DB.mon(p.sp).name}の のうりょくが ずっと あがった！ ${ups.join(' ')}` : 'これいじょう あがらない…']);
+    }
     if (e.learnMove) { const l = Eng.randomLearn(p); if (l) await Game.learnFlow(p, l); }
     if (e.eraseMiss) {
       const idxs = p.moves.map((id, i) => id === 'miss' ? i : -1).filter(i => i >= 0);
@@ -537,7 +581,7 @@ const Game = {
       const mv = pool.length ? U.weighted(pool, x => Eng.learnWeight(x.tier, p.lv)) : DB.move(U.pick(sp.learnset));
       p.moves[i] = mv.id;
       Sound.se('levelup');
-      await Game.say([`スロット${i + 1}の「ミス」が きえて、${sp.name}は ${mv.name}を おぼえた！`]);
+      await Game.say([`スロット${i + 1}の「ミス」が きえて ${sp.name}は ${mv.name}を おぼえた！`]);
     }
     Game.refreshHud();
   },
@@ -545,12 +589,14 @@ const Game = {
   // ---------- 終了 ----------
   async gameOver() {
     const run = Game.run;
+    const coins = Coins.award(run);
     Sound.playBgm('gameover');
     const dex = Save.dex(); dex.best = Math.max(dex.best || 0, run.stage); Save.saveDex(dex);
     Save.clearRun();
     const el = h('div', { class: 'gameover' }, h('h1', null, 'GAME OVER'), h('p', null, (DB.data.story.gameover || ['めのまえが まっしろに なった…'])[0]),
       h('div', { class: 'goinfo' }, h('div', null, `とうたつ: STAGE ${run.stage} ${DB.data.stages[run.stage - 1].name}`), h('div', null, `バトル ${run.stats.battles}かい ・ つかまえた ${run.stats.caught}ひき`)),
       h('div', { class: 'goparty' }, run.party.map(p => h('div', null, UI.monImg(p, 64, 'gray'), h('small', null, `${DB.mon(p.sp).name} Lv${p.lv}`)))),
+      coins ? h('div', { class: 'coinget' }, `🪙 ${coins} コインを てにいれた！`) : null,
       h('button', { class: 'btn primary big', onclick: () => { Game.run = null; Screens.title(); } }, 'タイトルへ'));
     UI.setScreen(el, 'scr-gameover');
   },
@@ -565,6 +611,7 @@ const Game = {
     Save.saveDex(dex);
     Save.clearRun();
     const hofSend = Online.submitHof(run); // 殿堂入りパーティを共有（無限の塔の対戦相手になる）
+    const coins = Coins.award(run);
     UI.setScreen(h('div', { class: 'ending' }, h('div', { class: 'confetti' }), h('h1', null, 'でんどういり'), h('div', { class: 'hofparty' }, run.party.map(p => h('div', { class: 'hofmon' }, UI.monImg(p, 128, 'bob'), h('b', null, DB.mon(p.sp).name), h('small', null, 'Lv' + p.lv))))), 'scr-ending');
     Sound.se('fanfare');
     await UI.sleep(1200);
@@ -576,6 +623,7 @@ const Game = {
       h('div', { class: 'endbtns' },
         h('button', { class: 'btn primary big tower-go', onclick: () => Tower.start(run) }, '無限の塔に ちょうせん！'),
         h('button', { class: 'btn big', onclick: () => { Game.run = null; Screens.title(); } }, 'タイトルへ')),
+      coins ? h('div', { class: 'coinget' }, `🪙 ${coins} コインを てにいれた！`) : null,
       h('small', { class: 'hofsend' }, 'でんどういり パーティを とうろく ちゅう…'));
     UI.setScreen(el, 'scr-ending');
     hofSend.then(r => { const s = el.querySelector('.hofsend'); if (s) s.textContent = r.online ? 'でんどういり パーティが みんなの 無限の塔に とうろく されました！' : 'でんどういり パーティを この端末に きろく しました'; });

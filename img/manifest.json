@@ -288,6 +288,8 @@
  ],
  "people": {
   "hero_normal": {
+   "foe": "img/people/hero_normal_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_normal_full.webp",
    "back": "img/people/hero_normal_back.webp",
    "face": "img/people/hero_normal_face.webp",
@@ -298,6 +300,8 @@
    ]
   },
   "hero_fire": {
+   "foe": "img/people/hero_fire_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_fire_full.webp",
    "back": "img/people/hero_fire_back.webp",
    "face": "img/people/hero_fire_face.webp",
@@ -308,6 +312,8 @@
    ]
   },
   "hero_water": {
+   "foe": "img/people/hero_water_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_water_full.webp",
    "back": "img/people/hero_water_back.webp",
    "face": "img/people/hero_water_face.webp",
@@ -318,6 +324,8 @@
    ]
   },
   "hero_electric": {
+   "foe": "img/people/hero_electric_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_electric_full.webp",
    "back": "img/people/hero_electric_back.webp",
    "face": "img/people/hero_electric_face.webp",
@@ -328,6 +336,8 @@
    ]
   },
   "hero_grass": {
+   "foe": "img/people/hero_grass_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_grass_full.webp",
    "back": "img/people/hero_grass_back.webp",
    "face": "img/people/hero_grass_face.webp",
@@ -338,6 +348,8 @@
    ]
   },
   "hero_ice": {
+   "foe": "img/people/hero_ice_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_ice_full.webp",
    "back": "img/people/hero_ice_back.webp",
    "face": "img/people/hero_ice_face.webp",
@@ -348,6 +360,8 @@
    ]
   },
   "hero_fighting": {
+   "foe": "img/people/hero_fighting_foe.webp",
+   "foeFlip": true,
    "full": "img/people/hero_fighting_full.webp",
    "back": "img/people/hero_fighting_back.webp",
    "face": "img/people/hero_fighting_face.webp",
@@ -358,6 +372,8 @@
    ]
   },
   "hero_poison": {
+   "foe": "img/people/hero_poison_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_poison_full.webp",
    "back": "img/people/hero_poison_back.webp",
    "face": "img/people/hero_poison_face.webp",
@@ -368,6 +384,8 @@
    ]
   },
   "hero_ground": {
+   "foe": "img/people/hero_ground_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_ground_full.webp",
    "back": "img/people/hero_ground_back.webp",
    "face": "img/people/hero_ground_face.webp",
@@ -378,6 +396,8 @@
    ]
   },
   "hero_flying": {
+   "foe": "img/people/hero_flying_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_flying_full.webp",
    "back": "img/people/hero_flying_back.webp",
    "face": "img/people/hero_flying_face.webp",
@@ -388,6 +408,8 @@
    ]
   },
   "hero_psychic": {
+   "foe": "img/people/hero_psychic_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_psychic_full.webp",
    "back": "img/people/hero_psychic_back.webp",
    "face": "img/people/hero_psychic_face.webp",
@@ -398,6 +420,8 @@
    ]
   },
   "hero_bug": {
+   "foe": "img/people/hero_bug_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_bug_full.webp",
    "back": "img/people/hero_bug_back.webp",
    "face": "img/people/hero_bug_face.webp",
@@ -408,6 +432,8 @@
    ]
   },
   "hero_rock": {
+   "foe": "img/people/hero_rock_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_rock_full.webp",
    "back": "img/people/hero_rock_back.webp",
    "face": "img/people/hero_rock_face.webp",
@@ -418,6 +444,8 @@
    ]
   },
   "hero_ghost": {
+   "foe": "img/people/hero_ghost_foe.webp",
+   "foeFlip": true,
    "full": "img/people/hero_ghost_full.webp",
    "back": "img/people/hero_ghost_back.webp",
    "face": "img/people/hero_ghost_face.webp",
@@ -428,6 +456,8 @@
    ]
   },
   "hero_dragon": {
+   "foe": "img/people/hero_dragon_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_dragon_full.webp",
    "back": "img/people/hero_dragon_back.webp",
    "face": "img/people/hero_dragon_face.webp",
@@ -438,6 +468,8 @@
    ]
   },
   "hero_dark": {
+   "foe": "img/people/hero_dark_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_dark_full.webp",
    "back": "img/people/hero_dark_back.webp",
    "face": "img/people/hero_dark_face.webp",
@@ -448,6 +480,8 @@
    ]
   },
   "hero_steel": {
+   "foe": "img/people/hero_steel_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_steel_full.webp",
    "back": "img/people/hero_steel_back.webp",
    "face": "img/people/hero_steel_face.webp",
@@ -458,6 +492,8 @@
    ]
   },
   "hero_fairy": {
+   "foe": "img/people/hero_fairy_foe.webp",
+   "foeFlip": false,
    "full": "img/people/hero_fairy_full.webp",
    "back": "img/people/hero_fairy_back.webp",
    "face": "img/people/hero_fairy_face.webp",
@@ -468,6 +504,8 @@
    ]
   },
   "gym_normal": {
+   "foe": "img/people/gym_normal_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_normal_full.webp",
    "back": "img/people/gym_normal_back.webp",
    "face": "img/people/gym_normal_face.webp",
@@ -478,6 +516,8 @@
    ]
   },
   "gym_fire": {
+   "foe": "img/people/gym_fire_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_fire_full.webp",
    "back": "img/people/gym_fire_back.webp",
    "face": "img/people/gym_fire_face.webp",
@@ -488,6 +528,8 @@
    ]
   },
   "gym_water": {
+   "foe": "img/people/gym_water_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_water_full.webp",
    "back": "img/people/gym_water_back.webp",
    "face": "img/people/gym_water_face.webp",
@@ -498,6 +540,8 @@
    ]
   },
   "gym_electric": {
+   "foe": "img/people/gym_electric_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_electric_full.webp",
    "back": "img/people/gym_electric_back.webp",
    "face": "img/people/gym_electric_face.webp",
@@ -508,6 +552,8 @@
    ]
   },
   "gym_grass": {
+   "foe": "img/people/gym_grass_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_grass_full.webp",
    "back": "img/people/gym_grass_back.webp",
    "face": "img/people/gym_grass_face.webp",
@@ -518,6 +564,8 @@
    ]
   },
   "gym_ice": {
+   "foe": "img/people/gym_ice_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_ice_full.webp",
    "back": "img/people/gym_ice_back.webp",
    "face": "img/people/gym_ice_face.webp",
@@ -528,6 +576,8 @@
    ]
   },
   "gym_fighting": {
+   "foe": "img/people/gym_fighting_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_fighting_full.webp",
    "back": "img/people/gym_fighting_back.webp",
    "face": "img/people/gym_fighting_face.webp",
@@ -538,6 +588,8 @@
    ]
   },
   "gym_poison": {
+   "foe": "img/people/gym_poison_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_poison_full.webp",
    "back": "img/people/gym_poison_back.webp",
    "face": "img/people/gym_poison_face.webp",
@@ -548,6 +600,8 @@
    ]
   },
   "gym_ground": {
+   "foe": "img/people/gym_ground_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_ground_full.webp",
    "back": "img/people/gym_ground_back.webp",
    "face": "img/people/gym_ground_face.webp",
@@ -558,6 +612,8 @@
    ]
   },
   "gym_flying": {
+   "foe": "img/people/gym_flying_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_flying_full.webp",
    "back": "img/people/gym_flying_back.webp",
    "face": "img/people/gym_flying_face.webp",
@@ -568,6 +624,8 @@
    ]
   },
   "gym_psychic": {
+   "foe": "img/people/gym_psychic_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_psychic_full.webp",
    "back": "img/people/gym_psychic_back.webp",
    "face": "img/people/gym_psychic_face.webp",
@@ -578,6 +636,8 @@
    ]
   },
   "gym_bug": {
+   "foe": "img/people/gym_bug_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_bug_full.webp",
    "back": "img/people/gym_bug_back.webp",
    "face": "img/people/gym_bug_face.webp",
@@ -588,6 +648,8 @@
    ]
   },
   "gym_rock": {
+   "foe": "img/people/gym_rock_foe.webp",
+   "foeFlip": true,
    "full": "img/people/gym_rock_full.webp",
    "back": "img/people/gym_rock_back.webp",
    "face": "img/people/gym_rock_face.webp",
@@ -598,6 +660,8 @@
    ]
   },
   "gym_ghost": {
+   "foe": "img/people/gym_ghost_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_ghost_full.webp",
    "back": "img/people/gym_ghost_back.webp",
    "face": "img/people/gym_ghost_face.webp",
@@ -608,6 +672,8 @@
    ]
   },
   "gym_dragon": {
+   "foe": "img/people/gym_dragon_foe.webp",
+   "foeFlip": true,
    "full": "img/people/gym_dragon_full.webp",
    "back": "img/people/gym_dragon_back.webp",
    "face": "img/people/gym_dragon_face.webp",
@@ -618,6 +684,8 @@
    ]
   },
   "gym_dark": {
+   "foe": "img/people/gym_dark_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_dark_full.webp",
    "back": "img/people/gym_dark_back.webp",
    "face": "img/people/gym_dark_face.webp",
@@ -628,6 +696,8 @@
    ]
   },
   "gym_steel": {
+   "foe": "img/people/gym_steel_foe.webp",
+   "foeFlip": true,
    "full": "img/people/gym_steel_full.webp",
    "back": "img/people/gym_steel_back.webp",
    "face": "img/people/gym_steel_face.webp",
@@ -638,6 +708,8 @@
    ]
   },
   "gym_fairy": {
+   "foe": "img/people/gym_fairy_foe.webp",
+   "foeFlip": false,
    "full": "img/people/gym_fairy_full.webp",
    "back": "img/people/gym_fairy_back.webp",
    "face": "img/people/gym_fairy_face.webp",
@@ -648,6 +720,8 @@
    ]
   },
   "elite_normal": {
+   "foe": "img/people/elite_normal_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_normal_full.webp",
    "back": "img/people/elite_normal_back.webp",
    "face": "img/people/elite_normal_face.webp",
@@ -658,6 +732,8 @@
    ]
   },
   "elite_fire": {
+   "foe": "img/people/elite_fire_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_fire_full.webp",
    "back": "img/people/elite_fire_back.webp",
    "face": "img/people/elite_fire_face.webp",
@@ -668,6 +744,8 @@
    ]
   },
   "elite_water": {
+   "foe": "img/people/elite_water_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_water_full.webp",
    "back": "img/people/elite_water_back.webp",
    "face": "img/people/elite_water_face.webp",
@@ -678,6 +756,8 @@
    ]
   },
   "elite_electric": {
+   "foe": "img/people/elite_electric_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_electric_full.webp",
    "back": "img/people/elite_electric_back.webp",
    "face": "img/people/elite_electric_face.webp",
@@ -688,6 +768,8 @@
    ]
   },
   "elite_grass": {
+   "foe": "img/people/elite_grass_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_grass_full.webp",
    "back": "img/people/elite_grass_back.webp",
    "face": "img/people/elite_grass_face.webp",
@@ -698,6 +780,8 @@
    ]
   },
   "elite_ice": {
+   "foe": "img/people/elite_ice_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_ice_full.webp",
    "back": "img/people/elite_ice_back.webp",
    "face": "img/people/elite_ice_face.webp",
@@ -708,6 +792,8 @@
    ]
   },
   "elite_fighting": {
+   "foe": "img/people/elite_fighting_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_fighting_full.webp",
    "back": "img/people/elite_fighting_back.webp",
    "face": "img/people/elite_fighting_face.webp",
@@ -718,6 +804,8 @@
    ]
   },
   "elite_poison": {
+   "foe": "img/people/elite_poison_foe.webp",
+   "foeFlip": true,
    "full": "img/people/elite_poison_full.webp",
    "back": "img/people/elite_poison_back.webp",
    "face": "img/people/elite_poison_face.webp",
@@ -728,6 +816,8 @@
    ]
   },
   "elite_ground": {
+   "foe": "img/people/elite_ground_foe.webp",
+   "foeFlip": true,
    "full": "img/people/elite_ground_full.webp",
    "back": "img/people/elite_ground_back.webp",
    "face": "img/people/elite_ground_face.webp",
@@ -738,6 +828,8 @@
    ]
   },
   "elite_flying": {
+   "foe": "img/people/elite_flying_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_flying_full.webp",
    "back": "img/people/elite_flying_back.webp",
    "face": "img/people/elite_flying_face.webp",
@@ -748,6 +840,8 @@
    ]
   },
   "elite_psychic": {
+   "foe": "img/people/elite_psychic_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_psychic_full.webp",
    "back": "img/people/elite_psychic_back.webp",
    "face": "img/people/elite_psychic_face.webp",
@@ -758,6 +852,8 @@
    ]
   },
   "elite_bug": {
+   "foe": "img/people/elite_bug_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_bug_full.webp",
    "back": "img/people/elite_bug_back.webp",
    "face": "img/people/elite_bug_face.webp",
@@ -768,6 +864,8 @@
    ]
   },
   "elite_rock": {
+   "foe": "img/people/elite_rock_foe.webp",
+   "foeFlip": true,
    "full": "img/people/elite_rock_full.webp",
    "back": "img/people/elite_rock_back.webp",
    "face": "img/people/elite_rock_face.webp",
@@ -778,6 +876,8 @@
    ]
   },
   "elite_ghost": {
+   "foe": "img/people/elite_ghost_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_ghost_full.webp",
    "back": "img/people/elite_ghost_back.webp",
    "face": "img/people/elite_ghost_face.webp",
@@ -788,6 +888,8 @@
    ]
   },
   "elite_dragon": {
+   "foe": "img/people/elite_dragon_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_dragon_full.webp",
    "back": "img/people/elite_dragon_back.webp",
    "face": "img/people/elite_dragon_face.webp",
@@ -798,6 +900,8 @@
    ]
   },
   "elite_dark": {
+   "foe": "img/people/elite_dark_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_dark_full.webp",
    "back": "img/people/elite_dark_back.webp",
    "face": "img/people/elite_dark_face.webp",
@@ -808,6 +912,8 @@
    ]
   },
   "elite_steel": {
+   "foe": "img/people/elite_steel_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_steel_full.webp",
    "back": "img/people/elite_steel_back.webp",
    "face": "img/people/elite_steel_face.webp",
@@ -818,6 +924,8 @@
    ]
   },
   "elite_fairy": {
+   "foe": "img/people/elite_fairy_foe.webp",
+   "foeFlip": false,
    "full": "img/people/elite_fairy_full.webp",
    "back": "img/people/elite_fairy_back.webp",
    "face": "img/people/elite_fairy_face.webp",
@@ -828,6 +936,8 @@
    ]
   },
   "champ_psychic": {
+   "foe": "img/people/champ_psychic_foe.webp",
+   "foeFlip": false,
    "full": "img/people/champ_psychic_full.webp",
    "back": "img/people/champ_psychic_back.webp",
    "face": "img/people/champ_psychic_face.webp",
@@ -838,6 +948,8 @@
    ]
   },
   "champ_rock": {
+   "foe": "img/people/champ_rock_foe.webp",
+   "foeFlip": true,
    "full": "img/people/champ_rock_full.webp",
    "back": "img/people/champ_rock_back.webp",
    "face": "img/people/champ_rock_face.webp",
@@ -848,6 +960,8 @@
    ]
   },
   "champ_ghost": {
+   "foe": "img/people/champ_ghost_foe.webp",
+   "foeFlip": false,
    "full": "img/people/champ_ghost_full.webp",
    "back": "img/people/champ_ghost_back.webp",
    "face": "img/people/champ_ghost_face.webp",
@@ -858,6 +972,8 @@
    ]
   },
   "champ_dragon": {
+   "foe": "img/people/champ_dragon_foe.webp",
+   "foeFlip": false,
    "full": "img/people/champ_dragon_full.webp",
    "back": "img/people/champ_dragon_back.webp",
    "face": "img/people/champ_dragon_face.webp",
@@ -868,6 +984,8 @@
    ]
   },
   "champ_dark": {
+   "foe": "img/people/champ_dark_foe.webp",
+   "foeFlip": false,
    "full": "img/people/champ_dark_full.webp",
    "back": "img/people/champ_dark_back.webp",
    "face": "img/people/champ_dark_face.webp",
@@ -878,6 +996,8 @@
    ]
   },
   "champ_steel": {
+   "foe": "img/people/champ_steel_foe.webp",
+   "foeFlip": true,
    "full": "img/people/champ_steel_full.webp",
    "back": "img/people/champ_steel_back.webp",
    "face": "img/people/champ_steel_face.webp",
@@ -888,6 +1008,8 @@
    ]
   },
   "champ_fairy": {
+   "foe": "img/people/champ_fairy_foe.webp",
+   "foeFlip": false,
    "full": "img/people/champ_fairy_full.webp",
    "back": "img/people/champ_fairy_back.webp",
    "face": "img/people/champ_fairy_face.webp",
@@ -898,6 +1020,8 @@
    ]
   },
   "champ_normal": {
+   "foe": "img/people/champ_normal_foe.webp",
+   "foeFlip": false,
    "full": "img/people/champ_normal_full.webp",
    "back": "img/people/champ_normal_back.webp",
    "face": "img/people/champ_normal_face.webp",
@@ -908,6 +1032,8 @@
    ]
   },
   "champ_fire": {
+   "foe": "img/people/champ_fire_foe.webp",
+   "foeFlip": false,
    "full": "img/people/champ_fire_full.webp",
    "back": "img/people/champ_fire_back.webp",
    "face": "img/people/champ_fire_face.webp",
@@ -918,6 +1044,8 @@
    ]
   },
   "champ_water": {
+   "foe": "img/people/champ_water_foe.webp",
+   "foeFlip": true,
    "full": "img/people/champ_water_full.webp",
    "back": "img/people/champ_water_back.webp",
    "face": "img/people/champ_water_face.webp",
@@ -928,6 +1056,8 @@
    ]
   },
   "champ_electric": {
+   "foe": "img/people/champ_electric_foe.webp",
+   "foeFlip": false,
    "full": "img/people/champ_electric_full.webp",
    "back": "img/people/champ_electric_back.webp",
    "face": "img/people/champ_electric_face.webp",
@@ -938,6 +1068,8 @@
    ]
   },
   "champ_grass": {
+   "foe": "img/people/champ_grass_foe.webp",
+   "foeFlip": false,
    "full": "img/people/champ_grass_full.webp",
    "back": "img/people/champ_grass_back.webp",
    "face": "img/people/champ_grass_face.webp",
@@ -948,6 +1080,8 @@
    ]
   },
   "champ_ice": {
+   "foe": "img/people/champ_ice_foe.webp",
+   "foeFlip": false,
    "full": "img/people/champ_ice_full.webp",
    "back": "img/people/champ_ice_back.webp",
    "face": "img/people/champ_ice_face.webp",
@@ -958,6 +1092,8 @@
    ]
   },
   "champ_fighting": {
+   "foe": "img/people/champ_fighting_foe.webp",
+   "foeFlip": false,
    "full": "img/people/champ_fighting_full.webp",
    "back": "img/people/champ_fighting_back.webp",
    "face": "img/people/champ_fighting_face.webp",
@@ -968,6 +1104,8 @@
    ]
   },
   "champ_poison": {
+   "foe": "img/people/champ_poison_foe.webp",
+   "foeFlip": true,
    "full": "img/people/champ_poison_full.webp",
    "back": "img/people/champ_poison_back.webp",
    "face": "img/people/champ_poison_face.webp",
@@ -978,6 +1116,8 @@
    ]
   },
   "champ_ground": {
+   "foe": "img/people/champ_ground_foe.webp",
+   "foeFlip": false,
    "full": "img/people/champ_ground_full.webp",
    "back": "img/people/champ_ground_back.webp",
    "face": "img/people/champ_ground_face.webp",
@@ -988,6 +1128,8 @@
    ]
   },
   "champ_flying": {
+   "foe": "img/people/champ_flying_foe.webp",
+   "foeFlip": false,
    "full": "img/people/champ_flying_full.webp",
    "back": "img/people/champ_flying_back.webp",
    "face": "img/people/champ_flying_face.webp",
@@ -998,6 +1140,8 @@
    ]
   },
   "champ_bug": {
+   "foe": "img/people/champ_bug_foe.webp",
+   "foeFlip": false,
    "full": "img/people/champ_bug_full.webp",
    "back": "img/people/champ_bug_back.webp",
    "face": "img/people/champ_bug_face.webp",
@@ -1008,6 +1152,8 @@
    ]
   },
   "evilboss1": {
+   "foe": "img/people/evilboss1_foe.webp",
+   "foeFlip": false,
    "full": "img/people/evilboss1_full.webp",
    "back": "img/people/evilboss1_back.webp",
    "face": "img/people/evilboss1_face.webp",
@@ -1019,6 +1165,8 @@
    "label": "冷徹な総帥"
   },
   "evilboss2": {
+   "foe": "img/people/evilboss2_foe.webp",
+   "foeFlip": false,
    "full": "img/people/evilboss2_full.webp",
    "back": "img/people/evilboss2_back.webp",
    "face": "img/people/evilboss2_face.webp",
@@ -1030,6 +1178,8 @@
    "label": "女帝"
   },
   "evilboss3": {
+   "foe": "img/people/evilboss3_foe.webp",
+   "foeFlip": false,
    "full": "img/people/evilboss3_full.webp",
    "back": "img/people/evilboss3_back.webp",
    "face": "img/people/evilboss3_face.webp",
@@ -1041,6 +1191,8 @@
    "label": "武闘派の首領"
   },
   "evilboss4": {
+   "foe": "img/people/evilboss4_foe.webp",
+   "foeFlip": false,
    "full": "img/people/evilboss4_full.webp",
    "back": "img/people/evilboss4_back.webp",
    "face": "img/people/evilboss4_face.webp",
@@ -1052,6 +1204,8 @@
    "label": "技術至上主義者"
   },
   "evilexec1": {
+   "foe": "img/people/evilexec1_foe.webp",
+   "foeFlip": false,
    "full": "img/people/evilexec1_full.webp",
    "back": "img/people/evilexec1_back.webp",
    "face": "img/people/evilexec1_face.webp",
@@ -1063,6 +1217,8 @@
    "label": "作戦参謀"
   },
   "evilexec2": {
+   "foe": "img/people/evilexec2_foe.webp",
+   "foeFlip": false,
    "full": "img/people/evilexec2_full.webp",
    "back": "img/people/evilexec2_back.webp",
    "face": "img/people/evilexec2_face.webp",
@@ -1074,6 +1230,8 @@
    "label": "潜入工作員"
   },
   "evilexec3": {
+   "foe": "img/people/evilexec3_foe.webp",
+   "foeFlip": false,
    "full": "img/people/evilexec3_full.webp",
    "back": "img/people/evilexec3_back.webp",
    "face": "img/people/evilexec3_face.webp",
@@ -1085,6 +1243,8 @@
    "label": "怪力の護衛"
   },
   "evilexec4": {
+   "foe": "img/people/evilexec4_foe.webp",
+   "foeFlip": true,
    "full": "img/people/evilexec4_full.webp",
    "back": "img/people/evilexec4_back.webp",
    "face": "img/people/evilexec4_face.webp",
@@ -1096,6 +1256,8 @@
    "label": "生体研究者"
   },
   "evilexec5": {
+   "foe": "img/people/evilexec5_foe.webp",
+   "foeFlip": false,
    "full": "img/people/evilexec5_full.webp",
    "back": "img/people/evilexec5_back.webp",
    "face": "img/people/evilexec5_face.webp",
@@ -1107,6 +1269,8 @@
    "label": "通信解析担当"
   },
   "evilexec6": {
+   "foe": "img/people/evilexec6_foe.webp",
+   "foeFlip": false,
    "full": "img/people/evilexec6_full.webp",
    "back": "img/people/evilexec6_back.webp",
    "face": "img/people/evilexec6_face.webp",
@@ -1118,6 +1282,8 @@
    "label": "交渉と資金担当"
   },
   "evilexec7": {
+   "foe": "img/people/evilexec7_foe.webp",
+   "foeFlip": false,
    "full": "img/people/evilexec7_full.webp",
    "back": "img/people/evilexec7_back.webp",
    "face": "img/people/evilexec7_face.webp",
@@ -1129,6 +1295,8 @@
    "label": "現場部隊長"
   },
   "evilexec8": {
+   "foe": "img/people/evilexec8_foe.webp",
+   "foeFlip": false,
    "full": "img/people/evilexec8_full.webp",
    "back": "img/people/evilexec8_back.webp",
    "face": "img/people/evilexec8_face.webp",
@@ -1140,6 +1308,8 @@
    "label": "儀式の執行者"
   },
   "grunt1": {
+   "foe": "img/people/grunt1_foe.webp",
+   "foeFlip": false,
    "full": "img/people/grunt1_full.webp",
    "back": "img/people/grunt1_back.webp",
    "face": "img/people/grunt1_face.webp",
@@ -1151,6 +1321,8 @@
    "label": "男性"
   },
   "grunt2": {
+   "foe": "img/people/grunt2_foe.webp",
+   "foeFlip": false,
    "full": "img/people/grunt2_full.webp",
    "back": "img/people/grunt2_back.webp",
    "face": "img/people/grunt2_face.webp",
@@ -1162,6 +1334,8 @@
    "label": "女性"
   },
   "prof": {
+   "foe": "img/people/prof_foe.webp",
+   "foeFlip": false,
    "full": "img/people/prof_full.webp",
    "back": "img/people/prof_back.webp",
    "face": "img/people/prof_face.webp",
@@ -1172,6 +1346,8 @@
    ]
   },
   "trainer01": {
+   "foe": "img/people/trainer01_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer01_full.webp",
    "back": "img/people/trainer01_back.webp",
    "face": "img/people/trainer01_face.webp",
@@ -1183,6 +1359,8 @@
    "label": "旅立ちの青年"
   },
   "trainer02": {
+   "foe": "img/people/trainer02_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer02_full.webp",
    "back": "img/people/trainer02_back.webp",
    "face": "img/people/trainer02_face.webp",
@@ -1194,6 +1372,8 @@
    "label": "野外調査員"
   },
   "trainer03": {
+   "foe": "img/people/trainer03_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer03_full.webp",
    "back": "img/people/trainer03_back.webp",
    "face": "img/people/trainer03_face.webp",
@@ -1205,6 +1385,8 @@
    "label": "山道の登山家"
   },
   "trainer04": {
+   "foe": "img/people/trainer04_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer04_full.webp",
    "back": "img/people/trainer04_back.webp",
    "face": "img/people/trainer04_face.webp",
@@ -1216,6 +1398,8 @@
    "label": "海辺のライフセーバー"
   },
   "trainer05": {
+   "foe": "img/people/trainer05_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer05_full.webp",
    "back": "img/people/trainer05_back.webp",
    "face": "img/people/trainer05_face.webp",
@@ -1227,6 +1411,8 @@
    "label": "森の園芸家"
   },
   "trainer06": {
+   "foe": "img/people/trainer06_foe.webp",
+   "foeFlip": true,
    "full": "img/people/trainer06_full.webp",
    "back": "img/people/trainer06_back.webp",
    "face": "img/people/trainer06_face.webp",
@@ -1238,6 +1424,8 @@
    "label": "街角の配達員"
   },
   "trainer07": {
+   "foe": "img/people/trainer07_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer07_full.webp",
    "back": "img/people/trainer07_back.webp",
    "face": "img/people/trainer07_face.webp",
@@ -1249,6 +1437,8 @@
    "label": "道場の空手家"
   },
   "trainer08": {
+   "foe": "img/people/trainer08_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer08_full.webp",
    "back": "img/people/trainer08_back.webp",
    "face": "img/people/trainer08_face.webp",
@@ -1260,6 +1450,8 @@
    "label": "湖畔の釣り人"
   },
   "trainer09": {
+   "foe": "img/people/trainer09_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer09_full.webp",
    "back": "img/people/trainer09_back.webp",
    "face": "img/people/trainer09_face.webp",
@@ -1271,6 +1463,8 @@
    "label": "星見の学生"
   },
   "trainer10": {
+   "foe": "img/people/trainer10_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer10_full.webp",
    "back": "img/people/trainer10_back.webp",
    "face": "img/people/trainer10_face.webp",
@@ -1282,6 +1476,8 @@
    "label": "虫の観察家"
   },
   "trainer11": {
+   "foe": "img/people/trainer11_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer11_full.webp",
    "back": "img/people/trainer11_back.webp",
    "face": "img/people/trainer11_face.webp",
@@ -1293,6 +1489,8 @@
    "label": "採掘作業員"
   },
   "trainer12": {
+   "foe": "img/people/trainer12_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer12_full.webp",
    "back": "img/people/trainer12_back.webp",
    "face": "img/people/trainer12_face.webp",
@@ -1304,6 +1502,8 @@
    "label": "陶芸職人"
   },
   "trainer13": {
+   "foe": "img/people/trainer13_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer13_full.webp",
    "back": "img/people/trainer13_back.webp",
    "face": "img/people/trainer13_face.webp",
@@ -1315,6 +1515,8 @@
    "label": "夜勤の駅員"
   },
   "trainer14": {
+   "foe": "img/people/trainer14_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer14_full.webp",
    "back": "img/people/trainer14_back.webp",
    "face": "img/people/trainer14_face.webp",
@@ -1326,6 +1528,8 @@
    "label": "風を読む航海士"
   },
   "trainer15": {
+   "foe": "img/people/trainer15_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer15_full.webp",
    "back": "img/people/trainer15_back.webp",
    "face": "img/people/trainer15_face.webp",
@@ -1337,6 +1541,8 @@
    "label": "古書店の店員"
   },
   "trainer16": {
+   "foe": "img/people/trainer16_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer16_full.webp",
    "back": "img/people/trainer16_back.webp",
    "face": "img/people/trainer16_face.webp",
@@ -1348,6 +1554,8 @@
    "label": "牧場の世話係"
   },
   "trainer17": {
+   "foe": "img/people/trainer17_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer17_full.webp",
    "back": "img/people/trainer17_back.webp",
    "face": "img/people/trainer17_face.webp",
@@ -1359,6 +1567,8 @@
    "label": "工房の整備士"
   },
   "trainer18": {
+   "foe": "img/people/trainer18_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer18_full.webp",
    "back": "img/people/trainer18_back.webp",
    "face": "img/people/trainer18_face.webp",
@@ -1370,6 +1580,8 @@
    "label": "茶屋の給仕"
   },
   "trainer19": {
+   "foe": "img/people/trainer19_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer19_full.webp",
    "back": "img/people/trainer19_back.webp",
    "face": "img/people/trainer19_face.webp",
@@ -1381,6 +1593,8 @@
    "label": "屋台の料理人"
   },
   "trainer20": {
+   "foe": "img/people/trainer20_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer20_full.webp",
    "back": "img/people/trainer20_back.webp",
    "face": "img/people/trainer20_face.webp",
@@ -1392,6 +1606,8 @@
    "label": "花屋の店主"
   },
   "trainer21": {
+   "foe": "img/people/trainer21_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer21_full.webp",
    "back": "img/people/trainer21_back.webp",
    "face": "img/people/trainer21_face.webp",
@@ -1403,6 +1619,8 @@
    "label": "ストリートダンサー"
   },
   "trainer22": {
+   "foe": "img/people/trainer22_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer22_full.webp",
    "back": "img/people/trainer22_back.webp",
    "face": "img/people/trainer22_face.webp",
@@ -1414,6 +1632,8 @@
    "label": "祭りの踊り手"
   },
   "trainer23": {
+   "foe": "img/people/trainer23_foe.webp",
+   "foeFlip": true,
    "full": "img/people/trainer23_full.webp",
    "back": "img/people/trainer23_back.webp",
    "face": "img/people/trainer23_face.webp",
@@ -1425,6 +1645,8 @@
    "label": "町の音楽家"
   },
   "trainer24": {
+   "foe": "img/people/trainer24_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer24_full.webp",
    "back": "img/people/trainer24_back.webp",
    "face": "img/people/trainer24_face.webp",
@@ -1436,6 +1658,8 @@
    "label": "劇場の役者"
   },
   "trainer25": {
+   "foe": "img/people/trainer25_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer25_full.webp",
    "back": "img/people/trainer25_back.webp",
    "face": "img/people/trainer25_face.webp",
@@ -1447,6 +1671,8 @@
    "label": "陸上ランナー"
   },
   "trainer26": {
+   "foe": "img/people/trainer26_foe.webp",
+   "foeFlip": true,
    "full": "img/people/trainer26_full.webp",
    "back": "img/people/trainer26_back.webp",
    "face": "img/people/trainer26_face.webp",
@@ -1458,6 +1684,8 @@
    "label": "スケート愛好家"
   },
   "trainer27": {
+   "foe": "img/people/trainer27_foe.webp",
+   "foeFlip": true,
    "full": "img/people/trainer27_full.webp",
    "back": "img/people/trainer27_back.webp",
    "face": "img/people/trainer27_face.webp",
@@ -1469,6 +1697,8 @@
    "label": "球技チームの主将"
   },
   "trainer28": {
+   "foe": "img/people/trainer28_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer28_full.webp",
    "back": "img/people/trainer28_back.webp",
    "face": "img/people/trainer28_face.webp",
@@ -1480,6 +1710,8 @@
    "label": "弓道の稽古人"
   },
   "trainer29": {
+   "foe": "img/people/trainer29_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer29_full.webp",
    "back": "img/people/trainer29_back.webp",
    "face": "img/people/trainer29_face.webp",
@@ -1491,6 +1723,8 @@
    "label": "砂漠の案内人"
   },
   "trainer30": {
+   "foe": "img/people/trainer30_foe.webp",
+   "foeFlip": true,
    "full": "img/people/trainer30_full.webp",
    "back": "img/people/trainer30_back.webp",
    "face": "img/people/trainer30_face.webp",
@@ -1502,6 +1736,8 @@
    "label": "雪国の旅人"
   },
   "trainer31": {
+   "foe": "img/people/trainer31_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer31_full.webp",
    "back": "img/people/trainer31_back.webp",
    "face": "img/people/trainer31_face.webp",
@@ -1513,6 +1749,8 @@
    "label": "湿原の研究員"
   },
   "trainer32": {
+   "foe": "img/people/trainer32_foe.webp",
+   "foeFlip": true,
    "full": "img/people/trainer32_full.webp",
    "back": "img/people/trainer32_back.webp",
    "face": "img/people/trainer32_face.webp",
@@ -1524,6 +1762,8 @@
    "label": "洞窟探検家"
   },
   "trainer33": {
+   "foe": "img/people/trainer33_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer33_full.webp",
    "back": "img/people/trainer33_back.webp",
    "face": "img/people/trainer33_face.webp",
@@ -1535,6 +1775,8 @@
    "label": "遺跡の考古学者"
   },
   "trainer34": {
+   "foe": "img/people/trainer34_foe.webp",
+   "foeFlip": true,
    "full": "img/people/trainer34_full.webp",
    "back": "img/people/trainer34_back.webp",
    "face": "img/people/trainer34_face.webp",
@@ -1546,6 +1788,8 @@
    "label": "博物館の学芸員"
   },
   "trainer35": {
+   "foe": "img/people/trainer35_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer35_full.webp",
    "back": "img/people/trainer35_back.webp",
    "face": "img/people/trainer35_face.webp",
@@ -1557,6 +1801,8 @@
    "label": "温室の管理人"
   },
   "trainer36": {
+   "foe": "img/people/trainer36_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer36_full.webp",
    "back": "img/people/trainer36_back.webp",
    "face": "img/people/trainer36_face.webp",
@@ -1568,6 +1814,8 @@
    "label": "養蜂家"
   },
   "trainer37": {
+   "foe": "img/people/trainer37_foe.webp",
+   "foeFlip": true,
    "full": "img/people/trainer37_full.webp",
    "back": "img/people/trainer37_back.webp",
    "face": "img/people/trainer37_face.webp",
@@ -1579,6 +1827,8 @@
    "label": "パン職人"
   },
   "trainer38": {
+   "foe": "img/people/trainer38_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer38_full.webp",
    "back": "img/people/trainer38_back.webp",
    "face": "img/people/trainer38_face.webp",
@@ -1590,6 +1840,8 @@
    "label": "仕立て職人"
   },
   "trainer39": {
+   "foe": "img/people/trainer39_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer39_full.webp",
    "back": "img/people/trainer39_back.webp",
    "face": "img/people/trainer39_face.webp",
@@ -1601,6 +1853,8 @@
    "label": "染め物職人"
   },
   "trainer40": {
+   "foe": "img/people/trainer40_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer40_full.webp",
    "back": "img/people/trainer40_back.webp",
    "face": "img/people/trainer40_face.webp",
@@ -1612,6 +1866,8 @@
    "label": "港の荷役係"
   },
   "trainer41": {
+   "foe": "img/people/trainer41_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer41_full.webp",
    "back": "img/people/trainer41_back.webp",
    "face": "img/people/trainer41_face.webp",
@@ -1623,6 +1879,8 @@
    "label": "航空整備員"
   },
   "trainer42": {
+   "foe": "img/people/trainer42_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer42_full.webp",
    "back": "img/people/trainer42_back.webp",
    "face": "img/people/trainer42_face.webp",
@@ -1634,6 +1892,8 @@
    "label": "気象観測員"
   },
   "trainer43": {
+   "foe": "img/people/trainer43_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer43_full.webp",
    "back": "img/people/trainer43_back.webp",
    "face": "img/people/trainer43_face.webp",
@@ -1645,6 +1905,8 @@
    "label": "海洋調査員"
   },
   "trainer44": {
+   "foe": "img/people/trainer44_foe.webp",
+   "foeFlip": true,
    "full": "img/people/trainer44_full.webp",
    "back": "img/people/trainer44_back.webp",
    "face": "img/people/trainer44_face.webp",
@@ -1656,6 +1918,8 @@
    "label": "救護スタッフ"
   },
   "trainer45": {
+   "foe": "img/people/trainer45_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer45_full.webp",
    "back": "img/people/trainer45_back.webp",
    "face": "img/people/trainer45_face.webp",
@@ -1667,6 +1931,8 @@
    "label": "図書館の司書"
   },
   "trainer46": {
+   "foe": "img/people/trainer46_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer46_full.webp",
    "back": "img/people/trainer46_back.webp",
    "face": "img/people/trainer46_face.webp",
@@ -1678,6 +1944,8 @@
    "label": "温泉宿の番頭"
   },
   "trainer47": {
+   "foe": "img/people/trainer47_foe.webp",
+   "foeFlip": true,
    "full": "img/people/trainer47_full.webp",
    "back": "img/people/trainer47_back.webp",
    "face": "img/people/trainer47_face.webp",
@@ -1689,6 +1957,8 @@
    "label": "都市の写真家"
   },
   "trainer48": {
+   "foe": "img/people/trainer48_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer48_full.webp",
    "back": "img/people/trainer48_back.webp",
    "face": "img/people/trainer48_face.webp",
@@ -1700,6 +1970,8 @@
    "label": "広場のマジシャン"
   },
   "trainer49": {
+   "foe": "img/people/trainer49_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer49_full.webp",
    "back": "img/people/trainer49_back.webp",
    "face": "img/people/trainer49_face.webp",
@@ -1711,6 +1983,8 @@
    "label": "島の木工職人"
   },
   "trainer50": {
+   "foe": "img/people/trainer50_foe.webp",
+   "foeFlip": false,
    "full": "img/people/trainer50_full.webp",
    "back": "img/people/trainer50_back.webp",
    "face": "img/people/trainer50_face.webp",

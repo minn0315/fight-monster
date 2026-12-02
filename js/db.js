@@ -5,7 +5,17 @@ const DB = {
   load() {
     localStorage.removeItem('fm_custom_data'); // 旧バージョンのローカル上書きは使わない（全員共通データ）
     DB.data = window.FM_DATA;
+    DB.depunct(DB.data);
     DB.reindex();
+  },
+  // 句読点（、。）を取り除いてゲームらしい表記にする（文末の「。」は削除、文中は空白に）
+  depunct(o) {
+    const fix = t => t.replace(/。(?=$|[ 　」』）)\]！？…])/g, '').replace(/[。、]/g, ' ').replace(/ {2,}/g, ' ');
+    const walk = v => {
+      if (Array.isArray(v)) { for (let i = 0; i < v.length; i++) { if (typeof v[i] === 'string') v[i] = /[。、]/.test(v[i]) ? fix(v[i]) : v[i]; else if (v[i] && typeof v[i] === 'object') walk(v[i]); } }
+      else if (v && typeof v === 'object') for (const k in v) { const x = v[k]; if (typeof x === 'string') { if (/[。、]/.test(x)) v[k] = fix(x); } else if (x && typeof x === 'object') walk(x); }
+    };
+    walk(o);
   },
   reindex() {
     const d = DB.data;
@@ -17,7 +27,7 @@ const DB = {
     DB.prevo = {};
     d.monsters.forEach(m => { if (m.evo && m.evo.to) DB.prevo[m.evo.to] = m.id; });
     if (!DB.moveMap.miss) {
-      const miss = { id: 'miss', name: 'ミス', type: 'normal', kind: 'miss', power: 0, tier: 0, target: 'front', missRisk: 0, desc: 'なにも おこらない。' };
+      const miss = { id: 'miss', name: 'ミス', type: 'normal', kind: 'miss', power: 0, tier: 0, target: 'front', missRisk: 0, desc: 'なにも おこらない' };
       d.moves.unshift(miss); DB.moveMap.miss = miss;
     }
   },

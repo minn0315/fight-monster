@@ -15,6 +15,7 @@ const Eng = {
       def: Math.floor(b.def * 2 * L / 100) + 5,
       spd: Math.floor(b.spd * 2 * L / 100) + 5,
     };
+    if (mon.bonus) for (const x in mon.bonus) if (s[x] != null) s[x] += mon.bonus[x]; // ドーピング（永続）
     if (mon.shiny) { const k = DB.bal.shinyStatMult ?? 1.12; for (const x in s) s[x] = Math.floor(s[x] * k); } // 色違いボーナス
     if (mon.own) { const k = DB.bal.ownStatMult ?? 1.25; for (const x in s) s[x] = Math.floor(s[x] * k); } // トレーナーボーナス
     const it = mon.held && DB.item(mon.held);
@@ -47,6 +48,7 @@ const Eng = {
     return base.concat(mon.xpool.map(id => DB.move(id)).filter(Boolean));
   },
   isExtraMove(mon, id) { return !!(mon.shiny && !DB.mon(mon.sp).learnset.includes(id)); },
+  isStarterLine(id) { let c = id, g = 0; while (DB.prevo[c] && g++ < 5) c = DB.prevo[c]; return !!(DB.mon(c) || {}).starter; },
   rollShiny(bonus = 1) { return Math.random() < (DB.bal.shinyRate ?? 1 / 128) * bonus; },
   learnWeight(tier, lv) { return (Eng.LEARN_W[tier] || 1) * (1 + lv * .025 * tier); },
   genMoves(spId, lv, missCount, mon) {
@@ -139,7 +141,8 @@ const Eng = {
     const st = DB.data.stages[stage - 1];
     const lvBase = st.lv[0] + (st.lv[1] - st.lv[0]) * progress;
     const lv = Math.max(2, Math.round(lvBase + U.ri(-1, 2)));
-    const pool = DB.data.monsters.filter(m => !m.legendary && !DB.prevo[m.id]);
+    // 御三家（最初のパートナーの系統）は野生に出ない
+    const pool = DB.data.monsters.filter(m => !m.legendary && !DB.prevo[m.id] && !Eng.isStarterLine(m.id));
     const useStageTypes = Math.random() < .88;
     let cand = useStageTypes ? pool.filter(m => m.types.some(t => st.wildTypes.includes(t))) : pool;
     if (!cand.length) cand = pool;
@@ -148,7 +151,9 @@ const Eng = {
     const sp = U.weighted(cand, m => Eng.RAR_W[m.rarity] * (1 + rb * (m.rarity - 1)) * (single(m) ? (stage === 1 ? .25 : .7) : 1));
     const id = Eng.normalizeSpecies(sp.id, lv, true);
     const L = lv + (opt.lvBonus || 0) - (single(sp) && stage === 1 ? 1 : 0);
-    return Eng.createMon(id, Math.max(2, L), { miss: U.ri(2, 4), shiny: Eng.rollShiny(opt.shinyBonus || 1) });
+    // 野生のミス：ステージが進むほど減る（1: 2〜3 / 2: 1〜2 / 3: 0〜1 / 4: 0〜1）
+    const miss = [[2, 3], [2, 3], [1, 2], [0, 1], [0, 1]][Math.min(4, stage)];
+    return Eng.createMon(id, Math.max(2, L), { miss: U.ri(miss[0], miss[1]), shiny: Eng.rollShiny(opt.shinyBonus || 1) });
   },
   teamFromList(list, lv, miss, spread = 0) {
     return list.map((id, i) => {
@@ -177,7 +182,7 @@ const Eng = {
       const g = U.pick(org.grunts);
       const st = d.stages[stage - 1];
       const lv = Math.round(st.lv[0] + (st.lv[1] - st.lv[0]) * progress) + (strong ? 2 : 0);
-      const pool = d.monsters.filter(m => !m.legendary && !DB.prevo[m.id] && m.types.some(t => org.types.includes(t)));
+      const pool = d.monsters.filter(m => !m.legendary && !DB.prevo[m.id] && !Eng.isStarterLine(m.id) && m.types.some(t => org.types.includes(t)));
       const team = [];
       for (let i = 0, n = U.ri(2, 3); i < n; i++) {
         const sp = U.weighted(pool, m => Eng.RAR_W[m.rarity]); const L = Math.max(2, lv + U.ri(-2, 0));
@@ -191,7 +196,7 @@ const Eng = {
     const st = d.stages[stage - 1];
     const lv = Math.round(st.lv[0] + (st.lv[1] - st.lv[0]) * progress) + (strong ? 2 : 0);
     const types = cls.types && cls.types.length ? cls.types : U.shuffle(d.types.map(t => t.id)).slice(0, 2);
-    const pool = d.monsters.filter(m => !m.legendary && !DB.prevo[m.id] && m.types.some(t => types.includes(t)));
+    const pool = d.monsters.filter(m => !m.legendary && !DB.prevo[m.id] && !Eng.isStarterLine(m.id) && m.types.some(t => types.includes(t)));
     const n = stage === 1 ? (progress < .3 ? 1 : progress < .6 ? U.ri(1, 2) : 2) : U.ri(2, 3);
     const team = [];
     for (let i = 0; i < n; i++) {
@@ -247,8 +252,8 @@ const Eng = {
     switch (e.k) {
       case 'typePower': return `${T(e.type)}タイプの わざの いりょく ×${e.mult}`;
       case 'allPower': return `すべての わざの いりょく ×${e.mult}`;
-      case 'startStage': return `せんとう かいし時、みかたの ${S[e.stat]} ${e.n > 0 ? '+' : ''}${e.n}`;
-      case 'enemyStartStage': return `せんとう かいし時、あいての ${S[e.stat]} ${e.n > 0 ? '+' : ''}${e.n}`;
+      case 'startStage': return `せんとう かいし時 みかたの ${S[e.stat]} ${e.n > 0 ? '+' : ''}${e.n}`;
+      case 'enemyStartStage': return `せんとう かいし時 あいての ${S[e.stat]} ${e.n > 0 ? '+' : ''}${e.n}`;
       case 'turnHeal': return `まいターン みかたの HPが ${P(e.pct)} かいふく`;
       case 'afterBattleHeal': return `せんとう後 みかたの HPが ${P(e.pct)} かいふく`;
       case 'shopDiscount': return `ショップの ねだんが ${P(e.pct)} やすい`;

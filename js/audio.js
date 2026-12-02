@@ -9,9 +9,10 @@ const Sound = (() => {
 
   // ---------------- 初期化 ----------------
   function init() {
-    if (ctx) { if (ctx.state === 'suspended') ctx.resume(); return; }
+    if (ctx) { if (ctx.state !== 'running' && !document.hidden) ctx.resume().catch(() => { }); return; }
     const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
     ctx = new AC();
+    if (ctx.state !== 'running') ctx.resume().catch(() => { });
     comp = ctx.createDynamicsCompressor(); comp.threshold.value = -12; comp.ratio.value = 3.5; comp.attack.value = .004; comp.release.value = .2;
     master = ctx.createGain(); bgmBus = ctx.createGain(); seBus = ctx.createGain();
     // リバーブ（生成インパルス）
@@ -208,6 +209,8 @@ const Sound = (() => {
     const L = INST[song.lead] || INST.lead;
     const leadVol = { brass: .11, lead: .07, strings: .08, bell: .12, epiano: .13, pluck: .1 }[song.lead] || .1;
     const sched = () => {
+      // 裏に回っていた等で予定より大きく遅れたら、たまった音を一気に鳴らさず いまの位置まで飛ばす
+      if (t < ctx.currentTime - .05) { const miss = Math.ceil((ctx.currentTime - t) / sd); step += miss; t += miss * sd; }
       while (t < ctx.currentTime + .2) {
         if (song.once && step >= loopSteps / 2) { clearInterval(c.timer); return; }
         if (step < introSteps) { intro(song, bus, t, step, sd); step++; t += sd; continue; }
@@ -298,6 +301,13 @@ const Sound = (() => {
     pop: () => { const t = now(); const g = out(seBus, .08, t, .002, .08, .05, .1); const o = osc('sine', 500, t, t + .14, g); o.frequency.exponentialRampToValueAtTime(1400, t + .08); },
     step: () => noiseHit(seBus, now(), .04, .12, 300, 1800, 0),
     // 「きらりん☆」：高い3音の上昇＋きらきらトリル＋余韻
+    // ガチャ（スロット）用
+    lever: () => { const t = now(); noiseHit(seBus, t, .12, .25, 200, 2500, 0); INST.bass(seBus, t + .05, mtof(40), .18, .2); [0, .06, .12, .18].forEach((d, i) => blip(300 + i * 120, .03, 'square', .05)); },
+    reelstop: () => { const t = now(); noiseHit(seBus, t, .05, .35, 800, 6000, 0); INST.bass(seBus, t, mtof(45), .1, .22); INST.bell(seBus, t, mtof(84), .15, .06); },
+    reach: () => { const t = now(); for (let i = 0; i < 8; i++) { INST.brass(seBus, t + i * .16, mtof(i % 2 ? 76 : 72), .14, .09); INST.bass(seBus, t + i * .16, mtof(40), .1, .2); } },
+    chance: () => { const t = now(); [72, 76, 79, 84, 88, 91].forEach((n, i) => INST.bell(seBus, t + i * .045, mtof(n), .3, .08)); noiseHit(seBus, t, .4, .15, 3000, 12000, .3); },
+    coin: () => { const t = now(); for (let i = 0; i < 6; i++) { INST.bell(seBus, t + i * .07, mtof(88), .12, .06); INST.bell(seBus, t + i * .07 + .03, mtof(95), .1, .05); } },
+    bigwin: () => { const t = now(); jingle([[72, 1], [76, 1], [79, 1], [84, 2, 4], [79, 1], [84, 4, 4], [88, 6, 5]], 'brass', 300, .12); for (let i = 0; i < 16; i++) INST.bell(seBus, t + .2 + i * .06, mtof(84 + (i % 4) * 4), .15, .05); },
     shiny: () => {
       const t = now();
       [[88, 0], [95, .08], [100, .16]].forEach(([n, d]) => { INST.bell(seBus, t + d, mtof(n), .6, .11); INST.bell(seBus, t + d, mtof(n + 12), .4, .04); });
@@ -343,5 +353,13 @@ const Sound = (() => {
     if (sp.legendary) { mk('sawtooth', .5, -8); DRUM.tom(seBus, t, .4, 60); }
   }
 
+  // タブ切替・アプリ切替：裏では止め、戻ったら再開（スマホで音が消えたままにならないように）
+  document.addEventListener('visibilitychange', () => {
+    if (!ctx) return;
+    if (document.hidden) { ctx.suspend().catch(() => { }); if (cur && cur.el) cur.el.pause(); }
+    else { ctx.resume().catch(() => { }); if (cur && cur.el) cur.el.play().catch(() => { }); }
+  });
+  window.addEventListener('pageshow', () => { if (ctx && !document.hidden) ctx.resume().catch(() => { }); });
+  window.addEventListener('focus', () => { if (ctx && ctx.state !== 'running') ctx.resume().catch(() => { }); });
   return { init, playBgm, stopBgm, se, cry, applyVolume, get key() { return cur ? cur.key : null; } };
 })();

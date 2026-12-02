@@ -38,7 +38,7 @@ const Online = (() => {
     .map(p => ({ sp: p.sp, lv: p.lv, moves: p.moves.slice(), shiny: !!p.shiny, held: p.held || null }));
 
   // ---- 殿堂入り ----
-  async function submitHof(run) {
+  async function submitHof(run, src = 'hof') {
     const p = me();
     const entry = { pid: p.pid, name: p.name || (DB.heroMap[run.hero] || {}).name || 'トレーナー', hero: run.hero, party: packParty(run.party), created_at: new Date().toISOString() };
     const local = load(LS_HOF, []); local.push(entry); store(LS_HOF, local.slice(-50));

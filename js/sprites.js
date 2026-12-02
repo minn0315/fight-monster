@@ -413,6 +413,9 @@ const Sprites = (() => {
       if (!cache[k]) cache[k] = PersonArt.body(person, back).toDataURL();
       return cache[k];
     },
+    // 戦闘で敵側（右上）に立つときの絵。右向きの絵は左右反転して主人公の方を向かせる
+    foeURL(person) { const pp = (person && person.portrait) || {}; return pp.foe || Sprites.trainerURL(person); },
+    foeFlip(person) { const pp = (person && person.portrait) || {}; return !!(pp.foe && pp.foeFlip); },
     walker(person) {
       const pp = (person && person.portrait) || {};
       if (pp.walk) { // 支給の歩行シート（3行：下/上/左 × 3コマ）
@@ -458,7 +461,7 @@ const Sprites = (() => {
       }
       return cache[k];
     },
-    PROF: { id: 'prof', role: 'prof', name: 'はかせ', gender: 'f', type: 'psychic', portrait: { seed: 777, full: 'img/people/prof_full.webp?v=3', back: 'img/people/prof_back.webp?v=3', image: 'img/people/prof_face.webp?v=3', walk: 'img/people/prof_walk.webp?v=3' } },
+    PROF: { id: 'prof', role: 'prof', name: 'はかせ', gender: 'f', type: 'psychic', portrait: { seed: 777, full: 'img/people/prof_full.webp?v=4', back: 'img/people/prof_back.webp?v=4', image: 'img/people/prof_face.webp?v=4', walk: 'img/people/prof_walk.webp?v=4' } },
     get prof() { const p = DB.data.professor; return p && p.portrait ? p : Sprites.PROF; },
     professorURL() { return Sprites.portraitURL(Sprites.prof); },
     professorFull() { return Sprites.trainerURL(Sprites.prof); },

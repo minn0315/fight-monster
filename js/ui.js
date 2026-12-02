@@ -12,10 +12,14 @@ const UI = {
     app.appendChild(UI.stage);
     // 縦長の画面（スマホ縦持ち）では 540×960 の縦レイアウトに切り替える
     UI.portrait = null;
+    const typing = () => { const a = document.activeElement; return a && /^(INPUT|TEXTAREA)$/.test(a.tagName); };
     const fit = () => {
-      const pt = window.innerHeight > window.innerWidth * 1.15;
+      if (typing()) return; // 文字入力中はキーボードで画面の高さが一時的に縮むので、拡大率を変えない
+      const vw = document.documentElement.clientWidth || window.innerWidth, vh = window.innerHeight;
+      if (!vw || !vh) return;
+      const pt = vh > vw * 1.15;
       // 縦画面は端末の縦横比に合わせて高さを決める（上下の余白をなくす）
-      const ph = pt ? Math.round(U.clamp(540 * window.innerHeight / window.innerWidth, 860, 1200)) : 600;
+      const ph = pt ? Math.round(U.clamp(540 * vh / vw, 860, 1200)) : 600;
       if (pt !== UI.portrait || (pt && Math.abs(ph - UI.H) > 40)) {
         const first = UI.portrait === null;
         const flip = pt !== UI.portrait;
@@ -25,12 +29,23 @@ const UI = {
         document.documentElement.classList.toggle('touch', matchMedia('(pointer: coarse)').matches);
         if (!first && flip && UI.onLayoutChange) UI.onLayoutChange();
       }
-      const s = Math.min(window.innerWidth / UI.W, window.innerHeight / UI.H);
+      const s = Math.min(vw / UI.W, vh / UI.H);
       UI.stage.style.transform = `translate(-50%,-50%) scale(${s})`;
       UI.scale = s;
     };
-    window.addEventListener('resize', fit); fit();
-    document.addEventListener('pointerdown', () => Sound.init(), { capture: true });
+    // スマホはアドレスバーの出し入れ・キーボード・回転で 寸法の報告が遅れることがあるので、少し後にも測り直す
+    const refit = () => { fit(); setTimeout(fit, 120); setTimeout(fit, 450); setTimeout(fit, 1000); };
+    window.addEventListener('resize', refit);
+    window.addEventListener('orientationchange', refit);
+    window.addEventListener('pageshow', refit);
+    window.addEventListener('focus', refit);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) refit(); });
+    if (window.visualViewport) window.visualViewport.addEventListener('resize', refit);
+    document.addEventListener('focusout', e => { if (/^(INPUT|TEXTAREA)$/.test(e.target.tagName)) setTimeout(refit, 50); });
+    UI.refit = refit;
+    fit();
+    // 音の開始：ブラウザは「ユーザー操作の中」でしか音を出せないので、いろいろな操作で起動・再開する
+    ['pointerdown', 'touchend', 'click'].forEach(ev => document.addEventListener(ev, () => Sound.init(), { capture: true }));
     document.addEventListener('keydown', () => Sound.init(), { capture: true });
     document.addEventListener('click', e => {
       const b = e.target.closest('button');
