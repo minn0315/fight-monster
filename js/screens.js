@@ -51,7 +51,7 @@ const Screens = {
         h('button', { class: 'btn', onclick: () => Screens.settings() }, 'せってい'),
         h('button', { class: 'btn', onclick: () => Screens.help() }, 'あそびかた'),
         h('button', { class: 'btn', onclick: () => Screens.credits() }, 'クレジット')),
-      h('div', { class: 'tcoins' }, '🪙 コイン ', h('b', null, Coins.get())),
+      h('div', { class: 'tcoins' }, '🪙 コイン ', h('b', null, Coins.get()), (tk => tk.t1 || tk.t10 ? h('span', { class: 'ttk' }, `🎫${tk.t1}` + (tk.t10 ? ` 🎟${tk.t10}` : '')) : null)(Tickets.get())),
       h('div', { class: 'tfoot' }, `クリア回数 ${dex.clears} ・ 挑戦回数 ${dex.runs}`, h('span', null, "Ver.1.1  © Fight Monster Project")));
     UI.setScreen(el, 'scr-title');
   },

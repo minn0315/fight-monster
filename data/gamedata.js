@@ -39673,7 +39673,7 @@ window.FM_DATA = {
  "items": [
   {
    "id": "dice_basic",
-   "name": "ホカクダイス",
+   "name": "きのダイス",
    "cat": "dice",
    "price": 200,
    "desc": "のらのファイモンを捕まえるダイス。",
@@ -39685,10 +39685,10 @@ window.FM_DATA = {
   },
   {
    "id": "dice_super",
-   "name": "シルバーダイス",
+   "name": "ガラスのダイス",
    "cat": "dice",
    "price": 600,
-   "desc": "ホカクダイスより捕まえやすい銀色のダイス。",
+   "desc": "きのダイスより捕まえやすい銀色のダイス。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -39697,7 +39697,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_hyper",
-   "name": "ゴールドダイス",
+   "name": "こはくのダイス",
    "cat": "dice",
    "price": 1200,
    "desc": "とても捕まえやすい高性能ダイス。",
@@ -39709,7 +39709,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_master",
-   "name": "ゼッタイダイス",
+   "name": "かみさまのダイス",
    "cat": "dice",
    "price": 9999,
    "desc": "かならず捕まえられる究極のダイス。",
@@ -39721,7 +39721,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_nature",
-   "name": "ネイチャーダイス",
+   "name": "このはダイス",
    "cat": "dice",
    "price": 500,
    "desc": "しんりょく・こんちゅう・てんくうぞくせいが とても捕まえやすい。",
@@ -39739,7 +39739,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_marine",
-   "name": "マリンダイス",
+   "name": "かいがらダイス",
    "cat": "dice",
    "price": 500,
    "desc": "すいりゅう・ひょうせつぞくせいが とても捕まえやすい。",
@@ -39756,7 +39756,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_night",
-   "name": "ナイトダイス",
+   "name": "つきよのダイス",
    "cat": "dice",
    "price": 500,
    "desc": "れいかい・やみ・ちょうのうが とても捕まえやすい。",
@@ -39774,7 +39774,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_stone",
-   "name": "ストーンダイス",
+   "name": "かこうがんダイス",
    "cat": "dice",
    "price": 500,
    "desc": "がんせき・だいち・こうてつが とても捕まえやすい。",
@@ -39792,7 +39792,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_heat",
-   "name": "ヒートダイス",
+   "name": "ようがんダイス",
    "cat": "dice",
    "price": 500,
    "desc": "かえん・いかずち・ぶとうが とても捕まえやすい。",
@@ -39810,7 +39810,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_dream",
-   "name": "ミラクルダイス",
+   "name": "にじいろダイス",
    "cat": "dice",
    "price": 500,
    "desc": "ふつう・ようせい・りゅう・どくそが とても捕まえやすい。",
@@ -39829,7 +39829,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_quick",
-   "name": "はやわざダイス",
+   "name": "せんてダイス",
    "cat": "dice",
    "price": 700,
    "desc": "戦闘の1ターン目に使うと とても捕まえやすい。",
@@ -39842,7 +39842,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_pinch",
-   "name": "ピンチダイス",
+   "name": "とどめのダイス",
    "cat": "dice",
    "price": 700,
    "desc": "相手のHPが25%以下だと とても捕まえやすい。",
@@ -39855,7 +39855,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_grow",
-   "name": "グロウダイス",
+   "name": "すくすくダイス",
    "cat": "dice",
    "price": 1000,
    "desc": "捕まえたファイモンのレベルが3上がる。",
@@ -39868,7 +39868,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_heal",
-   "name": "いやしのダイス",
+   "name": "ゆりかごダイス",
    "cat": "dice",
    "price": 450,
    "desc": "捕まえたファイモンが全回復する。",
@@ -39881,7 +39881,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_rare",
-   "name": "レアダイス",
+   "name": "めききダイス",
    "cat": "dice",
    "price": 1500,
    "desc": "めずらしい(レアリティ4以上)ファイモンが捕まえやすい。",
@@ -39894,7 +39894,7 @@ window.FM_DATA = {
   },
   {
    "id": "potion",
-   "name": "ばんそうこう",
+   "name": "ぐるぐるほうたい",
    "cat": "heal",
    "price": 150,
    "desc": "HPを30%回復する。",
@@ -39906,7 +39906,7 @@ window.FM_DATA = {
   },
   {
    "id": "potion2",
-   "name": "ほうたいセット",
+   "name": "ハーブこうやく",
    "cat": "heal",
    "price": 400,
    "desc": "HPを60%回復する。",
@@ -39918,7 +39918,7 @@ window.FM_DATA = {
   },
   {
    "id": "potion3",
-   "name": "まんぷくスープ",
+   "name": "ごちそうシチュー",
    "cat": "heal",
    "price": 900,
    "desc": "HPを全回復する。",
@@ -39930,7 +39930,7 @@ window.FM_DATA = {
   },
   {
    "id": "potion_all",
-   "name": "みんなのおべんとう",
+   "name": "みんなのおにぎり",
    "cat": "heal",
    "price": 800,
    "desc": "味方全員のHPを40%回復する。",
@@ -39943,7 +39943,7 @@ window.FM_DATA = {
   },
   {
    "id": "revive",
-   "name": "きつけのハーブ",
+   "name": "めざめのすず",
    "cat": "heal",
    "price": 700,
    "desc": "ダウンのファイモンをHP50%で復活させる。",
@@ -39955,7 +39955,7 @@ window.FM_DATA = {
   },
   {
    "id": "revive2",
-   "name": "いのちのハーブ",
+   "name": "よみがえりのつぼみ",
    "cat": "heal",
    "price": 2000,
    "desc": "ダウンのファイモンをHP全快で復活させる。",
@@ -39967,7 +39967,7 @@ window.FM_DATA = {
   },
   {
    "id": "antidote",
-   "name": "げどくソウ",
+   "name": "どくけしキャンディ",
    "cat": "status",
    "price": 100,
    "desc": "ちゅうどく状態を治す。",
@@ -39981,7 +39981,7 @@ window.FM_DATA = {
   },
   {
    "id": "burnheal",
-   "name": "ひやしジェル",
+   "name": "ひんやりシート",
    "cat": "status",
    "price": 100,
    "desc": "ねっしょう状態を治す。",
@@ -39995,7 +39995,7 @@ window.FM_DATA = {
   },
   {
    "id": "paraheal",
-   "name": "しびれとりオイル",
+   "name": "しびれほぐしオイル",
    "cat": "status",
    "price": 100,
    "desc": "しびれ状態を治す。",
@@ -40009,7 +40009,7 @@ window.FM_DATA = {
   },
   {
    "id": "fullheal",
-   "name": "ばんのうやく",
+   "name": "まんのうバーム",
    "cat": "status",
    "price": 400,
    "desc": "すべての状態異常と能力ダウンを治す。",
@@ -40028,7 +40028,7 @@ window.FM_DATA = {
   },
   {
    "id": "xatk",
-   "name": "ちからドリンク",
+   "name": "げきからチリ",
    "cat": "battle",
    "price": 350,
    "desc": "戦闘中、味方全員のこうげきを1段階上げる。",
@@ -40042,7 +40042,7 @@ window.FM_DATA = {
   },
   {
    "id": "xdef",
-   "name": "かためドリンク",
+   "name": "かちかちせんべい",
    "cat": "battle",
    "price": 350,
    "desc": "戦闘中、味方全員のぼうぎょを1段階上げる。",
@@ -40056,7 +40056,7 @@ window.FM_DATA = {
   },
   {
    "id": "xspd",
-   "name": "はやてドリンク",
+   "name": "しゅんそくソーダ",
    "cat": "battle",
    "price": 350,
    "desc": "戦闘中、味方全員のすばやさを1段階上げる。",
@@ -40070,7 +40070,7 @@ window.FM_DATA = {
   },
   {
    "id": "xall",
-   "name": "スペシャルドリンク",
+   "name": "フルコースべんとう",
    "cat": "battle",
    "price": 1200,
    "desc": "戦闘中、味方全員の全能力を1段階上げる。",
@@ -40086,7 +40086,7 @@ window.FM_DATA = {
   },
   {
    "id": "spray_atk",
-   "name": "へなへなスプレー",
+   "name": "しょんぼりパウダー",
    "cat": "battle",
    "price": 400,
    "desc": "戦闘中、相手全員のこうげきを1段階下げる。",
@@ -40100,7 +40100,7 @@ window.FM_DATA = {
   },
   {
    "id": "spray_def",
-   "name": "もろもろパウダー",
+   "name": "ぼろぼろサビこ",
    "cat": "battle",
    "price": 400,
    "desc": "戦闘中、相手全員のぼうぎょを1段階下げる。",
@@ -40114,7 +40114,7 @@ window.FM_DATA = {
   },
   {
    "id": "spray_spd",
-   "name": "のろのろミスト",
+   "name": "どろんこスライム",
    "cat": "battle",
    "price": 400,
    "desc": "戦闘中、相手全員のすばやさを1段階下げる。",
@@ -40128,7 +40128,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_fix",
-   "name": "きめうちダイス",
+   "name": "ねらいうちダイス",
    "cat": "battle",
    "price": 800,
    "desc": "このターンのサイコロの目を好きに決められる。",
@@ -40140,7 +40140,7 @@ window.FM_DATA = {
   },
   {
    "id": "dice_re",
-   "name": "ふりなおしダイス",
+   "name": "やりなおしコイン",
    "cat": "battle",
    "price": 300,
    "desc": "このターン、サイコロを振り直せるようになる。",
@@ -40152,7 +40152,7 @@ window.FM_DATA = {
   },
   {
    "id": "candy",
-   "name": "レベルクッキー",
+   "name": "がんばりマフィン",
    "cat": "special",
    "price": 1200,
    "desc": "ファイモン1体のレベルを1上げる。",
@@ -40164,7 +40164,7 @@ window.FM_DATA = {
   },
   {
    "id": "dope_hp",
-   "name": "タフネスエキス",
+   "name": "くまのたまごやき",
    "cat": "special",
    "price": 2500,
    "desc": "ファイモン1体の たいりょくが ずっと 4 あがる",
@@ -40178,7 +40178,7 @@ window.FM_DATA = {
   },
   {
    "id": "dope_atk",
-   "name": "パワーエキス",
+   "name": "とらのきばせんべい",
    "cat": "special",
    "price": 2500,
    "desc": "ファイモン1体の こうげきが ずっと 2 あがる",
@@ -40192,7 +40192,7 @@ window.FM_DATA = {
   },
   {
    "id": "dope_def",
-   "name": "ガードエキス",
+   "name": "かめのこうらもち",
    "cat": "special",
    "price": 2500,
    "desc": "ファイモン1体の ぼうぎょが ずっと 2 あがる",
@@ -40206,7 +40206,7 @@ window.FM_DATA = {
   },
   {
    "id": "dope_spd",
-   "name": "スピードエキス",
+   "name": "うさぎのはねまめ",
    "cat": "special",
    "price": 2500,
    "desc": "ファイモン1体の すばやさが ずっと 2 あがる",
@@ -40220,7 +40220,7 @@ window.FM_DATA = {
   },
   {
    "id": "dope_all",
-   "name": "きせきのエキス",
+   "name": "せんにんのももまん",
    "cat": "special",
    "price": 9000,
    "desc": "ファイモン1体の すべての のうりょくが ずっと あがる",
@@ -40237,7 +40237,7 @@ window.FM_DATA = {
   },
   {
    "id": "tm",
-   "name": "アーツのまきもの",
+   "name": "ひらめきのまきもの",
    "cat": "special",
    "price": 700,
    "desc": "ファイモン1体が新しいアーツを覚えるチャンス。",
@@ -40249,7 +40249,7 @@ window.FM_DATA = {
   },
   {
    "id": "erase",
-   "name": "ミスけしゴム",
+   "name": "ミスとりのふで",
    "cat": "special",
    "price": 900,
    "desc": "アーツスロットの「ミス」を1つ消して新しいアーツにする。",
@@ -40261,7 +40261,7 @@ window.FM_DATA = {
   },
   {
    "id": "h_atk",
-   "name": "ちからのリストバンド",
+   "name": "もうけんのうでわ",
    "cat": "held",
    "price": 600,
    "desc": "持たせると こうげきが1.15倍。",
@@ -40275,7 +40275,7 @@ window.FM_DATA = {
   },
   {
    "id": "h_def",
-   "name": "てつのマント",
+   "name": "かめのこうらたて",
    "cat": "held",
    "price": 600,
    "desc": "持たせると ぼうぎょが1.15倍。",
@@ -40289,7 +40289,7 @@ window.FM_DATA = {
   },
   {
    "id": "h_spd",
-   "name": "つむじかぜのくつ",
+   "name": "はやぶさのはね",
    "cat": "held",
    "price": 600,
    "desc": "持たせると すばやさが1.2倍。",
@@ -40303,7 +40303,7 @@ window.FM_DATA = {
   },
   {
    "id": "h_hp",
-   "name": "たいりょくのおび",
+   "name": "くまのけがわ",
    "cat": "held",
    "price": 600,
    "desc": "持たせると たいりょくが1.15倍。",
@@ -40317,7 +40317,7 @@ window.FM_DATA = {
   },
   {
    "id": "h_lefto",
-   "name": "ひだまりリンゴ",
+   "name": "いやしのこけだま",
    "cat": "held",
    "price": 900,
    "desc": "毎ターンHPが少しずつ(1/16)回復する。",
@@ -40329,7 +40329,7 @@ window.FM_DATA = {
   },
   {
    "id": "h_sash",
-   "name": "ふんばりスカーフ",
+   "name": "いのちづなロープ",
    "cat": "held",
    "price": 900,
    "desc": "HP満タンから倒れるダメージを受けても1度だけ耐える。",
@@ -40341,7 +40341,7 @@ window.FM_DATA = {
   },
   {
    "id": "h_exp",
-   "name": "まなびのしおり",
+   "name": "ちしきのめがね",
    "cat": "held",
    "price": 800,
    "desc": "持たせると もらえる経験値が1.3倍。",
@@ -40353,7 +40353,7 @@ window.FM_DATA = {
   },
   {
    "id": "h_coin",
-   "name": "まねきねこのコイン",
+   "name": "まねきだるま",
    "cat": "held",
    "price": 800,
    "desc": "持たせて戦うと もらえるお金が1.5倍。",
@@ -40365,7 +40365,7 @@ window.FM_DATA = {
   },
   {
    "id": "h_miss",
-   "name": "ミスよけのおまもり",
+   "name": "よつばのクローバー",
    "cat": "held",
    "price": 1000,
    "desc": "「ミス」が出たとき50%で別のアーツを出す。",
@@ -40377,7 +40377,7 @@ window.FM_DATA = {
   },
   {
    "id": "h_crit",
-   "name": "ねらいレンズ",
+   "name": "たかのめスコープ",
    "cat": "held",
    "price": 700,
    "desc": "クリティカルが出やすくなる。",
@@ -40389,7 +40389,7 @@ window.FM_DATA = {
   },
   {
    "id": "h_power",
-   "name": "あばれりゅうのウロコ",
+   "name": "あばれだいこ",
    "cat": "held",
    "price": 1400,
    "desc": "持たせると アーツの威力が1.2倍。ただし反動で毎ターン1/16ダメージ。",
@@ -40401,8 +40401,303 @@ window.FM_DATA = {
    }
   },
   {
+   "id": "potion_mid",
+   "name": "やくそうだんご",
+   "cat": "heal",
+   "price": 280,
+   "desc": "HPを45%回復する。",
+   "shop": true,
+   "rarity": 1,
+   "effect": {
+    "pct": 0.45
+   }
+  },
+  {
+   "id": "potion_cure",
+   "name": "いやしのハーブティー",
+   "cat": "heal",
+   "price": 1100,
+   "desc": "HPを50%回復し、状態異常も治す。",
+   "shop": true,
+   "rarity": 3,
+   "effect": {
+    "pct": 0.5,
+    "cure": [
+     "poison",
+     "burn",
+     "paralyze",
+     "sleep",
+     "freeze"
+    ]
+   }
+  },
+  {
+   "id": "potion_all2",
+   "name": "おおなべシチュー",
+   "cat": "heal",
+   "price": 1800,
+   "desc": "味方全員のHPを75%回復する。",
+   "shop": true,
+   "rarity": 3,
+   "effect": {
+    "pct": 0.75,
+    "all": true
+   }
+  },
+  {
+   "id": "revive0",
+   "name": "きつけぐさ",
+   "cat": "heal",
+   "price": 350,
+   "desc": "ダウンしたファイモンをHP25%で復活させる。",
+   "shop": true,
+   "rarity": 1,
+   "effect": {
+    "revive": 0.25
+   }
+  },
+  {
+   "id": "wake",
+   "name": "めざましどけい",
+   "cat": "status",
+   "price": 120,
+   "desc": "すいみん状態を治す。",
+   "shop": true,
+   "rarity": 1,
+   "effect": {
+    "cure": [
+     "sleep"
+    ]
+   }
+  },
+  {
+   "id": "thaw",
+   "name": "ぽかぽかカイロ",
+   "cat": "status",
+   "price": 120,
+   "desc": "とうけつ状態を治す。",
+   "shop": true,
+   "rarity": 1,
+   "effect": {
+    "cure": [
+     "freeze"
+    ]
+   }
+  },
+  {
+   "id": "x_atkspd",
+   "name": "とっしんジュース",
+   "cat": "battle",
+   "price": 700,
+   "desc": "戦闘中、味方全員のこうげきとすばやさを1段階上げる。",
+   "shop": true,
+   "rarity": 2,
+   "effect": {
+    "stats": {
+     "atk": 1,
+     "spd": 1
+    }
+   }
+  },
+  {
+   "id": "x_defspd",
+   "name": "ふわふわゼリー",
+   "cat": "battle",
+   "price": 700,
+   "desc": "戦闘中、味方全員のぼうぎょとすばやさを1段階上げる。",
+   "shop": true,
+   "rarity": 2,
+   "effect": {
+    "stats": {
+     "def": 1,
+     "spd": 1
+    }
+   }
+  },
+  {
+   "id": "x_atk2",
+   "name": "げきからスパイス",
+   "cat": "battle",
+   "price": 900,
+   "desc": "戦闘中、味方全員のこうげきを2段階上げる。",
+   "shop": true,
+   "rarity": 3,
+   "effect": {
+    "stats": {
+     "atk": 2
+    }
+   }
+  },
+  {
+   "id": "spray_all",
+   "name": "へろへろけむりだま",
+   "cat": "battle",
+   "price": 1300,
+   "desc": "戦闘中、相手全員のこうげき・ぼうぎょ・すばやさを1段階下げる。",
+   "shop": true,
+   "rarity": 3,
+   "effect": {
+    "foeStats": {
+     "atk": -1,
+     "def": -1,
+     "spd": -1
+    }
+   }
+  },
+  {
+   "id": "trick_card",
+   "name": "かけひきカード",
+   "cat": "battle",
+   "price": 1000,
+   "desc": "戦闘中、味方全員のこうげきを1段階上げ、相手全員のぼうぎょを1段階下げる。",
+   "shop": true,
+   "rarity": 3,
+   "effect": {
+    "stats": {
+     "atk": 1
+    },
+    "foeStats": {
+     "def": -1
+    }
+   }
+  },
+  {
+   "id": "dice_lucky",
+   "name": "よつばダイス",
+   "cat": "dice",
+   "price": 350,
+   "desc": "きのダイスより少し捕まえやすい、おてごろなダイス。",
+   "shop": true,
+   "rarity": 1,
+   "effect": {
+    "mult": 1.3
+   }
+  },
+  {
+   "id": "dice_sky",
+   "name": "そらいろダイス",
+   "cat": "dice",
+   "price": 500,
+   "desc": "てんくう・りゅう・ようせいが とても捕まえやすい。",
+   "shop": true,
+   "rarity": 2,
+   "effect": {
+    "mult": 1.0,
+    "types": [
+     "flying",
+     "dragon",
+     "fairy"
+    ],
+    "typeMult": 3.0
+   }
+  },
+  {
+   "id": "dice_sun",
+   "name": "おひさまダイス",
+   "cat": "dice",
+   "price": 1100,
+   "desc": "捕まえたファイモンが全回復し、レベルも1上がる。",
+   "shop": true,
+   "rarity": 3,
+   "effect": {
+    "mult": 1.3,
+    "heal": true,
+    "levelUp": 1
+   }
+  },
+  {
+   "id": "candy3",
+   "name": "ごちそうマフィン",
+   "cat": "special",
+   "price": 3200,
+   "desc": "ファイモン1体のレベルを3上げる。",
+   "shop": true,
+   "rarity": 4,
+   "effect": {
+    "levelUp": 3
+   }
+  },
+  {
+   "id": "h_atkspd",
+   "name": "かぜきりのはちまき",
+   "cat": "held",
+   "price": 900,
+   "desc": "持たせると こうげきと すばやさが1.1倍。",
+   "shop": true,
+   "rarity": 3,
+   "effect": {
+    "statMult": {
+     "atk": 1.1,
+     "spd": 1.1
+    }
+   }
+  },
+  {
+   "id": "h_defhp",
+   "name": "どっしりよろい",
+   "cat": "held",
+   "price": 900,
+   "desc": "持たせると ぼうぎょと たいりょくが1.1倍。",
+   "shop": true,
+   "rarity": 3,
+   "effect": {
+    "statMult": {
+     "def": 1.1,
+     "hp": 1.1
+    }
+   }
+  },
+  {
+   "id": "h_lefto2",
+   "name": "みずがめのつぼ",
+   "cat": "held",
+   "price": 1600,
+   "desc": "毎ターンHPが1/10ずつ回復する。",
+   "shop": true,
+   "rarity": 4,
+   "effect": {
+    "turnHeal": 0.1
+   }
+  },
+  {
+   "id": "h_exp2",
+   "name": "けんじゃのめがね",
+   "cat": "held",
+   "price": 1600,
+   "desc": "持たせると もらえる経験値が1.5倍。",
+   "shop": true,
+   "rarity": 4,
+   "effect": {
+    "expMult": 1.5
+   }
+  },
+  {
+   "id": "h_miss2",
+   "name": "まもりのすず",
+   "cat": "held",
+   "price": 600,
+   "desc": "「ミス」が出たとき30%で別のアーツを出す。",
+   "shop": true,
+   "rarity": 2,
+   "effect": {
+    "missDodge": 0.3
+   }
+  },
+  {
+   "id": "h_power2",
+   "name": "たたかいのたいこ",
+   "cat": "held",
+   "price": 1800,
+   "desc": "持たせると アーツの威力が1.1倍（反動なし）。",
+   "shop": true,
+   "rarity": 4,
+   "effect": {
+    "allPower": 1.1
+   }
+  },
+  {
    "id": "gem_normal",
-   "name": "ふつうのしずく",
+   "name": "ふつうのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると ふつうぞくせいのアーツの威力が1.25倍。",
@@ -40417,7 +40712,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_fire",
-   "name": "かえんのしずく",
+   "name": "かえんのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると かえんぞくせいのアーツの威力が1.25倍。",
@@ -40432,7 +40727,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_water",
-   "name": "すいりゅうのしずく",
+   "name": "すいりゅうのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると すいりゅうぞくせいのアーツの威力が1.25倍。",
@@ -40447,7 +40742,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_grass",
-   "name": "しんりょくのしずく",
+   "name": "しんりょくのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると しんりょくぞくせいのアーツの威力が1.25倍。",
@@ -40462,7 +40757,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_electric",
-   "name": "いかずちのしずく",
+   "name": "いかずちのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると いかずちぞくせいのアーツの威力が1.25倍。",
@@ -40477,7 +40772,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_ice",
-   "name": "ひょうせつのしずく",
+   "name": "ひょうせつのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると ひょうせつぞくせいのアーツの威力が1.25倍。",
@@ -40492,7 +40787,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_fighting",
-   "name": "ぶとうのしずく",
+   "name": "ぶとうのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると ぶとうぞくせいのアーツの威力が1.25倍。",
@@ -40507,7 +40802,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_poison",
-   "name": "どくそのしずく",
+   "name": "どくそのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると どくそぞくせいのアーツの威力が1.25倍。",
@@ -40522,7 +40817,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_ground",
-   "name": "だいちのしずく",
+   "name": "だいちのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると だいちぞくせいのアーツの威力が1.25倍。",
@@ -40537,7 +40832,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_flying",
-   "name": "てんくうのしずく",
+   "name": "てんくうのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると てんくうぞくせいのアーツの威力が1.25倍。",
@@ -40552,7 +40847,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_psychic",
-   "name": "ちょうのうのしずく",
+   "name": "ちょうのうのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると ちょうのうぞくせいのアーツの威力が1.25倍。",
@@ -40567,7 +40862,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_bug",
-   "name": "こんちゅうのしずく",
+   "name": "こんちゅうのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると こんちゅうぞくせいのアーツの威力が1.25倍。",
@@ -40582,7 +40877,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_rock",
-   "name": "がんせきのしずく",
+   "name": "がんせきのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると がんせきぞくせいのアーツの威力が1.25倍。",
@@ -40597,7 +40892,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_ghost",
-   "name": "れいかいのしずく",
+   "name": "れいかいのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると れいかいぞくせいのアーツの威力が1.25倍。",
@@ -40612,7 +40907,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_dragon",
-   "name": "りゅうのしずく",
+   "name": "りゅうのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると りゅうぞくせいのアーツの威力が1.25倍。",
@@ -40627,7 +40922,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_dark",
-   "name": "やみのしずく",
+   "name": "やみのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると やみぞくせいのアーツの威力が1.25倍。",
@@ -40642,7 +40937,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_steel",
-   "name": "こうてつのしずく",
+   "name": "こうてつのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると こうてつぞくせいのアーツの威力が1.25倍。",
@@ -40657,7 +40952,7 @@ window.FM_DATA = {
   },
   {
    "id": "gem_fairy",
-   "name": "ようせいのしずく",
+   "name": "ようせいのおふだ",
    "cat": "held",
    "price": 500,
    "desc": "持たせると ようせいぞくせいのアーツの威力が1.25倍。",

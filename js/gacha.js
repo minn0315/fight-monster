@@ -1,7 +1,7 @@
 'use strict';
 // ===== コイン と ガチャ（スロット風の演出） =====
 // ・ゲーム終了時（全滅・英雄認定・無限の塔の終了）に 所持金の1%（切り捨て）がコインになる
-// ・ガチャ：1回 1000コイン / 10連 9500コイン。景品の中身は未実装（結果のレア度だけ記録しておく）
+// ・ガチャ：1回 1000コイン / 10連 9500コイン。ガチャチケット1枚で1回（10枚で10連）、10連チケット1枚で10連
 const Coins = {
   get() { return Math.max(0, parseInt(localStorage.getItem('fm_coins') || '0', 10) || 0); },
   set(v) { localStorage.setItem('fm_coins', String(Math.max(0, Math.floor(v)))); },
@@ -12,6 +12,23 @@ const Coins = {
     run.coinsAwarded = true;
     return Coins.add(Math.floor((run.money || 0) * 0.01));
   },
+};
+
+// ===== ガチャチケット（宝箱・テイマー戦で ごくまれに手に入る。冒険が おわっても なくならない） =====
+// t1：ガチャ1回ぶん（10枚で10連も OK）／ t10：10連チケット
+const Tickets = {
+  get() { try { const v = JSON.parse(localStorage.getItem('fm_tickets')) || {}; return { t1: Math.max(0, v.t1 | 0), t10: Math.max(0, v.t10 | 0) }; } catch (e) { return { t1: 0, t10: 0 }; } },
+  set(v) { localStorage.setItem('fm_tickets', JSON.stringify({ t1: Math.max(0, v.t1 | 0), t10: Math.max(0, v.t10 | 0) })); },
+  add(k, n = 1) { const v = Tickets.get(); v[k] += n; Tickets.set(v); },
+  use(k, n = 1) { const v = Tickets.get(); if (v[k] < n) return false; v[k] -= n; Tickets.set(v); return true; },
+  // ドロップ判定（src: 'treasure' | 'trainer' | 'boss'）。手に入ったら 'gacha_t1' / 'gacha_t10' を返す
+  roll(src) {
+    const p = { treasure: [.04, .006], trainer: [.02, .003], boss: [.08, .015] }[src] || [0, 0];
+    if (Math.random() < p[1]) { Tickets.add('t10'); return 'gacha_t10'; }
+    if (Math.random() < p[0]) { Tickets.add('t1'); return 'gacha_t1'; }
+    return null;
+  },
+  NAME: { gacha_t1: 'ガチャチケット', gacha_t10: '10れんガチャチケット' },
 };
 
 // ===== ガチャキャラ（主人公の見た目）：所持・属性ごとの設定 =====
@@ -87,27 +104,36 @@ const Gacha = (() => {
     const counts = { N: 0, R: 0, SR: 0, SSR: 0, UR: 0 }; hist.forEach(x => counts[x.r] = (counts[x.r] || 0) + 1);
     const el = h('div', { class: 'gacha' },
       h('div', { class: 'gc-neon' }),
-      h('div', { class: 'dextop' }, h('button', { class: 'btn sm cancel', onclick: () => Screens.title() }, '◀ もどる'), h('h2', null, 'ダイス ガチャ'), h('div', { class: 'gc-wallet' }, 'コイン ', coinEl)),
+      h('div', { class: 'dextop' }, h('button', { class: 'btn sm cancel', onclick: () => Screens.title() }, '◀ もどる'), h('h2', null, 'ダイス ガチャ'), h('div', { class: 'gc-wallet' }, 'コイン ', coinEl, h('span', { class: 'gc-tk' }, `🎫${Tickets.get().t1}　🎟10れん${Tickets.get().t10}`))),
       h('div', { class: 'gc-machine' },
         h('div', { class: 'gc-top' }, h('span', null, 'FIGHT'), h('span', { class: 'gc-big' }, 'SLOT'), h('span', null, 'BONUS')),
         h('div', { class: 'gc-lamps' }, [...Array(14)].map((_, i) => h('i', { style: { animationDelay: (i * .08) + 's' } }))),
         h('div', { class: 'gc-reels' }, [0, 1, 2].map(i => h('div', { class: 'gc-reel' }, h('div', { class: 'gc-strip' }, [...Array(30)].map((_, k) => h('div', { class: 'gc-sym s' + (k % SYMS.length) }, SYMS[k % SYMS.length])))))),
         h('div', { class: 'gc-line' }),
         h('div', { class: 'gc-msg' }, 'レバーを ひいて ガチャを まわそう！')),
-      h('div', { class: 'gc-btns' },
+      (tk => h('div', { class: 'gc-btns' + (tk.t1 || tk.t10 ? ' withtk' : '') },
         h('button', { class: 'btn primary big gc-pull', disabled: Coins.get() < 1000, onclick: () => pull(1) }, '1かい', h('small', null, '1000コイン')),
-        h('button', { class: 'btn primary big gc-pull gc-ten', disabled: Coins.get() < 9500, onclick: () => pull(10) }, '10れん', h('small', null, '9500コイン（おとく）'))),
+        h('button', { class: 'btn primary big gc-pull gc-ten', disabled: Coins.get() < 9500, onclick: () => pull(10) }, '10れん', h('small', null, '9500コイン（おとく）')),
+        tk.t1 || tk.t10 ? [
+        h('button', { class: 'btn big gc-pull gc-tkt', disabled: tk.t1 < 1, onclick: () => pull(1, 't1') }, 'チケットで1かい', h('small', null, `チケット 1まい（のこり ${tk.t1}）`)),
+        h('button', { class: 'btn big gc-pull gc-tkt', disabled: tk.t1 < 10, onclick: () => pull(10, 't1') }, 'チケットで10れん', h('small', null, 'チケット 10まい')),
+        tk.t10 ? h('button', { class: 'btn big gc-pull gc-tkt gc-ten', onclick: () => pull(10, 't10') }, '10れんチケット', h('small', null, `10れんチケット 1まい（のこり ${tk.t10}）`)) : null] : null))(Tickets.get()),
       h('div', { class: 'gc-info' }, 'はいしゅつりつ UR 1% ・ SSR 4% ・ SR 12% ・ R 28% ・ N 55%　しゅじんこうの みための キャラが でる（かぶりは コインに）'),
       h('div', { class: 'gc-hist' }, `しょじ キャラ ${Object.keys(Skins.owned()).length} / ${(DB.data.gachaChars || []).length}　・　これまで ${hist.length}かい`, h('button', { class: 'btn sm', onclick: () => Screens.chars() }, 'キャラせってい')));
     UI.setScreen(el, 'scr-gacha', 'fade');
     let busy = false;
 
-    async function pull(n) {
+    async function pull(n, pay) {
       if (busy) return;
-      const cost = n === 10 ? 9500 : 1000;
-      if (Coins.get() < cost) { UI.toast('コインが たりない'); return; }
-      busy = true;
-      Coins.set(Coins.get() - cost); coinEl.textContent = Coins.get();
+      if (pay === 't1' || pay === 't10') {
+        if (!Tickets.use(pay, pay === 't10' ? 1 : n)) { UI.toast('チケットが たりない'); return; }
+        busy = true;
+      } else {
+        const cost = n === 10 ? 9500 : 1000;
+        if (Coins.get() < cost) { UI.toast('コインが たりない'); return; }
+        busy = true;
+        Coins.set(Coins.get() - cost); coinEl.textContent = Coins.get();
+      }
       el.querySelectorAll('.gc-pull').forEach(b => b.disabled = true);
       const res = [...Array(n)].map(roll);
       if (n === 10 && !res.some(r => RANK[r] >= 2)) res[9] = 'SR'; // 10連は SR以上 1つ確定

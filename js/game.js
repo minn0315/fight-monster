@@ -247,6 +247,9 @@ const Game = {
     Sound.se('catch');
     const body = h('div', { class: 'treasure' }, h('div', { class: 'chest' }, h('img', { src: Sprites.icon('treasure') })),
       h('p', null, 'たからばこを あけた！'), got.map(it => h('div', { class: 'got' }, h('b', null, it.name), ' を てにいれた！', h('small', null, it.desc))), h('div', { class: 'got' }, `¥${money} を ひろった！`));
+    // ごくまれに ガチャチケット
+    const tk = run.tower ? null : Tickets.roll('treasure');
+    if (tk) { body.appendChild(h('div', { class: 'got ticketget' }, `🎫 ${Tickets.NAME[tk]} を てにいれた！（ガチャで つかえる）`)); setTimeout(() => Sound.se('shiny'), 300); }
     await new Promise(res => { const m = UI.modal(body, { title: 'たからばこ', closable: true }); m.onclose = res; body.appendChild(h('button', { class: 'btn primary', onclick: () => m.close() }, 'OK')); });
   },
 
@@ -378,11 +381,15 @@ const Game = {
       if (cfg.bossKind === 'gym' || cfg.bossKind === 'evilExec') items.push('candy');
     }
     items.filter(id => DB.item(id)).forEach(id => Game.giveItem(id));
+    // テイマー・ボスに勝つと ごくまれに ガチャチケット
+    const ticket = !run.tower && (cfg.kind === 'trainer' || cfg.kind === 'boss') ? Tickets.roll(cfg.kind) : null;
     // 表示
     const body = h('div', { class: 'reward' },
       h('div', { class: 'rexp' }, gains.map(({ p, g }) => h('div', { class: 'rrow' }, UI.monImg(p, 48), h('span', null, DB.mon(p.sp).name), h('b', null, `+${g} EXP`), p.fileus ? h('span', { class: 'fbadge' }, 'FV') : null))),
       money ? h('div', { class: 'rmoney' }, `¥${money} を てにいれた！`) : null,
-      items.length ? h('div', { class: 'ritems' }, items.map(id => h('div', null, `${DB.item(id).name} を もらった！`))) : null);
+      items.length ? h('div', { class: 'ritems' }, items.map(id => h('div', null, `${DB.item(id).name} を もらった！`))) : null,
+      ticket ? h('div', { class: 'ticketget' }, `🎫 ${Tickets.NAME[ticket]} を てにいれた！（ガチャで つかえる）`) : null);
+    if (ticket) setTimeout(() => Sound.se('shiny'), 300);
     await new Promise(r => { const m = UI.modal(body, { title: 'しょうり！' }); body.appendChild(h('button', { class: 'btn primary', onclick: () => m.close() }, 'OK')); m.onclose = r; });
     // レベルアップ処理
     for (const { p, g } of gains) await Game.addExp(p, g);
@@ -571,7 +578,7 @@ const Game = {
     else if (e.pct) { p.hp = Math.min(max, p.hp + Math.floor(max * e.pct * hm)); Sound.se('heal'); }
     if (e.cure && e.cure.includes(p.status)) { p.status = null; Sound.se('heal'); }
     Game.takeItem(id);
-    if (e.levelUp) { await Game.addExp(p, Math.max(0, Eng.expToNext(p) - p.exp)); }
+    if (e.levelUp) { for (let i = 0; i < (e.levelUp | 0) && p.lv < 100; i++) await Game.addExp(p, Math.max(0, Eng.expToNext(p) - p.exp)); }
     if (e.dope) {
       p.bonus = p.bonus || {};
       const ups = [];
