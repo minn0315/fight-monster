@@ -39668,6 +39668,17441 @@ window.FM_DATA = {
     "shinyBack": "img/mon/300_sb.webp?v=4"
    },
    "expYield": 44
+  },
+  {
+   "id": "g001",
+   "no": 286,
+   "name": "マルネムル",
+   "types": [
+    "normal"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 60,
+    "atk": 48,
+    "def": 53,
+    "spd": 49
+   },
+   "evo": {
+    "to": "g002",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "grass_03",
+    "grass_05",
+    "ice_03",
+    "ice_08",
+    "electric_03",
+    "electric_01"
+   ],
+   "desc": "ひろい野原に すむ。げんきな なきごえで なかまを よぶ。",
+   "gacha": "N",
+   "gno": 1,
+   "sprite": {
+    "seed": 96021312,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/001.webp?v=1",
+    "back": "img/gmon/001_b.webp?v=1",
+    "shiny": "img/gmon/001_s.webp?v=1",
+    "shinyBack": "img/gmon/001_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g002",
+   "no": 287,
+   "name": "マルネムナ",
+   "types": [
+    "normal"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 86,
+    "atk": 68,
+    "def": 73,
+    "spd": 68
+   },
+   "evo": {
+    "to": "g003",
+    "level": 30
+   },
+   "stage": 2,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "grass_03",
+    "grass_05",
+    "ice_03",
+    "ice_08",
+    "electric_03",
+    "electric_01",
+    "normal_06",
+    "ghost_03",
+    "ghost_07"
+   ],
+   "desc": "まちはずれに すむ。げんきな なきごえで なかまを よぶ。",
+   "gacha": "SR",
+   "gno": 2,
+   "sprite": {
+    "seed": 96021312,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/002.webp?v=1",
+    "back": "img/gmon/002_b.webp?v=1",
+    "shiny": "img/gmon/002_s.webp?v=1",
+    "shinyBack": "img/gmon/002_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g003",
+   "no": 288,
+   "name": "マルネムオウ",
+   "types": [
+    "normal"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 110,
+    "atk": 83,
+    "def": 94,
+    "spd": 85
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "grass_03",
+    "grass_05",
+    "ice_03",
+    "ice_08",
+    "electric_03",
+    "electric_01",
+    "normal_06",
+    "ghost_03",
+    "ghost_07",
+    "normal_07",
+    "ghost_04",
+    "ghost_02",
+    "dragon_03",
+    "dragon_07",
+    "ground_02",
+    "ground_01"
+   ],
+   "desc": "ひとざとの近くに すむ。げんきな なきごえで なかまを よぶ。",
+   "gacha": "SSR",
+   "gno": 3,
+   "sprite": {
+    "seed": 96021312,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/003.webp?v=1",
+    "back": "img/gmon/003_b.webp?v=1",
+    "shiny": "img/gmon/003_s.webp?v=1",
+    "shinyBack": "img/gmon/003_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g004",
+   "no": 289,
+   "name": "カエウパル",
+   "types": [
+    "fire"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 47,
+    "atk": 63,
+    "def": 53,
+    "spd": 57
+   },
+   "evo": {
+    "to": "g005",
+    "level": 18
+   },
+   "stage": 1,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_08",
+    "fire_09",
+    "normal_04",
+    "normal_02",
+    "normal_09",
+    "steel_07",
+    "steel_04",
+    "poison_02",
+    "poison_07"
+   ],
+   "desc": "あたたかい岩場に すむ。たいおんは 400ど いじょう。",
+   "gacha": "N",
+   "gno": 4,
+   "sprite": {
+    "seed": 3982820,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/004.webp?v=1",
+    "back": "img/gmon/004_b.webp?v=1",
+    "shiny": "img/gmon/004_s.webp?v=1",
+    "shinyBack": "img/gmon/004_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g005",
+   "no": 290,
+   "name": "カエウパナ",
+   "types": [
+    "fire"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 64,
+    "atk": 85,
+    "def": 70,
+    "spd": 82
+   },
+   "evo": {
+    "to": "g006",
+    "level": 34
+   },
+   "stage": 2,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_08",
+    "fire_09",
+    "normal_04",
+    "normal_02",
+    "normal_09",
+    "steel_07",
+    "steel_04",
+    "poison_02",
+    "poison_07",
+    "fire_05",
+    "fire_06",
+    "normal_05",
+    "flying_03",
+    "flying_05"
+   ],
+   "desc": "たき火のそばに すむ。ひばなを ちらして なわばりを しめす。",
+   "gacha": "SR",
+   "gno": 5,
+   "sprite": {
+    "seed": 3982820,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/005.webp?v=1",
+    "back": "img/gmon/005_b.webp?v=1",
+    "shiny": "img/gmon/005_s.webp?v=1",
+    "shinyBack": "img/gmon/005_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g006",
+   "no": 291,
+   "name": "カエウパオウ",
+   "types": [
+    "fire"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 81,
+    "atk": 116,
+    "def": 97,
+    "spd": 103
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_08",
+    "fire_09",
+    "normal_04",
+    "normal_02",
+    "normal_09",
+    "steel_07",
+    "steel_04",
+    "poison_02",
+    "poison_07",
+    "fire_05",
+    "fire_06",
+    "normal_05",
+    "flying_03",
+    "flying_05",
+    "fire_07",
+    "normal_08",
+    "normal_10",
+    "bug_01",
+    "bug_07",
+    "water_07",
+    "water_04"
+   ],
+   "desc": "かざんのふもとに すむ。しっぽの ほのおは きもちで いろが かわる。",
+   "gacha": "SSR",
+   "gno": 6,
+   "sprite": {
+    "seed": 3982820,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/006.webp?v=1",
+    "back": "img/gmon/006_b.webp?v=1",
+    "shiny": "img/gmon/006_s.webp?v=1",
+    "shinyBack": "img/gmon/006_sb.webp?v=1"
+   },
+   "expYield": 40
+  },
+  {
+   "id": "g007",
+   "no": 292,
+   "name": "ミナセンル",
+   "types": [
+    "water"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 53,
+    "atk": 60,
+    "def": 53,
+    "spd": 52
+   },
+   "evo": {
+    "to": "g008",
+    "level": 18
+   },
+   "stage": 1,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_03",
+    "normal_10",
+    "normal_01",
+    "ground_03",
+    "ground_07",
+    "bug_04",
+    "bug_03"
+   ],
+   "desc": "みずうみに すむ。みずを はじく つやつやの ひふ。",
+   "gacha": "N",
+   "gno": 7,
+   "sprite": {
+    "seed": 1046497466,
+    "plan": "fish",
+    "size": 1,
+    "image": "img/gmon/007.webp?v=1",
+    "back": "img/gmon/007_b.webp?v=1",
+    "shiny": "img/gmon/007_s.webp?v=1",
+    "shinyBack": "img/gmon/007_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g008",
+   "no": 293,
+   "name": "ミナセンナ",
+   "types": [
+    "water"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 76,
+    "atk": 81,
+    "def": 73,
+    "spd": 73
+   },
+   "evo": {
+    "to": "g009",
+    "level": 35
+   },
+   "stage": 2,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_03",
+    "normal_10",
+    "normal_01",
+    "ground_03",
+    "ground_07",
+    "bug_04",
+    "bug_03",
+    "water_04",
+    "normal_08",
+    "poison_06",
+    "poison_07",
+    "fighting_04",
+    "fighting_06"
+   ],
+   "desc": "みずうみに すむ。みずを はじく つやつやの ひふ。",
+   "gacha": "SR",
+   "gno": 8,
+   "sprite": {
+    "seed": 1046497466,
+    "plan": "fish",
+    "size": 2,
+    "image": "img/gmon/008.webp?v=1",
+    "back": "img/gmon/008_b.webp?v=1",
+    "shiny": "img/gmon/008_s.webp?v=1",
+    "shinyBack": "img/gmon/008_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g009",
+   "no": 294,
+   "name": "ミナセンオウ",
+   "types": [
+    "water"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 91,
+    "atk": 107,
+    "def": 97,
+    "spd": 98
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_03",
+    "normal_10",
+    "normal_01",
+    "ground_03",
+    "ground_07",
+    "bug_04",
+    "bug_03",
+    "water_04",
+    "normal_08",
+    "poison_06",
+    "poison_07",
+    "fighting_04",
+    "fighting_06",
+    "water_06",
+    "normal_04",
+    "normal_05",
+    "poison_01",
+    "fairy_06",
+    "fairy_04",
+    "steel_04",
+    "steel_02"
+   ],
+   "desc": "みずうみに すむ。ひとばんで みずうみを ひとまわり およぐ。",
+   "gacha": "SSR",
+   "gno": 9,
+   "sprite": {
+    "seed": 1046497466,
+    "plan": "fish",
+    "size": 3,
+    "image": "img/gmon/009.webp?v=1",
+    "back": "img/gmon/009_b.webp?v=1",
+    "shiny": "img/gmon/009_s.webp?v=1",
+    "shinyBack": "img/gmon/009_sb.webp?v=1"
+   },
+   "expYield": 39
+  },
+  {
+   "id": "g010",
+   "no": 295,
+   "name": "ライパフル",
+   "types": [
+    "electric"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 42,
+    "atk": 57,
+    "def": 40,
+    "spd": 72
+   },
+   "evo": {
+    "to": "g011",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_07",
+    "electric_08",
+    "normal_02",
+    "normal_09",
+    "normal_01",
+    "dragon_02",
+    "dragon_07",
+    "fighting_02",
+    "fighting_01",
+    "ice_03",
+    "ice_01"
+   ],
+   "desc": "ネオン街に すむ。でんぱで なかまと はなしを する。",
+   "gacha": "N",
+   "gno": 10,
+   "sprite": {
+    "seed": 1553973923,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/010.webp?v=1",
+    "back": "img/gmon/010_b.webp?v=1",
+    "shiny": "img/gmon/010_s.webp?v=1",
+    "shinyBack": "img/gmon/010_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g011",
+   "no": 296,
+   "name": "ライパフナ",
+   "types": [
+    "electric"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 56,
+    "atk": 75,
+    "def": 58,
+    "spd": 98
+   },
+   "evo": {
+    "to": "g012",
+    "level": 35
+   },
+   "stage": 2,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_07",
+    "electric_08",
+    "normal_02",
+    "normal_09",
+    "normal_01",
+    "dragon_02",
+    "dragon_07",
+    "fighting_02",
+    "fighting_01",
+    "ice_03",
+    "ice_01",
+    "electric_05",
+    "normal_06",
+    "ground_04",
+    "ground_03",
+    "ghost_03",
+    "ghost_01",
+    "grass_03",
+    "grass_08"
+   ],
+   "desc": "でんせんの上に すむ。かみなりの よるは おおはしゃぎ。",
+   "gacha": "SR",
+   "gno": 11,
+   "sprite": {
+    "seed": 1553973923,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/011.webp?v=1",
+    "back": "img/gmon/011_b.webp?v=1",
+    "shiny": "img/gmon/011_s.webp?v=1",
+    "shinyBack": "img/gmon/011_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g012",
+   "no": 297,
+   "name": "ライパフオウ",
+   "types": [
+    "electric"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 73,
+    "atk": 99,
+    "def": 72,
+    "spd": 134
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_07",
+    "electric_08",
+    "normal_02",
+    "normal_09",
+    "normal_01",
+    "dragon_02",
+    "dragon_07",
+    "fighting_02",
+    "fighting_01",
+    "ice_03",
+    "ice_01",
+    "electric_05",
+    "normal_06",
+    "ground_04",
+    "ground_03",
+    "ghost_03",
+    "ghost_01",
+    "grass_03",
+    "grass_08",
+    "electric_06",
+    "normal_04",
+    "psychic_02",
+    "psychic_04",
+    "fairy_04",
+    "fairy_03"
+   ],
+   "desc": "でんせんの上に すむ。かみなりの よるは おおはしゃぎ。",
+   "gacha": "SSR",
+   "gno": 12,
+   "sprite": {
+    "seed": 1553973923,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/012.webp?v=1",
+    "back": "img/gmon/012_b.webp?v=1",
+    "shiny": "img/gmon/012_s.webp?v=1",
+    "shinyBack": "img/gmon/012_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g013",
+   "no": 298,
+   "name": "ハナトビル",
+   "types": [
+    "grass"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 45,
+    "atk": 53,
+    "def": 53,
+    "spd": 55
+   },
+   "evo": {
+    "to": "g014",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_08",
+    "grass_09",
+    "normal_04",
+    "normal_05",
+    "normal_02",
+    "water_05",
+    "water_03",
+    "steel_02",
+    "steel_03",
+    "rock_05",
+    "rock_03"
+   ],
+   "desc": "たんぼのあぜに すむ。つちの なかで ふゆを こす。",
+   "gacha": "N",
+   "gno": 13,
+   "sprite": {
+    "seed": 1306588332,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/013.webp?v=1",
+    "back": "img/gmon/013_b.webp?v=1",
+    "shiny": "img/gmon/013_s.webp?v=1",
+    "shinyBack": "img/gmon/013_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g014",
+   "no": 299,
+   "name": "ハナトビナ",
+   "types": [
+    "grass"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 65,
+    "atk": 71,
+    "def": 72,
+    "spd": 73
+   },
+   "evo": {
+    "to": "g015",
+    "level": 36
+   },
+   "stage": 2,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_08",
+    "grass_09",
+    "normal_04",
+    "normal_05",
+    "normal_02",
+    "water_05",
+    "water_03",
+    "steel_02",
+    "steel_03",
+    "rock_05",
+    "rock_03",
+    "grass_06",
+    "normal_01",
+    "normal_08",
+    "normal_06",
+    "dark_03",
+    "dark_01",
+    "ice_05",
+    "ice_07"
+   ],
+   "desc": "こけむした林に すむ。あめあがりに おおきく せいちょうする。",
+   "gacha": "SR",
+   "gno": 14,
+   "sprite": {
+    "seed": 1306588332,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/014.webp?v=1",
+    "back": "img/gmon/014_b.webp?v=1",
+    "shiny": "img/gmon/014_s.webp?v=1",
+    "shinyBack": "img/gmon/014_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g015",
+   "no": 300,
+   "name": "ハナトビオウ",
+   "types": [
+    "grass"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 80,
+    "atk": 99,
+    "def": 91,
+    "spd": 94
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_08",
+    "grass_09",
+    "normal_04",
+    "normal_05",
+    "normal_02",
+    "water_05",
+    "water_03",
+    "steel_02",
+    "steel_03",
+    "rock_05",
+    "rock_03",
+    "grass_06",
+    "normal_01",
+    "normal_08",
+    "normal_06",
+    "dark_03",
+    "dark_01",
+    "ice_05",
+    "ice_07",
+    "grass_07",
+    "normal_10",
+    "fairy_03",
+    "fairy_06",
+    "dark_02"
+   ],
+   "desc": "ふかい森に すむ。ねむると からだから あまい においが する。",
+   "gacha": "SSR",
+   "gno": 15,
+   "sprite": {
+    "seed": 1306588332,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/015.webp?v=1",
+    "back": "img/gmon/015_b.webp?v=1",
+    "shiny": "img/gmon/015_s.webp?v=1",
+    "shinyBack": "img/gmon/015_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g016",
+   "no": 301,
+   "name": "シモカメル",
+   "types": [
+    "ice"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 59,
+    "atk": 48,
+    "def": 44,
+    "spd": 54
+   },
+   "evo": {
+    "to": "g017",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_04",
+    "normal_05",
+    "normal_02",
+    "fighting_02",
+    "fighting_08",
+    "steel_03",
+    "steel_07",
+    "psychic_02",
+    "psychic_01"
+   ],
+   "desc": "ゆきやまに すむ。ゆきを まとって すがたを かくす。",
+   "gacha": "N",
+   "gno": 16,
+   "sprite": {
+    "seed": 1409402868,
+    "plan": "floaty",
+    "size": 1,
+    "image": "img/gmon/016.webp?v=1",
+    "back": "img/gmon/016_b.webp?v=1",
+    "shiny": "img/gmon/016_s.webp?v=1",
+    "shinyBack": "img/gmon/016_sb.webp?v=1"
+   },
+   "expYield": 20
+  },
+  {
+   "id": "g017",
+   "no": 302,
+   "name": "シモカメナ",
+   "types": [
+    "ice"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 83,
+    "atk": 64,
+    "def": 64,
+    "spd": 78
+   },
+   "evo": {
+    "to": "g018",
+    "level": 34
+   },
+   "stage": 2,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_04",
+    "normal_05",
+    "normal_02",
+    "fighting_02",
+    "fighting_08",
+    "steel_03",
+    "steel_07",
+    "psychic_02",
+    "psychic_01",
+    "ice_05",
+    "normal_01",
+    "normal_06",
+    "fighting_01",
+    "fighting_03",
+    "bug_08",
+    "bug_04"
+   ],
+   "desc": "こおった湖に すむ。からだの けっしょうは とけない。",
+   "gacha": "SR",
+   "gno": 17,
+   "sprite": {
+    "seed": 1409402868,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/017.webp?v=1",
+    "back": "img/gmon/017_b.webp?v=1",
+    "shiny": "img/gmon/017_s.webp?v=1",
+    "shinyBack": "img/gmon/017_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g018",
+   "no": 303,
+   "name": "シモカメオウ",
+   "types": [
+    "ice"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 103,
+    "atk": 86,
+    "def": 74,
+    "spd": 102
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_04",
+    "normal_05",
+    "normal_02",
+    "fighting_02",
+    "fighting_08",
+    "steel_03",
+    "steel_07",
+    "psychic_02",
+    "psychic_01",
+    "ice_05",
+    "normal_01",
+    "normal_06",
+    "fighting_01",
+    "fighting_03",
+    "bug_08",
+    "bug_04",
+    "ice_06",
+    "normal_10",
+    "dark_05",
+    "dark_01"
+   ],
+   "desc": "つめたい洞窟に すむ。あたたかい ばしょが にがて。",
+   "gacha": "SSR",
+   "gno": 18,
+   "sprite": {
+    "seed": 1409402868,
+    "plan": "floaty",
+    "size": 3,
+    "image": "img/gmon/018.webp?v=1",
+    "back": "img/gmon/018_b.webp?v=1",
+    "shiny": "img/gmon/018_s.webp?v=1",
+    "shinyBack": "img/gmon/018_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g019",
+   "no": 304,
+   "name": "ゴウエビル",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 44,
+    "atk": 69,
+    "def": 57,
+    "spd": 44
+   },
+   "evo": {
+    "to": "g020",
+    "level": 17
+   },
+   "stage": 1,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_08",
+    "normal_04",
+    "normal_01",
+    "normal_03",
+    "fairy_02",
+    "fairy_07",
+    "dragon_02",
+    "dragon_07"
+   ],
+   "desc": "がけの上に すむ。きんにくが じまん。",
+   "gacha": "N",
+   "gno": 19,
+   "sprite": {
+    "seed": 939175222,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/019.webp?v=1",
+    "back": "img/gmon/019_b.webp?v=1",
+    "shiny": "img/gmon/019_s.webp?v=1",
+    "shinyBack": "img/gmon/019_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g020",
+   "no": 305,
+   "name": "ゴウエビナ",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 62,
+    "atk": 96,
+    "def": 82,
+    "spd": 63
+   },
+   "evo": {
+    "to": "g021",
+    "level": 30
+   },
+   "stage": 2,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_08",
+    "normal_04",
+    "normal_01",
+    "normal_03",
+    "fairy_02",
+    "fairy_07",
+    "dragon_02",
+    "dragon_07",
+    "fighting_05",
+    "fighting_06",
+    "normal_02",
+    "normal_08",
+    "normal_05",
+    "electric_02",
+    "electric_03",
+    "steel_02",
+    "steel_07",
+    "fire_06",
+    "fire_03"
+   ],
+   "desc": "たきつぼに すむ。しゅぎょうの ために たびを する。",
+   "gacha": "SR",
+   "gno": 20,
+   "sprite": {
+    "seed": 939175222,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/020.webp?v=1",
+    "back": "img/gmon/020_b.webp?v=1",
+    "shiny": "img/gmon/020_s.webp?v=1",
+    "shinyBack": "img/gmon/020_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g021",
+   "no": 306,
+   "name": "ゴウエビオウ",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 80,
+    "atk": 129,
+    "def": 99,
+    "spd": 77
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_08",
+    "normal_04",
+    "normal_01",
+    "normal_03",
+    "fairy_02",
+    "fairy_07",
+    "dragon_02",
+    "dragon_07",
+    "fighting_05",
+    "fighting_06",
+    "normal_02",
+    "normal_08",
+    "normal_05",
+    "electric_02",
+    "electric_03",
+    "steel_02",
+    "steel_07",
+    "fire_06",
+    "fire_03",
+    "fighting_07",
+    "grass_05",
+    "grass_03",
+    "water_03",
+    "water_04"
+   ],
+   "desc": "やまの道場に すむ。まいにち 1000かい せいけんづきを する。",
+   "gacha": "SSR",
+   "gno": 21,
+   "sprite": {
+    "seed": 939175222,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/021.webp?v=1",
+    "back": "img/gmon/021_b.webp?v=1",
+    "shiny": "img/gmon/021_s.webp?v=1",
+    "shinyBack": "img/gmon/021_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g022",
+   "no": 307,
+   "name": "ドクミミル",
+   "types": [
+    "poison"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 57,
+    "atk": 55,
+    "def": 56,
+    "spd": 44
+   },
+   "evo": {
+    "to": "g023",
+    "level": 18
+   },
+   "stage": 1,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_06",
+    "poison_07",
+    "normal_05",
+    "normal_10",
+    "normal_08",
+    "steel_07",
+    "steel_01",
+    "bug_07",
+    "bug_02"
+   ],
+   "desc": "くらい下水道に すむ。ふれた くさが たちまち かれる。",
+   "gacha": "N",
+   "gno": 22,
+   "sprite": {
+    "seed": 461240988,
+    "plan": "bug",
+    "size": 1,
+    "image": "img/gmon/022.webp?v=1",
+    "back": "img/gmon/022_b.webp?v=1",
+    "shiny": "img/gmon/022_s.webp?v=1",
+    "shinyBack": "img/gmon/022_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g023",
+   "no": 308,
+   "name": "ドクミミナ",
+   "types": [
+    "poison"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 81,
+    "atk": 73,
+    "def": 78,
+    "spd": 61
+   },
+   "evo": {
+    "to": "g024",
+    "level": 36
+   },
+   "stage": 2,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_06",
+    "poison_07",
+    "normal_05",
+    "normal_10",
+    "normal_08",
+    "steel_07",
+    "steel_01",
+    "bug_07",
+    "bug_02",
+    "poison_04",
+    "normal_04",
+    "normal_03",
+    "water_03",
+    "water_04"
+   ],
+   "desc": "くらい下水道に すむ。からだの もようは もうどくの しるし。",
+   "gacha": "SR",
+   "gno": 23,
+   "sprite": {
+    "seed": 461240988,
+    "plan": "bug",
+    "size": 2,
+    "image": "img/gmon/023.webp?v=1",
+    "back": "img/gmon/023_b.webp?v=1",
+    "shiny": "img/gmon/023_s.webp?v=1",
+    "shinyBack": "img/gmon/023_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g024",
+   "no": 309,
+   "name": "ドクミミオウ",
+   "types": [
+    "poison"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 102,
+    "atk": 96,
+    "def": 103,
+    "spd": 75
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_06",
+    "poison_07",
+    "normal_05",
+    "normal_10",
+    "normal_08",
+    "steel_07",
+    "steel_01",
+    "bug_07",
+    "bug_02",
+    "poison_04",
+    "normal_04",
+    "normal_03",
+    "water_03",
+    "water_04",
+    "poison_05",
+    "fairy_06",
+    "fairy_03",
+    "flying_07",
+    "flying_05"
+   ],
+   "desc": "ぬまちに すむ。どくガスで みを まもる。",
+   "gacha": "SSR",
+   "gno": 24,
+   "sprite": {
+    "seed": 461240988,
+    "plan": "bug",
+    "size": 3,
+    "image": "img/gmon/024.webp?v=1",
+    "back": "img/gmon/024_b.webp?v=1",
+    "shiny": "img/gmon/024_s.webp?v=1",
+    "shinyBack": "img/gmon/024_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g025",
+   "no": 310,
+   "name": "スナバクル",
+   "types": [
+    "ground"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 57,
+    "atk": 54,
+    "def": 57,
+    "spd": 43
+   },
+   "evo": {
+    "to": "g026",
+    "level": 18
+   },
+   "stage": 1,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_01",
+    "normal_10",
+    "normal_05",
+    "water_03",
+    "water_07"
+   ],
+   "desc": "すなはまに すむ。ほねを だいじに もちあるく。",
+   "gacha": "N",
+   "gno": 25,
+   "sprite": {
+    "seed": 150923604,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/025.webp?v=1",
+    "back": "img/gmon/025_b.webp?v=1",
+    "shiny": "img/gmon/025_s.webp?v=1",
+    "shinyBack": "img/gmon/025_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g026",
+   "no": 311,
+   "name": "スナバクナ",
+   "types": [
+    "ground"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 76,
+    "atk": 71,
+    "def": 78,
+    "spd": 59
+   },
+   "evo": {
+    "to": "g027",
+    "level": 31
+   },
+   "stage": 2,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_01",
+    "normal_10",
+    "normal_05",
+    "water_03",
+    "water_07",
+    "ground_05",
+    "normal_03",
+    "steel_03",
+    "steel_04",
+    "rock_03",
+    "rock_04"
+   ],
+   "desc": "こうやに すむ。ほねを だいじに もちあるく。",
+   "gacha": "SR",
+   "gno": 26,
+   "sprite": {
+    "seed": 150923604,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/026.webp?v=1",
+    "back": "img/gmon/026_b.webp?v=1",
+    "shiny": "img/gmon/026_s.webp?v=1",
+    "shinyBack": "img/gmon/026_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g027",
+   "no": 312,
+   "name": "スナバクオウ",
+   "types": [
+    "ground"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 98,
+    "atk": 102,
+    "def": 98,
+    "spd": 79
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_01",
+    "normal_10",
+    "normal_05",
+    "water_03",
+    "water_07",
+    "ground_05",
+    "normal_03",
+    "steel_03",
+    "steel_04",
+    "rock_03",
+    "rock_04",
+    "ground_06",
+    "normal_06",
+    "normal_08",
+    "normal_09",
+    "fire_01",
+    "fire_04"
+   ],
+   "desc": "がけの地層に すむ。じめんに もぐって ねむる。",
+   "gacha": "SSR",
+   "gno": 27,
+   "sprite": {
+    "seed": 150923604,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/027.webp?v=1",
+    "back": "img/gmon/027_b.webp?v=1",
+    "shiny": "img/gmon/027_s.webp?v=1",
+    "shinyBack": "img/gmon/027_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g028",
+   "no": 313,
+   "name": "カザケロル",
+   "types": [
+    "flying"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 51,
+    "atk": 49,
+    "def": 46,
+    "spd": 63
+   },
+   "evo": {
+    "to": "g029",
+    "level": 18
+   },
+   "stage": 1,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_07",
+    "normal_02",
+    "normal_05",
+    "normal_01",
+    "rock_01",
+    "rock_05",
+    "fighting_01",
+    "fighting_08"
+   ],
+   "desc": "ひろい草原の上空に すむ。たかい ところから えものを さがす。",
+   "gacha": "N",
+   "gno": 28,
+   "sprite": {
+    "seed": 980722240,
+    "plan": "bird",
+    "size": 1,
+    "image": "img/gmon/028.webp?v=1",
+    "back": "img/gmon/028_b.webp?v=1",
+    "shiny": "img/gmon/028_s.webp?v=1",
+    "shinyBack": "img/gmon/028_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g029",
+   "no": 314,
+   "name": "カザケロナ",
+   "types": [
+    "flying"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 72,
+    "atk": 71,
+    "def": 63,
+    "spd": 88
+   },
+   "evo": {
+    "to": "g030",
+    "level": 33
+   },
+   "stage": 2,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_07",
+    "normal_02",
+    "normal_05",
+    "normal_01",
+    "rock_01",
+    "rock_05",
+    "fighting_01",
+    "fighting_08",
+    "flying_05",
+    "normal_10",
+    "poison_03",
+    "poison_07",
+    "grass_03",
+    "grass_06",
+    "dragon_05",
+    "dragon_04"
+   ],
+   "desc": "たかい空に すむ。かぜを よんで そらを まう。",
+   "gacha": "SR",
+   "gno": 29,
+   "sprite": {
+    "seed": 980722240,
+    "plan": "bird",
+    "size": 2,
+    "image": "img/gmon/029.webp?v=1",
+    "back": "img/gmon/029_b.webp?v=1",
+    "shiny": "img/gmon/029_s.webp?v=1",
+    "shinyBack": "img/gmon/029_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g030",
+   "no": 315,
+   "name": "カザケロオウ",
+   "types": [
+    "flying"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 94,
+    "atk": 84,
+    "def": 85,
+    "spd": 114
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_07",
+    "normal_02",
+    "normal_05",
+    "normal_01",
+    "rock_01",
+    "rock_05",
+    "fighting_01",
+    "fighting_08",
+    "flying_05",
+    "normal_10",
+    "poison_03",
+    "poison_07",
+    "grass_03",
+    "grass_06",
+    "dragon_05",
+    "dragon_04",
+    "flying_06",
+    "normal_08",
+    "electric_01",
+    "electric_02"
+   ],
+   "desc": "ふうしゃの丘に すむ。かぜを よんで そらを まう。",
+   "gacha": "SSR",
+   "gno": 30,
+   "sprite": {
+    "seed": 980722240,
+    "plan": "bird",
+    "size": 3,
+    "image": "img/gmon/030.webp?v=1",
+    "back": "img/gmon/030_b.webp?v=1",
+    "shiny": "img/gmon/030_s.webp?v=1",
+    "shinyBack": "img/gmon/030_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g031",
+   "no": 316,
+   "name": "ユメクワル",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 51,
+    "atk": 53,
+    "def": 56,
+    "spd": 47
+   },
+   "evo": {
+    "to": "g032",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_01",
+    "normal_03",
+    "normal_10",
+    "ghost_02",
+    "ghost_03",
+    "fairy_03",
+    "fairy_02",
+    "grass_09",
+    "grass_08"
+   ],
+   "desc": "ゆめのなかに すむ。ねんりきで ものを うかせる。",
+   "gacha": "N",
+   "gno": 31,
+   "sprite": {
+    "seed": 110298572,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/031.webp?v=1",
+    "back": "img/gmon/031_b.webp?v=1",
+    "shiny": "img/gmon/031_s.webp?v=1",
+    "shinyBack": "img/gmon/031_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g032",
+   "no": 317,
+   "name": "ユメクワナ",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 71,
+    "atk": 73,
+    "def": 80,
+    "spd": 66
+   },
+   "evo": {
+    "to": "g033",
+    "level": 33
+   },
+   "stage": 2,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_01",
+    "normal_03",
+    "normal_10",
+    "ghost_02",
+    "ghost_03",
+    "fairy_03",
+    "fairy_02",
+    "grass_09",
+    "grass_08",
+    "psychic_05",
+    "normal_05",
+    "normal_09",
+    "normal_04",
+    "fairy_07",
+    "fairy_04",
+    "water_05",
+    "water_07"
+   ],
+   "desc": "ゆめのなかに すむ。めを とじて めいそうを する。",
+   "gacha": "SR",
+   "gno": 32,
+   "sprite": {
+    "seed": 110298572,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/032.webp?v=1",
+    "back": "img/gmon/032_b.webp?v=1",
+    "shiny": "img/gmon/032_s.webp?v=1",
+    "shinyBack": "img/gmon/032_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g033",
+   "no": 318,
+   "name": "ユメクワオウ",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 87,
+    "atk": 97,
+    "def": 98,
+    "spd": 88
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_01",
+    "normal_03",
+    "normal_10",
+    "ghost_02",
+    "ghost_03",
+    "fairy_03",
+    "fairy_02",
+    "grass_09",
+    "grass_08",
+    "psychic_05",
+    "normal_05",
+    "normal_09",
+    "normal_04",
+    "fairy_07",
+    "fairy_04",
+    "water_05",
+    "water_07",
+    "psychic_06",
+    "normal_06",
+    "normal_02",
+    "electric_02",
+    "electric_01",
+    "fairy_01",
+    "poison_04",
+    "poison_06"
+   ],
+   "desc": "ほしのみえる丘に すむ。めを とじて めいそうを する。",
+   "gacha": "SSR",
+   "gno": 33,
+   "sprite": {
+    "seed": 110298572,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/033.webp?v=1",
+    "back": "img/gmon/033_b.webp?v=1",
+    "shiny": "img/gmon/033_s.webp?v=1",
+    "shinyBack": "img/gmon/033_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g034",
+   "no": 319,
+   "name": "マユヤギル",
+   "types": [
+    "bug"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 54,
+    "atk": 52,
+    "def": 51,
+    "spd": 52
+   },
+   "evo": {
+    "to": "g035",
+    "level": 15
+   },
+   "stage": 1,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_07",
+    "bug_08",
+    "normal_03",
+    "normal_09",
+    "normal_10",
+    "ground_07",
+    "ground_03",
+    "fairy_01",
+    "fairy_03"
+   ],
+   "desc": "もりの奥に すむ。なんども だっぴを くりかえす。",
+   "gacha": "N",
+   "gno": 34,
+   "sprite": {
+    "seed": 676116946,
+    "plan": "bug",
+    "size": 1,
+    "image": "img/gmon/034.webp?v=1",
+    "back": "img/gmon/034_b.webp?v=1",
+    "shiny": "img/gmon/034_s.webp?v=1",
+    "shinyBack": "img/gmon/034_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g035",
+   "no": 320,
+   "name": "マユヤギナ",
+   "types": [
+    "bug"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 71,
+    "atk": 75,
+    "def": 69,
+    "spd": 70
+   },
+   "evo": {
+    "to": "g036",
+    "level": 30
+   },
+   "stage": 2,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_07",
+    "bug_08",
+    "normal_03",
+    "normal_09",
+    "normal_10",
+    "ground_07",
+    "ground_03",
+    "fairy_01",
+    "fairy_03",
+    "bug_05",
+    "normal_05",
+    "normal_02",
+    "ghost_02",
+    "ghost_03",
+    "dragon_01",
+    "dragon_05",
+    "electric_04",
+    "electric_07"
+   ],
+   "desc": "はなばたけに すむ。かたい からで みを まもる。",
+   "gacha": "SR",
+   "gno": 35,
+   "sprite": {
+    "seed": 676116946,
+    "plan": "bug",
+    "size": 2,
+    "image": "img/gmon/035.webp?v=1",
+    "back": "img/gmon/035_b.webp?v=1",
+    "shiny": "img/gmon/035_s.webp?v=1",
+    "shinyBack": "img/gmon/035_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g036",
+   "no": 321,
+   "name": "マユヤギオウ",
+   "types": [
+    "bug"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 97,
+    "atk": 90,
+    "def": 94,
+    "spd": 92
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_07",
+    "bug_08",
+    "normal_03",
+    "normal_09",
+    "normal_10",
+    "ground_07",
+    "ground_03",
+    "fairy_01",
+    "fairy_03",
+    "bug_05",
+    "normal_05",
+    "normal_02",
+    "ghost_02",
+    "ghost_03",
+    "dragon_01",
+    "dragon_05",
+    "electric_04",
+    "electric_07",
+    "bug_06",
+    "fire_05",
+    "fire_09",
+    "dragon_07"
+   ],
+   "desc": "くさむらに すむ。かたい からで みを まもる。",
+   "gacha": "SSR",
+   "gno": 36,
+   "sprite": {
+    "seed": 676116946,
+    "plan": "bug",
+    "size": 3,
+    "image": "img/gmon/036.webp?v=1",
+    "back": "img/gmon/036_b.webp?v=1",
+    "shiny": "img/gmon/036_s.webp?v=1",
+    "shinyBack": "img/gmon/036_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g037",
+   "no": 322,
+   "name": "ガンイカル",
+   "types": [
+    "rock"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 47,
+    "atk": 59,
+    "def": 72,
+    "spd": 31
+   },
+   "evo": {
+    "to": "g038",
+    "level": 15
+   },
+   "stage": 1,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_03",
+    "normal_05",
+    "normal_04",
+    "dark_07",
+    "dark_04",
+    "psychic_04",
+    "psychic_01"
+   ],
+   "desc": "がけに すむ。いわを たべて おおきくなる。",
+   "gacha": "N",
+   "gno": 37,
+   "sprite": {
+    "seed": 761539307,
+    "plan": "quad",
+    "size": 1,
+    "image": "img/gmon/037.webp?v=1",
+    "back": "img/gmon/037_b.webp?v=1",
+    "shiny": "img/gmon/037_s.webp?v=1",
+    "shinyBack": "img/gmon/037_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g038",
+   "no": 323,
+   "name": "ガンイカナ",
+   "types": [
+    "rock"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 63,
+    "atk": 84,
+    "def": 105,
+    "spd": 42
+   },
+   "evo": {
+    "to": "g039",
+    "level": 36
+   },
+   "stage": 2,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_03",
+    "normal_05",
+    "normal_04",
+    "dark_07",
+    "dark_04",
+    "psychic_04",
+    "psychic_01",
+    "rock_04",
+    "normal_10",
+    "normal_08",
+    "flying_03",
+    "flying_04",
+    "water_01",
+    "water_02"
+   ],
+   "desc": "いせきに すむ。ぶつかると いしの かけらが とびちる。",
+   "gacha": "SR",
+   "gno": 38,
+   "sprite": {
+    "seed": 761539307,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/038.webp?v=1",
+    "back": "img/gmon/038_b.webp?v=1",
+    "shiny": "img/gmon/038_s.webp?v=1",
+    "shinyBack": "img/gmon/038_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g039",
+   "no": 324,
+   "name": "ガンイカオウ",
+   "types": [
+    "rock"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 89,
+    "atk": 107,
+    "def": 135,
+    "spd": 56
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_03",
+    "normal_05",
+    "normal_04",
+    "dark_07",
+    "dark_04",
+    "psychic_04",
+    "psychic_01",
+    "rock_04",
+    "normal_10",
+    "normal_08",
+    "flying_03",
+    "flying_04",
+    "water_01",
+    "water_02",
+    "rock_06",
+    "normal_01",
+    "fire_04",
+    "fire_02",
+    "water_07",
+    "dark_03"
+   ],
+   "desc": "いせきに すむ。ぶつかると いしの かけらが とびちる。",
+   "gacha": "SSR",
+   "gno": 39,
+   "sprite": {
+    "seed": 761539307,
+    "plan": "quad",
+    "size": 3,
+    "image": "img/gmon/039.webp?v=1",
+    "back": "img/gmon/039_b.webp?v=1",
+    "shiny": "img/gmon/039_s.webp?v=1",
+    "shinyBack": "img/gmon/039_sb.webp?v=1"
+   },
+   "expYield": 39
+  },
+  {
+   "id": "g040",
+   "no": 325,
+   "name": "カゲカワル",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 51,
+    "atk": 58,
+    "def": 41,
+    "spd": 61
+   },
+   "evo": {
+    "to": "g041",
+    "level": 17
+   },
+   "stage": 1,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_09",
+    "normal_08",
+    "normal_01",
+    "psychic_01",
+    "psychic_02",
+    "grass_01",
+    "grass_09"
+   ],
+   "desc": "ぼちに すむ。よるに なると すがたを あらわす。",
+   "gacha": "N",
+   "gno": 40,
+   "sprite": {
+    "seed": 756860941,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/040.webp?v=1",
+    "back": "img/gmon/040_b.webp?v=1",
+    "shiny": "img/gmon/040_s.webp?v=1",
+    "shinyBack": "img/gmon/040_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g041",
+   "no": 326,
+   "name": "カゲカワナ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 72,
+    "atk": 78,
+    "def": 55,
+    "spd": 88
+   },
+   "evo": {
+    "to": "g042",
+    "level": 31
+   },
+   "stage": 2,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_09",
+    "normal_08",
+    "normal_01",
+    "psychic_01",
+    "psychic_02",
+    "grass_01",
+    "grass_09",
+    "ghost_05",
+    "normal_05",
+    "psychic_07"
+   ],
+   "desc": "ぼちに すむ。うしろに たっていても きづかない。",
+   "gacha": "SR",
+   "gno": 41,
+   "sprite": {
+    "seed": 756860941,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/041.webp?v=1",
+    "back": "img/gmon/041_b.webp?v=1",
+    "shiny": "img/gmon/041_s.webp?v=1",
+    "shinyBack": "img/gmon/041_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g042",
+   "no": 327,
+   "name": "カゲカワオウ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 96,
+    "atk": 109,
+    "def": 75,
+    "spd": 113
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_09",
+    "normal_08",
+    "normal_01",
+    "psychic_01",
+    "psychic_02",
+    "grass_01",
+    "grass_09",
+    "ghost_05",
+    "normal_05",
+    "psychic_07",
+    "ghost_06",
+    "normal_04",
+    "normal_03",
+    "dark_03",
+    "dark_08",
+    "ice_07",
+    "ice_01",
+    "dragon_03",
+    "dragon_04"
+   ],
+   "desc": "きりの深い森に すむ。さわろうとすると すりぬける。",
+   "gacha": "SSR",
+   "gno": 42,
+   "sprite": {
+    "seed": 756860941,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/042.webp?v=1",
+    "back": "img/gmon/042_b.webp?v=1",
+    "shiny": "img/gmon/042_s.webp?v=1",
+    "shinyBack": "img/gmon/042_sb.webp?v=1"
+   },
+   "expYield": 39
+  },
+  {
+   "id": "g043",
+   "no": 328,
+   "name": "リュウウォムル",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 39,
+    "atk": 59,
+    "def": 53,
+    "spd": 54
+   },
+   "evo": {
+    "to": "g044",
+    "level": 15
+   },
+   "stage": 1,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_07",
+    "normal_10",
+    "normal_01",
+    "normal_09",
+    "dark_04",
+    "dark_08"
+   ],
+   "desc": "しんぴの湖に すむ。ほこりたかく めったに ひとに なつかない。",
+   "gacha": "N",
+   "gno": 43,
+   "sprite": {
+    "seed": 934776684,
+    "plan": "bird",
+    "size": 1,
+    "image": "img/gmon/043.webp?v=1",
+    "back": "img/gmon/043_b.webp?v=1",
+    "shiny": "img/gmon/043_s.webp?v=1",
+    "shinyBack": "img/gmon/043_sb.webp?v=1"
+   },
+   "expYield": 20
+  },
+  {
+   "id": "g044",
+   "no": 329,
+   "name": "リュウウォムナ",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 55,
+    "atk": 84,
+    "def": 75,
+    "spd": 71
+   },
+   "evo": {
+    "to": "g045",
+    "level": 36
+   },
+   "stage": 2,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_07",
+    "normal_10",
+    "normal_01",
+    "normal_09",
+    "dark_04",
+    "dark_08",
+    "dragon_04",
+    "dragon_05",
+    "normal_02",
+    "normal_03",
+    "electric_02",
+    "electric_08",
+    "fighting_02",
+    "fighting_05"
+   ],
+   "desc": "くものうえに すむ。ほこりたかく めったに ひとに なつかない。",
+   "gacha": "SR",
+   "gno": 44,
+   "sprite": {
+    "seed": 934776684,
+    "plan": "bird",
+    "size": 2,
+    "image": "img/gmon/044.webp?v=1",
+    "back": "img/gmon/044_b.webp?v=1",
+    "shiny": "img/gmon/044_s.webp?v=1",
+    "shinyBack": "img/gmon/044_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g045",
+   "no": 330,
+   "name": "リュウウォムオウ",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 68,
+    "atk": 102,
+    "def": 92,
+    "spd": 92
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_07",
+    "normal_10",
+    "normal_01",
+    "normal_09",
+    "dark_04",
+    "dark_08",
+    "dragon_04",
+    "dragon_05",
+    "normal_02",
+    "normal_03",
+    "electric_02",
+    "electric_08",
+    "fighting_02",
+    "fighting_05",
+    "dragon_06",
+    "normal_06",
+    "normal_04",
+    "fire_03",
+    "fire_05"
+   ],
+   "desc": "しんぴの湖に すむ。ほこりたかく めったに ひとに なつかない。",
+   "gacha": "SSR",
+   "gno": 45,
+   "sprite": {
+    "seed": 934776684,
+    "plan": "bird",
+    "size": 3,
+    "image": "img/gmon/045.webp?v=1",
+    "back": "img/gmon/045_b.webp?v=1",
+    "shiny": "img/gmon/045_s.webp?v=1",
+    "shinyBack": "img/gmon/045_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g046",
+   "no": 331,
+   "name": "ヨルテンル",
+   "types": [
+    "dark"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 49,
+    "atk": 60,
+    "def": 52,
+    "spd": 53
+   },
+   "evo": {
+    "to": "g047",
+    "level": 15
+   },
+   "stage": 1,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_08",
+    "normal_05",
+    "normal_09",
+    "electric_03",
+    "electric_08"
+   ],
+   "desc": "すてられた倉庫に すむ。くらやみで めが ひかる。",
+   "gacha": "N",
+   "gno": 46,
+   "sprite": {
+    "seed": 1415294835,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/046.webp?v=1",
+    "back": "img/gmon/046_b.webp?v=1",
+    "shiny": "img/gmon/046_s.webp?v=1",
+    "shinyBack": "img/gmon/046_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g047",
+   "no": 332,
+   "name": "ヨルテンナ",
+   "types": [
+    "dark"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 67,
+    "atk": 80,
+    "def": 69,
+    "spd": 70
+   },
+   "evo": {
+    "to": "g048",
+    "level": 35
+   },
+   "stage": 2,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_08",
+    "normal_05",
+    "normal_09",
+    "electric_03",
+    "electric_08",
+    "dark_05",
+    "normal_04",
+    "water_01",
+    "water_07",
+    "steel_02",
+    "steel_07"
+   ],
+   "desc": "つきのない夜道に すむ。ひとの ものを こっそり もちさる。",
+   "gacha": "SR",
+   "gno": 47,
+   "sprite": {
+    "seed": 1415294835,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/047.webp?v=1",
+    "back": "img/gmon/047_b.webp?v=1",
+    "shiny": "img/gmon/047_s.webp?v=1",
+    "shinyBack": "img/gmon/047_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g048",
+   "no": 333,
+   "name": "ヨルテンオウ",
+   "types": [
+    "dark"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 88,
+    "atk": 110,
+    "def": 96,
+    "spd": 97
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_08",
+    "normal_05",
+    "normal_09",
+    "electric_03",
+    "electric_08",
+    "dark_05",
+    "normal_04",
+    "water_01",
+    "water_07",
+    "steel_02",
+    "steel_07",
+    "dark_06",
+    "normal_01",
+    "flying_02",
+    "flying_03"
+   ],
+   "desc": "よるの森に すむ。ずるがしこく わなを しかける。",
+   "gacha": "SSR",
+   "gno": 48,
+   "sprite": {
+    "seed": 1415294835,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/048.webp?v=1",
+    "back": "img/gmon/048_b.webp?v=1",
+    "shiny": "img/gmon/048_s.webp?v=1",
+    "shinyBack": "img/gmon/048_sb.webp?v=1"
+   },
+   "expYield": 39
+  },
+  {
+   "id": "g049",
+   "no": 334,
+   "name": "テツカブル",
+   "types": [
+    "steel"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 46,
+    "atk": 58,
+    "def": 79,
+    "spd": 37
+   },
+   "evo": {
+    "to": "g050",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_03",
+    "normal_05",
+    "normal_10",
+    "fairy_06",
+    "fairy_07",
+    "flying_02",
+    "flying_03"
+   ],
+   "desc": "ふるい線路に すむ。じしゃくに すいよせられる。",
+   "gacha": "N",
+   "gno": 49,
+   "sprite": {
+    "seed": 481633054,
+    "plan": "floaty",
+    "size": 1,
+    "image": "img/gmon/049.webp?v=1",
+    "back": "img/gmon/049_b.webp?v=1",
+    "shiny": "img/gmon/049_s.webp?v=1",
+    "shinyBack": "img/gmon/049_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g050",
+   "no": 335,
+   "name": "テツカブナ",
+   "types": [
+    "steel"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 64,
+    "atk": 76,
+    "def": 110,
+    "spd": 52
+   },
+   "evo": {
+    "to": "g051",
+    "level": 35
+   },
+   "stage": 2,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_03",
+    "normal_05",
+    "normal_10",
+    "fairy_06",
+    "fairy_07",
+    "flying_02",
+    "flying_03",
+    "steel_05",
+    "normal_06",
+    "normal_09",
+    "fairy_03",
+    "fairy_04",
+    "poison_03",
+    "poison_01"
+   ],
+   "desc": "こうじょうに すむ。からだは はがねで できている。",
+   "gacha": "SR",
+   "gno": 50,
+   "sprite": {
+    "seed": 481633054,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/050.webp?v=1",
+    "back": "img/gmon/050_b.webp?v=1",
+    "shiny": "img/gmon/050_s.webp?v=1",
+    "shinyBack": "img/gmon/050_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g051",
+   "no": 336,
+   "name": "テツカブオウ",
+   "types": [
+    "steel"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 80,
+    "atk": 99,
+    "def": 137,
+    "spd": 68
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_03",
+    "normal_05",
+    "normal_10",
+    "fairy_06",
+    "fairy_07",
+    "flying_02",
+    "flying_03",
+    "steel_05",
+    "normal_06",
+    "normal_09",
+    "fairy_03",
+    "fairy_04",
+    "poison_03",
+    "poison_01",
+    "steel_06",
+    "normal_01",
+    "electric_03",
+    "electric_01",
+    "ice_02",
+    "ice_05"
+   ],
+   "desc": "ふるい線路に すむ。からだは はがねで できている。",
+   "gacha": "SSR",
+   "gno": 51,
+   "sprite": {
+    "seed": 481633054,
+    "plan": "floaty",
+    "size": 3,
+    "image": "img/gmon/051.webp?v=1",
+    "back": "img/gmon/051_b.webp?v=1",
+    "shiny": "img/gmon/051_s.webp?v=1",
+    "shinyBack": "img/gmon/051_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g052",
+   "no": 337,
+   "name": "ユイリンル",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 54,
+    "atk": 49,
+    "def": 45,
+    "spd": 60
+   },
+   "evo": {
+    "to": "g053",
+    "level": 17
+   },
+   "stage": 1,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_09",
+    "normal_04",
+    "normal_08",
+    "steel_04",
+    "steel_03",
+    "grass_09",
+    "grass_08"
+   ],
+   "desc": "つきあかりの庭に すむ。つきの ひかりを あびて おどる。",
+   "gacha": "N",
+   "gno": 52,
+   "sprite": {
+    "seed": 1269095119,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/052.webp?v=1",
+    "back": "img/gmon/052_b.webp?v=1",
+    "shiny": "img/gmon/052_s.webp?v=1",
+    "shinyBack": "img/gmon/052_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g053",
+   "no": 338,
+   "name": "ユイリンナ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 75,
+    "atk": 69,
+    "def": 60,
+    "spd": 87
+   },
+   "evo": {
+    "to": "g054",
+    "level": 30
+   },
+   "stage": 2,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_09",
+    "normal_04",
+    "normal_08",
+    "steel_04",
+    "steel_03",
+    "grass_09",
+    "grass_08",
+    "fairy_04",
+    "normal_03",
+    "normal_06",
+    "flying_04",
+    "flying_01",
+    "grass_03",
+    "grass_04",
+    "dragon_05",
+    "dragon_02"
+   ],
+   "desc": "にじのふもとに すむ。ほしくずを まとって とぶ。",
+   "gacha": "SR",
+   "gno": 53,
+   "sprite": {
+    "seed": 1269095119,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/053.webp?v=1",
+    "back": "img/gmon/053_b.webp?v=1",
+    "shiny": "img/gmon/053_s.webp?v=1",
+    "shinyBack": "img/gmon/053_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g054",
+   "no": 339,
+   "name": "ユイリンオウ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 94,
+    "atk": 89,
+    "def": 85,
+    "spd": 107
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_09",
+    "normal_04",
+    "normal_08",
+    "steel_04",
+    "steel_03",
+    "grass_09",
+    "grass_08",
+    "fairy_04",
+    "normal_03",
+    "normal_06",
+    "flying_04",
+    "flying_01",
+    "grass_03",
+    "grass_04",
+    "dragon_05",
+    "dragon_02",
+    "fairy_05",
+    "normal_02",
+    "normal_10",
+    "psychic_07",
+    "psychic_05",
+    "electric_04",
+    "electric_08"
+   ],
+   "desc": "にじのふもとに すむ。つきの ひかりを あびて おどる。",
+   "gacha": "SSR",
+   "gno": 54,
+   "sprite": {
+    "seed": 1269095119,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/054.webp?v=1",
+    "back": "img/gmon/054_b.webp?v=1",
+    "shiny": "img/gmon/054_s.webp?v=1",
+    "shinyBack": "img/gmon/054_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g055",
+   "no": 340,
+   "name": "ライカピル",
+   "types": [
+    "electric"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 44,
+    "atk": 42,
+    "def": 47,
+    "spd": 66
+   },
+   "evo": {
+    "to": "g056",
+    "level": 17
+   },
+   "stage": 1,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_07",
+    "electric_08",
+    "normal_03",
+    "normal_09",
+    "normal_05",
+    "dark_08",
+    "dark_01",
+    "ice_01",
+    "ice_08",
+    "grass_05",
+    "grass_09"
+   ],
+   "desc": "ネオン街に すむ。ほおぶくろに でんきを ためる。",
+   "gacha": "N",
+   "gno": 55,
+   "sprite": {
+    "seed": 895082296,
+    "plan": "quad",
+    "size": 1,
+    "image": "img/gmon/055.webp?v=1",
+    "back": "img/gmon/055_b.webp?v=1",
+    "shiny": "img/gmon/055_s.webp?v=1",
+    "shinyBack": "img/gmon/055_sb.webp?v=1"
+   },
+   "expYield": 20
+  },
+  {
+   "id": "g056",
+   "no": 341,
+   "name": "ライカピナ",
+   "types": [
+    "electric"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 58,
+    "atk": 57,
+    "def": 65,
+    "spd": 95
+   },
+   "evo": {
+    "to": "g057",
+    "level": 31
+   },
+   "stage": 2,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_07",
+    "electric_08",
+    "normal_03",
+    "normal_09",
+    "normal_05",
+    "dark_08",
+    "dark_01",
+    "ice_01",
+    "ice_08",
+    "grass_05",
+    "grass_09",
+    "electric_05",
+    "normal_01",
+    "poison_04",
+    "poison_06"
+   ],
+   "desc": "はつでんしょに すむ。ふれると ピリッと しびれる。",
+   "gacha": "R",
+   "gno": 56,
+   "sprite": {
+    "seed": 895082296,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/056.webp?v=1",
+    "back": "img/gmon/056_b.webp?v=1",
+    "shiny": "img/gmon/056_s.webp?v=1",
+    "shinyBack": "img/gmon/056_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g057",
+   "no": 342,
+   "name": "ライカピオウ",
+   "types": [
+    "electric"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 80,
+    "atk": 74,
+    "def": 81,
+    "spd": 112
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_07",
+    "electric_08",
+    "normal_03",
+    "normal_09",
+    "normal_05",
+    "dark_08",
+    "dark_01",
+    "ice_01",
+    "ice_08",
+    "grass_05",
+    "grass_09",
+    "electric_05",
+    "normal_01",
+    "poison_04",
+    "poison_06",
+    "electric_06",
+    "normal_06",
+    "normal_08",
+    "bug_07",
+    "bug_01",
+    "fighting_06",
+    "fighting_04"
+   ],
+   "desc": "ネオン街に すむ。かみなりの よるは おおはしゃぎ。",
+   "gacha": "SSR",
+   "gno": 57,
+   "sprite": {
+    "seed": 895082296,
+    "plan": "quad",
+    "size": 3,
+    "image": "img/gmon/057.webp?v=1",
+    "back": "img/gmon/057_b.webp?v=1",
+    "shiny": "img/gmon/057_s.webp?v=1",
+    "shinyBack": "img/gmon/057_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g058",
+   "no": 343,
+   "name": "ユメピカル",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 40,
+    "atk": 52,
+    "def": 37,
+    "spd": 60
+   },
+   "evo": {
+    "to": "g059",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_08",
+    "normal_10",
+    "normal_05",
+    "flying_04",
+    "flying_01",
+    "water_07",
+    "water_01"
+   ],
+   "desc": "しずかな神社に すむ。ねんりきで ものを うかせる。",
+   "gacha": "N",
+   "gno": 58,
+   "sprite": {
+    "seed": 75752864,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/058.webp?v=1",
+    "back": "img/gmon/058_b.webp?v=1",
+    "shiny": "img/gmon/058_s.webp?v=1",
+    "shinyBack": "img/gmon/058_sb.webp?v=1"
+   },
+   "expYield": 19
+  },
+  {
+   "id": "g059",
+   "no": 344,
+   "name": "ユメピカナ",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 58,
+    "atk": 73,
+    "def": 51,
+    "spd": 82
+   },
+   "evo": {
+    "to": "g060",
+    "level": 30
+   },
+   "stage": 2,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_08",
+    "normal_10",
+    "normal_05",
+    "flying_04",
+    "flying_01",
+    "water_07",
+    "water_01",
+    "psychic_05",
+    "normal_09",
+    "normal_03",
+    "normal_01",
+    "dragon_02",
+    "dragon_07",
+    "grass_06",
+    "grass_05"
+   ],
+   "desc": "しずかな神社に すむ。ねんりきで ものを うかせる。",
+   "gacha": "R",
+   "gno": 59,
+   "sprite": {
+    "seed": 75752864,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/059.webp?v=1",
+    "back": "img/gmon/059_b.webp?v=1",
+    "shiny": "img/gmon/059_s.webp?v=1",
+    "shinyBack": "img/gmon/059_sb.webp?v=1"
+   },
+   "expYield": 26
+  },
+  {
+   "id": "g060",
+   "no": 345,
+   "name": "ユメピカオウ",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 74,
+    "atk": 98,
+    "def": 65,
+    "spd": 108
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_08",
+    "normal_10",
+    "normal_05",
+    "flying_04",
+    "flying_01",
+    "water_07",
+    "water_01",
+    "psychic_05",
+    "normal_09",
+    "normal_03",
+    "normal_01",
+    "dragon_02",
+    "dragon_07",
+    "grass_06",
+    "grass_05",
+    "psychic_06",
+    "normal_02",
+    "ice_03",
+    "ice_05",
+    "steel_05",
+    "steel_02"
+   ],
+   "desc": "ゆめのなかに すむ。ひとの ゆめに はいりこむ。",
+   "gacha": "SSR",
+   "gno": 60,
+   "sprite": {
+    "seed": 75752864,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/060.webp?v=1",
+    "back": "img/gmon/060_b.webp?v=1",
+    "shiny": "img/gmon/060_s.webp?v=1",
+    "shinyBack": "img/gmon/060_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g061",
+   "no": 346,
+   "name": "ユイハシル",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 51,
+    "atk": 57,
+    "def": 57,
+    "spd": 49
+   },
+   "evo": {
+    "to": "g062",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_05",
+    "normal_02",
+    "normal_10",
+    "electric_08",
+    "electric_07",
+    "steel_02",
+    "steel_03",
+    "fire_02",
+    "fire_09"
+   ],
+   "desc": "ようせいの泉に すむ。ほしくずを まとって とぶ。",
+   "gacha": "N",
+   "gno": 61,
+   "sprite": {
+    "seed": 2055615339,
+    "plan": "floaty",
+    "size": 1,
+    "image": "img/gmon/061.webp?v=1",
+    "back": "img/gmon/061_b.webp?v=1",
+    "shiny": "img/gmon/061_s.webp?v=1",
+    "shinyBack": "img/gmon/061_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g062",
+   "no": 347,
+   "name": "ユイハシナ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 71,
+    "atk": 76,
+    "def": 76,
+    "spd": 68
+   },
+   "evo": {
+    "to": "g063",
+    "level": 34
+   },
+   "stage": 2,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_05",
+    "normal_02",
+    "normal_10",
+    "electric_08",
+    "electric_07",
+    "steel_02",
+    "steel_03",
+    "fire_02",
+    "fire_09",
+    "fairy_04",
+    "normal_01",
+    "normal_08",
+    "normal_09",
+    "poison_02",
+    "poison_01",
+    "bug_05",
+    "bug_01"
+   ],
+   "desc": "おはなばたけに すむ。みたものを しあわせに する。",
+   "gacha": "R",
+   "gno": 62,
+   "sprite": {
+    "seed": 2055615339,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/062.webp?v=1",
+    "back": "img/gmon/062_b.webp?v=1",
+    "shiny": "img/gmon/062_s.webp?v=1",
+    "shinyBack": "img/gmon/062_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g063",
+   "no": 348,
+   "name": "ユイハシオウ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 89,
+    "atk": 104,
+    "def": 102,
+    "spd": 86
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_05",
+    "normal_02",
+    "normal_10",
+    "electric_08",
+    "electric_07",
+    "steel_02",
+    "steel_03",
+    "fire_02",
+    "fire_09",
+    "fairy_04",
+    "normal_01",
+    "normal_08",
+    "normal_09",
+    "poison_02",
+    "poison_01",
+    "bug_05",
+    "bug_01",
+    "fairy_05",
+    "normal_03",
+    "fighting_05",
+    "fighting_08",
+    "bug_08"
+   ],
+   "desc": "ようせいの泉に すむ。あまい かおりで ひとを いやす。",
+   "gacha": "SSR",
+   "gno": 63,
+   "sprite": {
+    "seed": 2055615339,
+    "plan": "floaty",
+    "size": 3,
+    "image": "img/gmon/063.webp?v=1",
+    "back": "img/gmon/063_b.webp?v=1",
+    "shiny": "img/gmon/063_s.webp?v=1",
+    "shinyBack": "img/gmon/063_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g064",
+   "no": 349,
+   "name": "ゴウヤモル",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 49,
+    "atk": 60,
+    "def": 42,
+    "spd": 45
+   },
+   "evo": {
+    "to": "g065",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_08",
+    "normal_08",
+    "normal_02",
+    "normal_09",
+    "water_05",
+    "water_01",
+    "poison_02",
+    "poison_03"
+   ],
+   "desc": "やまの道場に すむ。まいにち 1000かい せいけんづきを する。",
+   "gacha": "N",
+   "gno": 64,
+   "sprite": {
+    "seed": 2094940623,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/064.webp?v=1",
+    "back": "img/gmon/064_b.webp?v=1",
+    "shiny": "img/gmon/064_s.webp?v=1",
+    "shinyBack": "img/gmon/064_sb.webp?v=1"
+   },
+   "expYield": 20
+  },
+  {
+   "id": "g065",
+   "no": 350,
+   "name": "ゴウヤモナ",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 70,
+    "atk": 79,
+    "def": 61,
+    "spd": 61
+   },
+   "evo": {
+    "to": "g066",
+    "level": 31
+   },
+   "stage": 2,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_08",
+    "normal_08",
+    "normal_02",
+    "normal_09",
+    "water_05",
+    "water_01",
+    "poison_02",
+    "poison_03",
+    "fighting_05",
+    "fighting_06",
+    "normal_06",
+    "ice_04",
+    "ice_02"
+   ],
+   "desc": "がけの上に すむ。しゅぎょうの ために たびを する。",
+   "gacha": "R",
+   "gno": 65,
+   "sprite": {
+    "seed": 2094940623,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/065.webp?v=1",
+    "back": "img/gmon/065_b.webp?v=1",
+    "shiny": "img/gmon/065_s.webp?v=1",
+    "shinyBack": "img/gmon/065_sb.webp?v=1"
+   },
+   "expYield": 27
+  },
+  {
+   "id": "g066",
+   "no": 351,
+   "name": "ゴウヤモオウ",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 92,
+    "atk": 102,
+    "def": 77,
+    "spd": 84
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_08",
+    "normal_08",
+    "normal_02",
+    "normal_09",
+    "water_05",
+    "water_01",
+    "poison_02",
+    "poison_03",
+    "fighting_05",
+    "fighting_06",
+    "normal_06",
+    "ice_04",
+    "ice_02",
+    "fighting_07",
+    "normal_04",
+    "ground_05",
+    "ground_02",
+    "bug_03",
+    "bug_02"
+   ],
+   "desc": "やまの道場に すむ。まいにち 1000かい せいけんづきを する。",
+   "gacha": "SSR",
+   "gno": 66,
+   "sprite": {
+    "seed": 2094940623,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/066.webp?v=1",
+    "back": "img/gmon/066_b.webp?v=1",
+    "shiny": "img/gmon/066_s.webp?v=1",
+    "shinyBack": "img/gmon/066_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g067",
+   "no": 352,
+   "name": "カゲナウル",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 46,
+    "atk": 51,
+    "def": 42,
+    "spd": 51
+   },
+   "evo": {
+    "to": "g068",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_02",
+    "normal_03",
+    "normal_01",
+    "fairy_02",
+    "fairy_07",
+    "ground_03",
+    "ground_07"
+   ],
+   "desc": "ぼちに すむ。さわろうとすると すりぬける。",
+   "gacha": "N",
+   "gno": 67,
+   "sprite": {
+    "seed": 1937194629,
+    "plan": "floaty",
+    "size": 1,
+    "image": "img/gmon/067.webp?v=1",
+    "back": "img/gmon/067_b.webp?v=1",
+    "shiny": "img/gmon/067_s.webp?v=1",
+    "shinyBack": "img/gmon/067_sb.webp?v=1"
+   },
+   "expYield": 19
+  },
+  {
+   "id": "g068",
+   "no": 353,
+   "name": "カゲナウナ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 64,
+    "atk": 68,
+    "def": 61,
+    "spd": 69
+   },
+   "evo": {
+    "to": "g069",
+    "level": 33
+   },
+   "stage": 2,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_02",
+    "normal_03",
+    "normal_01",
+    "fairy_02",
+    "fairy_07",
+    "ground_03",
+    "ground_07",
+    "ghost_05",
+    "normal_09",
+    "normal_06",
+    "rock_01",
+    "rock_07"
+   ],
+   "desc": "よるの遺跡に すむ。ふしぎな わらいごえが きこえる。",
+   "gacha": "R",
+   "gno": 68,
+   "sprite": {
+    "seed": 1937194629,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/068.webp?v=1",
+    "back": "img/gmon/068_b.webp?v=1",
+    "shiny": "img/gmon/068_s.webp?v=1",
+    "shinyBack": "img/gmon/068_sb.webp?v=1"
+   },
+   "expYield": 26
+  },
+  {
+   "id": "g069",
+   "no": 354,
+   "name": "カゲナウオウ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 80,
+    "atk": 89,
+    "def": 77,
+    "spd": 88
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_02",
+    "normal_03",
+    "normal_01",
+    "fairy_02",
+    "fairy_07",
+    "ground_03",
+    "ground_07",
+    "ghost_05",
+    "normal_09",
+    "normal_06",
+    "rock_01",
+    "rock_07",
+    "ghost_06",
+    "normal_08",
+    "steel_02",
+    "steel_07",
+    "flying_07",
+    "flying_04"
+   ],
+   "desc": "ぼちに すむ。よるに なると すがたを あらわす。",
+   "gacha": "SSR",
+   "gno": 69,
+   "sprite": {
+    "seed": 1937194629,
+    "plan": "floaty",
+    "size": 3,
+    "image": "img/gmon/069.webp?v=1",
+    "back": "img/gmon/069_b.webp?v=1",
+    "shiny": "img/gmon/069_s.webp?v=1",
+    "shinyBack": "img/gmon/069_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g070",
+   "no": 355,
+   "name": "ミナツチル",
+   "types": [
+    "water"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 55,
+    "atk": 41,
+    "def": 53,
+    "spd": 53
+   },
+   "evo": {
+    "to": "g071",
+    "level": 18
+   },
+   "stage": 1,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_09",
+    "normal_05",
+    "normal_02",
+    "ground_02",
+    "ground_03",
+    "rock_05",
+    "rock_03"
+   ],
+   "desc": "みずうみに すむ。ひとばんで みずうみを ひとまわり およぐ。",
+   "gacha": "N",
+   "gno": 70,
+   "sprite": {
+    "seed": 1779181201,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/070.webp?v=1",
+    "back": "img/gmon/070_b.webp?v=1",
+    "shiny": "img/gmon/070_s.webp?v=1",
+    "shinyBack": "img/gmon/070_sb.webp?v=1"
+   },
+   "expYield": 20
+  },
+  {
+   "id": "g071",
+   "no": 356,
+   "name": "ミナツチナ",
+   "types": [
+    "water"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 76,
+    "atk": 56,
+    "def": 77,
+    "spd": 74
+   },
+   "evo": {
+    "to": "g072",
+    "level": 36
+   },
+   "stage": 2,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_09",
+    "normal_05",
+    "normal_02",
+    "ground_02",
+    "ground_03",
+    "rock_05",
+    "rock_03",
+    "water_04",
+    "normal_06",
+    "normal_08",
+    "poison_03",
+    "poison_02"
+   ],
+   "desc": "きよらかな川に すむ。くちから すいてきを とばして えものを とる。",
+   "gacha": "R",
+   "gno": 71,
+   "sprite": {
+    "seed": 1779181201,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/071.webp?v=1",
+    "back": "img/gmon/071_b.webp?v=1",
+    "shiny": "img/gmon/071_s.webp?v=1",
+    "shinyBack": "img/gmon/071_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g072",
+   "no": 357,
+   "name": "ミナツチオウ",
+   "types": [
+    "water"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 103,
+    "atk": 70,
+    "def": 95,
+    "spd": 92
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_09",
+    "normal_05",
+    "normal_02",
+    "ground_02",
+    "ground_03",
+    "rock_05",
+    "rock_03",
+    "water_04",
+    "normal_06",
+    "normal_08",
+    "poison_03",
+    "poison_02",
+    "water_06",
+    "normal_03",
+    "steel_04",
+    "steel_01",
+    "ghost_03",
+    "ghost_04",
+    "bug_02",
+    "bug_03"
+   ],
+   "desc": "うみべに すむ。みずを はじく つやつやの ひふ。",
+   "gacha": "SSR",
+   "gno": 72,
+   "sprite": {
+    "seed": 1779181201,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/072.webp?v=1",
+    "back": "img/gmon/072_b.webp?v=1",
+    "shiny": "img/gmon/072_s.webp?v=1",
+    "shinyBack": "img/gmon/072_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g073",
+   "no": 358,
+   "name": "カザモモル",
+   "types": [
+    "flying"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 46,
+    "atk": 47,
+    "def": 41,
+    "spd": 76
+   },
+   "evo": {
+    "to": "g074",
+    "level": 17
+   },
+   "stage": 1,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_07",
+    "normal_09",
+    "normal_10",
+    "normal_01",
+    "poison_07",
+    "poison_03",
+    "electric_02",
+    "electric_07",
+    "psychic_02",
+    "psychic_04"
+   ],
+   "desc": "がけの巣に すむ。かぜを よんで そらを まう。",
+   "gacha": "N",
+   "gno": 73,
+   "sprite": {
+    "seed": 1564911827,
+    "plan": "bird",
+    "size": 1,
+    "image": "img/gmon/073.webp?v=1",
+    "back": "img/gmon/073_b.webp?v=1",
+    "shiny": "img/gmon/073_s.webp?v=1",
+    "shinyBack": "img/gmon/073_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g074",
+   "no": 359,
+   "name": "カザモモナ",
+   "types": [
+    "flying"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 61,
+    "atk": 68,
+    "def": 59,
+    "spd": 109
+   },
+   "evo": {
+    "to": "g075",
+    "level": 35
+   },
+   "stage": 2,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_07",
+    "normal_09",
+    "normal_10",
+    "normal_01",
+    "poison_07",
+    "poison_03",
+    "electric_02",
+    "electric_07",
+    "psychic_02",
+    "psychic_04",
+    "flying_05",
+    "normal_02",
+    "normal_08",
+    "normal_06",
+    "ground_07",
+    "ground_01",
+    "poison_01"
+   ],
+   "desc": "ひろい草原の上空に すむ。たかい ところから えものを さがす。",
+   "gacha": "R",
+   "gno": 74,
+   "sprite": {
+    "seed": 1564911827,
+    "plan": "bird",
+    "size": 2,
+    "image": "img/gmon/074.webp?v=1",
+    "back": "img/gmon/074_b.webp?v=1",
+    "shiny": "img/gmon/074_s.webp?v=1",
+    "shinyBack": "img/gmon/074_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g075",
+   "no": 360,
+   "name": "カザモモオウ",
+   "types": [
+    "flying"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 78,
+    "atk": 85,
+    "def": 74,
+    "spd": 138
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_07",
+    "normal_09",
+    "normal_10",
+    "normal_01",
+    "poison_07",
+    "poison_03",
+    "electric_02",
+    "electric_07",
+    "psychic_02",
+    "psychic_04",
+    "flying_05",
+    "normal_02",
+    "normal_08",
+    "normal_06",
+    "ground_07",
+    "ground_01",
+    "poison_01",
+    "flying_06",
+    "normal_04",
+    "fighting_04",
+    "fighting_08"
+   ],
+   "desc": "ふうしゃの丘に すむ。たかい ところから えものを さがす。",
+   "gacha": "SSR",
+   "gno": 75,
+   "sprite": {
+    "seed": 1564911827,
+    "plan": "bird",
+    "size": 3,
+    "image": "img/gmon/075.webp?v=1",
+    "back": "img/gmon/075_b.webp?v=1",
+    "shiny": "img/gmon/075_s.webp?v=1",
+    "shinyBack": "img/gmon/075_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g076",
+   "no": 361,
+   "name": "テツクモル",
+   "types": [
+    "steel"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 54,
+    "atk": 52,
+    "def": 64,
+    "spd": 34
+   },
+   "evo": {
+    "to": "g077",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_05",
+    "normal_10",
+    "normal_04",
+    "poison_02",
+    "poison_06",
+    "bug_07",
+    "bug_08",
+    "dragon_02",
+    "dragon_03"
+   ],
+   "desc": "てっこうざんに すむ。じしゃくに すいよせられる。",
+   "gacha": "N",
+   "gno": 76,
+   "sprite": {
+    "seed": 1815149738,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/076.webp?v=1",
+    "back": "img/gmon/076_b.webp?v=1",
+    "shiny": "img/gmon/076_s.webp?v=1",
+    "shinyBack": "img/gmon/076_sb.webp?v=1"
+   },
+   "expYield": 20
+  },
+  {
+   "id": "g077",
+   "no": 362,
+   "name": "テツクモナ",
+   "types": [
+    "steel"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 78,
+    "atk": 74,
+    "def": 87,
+    "spd": 47
+   },
+   "evo": {
+    "to": "g078",
+    "level": 35
+   },
+   "stage": 2,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_05",
+    "normal_10",
+    "normal_04",
+    "poison_02",
+    "poison_06",
+    "bug_07",
+    "bug_08",
+    "dragon_02",
+    "dragon_03",
+    "steel_05",
+    "normal_06",
+    "normal_01",
+    "normal_03",
+    "fighting_05",
+    "fighting_02",
+    "grass_09",
+    "grass_08"
+   ],
+   "desc": "ジャンクヤードに すむ。からだは はがねで できている。",
+   "gacha": "R",
+   "gno": 77,
+   "sprite": {
+    "seed": 1815149738,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/077.webp?v=1",
+    "back": "img/gmon/077_b.webp?v=1",
+    "shiny": "img/gmon/077_s.webp?v=1",
+    "shinyBack": "img/gmon/077_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g078",
+   "no": 363,
+   "name": "テツクモオウ",
+   "types": [
+    "steel"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 92,
+    "atk": 94,
+    "def": 119,
+    "spd": 61
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_05",
+    "normal_10",
+    "normal_04",
+    "poison_02",
+    "poison_06",
+    "bug_07",
+    "bug_08",
+    "dragon_02",
+    "dragon_03",
+    "steel_05",
+    "normal_06",
+    "normal_01",
+    "normal_03",
+    "fighting_05",
+    "fighting_02",
+    "grass_09",
+    "grass_08",
+    "steel_06",
+    "normal_08",
+    "dragon_04",
+    "dragon_01",
+    "electric_01",
+    "electric_03"
+   ],
+   "desc": "こうじょうに すむ。じしゃくに すいよせられる。",
+   "gacha": "SSR",
+   "gno": 78,
+   "sprite": {
+    "seed": 1815149738,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/078.webp?v=1",
+    "back": "img/gmon/078_b.webp?v=1",
+    "shiny": "img/gmon/078_s.webp?v=1",
+    "shinyBack": "img/gmon/078_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g079",
+   "no": 364,
+   "name": "シモマナル",
+   "types": [
+    "ice"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 51,
+    "atk": 52,
+    "def": 51,
+    "spd": 52
+   },
+   "evo": {
+    "to": "g080",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_03",
+    "normal_08",
+    "normal_04",
+    "fighting_01",
+    "fighting_08",
+    "flying_03",
+    "flying_02"
+   ],
+   "desc": "ゆきやまに すむ。ゆきを まとって すがたを かくす。",
+   "gacha": "N",
+   "gno": 79,
+   "sprite": {
+    "seed": 1150314585,
+    "plan": "floaty",
+    "size": 1,
+    "image": "img/gmon/079.webp?v=1",
+    "back": "img/gmon/079_b.webp?v=1",
+    "shiny": "img/gmon/079_s.webp?v=1",
+    "shinyBack": "img/gmon/079_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g080",
+   "no": 365,
+   "name": "シモマナナ",
+   "types": [
+    "ice"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 75,
+    "atk": 72,
+    "def": 67,
+    "spd": 72
+   },
+   "evo": {
+    "to": "g081",
+    "level": 35
+   },
+   "stage": 2,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_03",
+    "normal_08",
+    "normal_04",
+    "fighting_01",
+    "fighting_08",
+    "flying_03",
+    "flying_02",
+    "ice_05",
+    "normal_10",
+    "water_04",
+    "water_01"
+   ],
+   "desc": "ひょうがの裂け目に すむ。いきを はくと あたりが こおりつく。",
+   "gacha": "R",
+   "gno": 80,
+   "sprite": {
+    "seed": 1150314585,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/080.webp?v=1",
+    "back": "img/gmon/080_b.webp?v=1",
+    "shiny": "img/gmon/080_s.webp?v=1",
+    "shinyBack": "img/gmon/080_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g081",
+   "no": 366,
+   "name": "シモマナオウ",
+   "types": [
+    "ice"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 94,
+    "atk": 92,
+    "def": 93,
+    "spd": 91
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_03",
+    "normal_08",
+    "normal_04",
+    "fighting_01",
+    "fighting_08",
+    "flying_03",
+    "flying_02",
+    "ice_05",
+    "normal_10",
+    "water_04",
+    "water_01",
+    "ice_06",
+    "normal_02",
+    "flying_07",
+    "flying_01",
+    "water_08",
+    "water_02"
+   ],
+   "desc": "ゆきやまに すむ。いきを はくと あたりが こおりつく。",
+   "gacha": "SSR",
+   "gno": 81,
+   "sprite": {
+    "seed": 1150314585,
+    "plan": "floaty",
+    "size": 3,
+    "image": "img/gmon/081.webp?v=1",
+    "back": "img/gmon/081_b.webp?v=1",
+    "shiny": "img/gmon/081_s.webp?v=1",
+    "shinyBack": "img/gmon/081_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g082",
+   "no": 367,
+   "name": "ガンカズル",
+   "types": [
+    "rock"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 51,
+    "atk": 53,
+    "def": 72,
+    "spd": 34
+   },
+   "evo": {
+    "to": "g083",
+    "level": 18
+   },
+   "stage": 1,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_03",
+    "normal_09",
+    "normal_04",
+    "grass_02",
+    "grass_08",
+    "electric_07",
+    "electric_08",
+    "fairy_07",
+    "fairy_01"
+   ],
+   "desc": "いわやまに すむ。なんぜんねんも ねむっていた。",
+   "gacha": "N",
+   "gno": 82,
+   "sprite": {
+    "seed": 1577282317,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/082.webp?v=1",
+    "back": "img/gmon/082_b.webp?v=1",
+    "shiny": "img/gmon/082_s.webp?v=1",
+    "shinyBack": "img/gmon/082_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g083",
+   "no": 368,
+   "name": "ガンカズナ",
+   "types": [
+    "rock"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 74,
+    "atk": 74,
+    "def": 103,
+    "spd": 48
+   },
+   "evo": {
+    "to": "g084",
+    "level": 30
+   },
+   "stage": 2,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_03",
+    "normal_09",
+    "normal_04",
+    "grass_02",
+    "grass_08",
+    "electric_07",
+    "electric_08",
+    "fairy_07",
+    "fairy_01",
+    "rock_04",
+    "normal_01",
+    "normal_02",
+    "ghost_07",
+    "ghost_04",
+    "flying_01",
+    "flying_03"
+   ],
+   "desc": "いせきに すむ。なんぜんねんも ねむっていた。",
+   "gacha": "R",
+   "gno": 83,
+   "sprite": {
+    "seed": 1577282317,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/083.webp?v=1",
+    "back": "img/gmon/083_b.webp?v=1",
+    "shiny": "img/gmon/083_s.webp?v=1",
+    "shinyBack": "img/gmon/083_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g084",
+   "no": 369,
+   "name": "ガンカズオウ",
+   "types": [
+    "rock"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 91,
+    "atk": 98,
+    "def": 130,
+    "spd": 62
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_03",
+    "normal_09",
+    "normal_04",
+    "grass_02",
+    "grass_08",
+    "electric_07",
+    "electric_08",
+    "fairy_07",
+    "fairy_01",
+    "rock_04",
+    "normal_01",
+    "normal_02",
+    "ghost_07",
+    "ghost_04",
+    "flying_01",
+    "flying_03",
+    "rock_06",
+    "normal_06",
+    "normal_10",
+    "dark_02",
+    "dark_04",
+    "water_03",
+    "water_01",
+    "flying_04"
+   ],
+   "desc": "どうくつに すむ。なんぜんねんも ねむっていた。",
+   "gacha": "SSR",
+   "gno": 84,
+   "sprite": {
+    "seed": 1577282317,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/084.webp?v=1",
+    "back": "img/gmon/084_b.webp?v=1",
+    "shiny": "img/gmon/084_s.webp?v=1",
+    "shinyBack": "img/gmon/084_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g085",
+   "no": 370,
+   "name": "カエハリル",
+   "types": [
+    "fire"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 49,
+    "atk": 53,
+    "def": 54,
+    "spd": 50
+   },
+   "evo": {
+    "to": "g086",
+    "level": 15
+   },
+   "stage": 1,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_08",
+    "fire_09",
+    "normal_05",
+    "normal_02",
+    "normal_08",
+    "grass_09",
+    "grass_05",
+    "rock_01",
+    "rock_02",
+    "bug_02",
+    "bug_07"
+   ],
+   "desc": "たき火のそばに すむ。しっぽの ほのおは きもちで いろが かわる。",
+   "gacha": "N",
+   "gno": 85,
+   "sprite": {
+    "seed": 1354156354,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/085.webp?v=1",
+    "back": "img/gmon/085_b.webp?v=1",
+    "shiny": "img/gmon/085_s.webp?v=1",
+    "shinyBack": "img/gmon/085_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g086",
+   "no": 371,
+   "name": "カエハリナ",
+   "types": [
+    "fire"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 66,
+    "atk": 77,
+    "def": 71,
+    "spd": 69
+   },
+   "evo": {
+    "to": "g087",
+    "level": 34
+   },
+   "stage": 2,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_08",
+    "fire_09",
+    "normal_05",
+    "normal_02",
+    "normal_08",
+    "grass_09",
+    "grass_05",
+    "rock_01",
+    "rock_02",
+    "bug_02",
+    "bug_07",
+    "fire_05",
+    "fire_06",
+    "normal_03",
+    "dragon_04",
+    "dragon_03",
+    "flying_05",
+    "flying_01",
+    "rock_04"
+   ],
+   "desc": "たき火のそばに すむ。たいおんは 400ど いじょう。",
+   "gacha": "R",
+   "gno": 86,
+   "sprite": {
+    "seed": 1354156354,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/086.webp?v=1",
+    "back": "img/gmon/086_b.webp?v=1",
+    "shiny": "img/gmon/086_s.webp?v=1",
+    "shinyBack": "img/gmon/086_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g087",
+   "no": 372,
+   "name": "カエハリオウ",
+   "types": [
+    "fire"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 86,
+    "atk": 97,
+    "def": 101,
+    "spd": 87
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_08",
+    "fire_09",
+    "normal_05",
+    "normal_02",
+    "normal_08",
+    "grass_09",
+    "grass_05",
+    "rock_01",
+    "rock_02",
+    "bug_02",
+    "bug_07",
+    "fire_05",
+    "fire_06",
+    "normal_03",
+    "dragon_04",
+    "dragon_03",
+    "flying_05",
+    "flying_01",
+    "rock_04",
+    "fire_07",
+    "normal_06",
+    "flying_07",
+    "bug_03"
+   ],
+   "desc": "かざんのふもとに すむ。たいおんは 400ど いじょう。",
+   "gacha": "SSR",
+   "gno": 87,
+   "sprite": {
+    "seed": 1354156354,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/087.webp?v=1",
+    "back": "img/gmon/087_b.webp?v=1",
+    "shiny": "img/gmon/087_s.webp?v=1",
+    "shinyBack": "img/gmon/087_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g088",
+   "no": 373,
+   "name": "スナマンル",
+   "types": [
+    "ground"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 54,
+    "atk": 45,
+    "def": 53,
+    "spd": 39
+   },
+   "evo": {
+    "to": "g089",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_01",
+    "normal_10",
+    "normal_03",
+    "fairy_07",
+    "fairy_03",
+    "fire_01",
+    "fire_04"
+   ],
+   "desc": "こうやに すむ。じめんに もぐって ねむる。",
+   "gacha": "N",
+   "gno": 88,
+   "sprite": {
+    "seed": 1956686488,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/088.webp?v=1",
+    "back": "img/gmon/088_b.webp?v=1",
+    "shiny": "img/gmon/088_s.webp?v=1",
+    "shinyBack": "img/gmon/088_sb.webp?v=1"
+   },
+   "expYield": 19
+  },
+  {
+   "id": "g089",
+   "no": 374,
+   "name": "スナマンナ",
+   "types": [
+    "ground"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 72,
+    "atk": 61,
+    "def": 74,
+    "spd": 56
+   },
+   "evo": {
+    "to": "g090",
+    "level": 32
+   },
+   "stage": 2,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_01",
+    "normal_10",
+    "normal_03",
+    "fairy_07",
+    "fairy_03",
+    "fire_01",
+    "fire_04",
+    "ground_05",
+    "normal_08",
+    "normal_02",
+    "normal_05",
+    "ice_07",
+    "ice_03",
+    "fire_06",
+    "fire_02"
+   ],
+   "desc": "あなぐらに すむ。じしんを よちできる という。",
+   "gacha": "R",
+   "gno": 89,
+   "sprite": {
+    "seed": 1956686488,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/089.webp?v=1",
+    "back": "img/gmon/089_b.webp?v=1",
+    "shiny": "img/gmon/089_s.webp?v=1",
+    "shinyBack": "img/gmon/089_sb.webp?v=1"
+   },
+   "expYield": 26
+  },
+  {
+   "id": "g090",
+   "no": 375,
+   "name": "スナマンオウ",
+   "types": [
+    "ground"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 101,
+    "atk": 78,
+    "def": 100,
+    "spd": 72
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_01",
+    "normal_10",
+    "normal_03",
+    "fairy_07",
+    "fairy_03",
+    "fire_01",
+    "fire_04",
+    "ground_05",
+    "normal_08",
+    "normal_02",
+    "normal_05",
+    "ice_07",
+    "ice_03",
+    "fire_06",
+    "fire_02",
+    "ground_06",
+    "normal_04",
+    "ghost_07",
+    "ghost_05",
+    "electric_03",
+    "electric_05"
+   ],
+   "desc": "すなはまに すむ。じめんに もぐって ねむる。",
+   "gacha": "SSR",
+   "gno": 90,
+   "sprite": {
+    "seed": 1956686488,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/090.webp?v=1",
+    "back": "img/gmon/090_b.webp?v=1",
+    "shiny": "img/gmon/090_s.webp?v=1",
+    "shinyBack": "img/gmon/090_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g091",
+   "no": 376,
+   "name": "ヨルユキル",
+   "types": [
+    "dark"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 36,
+    "atk": 64,
+    "def": 50,
+    "spd": 61
+   },
+   "evo": {
+    "to": "g092",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_05",
+    "normal_04",
+    "normal_08",
+    "rock_01",
+    "rock_02"
+   ],
+   "desc": "すてられた倉庫に すむ。くらやみで めが ひかる。",
+   "gacha": "N",
+   "gno": 91,
+   "sprite": {
+    "seed": 1759227112,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/091.webp?v=1",
+    "back": "img/gmon/091_b.webp?v=1",
+    "shiny": "img/gmon/091_s.webp?v=1",
+    "shinyBack": "img/gmon/091_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g092",
+   "no": 377,
+   "name": "ヨルユキナ",
+   "types": [
+    "dark"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 48,
+    "atk": 88,
+    "def": 72,
+    "spd": 81
+   },
+   "evo": {
+    "to": "g093",
+    "level": 33
+   },
+   "stage": 2,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_05",
+    "normal_04",
+    "normal_08",
+    "rock_01",
+    "rock_02",
+    "dark_05",
+    "normal_03",
+    "ground_03",
+    "ground_02"
+   ],
+   "desc": "うらろじに すむ。つきのない よるに かりを する。",
+   "gacha": "R",
+   "gno": 92,
+   "sprite": {
+    "seed": 1759227112,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/092.webp?v=1",
+    "back": "img/gmon/092_b.webp?v=1",
+    "shiny": "img/gmon/092_s.webp?v=1",
+    "shinyBack": "img/gmon/092_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g093",
+   "no": 378,
+   "name": "ヨルユキオウ",
+   "types": [
+    "dark"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 63,
+    "atk": 120,
+    "def": 88,
+    "spd": 110
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_05",
+    "normal_04",
+    "normal_08",
+    "rock_01",
+    "rock_02",
+    "dark_05",
+    "normal_03",
+    "ground_03",
+    "ground_02",
+    "dark_06",
+    "normal_10",
+    "normal_02",
+    "steel_02",
+    "steel_05",
+    "bug_07",
+    "bug_04",
+    "fire_04",
+    "fire_09"
+   ],
+   "desc": "つきのない夜道に すむ。くらやみで めが ひかる。",
+   "gacha": "SSR",
+   "gno": 93,
+   "sprite": {
+    "seed": 1759227112,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/093.webp?v=1",
+    "back": "img/gmon/093_b.webp?v=1",
+    "shiny": "img/gmon/093_s.webp?v=1",
+    "shinyBack": "img/gmon/093_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g094",
+   "no": 379,
+   "name": "ハナヤスル",
+   "types": [
+    "grass"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 52,
+    "atk": 61,
+    "def": 59,
+    "spd": 40
+   },
+   "evo": {
+    "to": "g095",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_08",
+    "grass_09",
+    "normal_10",
+    "normal_02",
+    "normal_05",
+    "flying_04",
+    "flying_02",
+    "steel_04",
+    "steel_01"
+   ],
+   "desc": "たんぼのあぜに すむ。つちの なかで ふゆを こす。",
+   "gacha": "N",
+   "gno": 94,
+   "sprite": {
+    "seed": 552856400,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/094.webp?v=1",
+    "back": "img/gmon/094_b.webp?v=1",
+    "shiny": "img/gmon/094_s.webp?v=1",
+    "shinyBack": "img/gmon/094_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g095",
+   "no": 380,
+   "name": "ハナヤスナ",
+   "types": [
+    "grass"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 71,
+    "atk": 85,
+    "def": 80,
+    "spd": 53
+   },
+   "evo": {
+    "to": "g096",
+    "level": 32
+   },
+   "stage": 2,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_08",
+    "grass_09",
+    "normal_10",
+    "normal_02",
+    "normal_05",
+    "flying_04",
+    "flying_02",
+    "steel_04",
+    "steel_01",
+    "grass_06",
+    "normal_06",
+    "normal_09",
+    "steel_07",
+    "steel_02",
+    "flying_03",
+    "poison_01",
+    "poison_07"
+   ],
+   "desc": "ふかい森に すむ。つちの なかで ふゆを こす。",
+   "gacha": "R",
+   "gno": 95,
+   "sprite": {
+    "seed": 552856400,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/095.webp?v=1",
+    "back": "img/gmon/095_b.webp?v=1",
+    "shiny": "img/gmon/095_s.webp?v=1",
+    "shinyBack": "img/gmon/095_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g096",
+   "no": 381,
+   "name": "ハナヤスオウ",
+   "types": [
+    "grass"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 93,
+    "atk": 107,
+    "def": 106,
+    "spd": 71
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_08",
+    "grass_09",
+    "normal_10",
+    "normal_02",
+    "normal_05",
+    "flying_04",
+    "flying_02",
+    "steel_04",
+    "steel_01",
+    "grass_06",
+    "normal_06",
+    "normal_09",
+    "steel_07",
+    "steel_02",
+    "flying_03",
+    "poison_01",
+    "poison_07",
+    "grass_07",
+    "normal_04",
+    "fairy_07",
+    "fairy_01"
+   ],
+   "desc": "こけむした林に すむ。つちの なかで ふゆを こす。",
+   "gacha": "SSR",
+   "gno": 96,
+   "sprite": {
+    "seed": 552856400,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/096.webp?v=1",
+    "back": "img/gmon/096_b.webp?v=1",
+    "shiny": "img/gmon/096_s.webp?v=1",
+    "shinyBack": "img/gmon/096_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g097",
+   "no": 382,
+   "name": "マユトゲル",
+   "types": [
+    "bug"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 45,
+    "atk": 52,
+    "def": 47,
+    "spd": 64
+   },
+   "evo": {
+    "to": "g098",
+    "level": 15
+   },
+   "stage": 1,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_07",
+    "bug_08",
+    "normal_09",
+    "normal_02",
+    "normal_10",
+    "electric_08",
+    "electric_07",
+    "psychic_08",
+    "psychic_02"
+   ],
+   "desc": "くさむらに すむ。かたい からで みを まもる。",
+   "gacha": "N",
+   "gno": 97,
+   "sprite": {
+    "seed": 1242604606,
+    "plan": "bug",
+    "size": 1,
+    "image": "img/gmon/097.webp?v=1",
+    "back": "img/gmon/097_b.webp?v=1",
+    "shiny": "img/gmon/097_s.webp?v=1",
+    "shinyBack": "img/gmon/097_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g098",
+   "no": 383,
+   "name": "マユトゲナ",
+   "types": [
+    "bug"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 62,
+    "atk": 75,
+    "def": 68,
+    "spd": 91
+   },
+   "evo": {
+    "to": "g099",
+    "level": 33
+   },
+   "stage": 2,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_07",
+    "bug_08",
+    "normal_09",
+    "normal_02",
+    "normal_10",
+    "electric_08",
+    "electric_07",
+    "psychic_08",
+    "psychic_02",
+    "bug_05",
+    "normal_05",
+    "normal_04",
+    "steel_04",
+    "steel_03",
+    "fighting_02",
+    "fighting_03",
+    "ghost_04",
+    "ghost_07"
+   ],
+   "desc": "じゅえきのでる木に すむ。じゅえきを もとめて あつまる。",
+   "gacha": "R",
+   "gno": 98,
+   "sprite": {
+    "seed": 1242604606,
+    "plan": "bug",
+    "size": 2,
+    "image": "img/gmon/098.webp?v=1",
+    "back": "img/gmon/098_b.webp?v=1",
+    "shiny": "img/gmon/098_s.webp?v=1",
+    "shinyBack": "img/gmon/098_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g099",
+   "no": 384,
+   "name": "マユトゲオウ",
+   "types": [
+    "bug"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 82,
+    "atk": 97,
+    "def": 88,
+    "spd": 120
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_07",
+    "bug_08",
+    "normal_09",
+    "normal_02",
+    "normal_10",
+    "electric_08",
+    "electric_07",
+    "psychic_08",
+    "psychic_02",
+    "bug_05",
+    "normal_05",
+    "normal_04",
+    "steel_04",
+    "steel_03",
+    "fighting_02",
+    "fighting_03",
+    "ghost_04",
+    "ghost_07",
+    "bug_06",
+    "normal_06",
+    "normal_03",
+    "ice_02",
+    "ice_03"
+   ],
+   "desc": "じゅえきのでる木に すむ。かたい からで みを まもる。",
+   "gacha": "SSR",
+   "gno": 99,
+   "sprite": {
+    "seed": 1242604606,
+    "plan": "bug",
+    "size": 3,
+    "image": "img/gmon/099.webp?v=1",
+    "back": "img/gmon/099_b.webp?v=1",
+    "shiny": "img/gmon/099_s.webp?v=1",
+    "shinyBack": "img/gmon/099_sb.webp?v=1"
+   },
+   "expYield": 39
+  },
+  {
+   "id": "g100",
+   "no": 385,
+   "name": "マルサイル",
+   "types": [
+    "normal"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 62,
+    "atk": 43,
+    "def": 42,
+    "spd": 50
+   },
+   "evo": {
+    "to": "g101",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "poison_03",
+    "poison_02",
+    "fighting_03",
+    "fighting_01"
+   ],
+   "desc": "まちはずれに すむ。なにを たべても げんき。",
+   "gacha": "N",
+   "gno": 100,
+   "sprite": {
+    "seed": 1202403339,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/100.webp?v=1",
+    "back": "img/gmon/100_b.webp?v=1",
+    "shiny": "img/gmon/100_s.webp?v=1",
+    "shinyBack": "img/gmon/100_sb.webp?v=1"
+   },
+   "expYield": 20
+  },
+  {
+   "id": "g101",
+   "no": 386,
+   "name": "マルサイナ",
+   "types": [
+    "normal"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 88,
+    "atk": 58,
+    "def": 60,
+    "spd": 71
+   },
+   "evo": {
+    "to": "g102",
+    "level": 32
+   },
+   "stage": 2,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "poison_03",
+    "poison_02",
+    "fighting_03",
+    "fighting_01",
+    "normal_06",
+    "fire_08",
+    "fire_04",
+    "water_02",
+    "water_08"
+   ],
+   "desc": "ひろい野原に すむ。まるい からだで ころがって いどうする。",
+   "gacha": "R",
+   "gno": 101,
+   "sprite": {
+    "seed": 1202403339,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/101.webp?v=1",
+    "back": "img/gmon/101_b.webp?v=1",
+    "shiny": "img/gmon/101_s.webp?v=1",
+    "shinyBack": "img/gmon/101_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g102",
+   "no": 387,
+   "name": "マルサイオウ",
+   "types": [
+    "normal"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 108,
+    "atk": 76,
+    "def": 74,
+    "spd": 85
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "poison_03",
+    "poison_02",
+    "fighting_03",
+    "fighting_01",
+    "normal_06",
+    "fire_08",
+    "fire_04",
+    "water_02",
+    "water_08",
+    "normal_07",
+    "fighting_04",
+    "electric_05",
+    "electric_03"
+   ],
+   "desc": "ひろい野原に すむ。まるい からだで ころがって いどうする。",
+   "gacha": "SSR",
+   "gno": 102,
+   "sprite": {
+    "seed": 1202403339,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/102.webp?v=1",
+    "back": "img/gmon/102_b.webp?v=1",
+    "shiny": "img/gmon/102_s.webp?v=1",
+    "shinyBack": "img/gmon/102_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g103",
+   "no": 388,
+   "name": "ドクイソル",
+   "types": [
+    "poison"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 52,
+    "atk": 42,
+    "def": 60,
+    "spd": 58
+   },
+   "evo": {
+    "to": "g104",
+    "level": 18
+   },
+   "stage": 1,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_06",
+    "poison_07",
+    "normal_08",
+    "normal_02",
+    "normal_01",
+    "steel_01",
+    "steel_03"
+   ],
+   "desc": "ぬまちに すむ。くさった ものが だいこうぶつ。",
+   "gacha": "N",
+   "gno": 103,
+   "sprite": {
+    "seed": 2060373757,
+    "plan": "bug",
+    "size": 1,
+    "image": "img/gmon/103.webp?v=1",
+    "back": "img/gmon/103_b.webp?v=1",
+    "shiny": "img/gmon/103_s.webp?v=1",
+    "shinyBack": "img/gmon/103_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g104",
+   "no": 389,
+   "name": "ドクイソナ",
+   "types": [
+    "poison"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 72,
+    "atk": 61,
+    "def": 85,
+    "spd": 82
+   },
+   "evo": {
+    "to": "g105",
+    "level": 33
+   },
+   "stage": 2,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_06",
+    "poison_07",
+    "normal_08",
+    "normal_02",
+    "normal_01",
+    "steel_01",
+    "steel_03",
+    "poison_04",
+    "normal_03",
+    "normal_10",
+    "electric_03",
+    "electric_08",
+    "dark_04",
+    "dark_03",
+    "fire_04",
+    "fire_06"
+   ],
+   "desc": "ぬまちに すむ。からだの もようは もうどくの しるし。",
+   "gacha": "R",
+   "gno": 104,
+   "sprite": {
+    "seed": 2060373757,
+    "plan": "bug",
+    "size": 2,
+    "image": "img/gmon/104.webp?v=1",
+    "back": "img/gmon/104_b.webp?v=1",
+    "shiny": "img/gmon/104_s.webp?v=1",
+    "shinyBack": "img/gmon/104_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g105",
+   "no": 390,
+   "name": "ドクイソオウ",
+   "types": [
+    "poison"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 92,
+    "atk": 79,
+    "def": 107,
+    "spd": 104
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_06",
+    "poison_07",
+    "normal_08",
+    "normal_02",
+    "normal_01",
+    "steel_01",
+    "steel_03",
+    "poison_04",
+    "normal_03",
+    "normal_10",
+    "electric_03",
+    "electric_08",
+    "dark_04",
+    "dark_03",
+    "fire_04",
+    "fire_06",
+    "poison_05",
+    "fire_05",
+    "ice_02",
+    "ice_05",
+    "fairy_03",
+    "fairy_07"
+   ],
+   "desc": "ぬまちに すむ。ふれた くさが たちまち かれる。",
+   "gacha": "SSR",
+   "gno": 105,
+   "sprite": {
+    "seed": 2060373757,
+    "plan": "bug",
+    "size": 3,
+    "image": "img/gmon/105.webp?v=1",
+    "back": "img/gmon/105_b.webp?v=1",
+    "shiny": "img/gmon/105_s.webp?v=1",
+    "shinyBack": "img/gmon/105_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g106",
+   "no": 391,
+   "name": "リュウイモル",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 54,
+    "atk": 61,
+    "def": 43,
+    "spd": 45
+   },
+   "evo": {
+    "to": "g107",
+    "level": 15
+   },
+   "stage": 1,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_07",
+    "normal_01",
+    "normal_04",
+    "normal_09",
+    "flying_03",
+    "flying_07",
+    "rock_05",
+    "rock_03"
+   ],
+   "desc": "くものうえに すむ。しんわに うたわれる りゅうの すえ。",
+   "gacha": "N",
+   "gno": 106,
+   "sprite": {
+    "seed": 295527161,
+    "plan": "serpent",
+    "size": 1,
+    "image": "img/gmon/106.webp?v=1",
+    "back": "img/gmon/106_b.webp?v=1",
+    "shiny": "img/gmon/106_s.webp?v=1",
+    "shinyBack": "img/gmon/106_sb.webp?v=1"
+   },
+   "expYield": 20
+  },
+  {
+   "id": "g107",
+   "no": 392,
+   "name": "リュウイモナ",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 75,
+    "atk": 85,
+    "def": 56,
+    "spd": 62
+   },
+   "evo": {
+    "to": "g108",
+    "level": 32
+   },
+   "stage": 2,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_07",
+    "normal_01",
+    "normal_04",
+    "normal_09",
+    "flying_03",
+    "flying_07",
+    "rock_05",
+    "rock_03",
+    "dragon_04",
+    "dragon_05",
+    "normal_06",
+    "ground_07",
+    "ground_02"
+   ],
+   "desc": "くものうえに すむ。しんわに うたわれる りゅうの すえ。",
+   "gacha": "R",
+   "gno": 107,
+   "sprite": {
+    "seed": 295527161,
+    "plan": "serpent",
+    "size": 2,
+    "image": "img/gmon/107.webp?v=1",
+    "back": "img/gmon/107_b.webp?v=1",
+    "shiny": "img/gmon/107_s.webp?v=1",
+    "shinyBack": "img/gmon/107_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g108",
+   "no": 393,
+   "name": "リュウイモオウ",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 98,
+    "atk": 115,
+    "def": 74,
+    "spd": 79
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_07",
+    "normal_01",
+    "normal_04",
+    "normal_09",
+    "flying_03",
+    "flying_07",
+    "rock_05",
+    "rock_03",
+    "dragon_04",
+    "dragon_05",
+    "normal_06",
+    "ground_07",
+    "ground_02",
+    "dragon_06",
+    "normal_02",
+    "normal_05",
+    "ground_03",
+    "ground_05"
+   ],
+   "desc": "けわしい峡谷に すむ。うろこは どんな やいばも とおさない。",
+   "gacha": "SSR",
+   "gno": 108,
+   "sprite": {
+    "seed": 295527161,
+    "plan": "serpent",
+    "size": 3,
+    "image": "img/gmon/108.webp?v=1",
+    "back": "img/gmon/108_b.webp?v=1",
+    "shiny": "img/gmon/108_s.webp?v=1",
+    "shinyBack": "img/gmon/108_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g109",
+   "no": 394,
+   "name": "ライビンル",
+   "types": [
+    "electric"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 46,
+    "atk": 43,
+    "def": 46,
+    "spd": 67
+   },
+   "evo": {
+    "to": "g110",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_07",
+    "electric_08",
+    "normal_03",
+    "normal_08",
+    "normal_10",
+    "fighting_03",
+    "fighting_02",
+    "water_02",
+    "water_03",
+    "dark_04",
+    "dark_07"
+   ],
+   "desc": "でんせんの上に すむ。かみなりの よるは おおはしゃぎ。",
+   "gacha": "N",
+   "gno": 109,
+   "sprite": {
+    "seed": 2023407051,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/109.webp?v=1",
+    "back": "img/gmon/109_b.webp?v=1",
+    "shiny": "img/gmon/109_s.webp?v=1",
+    "shinyBack": "img/gmon/109_sb.webp?v=1"
+   },
+   "expYield": 20
+  },
+  {
+   "id": "g110",
+   "no": 395,
+   "name": "ライビンナ",
+   "types": [
+    "electric"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 62,
+    "atk": 58,
+    "def": 62,
+    "spd": 98
+   },
+   "evo": {
+    "to": "g111",
+    "level": 33
+   },
+   "stage": 2,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_07",
+    "electric_08",
+    "normal_03",
+    "normal_08",
+    "normal_10",
+    "fighting_03",
+    "fighting_02",
+    "water_02",
+    "water_03",
+    "dark_04",
+    "dark_07",
+    "electric_05",
+    "normal_02",
+    "dragon_01",
+    "dragon_03"
+   ],
+   "desc": "かみなり雲の下に すむ。ふれると ピリッと しびれる。",
+   "gacha": "R",
+   "gno": 110,
+   "sprite": {
+    "seed": 2023407051,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/110.webp?v=1",
+    "back": "img/gmon/110_b.webp?v=1",
+    "shiny": "img/gmon/110_s.webp?v=1",
+    "shinyBack": "img/gmon/110_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g111",
+   "no": 396,
+   "name": "ライビンオウ",
+   "types": [
+    "electric"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 84,
+    "atk": 75,
+    "def": 85,
+    "spd": 117
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_07",
+    "electric_08",
+    "normal_03",
+    "normal_08",
+    "normal_10",
+    "fighting_03",
+    "fighting_02",
+    "water_02",
+    "water_03",
+    "dark_04",
+    "dark_07",
+    "electric_05",
+    "normal_02",
+    "dragon_01",
+    "dragon_03",
+    "electric_06",
+    "normal_04",
+    "normal_01",
+    "fighting_01",
+    "fighting_05",
+    "flying_04",
+    "flying_01"
+   ],
+   "desc": "はつでんしょに すむ。ふれると ピリッと しびれる。",
+   "gacha": "SSR",
+   "gno": 111,
+   "sprite": {
+    "seed": 2023407051,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/111.webp?v=1",
+    "back": "img/gmon/111_b.webp?v=1",
+    "shiny": "img/gmon/111_s.webp?v=1",
+    "shinyBack": "img/gmon/111_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g112",
+   "no": 397,
+   "name": "ユメウシル",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 55,
+    "atk": 66,
+    "def": 40,
+    "spd": 48
+   },
+   "evo": {
+    "to": "g113",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_08",
+    "normal_02",
+    "normal_09",
+    "fairy_06",
+    "fairy_01",
+    "bug_07",
+    "bug_08"
+   ],
+   "desc": "しずかな神社に すむ。すこし さきの みらいが みえる。",
+   "gacha": "N",
+   "gno": 112,
+   "sprite": {
+    "seed": 411145973,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/112.webp?v=1",
+    "back": "img/gmon/112_b.webp?v=1",
+    "shiny": "img/gmon/112_s.webp?v=1",
+    "shinyBack": "img/gmon/112_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g113",
+   "no": 398,
+   "name": "ユメウシナ",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 76,
+    "atk": 94,
+    "def": 58,
+    "spd": 67
+   },
+   "evo": {
+    "to": "g114",
+    "level": 34
+   },
+   "stage": 2,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_08",
+    "normal_02",
+    "normal_09",
+    "fairy_06",
+    "fairy_01",
+    "bug_07",
+    "bug_08",
+    "psychic_05",
+    "normal_03",
+    "normal_10",
+    "ghost_04",
+    "ghost_03",
+    "poison_02",
+    "poison_06"
+   ],
+   "desc": "ふるい図書館に すむ。すこし さきの みらいが みえる。",
+   "gacha": "R",
+   "gno": 113,
+   "sprite": {
+    "seed": 411145973,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/113.webp?v=1",
+    "back": "img/gmon/113_b.webp?v=1",
+    "shiny": "img/gmon/113_s.webp?v=1",
+    "shinyBack": "img/gmon/113_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g114",
+   "no": 399,
+   "name": "ユメウシオウ",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 98,
+    "atk": 117,
+    "def": 74,
+    "spd": 89
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_08",
+    "normal_02",
+    "normal_09",
+    "fairy_06",
+    "fairy_01",
+    "bug_07",
+    "bug_08",
+    "psychic_05",
+    "normal_03",
+    "normal_10",
+    "ghost_04",
+    "ghost_03",
+    "poison_02",
+    "poison_06",
+    "psychic_06",
+    "normal_04",
+    "fighting_06",
+    "fighting_03"
+   ],
+   "desc": "ゆめのなかに すむ。ねんりきで ものを うかせる。",
+   "gacha": "SSR",
+   "gno": 114,
+   "sprite": {
+    "seed": 411145973,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/114.webp?v=1",
+    "back": "img/gmon/114_b.webp?v=1",
+    "shiny": "img/gmon/114_s.webp?v=1",
+    "shinyBack": "img/gmon/114_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g115",
+   "no": 400,
+   "name": "ユイヤツル",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 59,
+    "atk": 57,
+    "def": 46,
+    "spd": 45
+   },
+   "evo": {
+    "to": "g116",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "ground_01",
+    "ground_04",
+    "ghost_07",
+    "ghost_08"
+   ],
+   "desc": "おはなばたけに すむ。あまい かおりで ひとを いやす。",
+   "gacha": "N",
+   "gno": 115,
+   "sprite": {
+    "seed": 223370425,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/115.webp?v=1",
+    "back": "img/gmon/115_b.webp?v=1",
+    "shiny": "img/gmon/115_s.webp?v=1",
+    "shinyBack": "img/gmon/115_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g116",
+   "no": 401,
+   "name": "ユイヤツナ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 80,
+    "atk": 79,
+    "def": 61,
+    "spd": 65
+   },
+   "evo": {
+    "to": "g117",
+    "level": 30
+   },
+   "stage": 2,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "ground_01",
+    "ground_04",
+    "ghost_07",
+    "ghost_08",
+    "fairy_04",
+    "normal_05",
+    "normal_10",
+    "flying_03",
+    "flying_02",
+    "psychic_05",
+    "psychic_01",
+    "water_07",
+    "water_04"
+   ],
+   "desc": "おはなばたけに すむ。あまい かおりで ひとを いやす。",
+   "gacha": "R",
+   "gno": 116,
+   "sprite": {
+    "seed": 223370425,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/116.webp?v=1",
+    "back": "img/gmon/116_b.webp?v=1",
+    "shiny": "img/gmon/116_s.webp?v=1",
+    "shinyBack": "img/gmon/116_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g117",
+   "no": 402,
+   "name": "ユイヤツオウ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 110,
+    "atk": 100,
+    "def": 82,
+    "spd": 82
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "ground_01",
+    "ground_04",
+    "ghost_07",
+    "ghost_08",
+    "fairy_04",
+    "normal_05",
+    "normal_10",
+    "flying_03",
+    "flying_02",
+    "psychic_05",
+    "psychic_01",
+    "water_07",
+    "water_04",
+    "fairy_05",
+    "normal_09",
+    "normal_04",
+    "fire_05",
+    "fire_06",
+    "flying_04",
+    "ground_03",
+    "ground_07"
+   ],
+   "desc": "ようせいの泉に すむ。ほしくずを まとって とぶ。",
+   "gacha": "SSR",
+   "gno": 117,
+   "sprite": {
+    "seed": 223370425,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/117.webp?v=1",
+    "back": "img/gmon/117_b.webp?v=1",
+    "shiny": "img/gmon/117_s.webp?v=1",
+    "shinyBack": "img/gmon/117_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g118",
+   "no": 403,
+   "name": "ゴウシオル",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 49,
+    "atk": 57,
+    "def": 47,
+    "spd": 37
+   },
+   "evo": {
+    "to": "g119",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_08",
+    "normal_05",
+    "normal_04",
+    "normal_03",
+    "ice_03",
+    "ice_01",
+    "fairy_03",
+    "fairy_06"
+   ],
+   "desc": "たきつぼに すむ。しゅぎょうの ために たびを する。",
+   "gacha": "N",
+   "gno": 118,
+   "sprite": {
+    "seed": 193576576,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/118.webp?v=1",
+    "back": "img/gmon/118_b.webp?v=1",
+    "shiny": "img/gmon/118_s.webp?v=1",
+    "shinyBack": "img/gmon/118_sb.webp?v=1"
+   },
+   "expYield": 19
+  },
+  {
+   "id": "g119",
+   "no": 404,
+   "name": "ゴウシオナ",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 68,
+    "atk": 75,
+    "def": 63,
+    "spd": 51
+   },
+   "evo": {
+    "to": "g120",
+    "level": 34
+   },
+   "stage": 2,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_08",
+    "normal_05",
+    "normal_04",
+    "normal_03",
+    "ice_03",
+    "ice_01",
+    "fairy_03",
+    "fairy_06",
+    "fighting_05",
+    "fighting_06",
+    "normal_06",
+    "normal_01",
+    "normal_10",
+    "water_03",
+    "water_07",
+    "grass_08",
+    "grass_05"
+   ],
+   "desc": "ふるい修行場に すむ。つよい あいてを みると わくわくする。",
+   "gacha": "R",
+   "gno": 119,
+   "sprite": {
+    "seed": 193576576,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/119.webp?v=1",
+    "back": "img/gmon/119_b.webp?v=1",
+    "shiny": "img/gmon/119_s.webp?v=1",
+    "shinyBack": "img/gmon/119_sb.webp?v=1"
+   },
+   "expYield": 26
+  },
+  {
+   "id": "g120",
+   "no": 405,
+   "name": "ゴウシオオウ",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 91,
+    "atk": 101,
+    "def": 80,
+    "spd": 66
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_08",
+    "normal_05",
+    "normal_04",
+    "normal_03",
+    "ice_03",
+    "ice_01",
+    "fairy_03",
+    "fairy_06",
+    "fighting_05",
+    "fighting_06",
+    "normal_06",
+    "normal_01",
+    "normal_10",
+    "water_03",
+    "water_07",
+    "grass_08",
+    "grass_05",
+    "fighting_07",
+    "electric_07",
+    "electric_05",
+    "psychic_04",
+    "psychic_01"
+   ],
+   "desc": "たきつぼに すむ。きんにくが じまん。",
+   "gacha": "SSR",
+   "gno": 120,
+   "sprite": {
+    "seed": 193576576,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/120.webp?v=1",
+    "back": "img/gmon/120_b.webp?v=1",
+    "shiny": "img/gmon/120_s.webp?v=1",
+    "shinyBack": "img/gmon/120_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g121",
+   "no": 406,
+   "name": "カゲウツル",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 46,
+    "atk": 49,
+    "def": 56,
+    "spd": 60
+   },
+   "evo": {
+    "to": "g122",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_10",
+    "normal_03",
+    "normal_01",
+    "psychic_01",
+    "psychic_08",
+    "dragon_03",
+    "dragon_01"
+   ],
+   "desc": "よるの遺跡に すむ。さわろうとすると すりぬける。",
+   "gacha": "N",
+   "gno": 121,
+   "sprite": {
+    "seed": 740545066,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/121.webp?v=1",
+    "back": "img/gmon/121_b.webp?v=1",
+    "shiny": "img/gmon/121_s.webp?v=1",
+    "shinyBack": "img/gmon/121_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g122",
+   "no": 407,
+   "name": "カゲウツナ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 64,
+    "atk": 70,
+    "def": 82,
+    "spd": 86
+   },
+   "evo": {
+    "to": "g123",
+    "level": 31
+   },
+   "stage": 2,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_10",
+    "normal_03",
+    "normal_01",
+    "psychic_01",
+    "psychic_08",
+    "dragon_03",
+    "dragon_01",
+    "ghost_05",
+    "normal_08",
+    "normal_09",
+    "normal_04",
+    "bug_07",
+    "bug_01",
+    "ground_01",
+    "ground_07"
+   ],
+   "desc": "よるの遺跡に すむ。ふしぎな わらいごえが きこえる。",
+   "gacha": "R",
+   "gno": 122,
+   "sprite": {
+    "seed": 740545066,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/122.webp?v=1",
+    "back": "img/gmon/122_b.webp?v=1",
+    "shiny": "img/gmon/122_s.webp?v=1",
+    "shinyBack": "img/gmon/122_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g123",
+   "no": 408,
+   "name": "カゲウツオウ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 85,
+    "atk": 92,
+    "def": 101,
+    "spd": 109
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_10",
+    "normal_03",
+    "normal_01",
+    "psychic_01",
+    "psychic_08",
+    "dragon_03",
+    "dragon_01",
+    "ghost_05",
+    "normal_08",
+    "normal_09",
+    "normal_04",
+    "bug_07",
+    "bug_01",
+    "ground_01",
+    "ground_07",
+    "ghost_06",
+    "fighting_05",
+    "fighting_02",
+    "water_05",
+    "water_08"
+   ],
+   "desc": "よるの遺跡に すむ。うしろに たっていても きづかない。",
+   "gacha": "SSR",
+   "gno": 123,
+   "sprite": {
+    "seed": 740545066,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/123.webp?v=1",
+    "back": "img/gmon/123_b.webp?v=1",
+    "shiny": "img/gmon/123_s.webp?v=1",
+    "shinyBack": "img/gmon/123_sb.webp?v=1"
+   },
+   "expYield": 39
+  },
+  {
+   "id": "g124",
+   "no": 409,
+   "name": "ミナシファル",
+   "types": [
+    "water"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 48,
+    "atk": 50,
+    "def": 56,
+    "spd": 47
+   },
+   "evo": {
+    "to": "g125",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_05",
+    "normal_04",
+    "normal_01",
+    "steel_01",
+    "steel_03",
+    "fire_02",
+    "fire_03"
+   ],
+   "desc": "みずうみに すむ。くちから すいてきを とばして えものを とる。",
+   "gacha": "N",
+   "gno": 124,
+   "sprite": {
+    "seed": 673163577,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/124.webp?v=1",
+    "back": "img/gmon/124_b.webp?v=1",
+    "shiny": "img/gmon/124_s.webp?v=1",
+    "shinyBack": "img/gmon/124_sb.webp?v=1"
+   },
+   "expYield": 20
+  },
+  {
+   "id": "g125",
+   "no": 410,
+   "name": "ミナシファナ",
+   "types": [
+    "water"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 68,
+    "atk": 72,
+    "def": 74,
+    "spd": 66
+   },
+   "evo": {
+    "to": "g126",
+    "level": 31
+   },
+   "stage": 2,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_05",
+    "normal_04",
+    "normal_01",
+    "steel_01",
+    "steel_03",
+    "fire_02",
+    "fire_03",
+    "water_04",
+    "normal_03",
+    "normal_02",
+    "electric_03",
+    "electric_02",
+    "steel_07",
+    "steel_02"
+   ],
+   "desc": "いずみの底に すむ。くちから すいてきを とばして えものを とる。",
+   "gacha": "R",
+   "gno": 125,
+   "sprite": {
+    "seed": 673163577,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/125.webp?v=1",
+    "back": "img/gmon/125_b.webp?v=1",
+    "shiny": "img/gmon/125_s.webp?v=1",
+    "shinyBack": "img/gmon/125_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g126",
+   "no": 411,
+   "name": "ミナシファオウ",
+   "types": [
+    "water"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 90,
+    "atk": 88,
+    "def": 95,
+    "spd": 85
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_05",
+    "normal_04",
+    "normal_01",
+    "steel_01",
+    "steel_03",
+    "fire_02",
+    "fire_03",
+    "water_04",
+    "normal_03",
+    "normal_02",
+    "electric_03",
+    "electric_02",
+    "steel_07",
+    "steel_02",
+    "water_06",
+    "normal_06",
+    "psychic_07",
+    "psychic_08"
+   ],
+   "desc": "きよらかな川に すむ。みずを はじく つやつやの ひふ。",
+   "gacha": "SSR",
+   "gno": 126,
+   "sprite": {
+    "seed": 673163577,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/126.webp?v=1",
+    "back": "img/gmon/126_b.webp?v=1",
+    "shiny": "img/gmon/126_s.webp?v=1",
+    "shinyBack": "img/gmon/126_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g127",
+   "no": 412,
+   "name": "カザグラル",
+   "types": [
+    "flying"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 51,
+    "atk": 48,
+    "def": 51,
+    "spd": 48
+   },
+   "evo": {
+    "to": "g128",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_07",
+    "normal_10",
+    "normal_04",
+    "normal_01",
+    "dragon_01",
+    "dragon_03"
+   ],
+   "desc": "たかい空に すむ。たかい ところから えものを さがす。",
+   "gacha": "N",
+   "gno": 127,
+   "sprite": {
+    "seed": 1876103732,
+    "plan": "bird",
+    "size": 1,
+    "image": "img/gmon/127.webp?v=1",
+    "back": "img/gmon/127_b.webp?v=1",
+    "shiny": "img/gmon/127_s.webp?v=1",
+    "shinyBack": "img/gmon/127_sb.webp?v=1"
+   },
+   "expYield": 20
+  },
+  {
+   "id": "g128",
+   "no": 413,
+   "name": "カザグラナ",
+   "types": [
+    "flying"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 74,
+    "atk": 69,
+    "def": 70,
+    "spd": 68
+   },
+   "evo": {
+    "to": "g129",
+    "level": 32
+   },
+   "stage": 2,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_07",
+    "normal_10",
+    "normal_04",
+    "normal_01",
+    "dragon_01",
+    "dragon_03",
+    "flying_05",
+    "normal_09",
+    "fighting_08",
+    "fighting_05"
+   ],
+   "desc": "ひろい草原の上空に すむ。わたりの きせつに なると むれを つくる。",
+   "gacha": "R",
+   "gno": 128,
+   "sprite": {
+    "seed": 1876103732,
+    "plan": "bird",
+    "size": 2,
+    "image": "img/gmon/128.webp?v=1",
+    "back": "img/gmon/128_b.webp?v=1",
+    "shiny": "img/gmon/128_s.webp?v=1",
+    "shinyBack": "img/gmon/128_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g129",
+   "no": 414,
+   "name": "カザグラオウ",
+   "types": [
+    "flying"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 92,
+    "atk": 86,
+    "def": 96,
+    "spd": 89
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_07",
+    "normal_10",
+    "normal_04",
+    "normal_01",
+    "dragon_01",
+    "dragon_03",
+    "flying_05",
+    "normal_09",
+    "fighting_08",
+    "fighting_05",
+    "flying_06",
+    "normal_03",
+    "normal_08",
+    "rock_03",
+    "rock_02",
+    "dark_03",
+    "dark_01"
+   ],
+   "desc": "たかい空に すむ。たかい ところから えものを さがす。",
+   "gacha": "SSR",
+   "gno": 129,
+   "sprite": {
+    "seed": 1876103732,
+    "plan": "bird",
+    "size": 3,
+    "image": "img/gmon/129.webp?v=1",
+    "back": "img/gmon/129_b.webp?v=1",
+    "shiny": "img/gmon/129_s.webp?v=1",
+    "shinyBack": "img/gmon/129_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g130",
+   "no": 415,
+   "name": "テツランル",
+   "types": [
+    "steel"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 46,
+    "atk": 52,
+    "def": 56,
+    "spd": 37
+   },
+   "evo": {
+    "to": "g131",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_09",
+    "normal_04",
+    "normal_03",
+    "psychic_07",
+    "psychic_02",
+    "ground_02",
+    "ground_01"
+   ],
+   "desc": "ジャンクヤードに すむ。じしゃくに すいよせられる。",
+   "gacha": "N",
+   "gno": 130,
+   "sprite": {
+    "seed": 1197619766,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/130.webp?v=1",
+    "back": "img/gmon/130_b.webp?v=1",
+    "shiny": "img/gmon/130_s.webp?v=1",
+    "shinyBack": "img/gmon/130_sb.webp?v=1"
+   },
+   "expYield": 19
+  },
+  {
+   "id": "g131",
+   "no": 416,
+   "name": "テツランナ",
+   "types": [
+    "steel"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 62,
+    "atk": 73,
+    "def": 74,
+    "spd": 53
+   },
+   "evo": {
+    "to": "g132",
+    "level": 34
+   },
+   "stage": 2,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_09",
+    "normal_04",
+    "normal_03",
+    "psychic_07",
+    "psychic_02",
+    "ground_02",
+    "ground_01",
+    "steel_05",
+    "normal_06",
+    "normal_05",
+    "electric_02",
+    "electric_04",
+    "grass_01",
+    "grass_08"
+   ],
+   "desc": "てっこうざんに すむ。ギアの おとで きもちを つたえる。",
+   "gacha": "R",
+   "gno": 131,
+   "sprite": {
+    "seed": 1197619766,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/131.webp?v=1",
+    "back": "img/gmon/131_b.webp?v=1",
+    "shiny": "img/gmon/131_s.webp?v=1",
+    "shinyBack": "img/gmon/131_sb.webp?v=1"
+   },
+   "expYield": 26
+  },
+  {
+   "id": "g132",
+   "no": 417,
+   "name": "テツランオウ",
+   "types": [
+    "steel"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 83,
+    "atk": 97,
+    "def": 104,
+    "spd": 69
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_09",
+    "normal_04",
+    "normal_03",
+    "psychic_07",
+    "psychic_02",
+    "ground_02",
+    "ground_01",
+    "steel_05",
+    "normal_06",
+    "normal_05",
+    "electric_02",
+    "electric_04",
+    "grass_01",
+    "grass_08",
+    "steel_06",
+    "normal_10",
+    "dark_02",
+    "dark_07",
+    "rock_03",
+    "rock_04"
+   ],
+   "desc": "こうじょうに すむ。じしゃくに すいよせられる。",
+   "gacha": "SSR",
+   "gno": 132,
+   "sprite": {
+    "seed": 1197619766,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/132.webp?v=1",
+    "back": "img/gmon/132_b.webp?v=1",
+    "shiny": "img/gmon/132_s.webp?v=1",
+    "shinyBack": "img/gmon/132_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g133",
+   "no": 418,
+   "name": "シモイノル",
+   "types": [
+    "ice"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 47,
+    "atk": 63,
+    "def": 46,
+    "spd": 53
+   },
+   "evo": {
+    "to": "g134",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_08",
+    "normal_02",
+    "normal_09",
+    "fire_01",
+    "fire_08"
+   ],
+   "desc": "ひょうがの裂け目に すむ。からだの けっしょうは とけない。",
+   "gacha": "N",
+   "gno": 133,
+   "sprite": {
+    "seed": 1195133234,
+    "plan": "quad",
+    "size": 1,
+    "image": "img/gmon/133.webp?v=1",
+    "back": "img/gmon/133_b.webp?v=1",
+    "shiny": "img/gmon/133_s.webp?v=1",
+    "shinyBack": "img/gmon/133_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g134",
+   "no": 419,
+   "name": "シモイノナ",
+   "types": [
+    "ice"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 62,
+    "atk": 88,
+    "def": 63,
+    "spd": 72
+   },
+   "evo": {
+    "to": "g135",
+    "level": 35
+   },
+   "stage": 2,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_08",
+    "normal_02",
+    "normal_09",
+    "fire_01",
+    "fire_08",
+    "ice_05",
+    "normal_01",
+    "normal_05",
+    "fighting_06",
+    "fighting_04"
+   ],
+   "desc": "こおった湖に すむ。あたたかい ばしょが にがて。",
+   "gacha": "R",
+   "gno": 134,
+   "sprite": {
+    "seed": 1195133234,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/134.webp?v=1",
+    "back": "img/gmon/134_b.webp?v=1",
+    "shiny": "img/gmon/134_s.webp?v=1",
+    "shinyBack": "img/gmon/134_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g135",
+   "no": 420,
+   "name": "シモイノオウ",
+   "types": [
+    "ice"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 84,
+    "atk": 112,
+    "def": 84,
+    "spd": 92
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_08",
+    "normal_02",
+    "normal_09",
+    "fire_01",
+    "fire_08",
+    "ice_05",
+    "normal_01",
+    "normal_05",
+    "fighting_06",
+    "fighting_04",
+    "ice_06",
+    "normal_10",
+    "rock_07",
+    "rock_01",
+    "dark_07",
+    "dark_03"
+   ],
+   "desc": "ひょうがの裂け目に すむ。ゆきを まとって すがたを かくす。",
+   "gacha": "SSR",
+   "gno": 135,
+   "sprite": {
+    "seed": 1195133234,
+    "plan": "quad",
+    "size": 3,
+    "image": "img/gmon/135.webp?v=1",
+    "back": "img/gmon/135_b.webp?v=1",
+    "shiny": "img/gmon/135_s.webp?v=1",
+    "shinyBack": "img/gmon/135_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g136",
+   "no": 421,
+   "name": "ガンモグル",
+   "types": [
+    "rock"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 46,
+    "atk": 47,
+    "def": 71,
+    "spd": 38
+   },
+   "evo": {
+    "to": "g137",
+    "level": 15
+   },
+   "stage": 1,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_04",
+    "normal_08",
+    "normal_03",
+    "ground_07",
+    "ground_04",
+    "bug_04",
+    "bug_03"
+   ],
+   "desc": "いせきに すむ。ぶつかると いしの かけらが とびちる。",
+   "gacha": "N",
+   "gno": 136,
+   "sprite": {
+    "seed": 982831477,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/136.webp?v=1",
+    "back": "img/gmon/136_b.webp?v=1",
+    "shiny": "img/gmon/136_s.webp?v=1",
+    "shinyBack": "img/gmon/136_sb.webp?v=1"
+   },
+   "expYield": 20
+  },
+  {
+   "id": "g137",
+   "no": 422,
+   "name": "ガンモグナ",
+   "types": [
+    "rock"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 63,
+    "atk": 66,
+    "def": 97,
+    "spd": 51
+   },
+   "evo": {
+    "to": "g138",
+    "level": 33
+   },
+   "stage": 2,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_04",
+    "normal_08",
+    "normal_03",
+    "ground_07",
+    "ground_04",
+    "bug_04",
+    "bug_03",
+    "rock_04",
+    "normal_02",
+    "normal_09",
+    "flying_01",
+    "flying_05",
+    "fairy_06",
+    "fairy_02"
+   ],
+   "desc": "がけに すむ。ぶつかると いしの かけらが とびちる。",
+   "gacha": "R",
+   "gno": 137,
+   "sprite": {
+    "seed": 982831477,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/137.webp?v=1",
+    "back": "img/gmon/137_b.webp?v=1",
+    "shiny": "img/gmon/137_s.webp?v=1",
+    "shinyBack": "img/gmon/137_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g138",
+   "no": 423,
+   "name": "ガンモグオウ",
+   "types": [
+    "rock"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 83,
+    "atk": 87,
+    "def": 131,
+    "spd": 65
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_04",
+    "normal_08",
+    "normal_03",
+    "ground_07",
+    "ground_04",
+    "bug_04",
+    "bug_03",
+    "rock_04",
+    "normal_02",
+    "normal_09",
+    "flying_01",
+    "flying_05",
+    "fairy_06",
+    "fairy_02",
+    "rock_06",
+    "normal_06",
+    "normal_01",
+    "water_01",
+    "water_07"
+   ],
+   "desc": "がけに すむ。なんぜんねんも ねむっていた。",
+   "gacha": "SSR",
+   "gno": 138,
+   "sprite": {
+    "seed": 982831477,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/138.webp?v=1",
+    "back": "img/gmon/138_b.webp?v=1",
+    "shiny": "img/gmon/138_s.webp?v=1",
+    "shinyBack": "img/gmon/138_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g139",
+   "no": 424,
+   "name": "カエバジル",
+   "types": [
+    "fire"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 43,
+    "atk": 52,
+    "def": 43,
+    "spd": 61
+   },
+   "evo": {
+    "to": "g140",
+    "level": 16
+   },
+   "stage": 1,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_08",
+    "fire_09",
+    "normal_09",
+    "normal_02",
+    "normal_04",
+    "ghost_01",
+    "ghost_03"
+   ],
+   "desc": "かざんのふもとに すむ。たいおんは 400ど いじょう。",
+   "gacha": "N",
+   "gno": 139,
+   "sprite": {
+    "seed": 1360464440,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/139.webp?v=1",
+    "back": "img/gmon/139_b.webp?v=1",
+    "shiny": "img/gmon/139_s.webp?v=1",
+    "shinyBack": "img/gmon/139_sb.webp?v=1"
+   },
+   "expYield": 20
+  },
+  {
+   "id": "g140",
+   "no": 425,
+   "name": "カエバジナ",
+   "types": [
+    "fire"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 61,
+    "atk": 75,
+    "def": 61,
+    "spd": 86
+   },
+   "evo": {
+    "to": "g141",
+    "level": 34
+   },
+   "stage": 2,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_08",
+    "fire_09",
+    "normal_09",
+    "normal_02",
+    "normal_04",
+    "ghost_01",
+    "ghost_03",
+    "fire_05",
+    "fire_06",
+    "normal_10",
+    "normal_03",
+    "water_01",
+    "water_02",
+    "dark_05",
+    "dark_02"
+   ],
+   "desc": "たき火のそばに すむ。たいおんは 400ど いじょう。",
+   "gacha": "R",
+   "gno": 140,
+   "sprite": {
+    "seed": 1360464440,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/140.webp?v=1",
+    "back": "img/gmon/140_b.webp?v=1",
+    "shiny": "img/gmon/140_s.webp?v=1",
+    "shinyBack": "img/gmon/140_sb.webp?v=1"
+   },
+   "expYield": 28
+  },
+  {
+   "id": "g141",
+   "no": 426,
+   "name": "カエバジオウ",
+   "types": [
+    "fire"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 79,
+    "atk": 98,
+    "def": 80,
+    "spd": 114
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_08",
+    "fire_09",
+    "normal_09",
+    "normal_02",
+    "normal_04",
+    "ghost_01",
+    "ghost_03",
+    "fire_05",
+    "fire_06",
+    "normal_10",
+    "normal_03",
+    "water_01",
+    "water_02",
+    "dark_05",
+    "dark_02",
+    "fire_07",
+    "normal_01",
+    "normal_06",
+    "ground_07",
+    "ground_04",
+    "fairy_07",
+    "fairy_03"
+   ],
+   "desc": "かざんのふもとに すむ。しっぽの ほのおは きもちで いろが かわる。",
+   "gacha": "SSR",
+   "gno": 141,
+   "sprite": {
+    "seed": 1360464440,
+    "plan": "blob",
+    "size": 3,
+    "image": "img/gmon/141.webp?v=1",
+    "back": "img/gmon/141_b.webp?v=1",
+    "shiny": "img/gmon/141_s.webp?v=1",
+    "shinyBack": "img/gmon/141_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g142",
+   "no": 427,
+   "name": "スナノコル",
+   "types": [
+    "ground"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 58,
+    "atk": 60,
+    "def": 59,
+    "spd": 34
+   },
+   "evo": {
+    "to": "g143",
+    "level": 14
+   },
+   "stage": 1,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_03",
+    "normal_08",
+    "normal_10",
+    "dragon_03",
+    "dragon_07",
+    "grass_03",
+    "grass_02"
+   ],
+   "desc": "すなはまに すむ。ほねを だいじに もちあるく。",
+   "gacha": "N",
+   "gno": 142,
+   "sprite": {
+    "seed": 1826636033,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/142.webp?v=1",
+    "back": "img/gmon/142_b.webp?v=1",
+    "shiny": "img/gmon/142_s.webp?v=1",
+    "shinyBack": "img/gmon/142_sb.webp?v=1"
+   },
+   "expYield": 21
+  },
+  {
+   "id": "g143",
+   "no": 428,
+   "name": "スナノコナ",
+   "types": [
+    "ground"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 76,
+    "atk": 84,
+    "def": 84,
+    "spd": 48
+   },
+   "evo": {
+    "to": "g144",
+    "level": 34
+   },
+   "stage": 2,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_03",
+    "normal_08",
+    "normal_10",
+    "dragon_03",
+    "dragon_07",
+    "grass_03",
+    "grass_02",
+    "ground_05",
+    "normal_06",
+    "grass_04",
+    "psychic_08",
+    "psychic_05"
+   ],
+   "desc": "がけの地層に すむ。すなを まきあげて てきを まどわす。",
+   "gacha": "R",
+   "gno": 143,
+   "sprite": {
+    "seed": 1826636033,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/143.webp?v=1",
+    "back": "img/gmon/143_b.webp?v=1",
+    "shiny": "img/gmon/143_s.webp?v=1",
+    "shinyBack": "img/gmon/143_sb.webp?v=1"
+   },
+   "expYield": 29
+  },
+  {
+   "id": "g144",
+   "no": 429,
+   "name": "スナノコオウ",
+   "types": [
+    "ground"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 103,
+    "atk": 110,
+    "def": 102,
+    "spd": 61
+   },
+   "evo": null,
+   "stage": 3,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_03",
+    "normal_08",
+    "normal_10",
+    "dragon_03",
+    "dragon_07",
+    "grass_03",
+    "grass_02",
+    "ground_05",
+    "normal_06",
+    "grass_04",
+    "psychic_08",
+    "psychic_05",
+    "ground_06",
+    "poison_02",
+    "poison_03"
+   ],
+   "desc": "がけの地層に すむ。ほねを だいじに もちあるく。",
+   "gacha": "SSR",
+   "gno": 144,
+   "sprite": {
+    "seed": 1826636033,
+    "plan": "biped",
+    "size": 3,
+    "image": "img/gmon/144.webp?v=1",
+    "back": "img/gmon/144_b.webp?v=1",
+    "shiny": "img/gmon/144_s.webp?v=1",
+    "shinyBack": "img/gmon/144_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g145",
+   "no": 430,
+   "name": "スナトビコ",
+   "types": [
+    "ground"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 70,
+    "atk": 59,
+    "def": 59,
+    "spd": 42
+   },
+   "evo": {
+    "to": "g146",
+    "level": 21
+   },
+   "stage": 1,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_02",
+    "normal_04",
+    "normal_09",
+    "bug_08",
+    "bug_01",
+    "fairy_02",
+    "fairy_03"
+   ],
+   "desc": "こうやに すむ。じしんを よちできる という。",
+   "gacha": "N",
+   "gno": 145,
+   "sprite": {
+    "seed": 1486831491,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/145.webp?v=1",
+    "back": "img/gmon/145_b.webp?v=1",
+    "shiny": "img/gmon/145_s.webp?v=1",
+    "shinyBack": "img/gmon/145_sb.webp?v=1"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "g146",
+   "no": 431,
+   "name": "スナトビガ",
+   "types": [
+    "ground"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 106,
+    "atk": 89,
+    "def": 87,
+    "spd": 65
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_02",
+    "normal_04",
+    "normal_09",
+    "bug_08",
+    "bug_01",
+    "fairy_02",
+    "fairy_03",
+    "ground_05",
+    "ground_06",
+    "normal_10",
+    "fighting_03",
+    "fighting_05"
+   ],
+   "desc": "がけの地層に すむ。じめんに もぐって ねむる。",
+   "gacha": "SR",
+   "gno": 146,
+   "sprite": {
+    "seed": 1486831491,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/146.webp?v=1",
+    "back": "img/gmon/146_b.webp?v=1",
+    "shiny": "img/gmon/146_s.webp?v=1",
+    "shinyBack": "img/gmon/146_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g147",
+   "no": 432,
+   "name": "カゲテンコ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 47,
+    "atk": 59,
+    "def": 64,
+    "spd": 61
+   },
+   "evo": {
+    "to": "g148",
+    "level": 21
+   },
+   "stage": 1,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_02",
+    "normal_03",
+    "normal_08",
+    "fairy_06",
+    "fairy_02"
+   ],
+   "desc": "きりの深い森に すむ。うしろに たっていても きづかない。",
+   "gacha": "N",
+   "gno": 147,
+   "sprite": {
+    "seed": 1652048075,
+    "plan": "floaty",
+    "size": 1,
+    "image": "img/gmon/147.webp?v=1",
+    "back": "img/gmon/147_b.webp?v=1",
+    "shiny": "img/gmon/147_s.webp?v=1",
+    "shinyBack": "img/gmon/147_sb.webp?v=1"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "g148",
+   "no": 433,
+   "name": "カゲテンガ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 73,
+    "atk": 89,
+    "def": 101,
+    "spd": 94
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_02",
+    "normal_03",
+    "normal_08",
+    "fairy_06",
+    "fairy_02",
+    "ghost_05",
+    "ghost_06",
+    "normal_06",
+    "grass_05",
+    "grass_03",
+    "psychic_07",
+    "psychic_03",
+    "fairy_01"
+   ],
+   "desc": "よるの遺跡に すむ。さわろうとすると すりぬける。",
+   "gacha": "SR",
+   "gno": 148,
+   "sprite": {
+    "seed": 1652048075,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/148.webp?v=1",
+    "back": "img/gmon/148_b.webp?v=1",
+    "shiny": "img/gmon/148_s.webp?v=1",
+    "shinyBack": "img/gmon/148_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g149",
+   "no": 434,
+   "name": "マルマナコ",
+   "types": [
+    "normal"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 70,
+    "atk": 41,
+    "def": 50,
+    "spd": 55
+   },
+   "evo": {
+    "to": "g150",
+    "level": 18
+   },
+   "stage": 1,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "ghost_08",
+    "ghost_07",
+    "psychic_08",
+    "psychic_01",
+    "dragon_02",
+    "dragon_07"
+   ],
+   "desc": "まちはずれに すむ。ひとなつっこく すぐに なつく。",
+   "gacha": "N",
+   "gno": 149,
+   "sprite": {
+    "seed": 864784229,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/149.webp?v=1",
+    "back": "img/gmon/149_b.webp?v=1",
+    "shiny": "img/gmon/149_s.webp?v=1",
+    "shinyBack": "img/gmon/149_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g150",
+   "no": 435,
+   "name": "マルマナガ",
+   "types": [
+    "normal"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 104,
+    "atk": 61,
+    "def": 76,
+    "spd": 82
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "ghost_08",
+    "ghost_07",
+    "psychic_08",
+    "psychic_01",
+    "dragon_02",
+    "dragon_07",
+    "normal_06",
+    "normal_07",
+    "flying_03",
+    "flying_05",
+    "electric_04",
+    "electric_08",
+    "grass_05",
+    "grass_08"
+   ],
+   "desc": "ひろい野原に すむ。まるい からだで ころがって いどうする。",
+   "gacha": "SR",
+   "gno": 150,
+   "sprite": {
+    "seed": 864784229,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/150.webp?v=1",
+    "back": "img/gmon/150_b.webp?v=1",
+    "shiny": "img/gmon/150_s.webp?v=1",
+    "shinyBack": "img/gmon/150_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g151",
+   "no": 436,
+   "name": "シモウシコ",
+   "types": [
+    "ice"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 52,
+    "atk": 57,
+    "def": 51,
+    "spd": 57
+   },
+   "evo": {
+    "to": "g152",
+    "level": 18
+   },
+   "stage": 1,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_01",
+    "normal_03",
+    "normal_08",
+    "dark_03",
+    "dark_07"
+   ],
+   "desc": "ひょうがの裂け目に すむ。ゆきを まとって すがたを かくす。",
+   "gacha": "N",
+   "gno": 151,
+   "sprite": {
+    "seed": 1427923102,
+    "plan": "quad",
+    "size": 1,
+    "image": "img/gmon/151.webp?v=1",
+    "back": "img/gmon/151_b.webp?v=1",
+    "shiny": "img/gmon/151_s.webp?v=1",
+    "shinyBack": "img/gmon/151_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g152",
+   "no": 437,
+   "name": "シモウシガ",
+   "types": [
+    "ice"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 77,
+    "atk": 84,
+    "def": 76,
+    "spd": 90
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_01",
+    "normal_03",
+    "normal_08",
+    "dark_03",
+    "dark_07",
+    "ice_05",
+    "ice_06",
+    "normal_04",
+    "normal_06",
+    "fire_03",
+    "fire_06",
+    "electric_02",
+    "electric_01",
+    "psychic_08",
+    "psychic_02"
+   ],
+   "desc": "こおった湖に すむ。いきを はくと あたりが こおりつく。",
+   "gacha": "SR",
+   "gno": 152,
+   "sprite": {
+    "seed": 1427923102,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/152.webp?v=1",
+    "back": "img/gmon/152_b.webp?v=1",
+    "shiny": "img/gmon/152_s.webp?v=1",
+    "shinyBack": "img/gmon/152_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g153",
+   "no": 438,
+   "name": "ユメアルコ",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 52,
+    "atk": 59,
+    "def": 47,
+    "spd": 58
+   },
+   "evo": {
+    "to": "g154",
+    "level": 25
+   },
+   "stage": 1,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_10",
+    "normal_05",
+    "normal_04",
+    "grass_09",
+    "grass_08",
+    "poison_06",
+    "poison_03"
+   ],
+   "desc": "ゆめのなかに すむ。ねんりきで ものを うかせる。",
+   "gacha": "N",
+   "gno": 153,
+   "sprite": {
+    "seed": 1871118300,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/153.webp?v=1",
+    "back": "img/gmon/153_b.webp?v=1",
+    "shiny": "img/gmon/153_s.webp?v=1",
+    "shinyBack": "img/gmon/153_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g154",
+   "no": 439,
+   "name": "ユメアルガ",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 77,
+    "atk": 87,
+    "def": 70,
+    "spd": 85
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_10",
+    "normal_05",
+    "normal_04",
+    "grass_09",
+    "grass_08",
+    "poison_06",
+    "poison_03",
+    "psychic_05",
+    "psychic_06",
+    "normal_01",
+    "normal_08",
+    "poison_01",
+    "poison_07"
+   ],
+   "desc": "ふるい図書館に すむ。ねんりきで ものを うかせる。",
+   "gacha": "SR",
+   "gno": 154,
+   "sprite": {
+    "seed": 1871118300,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/154.webp?v=1",
+    "back": "img/gmon/154_b.webp?v=1",
+    "shiny": "img/gmon/154_s.webp?v=1",
+    "shinyBack": "img/gmon/154_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g155",
+   "no": 440,
+   "name": "ヨルタココ",
+   "types": [
+    "dark"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 55,
+    "atk": 64,
+    "def": 52,
+    "spd": 69
+   },
+   "evo": {
+    "to": "g156",
+    "level": 24
+   },
+   "stage": 1,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_02",
+    "normal_03",
+    "normal_01",
+    "rock_03",
+    "rock_05",
+    "ghost_02",
+    "ghost_03",
+    "bug_03",
+    "bug_08"
+   ],
+   "desc": "すてられた倉庫に すむ。ずるがしこく わなを しかける。",
+   "gacha": "N",
+   "gno": 155,
+   "sprite": {
+    "seed": 523849794,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/155.webp?v=1",
+    "back": "img/gmon/155_b.webp?v=1",
+    "shiny": "img/gmon/155_s.webp?v=1",
+    "shinyBack": "img/gmon/155_sb.webp?v=1"
+   },
+   "expYield": 24
+  },
+  {
+   "id": "g156",
+   "no": 441,
+   "name": "ヨルタコガ",
+   "types": [
+    "dark"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 78,
+    "atk": 101,
+    "def": 80,
+    "spd": 105
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_02",
+    "normal_03",
+    "normal_01",
+    "rock_03",
+    "rock_05",
+    "ghost_02",
+    "ghost_03",
+    "bug_03",
+    "bug_08",
+    "dark_05",
+    "dark_06",
+    "normal_09",
+    "normal_10",
+    "normal_08",
+    "poison_02",
+    "poison_07"
+   ],
+   "desc": "よるの森に すむ。つきのない よるに かりを する。",
+   "gacha": "SR",
+   "gno": 156,
+   "sprite": {
+    "seed": 523849794,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/156.webp?v=1",
+    "back": "img/gmon/156_b.webp?v=1",
+    "shiny": "img/gmon/156_s.webp?v=1",
+    "shinyBack": "img/gmon/156_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g157",
+   "no": 442,
+   "name": "ミナトビコ",
+   "types": [
+    "water"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 56,
+    "atk": 58,
+    "def": 59,
+    "spd": 57
+   },
+   "evo": {
+    "to": "g158",
+    "level": 27
+   },
+   "stage": 1,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_04",
+    "normal_10",
+    "normal_09",
+    "fairy_03",
+    "fairy_01",
+    "poison_06",
+    "poison_03",
+    "dark_02",
+    "dark_03"
+   ],
+   "desc": "うみべに すむ。くちから すいてきを とばして えものを とる。",
+   "gacha": "N",
+   "gno": 157,
+   "sprite": {
+    "seed": 35297637,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/157.webp?v=1",
+    "back": "img/gmon/157_b.webp?v=1",
+    "shiny": "img/gmon/157_s.webp?v=1",
+    "shinyBack": "img/gmon/157_sb.webp?v=1"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "g158",
+   "no": 443,
+   "name": "ミナトビガ",
+   "types": [
+    "water"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 84,
+    "atk": 89,
+    "def": 85,
+    "spd": 86
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_04",
+    "normal_10",
+    "normal_09",
+    "fairy_03",
+    "fairy_01",
+    "poison_06",
+    "poison_03",
+    "dark_02",
+    "dark_03",
+    "water_04",
+    "water_06",
+    "normal_01",
+    "normal_02",
+    "normal_06",
+    "ice_02",
+    "ice_05",
+    "poison_02"
+   ],
+   "desc": "みずうみに すむ。ひとばんで みずうみを ひとまわり およぐ。",
+   "gacha": "SR",
+   "gno": 158,
+   "sprite": {
+    "seed": 35297637,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/158.webp?v=1",
+    "back": "img/gmon/158_b.webp?v=1",
+    "shiny": "img/gmon/158_s.webp?v=1",
+    "shinyBack": "img/gmon/158_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g159",
+   "no": 444,
+   "name": "ドクテンコ",
+   "types": [
+    "poison"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 67,
+    "atk": 44,
+    "def": 64,
+    "spd": 62
+   },
+   "evo": {
+    "to": "g160",
+    "level": 18
+   },
+   "stage": 1,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_06",
+    "poison_07",
+    "normal_02",
+    "normal_09",
+    "normal_05",
+    "steel_03",
+    "steel_01",
+    "ground_03",
+    "ground_02"
+   ],
+   "desc": "くらい下水道に すむ。ふれた くさが たちまち かれる。",
+   "gacha": "N",
+   "gno": 159,
+   "sprite": {
+    "seed": 1590621952,
+    "plan": "bug",
+    "size": 1,
+    "image": "img/gmon/159.webp?v=1",
+    "back": "img/gmon/159_b.webp?v=1",
+    "shiny": "img/gmon/159_s.webp?v=1",
+    "shinyBack": "img/gmon/159_sb.webp?v=1"
+   },
+   "expYield": 24
+  },
+  {
+   "id": "g160",
+   "no": 445,
+   "name": "ドクテンガ",
+   "types": [
+    "poison"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 101,
+    "atk": 64,
+    "def": 100,
+    "spd": 93
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_06",
+    "poison_07",
+    "normal_02",
+    "normal_09",
+    "normal_05",
+    "steel_03",
+    "steel_01",
+    "ground_03",
+    "ground_02",
+    "poison_04",
+    "poison_05",
+    "normal_01",
+    "normal_04",
+    "ghost_04",
+    "ghost_05",
+    "ice_08",
+    "ice_03"
+   ],
+   "desc": "ぬまちに すむ。どくガスで みを まもる。",
+   "gacha": "SR",
+   "gno": 160,
+   "sprite": {
+    "seed": 1590621952,
+    "plan": "bug",
+    "size": 2,
+    "image": "img/gmon/160.webp?v=1",
+    "back": "img/gmon/160_b.webp?v=1",
+    "shiny": "img/gmon/160_s.webp?v=1",
+    "shinyBack": "img/gmon/160_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g161",
+   "no": 446,
+   "name": "ガンマナコ",
+   "types": [
+    "rock"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 50,
+    "atk": 66,
+    "def": 85,
+    "spd": 36
+   },
+   "evo": {
+    "to": "g162",
+    "level": 21
+   },
+   "stage": 1,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_04",
+    "normal_02",
+    "normal_05",
+    "dark_02",
+    "dark_01"
+   ],
+   "desc": "がけに すむ。いわを たべて おおきくなる。",
+   "gacha": "N",
+   "gno": 161,
+   "sprite": {
+    "seed": 1287824951,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/161.webp?v=1",
+    "back": "img/gmon/161_b.webp?v=1",
+    "shiny": "img/gmon/161_s.webp?v=1",
+    "shinyBack": "img/gmon/161_sb.webp?v=1"
+   },
+   "expYield": 24
+  },
+  {
+   "id": "g162",
+   "no": 447,
+   "name": "ガンマナガ",
+   "types": [
+    "rock"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 79,
+    "atk": 102,
+    "def": 122,
+    "spd": 52
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_04",
+    "normal_02",
+    "normal_05",
+    "dark_02",
+    "dark_01",
+    "rock_04",
+    "rock_06",
+    "normal_08",
+    "normal_01",
+    "bug_04",
+    "bug_02"
+   ],
+   "desc": "いわやまに すむ。なんぜんねんも ねむっていた。",
+   "gacha": "SR",
+   "gno": 162,
+   "sprite": {
+    "seed": 1287824951,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/162.webp?v=1",
+    "back": "img/gmon/162_b.webp?v=1",
+    "shiny": "img/gmon/162_s.webp?v=1",
+    "shinyBack": "img/gmon/162_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g163",
+   "no": 448,
+   "name": "ユイウシコ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 61,
+    "atk": 58,
+    "def": 65,
+    "spd": 45
+   },
+   "evo": {
+    "to": "g164",
+    "level": 25
+   },
+   "stage": 1,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_03",
+    "normal_08",
+    "normal_02",
+    "electric_08",
+    "electric_03"
+   ],
+   "desc": "つきあかりの庭に すむ。つきの ひかりを あびて おどる。",
+   "gacha": "N",
+   "gno": 163,
+   "sprite": {
+    "seed": 761035591,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/163.webp?v=1",
+    "back": "img/gmon/163_b.webp?v=1",
+    "shiny": "img/gmon/163_s.webp?v=1",
+    "shinyBack": "img/gmon/163_sb.webp?v=1"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "g164",
+   "no": 449,
+   "name": "ユイウシガ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 90,
+    "atk": 92,
+    "def": 100,
+    "spd": 67
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_03",
+    "normal_08",
+    "normal_02",
+    "electric_08",
+    "electric_03",
+    "fairy_04",
+    "fairy_05",
+    "normal_10",
+    "normal_01",
+    "ghost_07",
+    "ghost_03",
+    "grass_09",
+    "grass_01"
+   ],
+   "desc": "つきあかりの庭に すむ。ほしくずを まとって とぶ。",
+   "gacha": "SR",
+   "gno": 164,
+   "sprite": {
+    "seed": 761035591,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/164.webp?v=1",
+    "back": "img/gmon/164_b.webp?v=1",
+    "shiny": "img/gmon/164_s.webp?v=1",
+    "shinyBack": "img/gmon/164_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g165",
+   "no": 450,
+   "name": "ハナアルコ",
+   "types": [
+    "grass"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 57,
+    "atk": 59,
+    "def": 52,
+    "spd": 50
+   },
+   "evo": {
+    "to": "g166",
+    "level": 25
+   },
+   "stage": 1,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_08",
+    "grass_09",
+    "normal_05",
+    "normal_08",
+    "normal_01",
+    "steel_03",
+    "steel_02"
+   ],
+   "desc": "はなばたけに すむ。せなかの はっぱで ひかりを たべる。",
+   "gacha": "N",
+   "gno": 165,
+   "sprite": {
+    "seed": 2058363208,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/165.webp?v=1",
+    "back": "img/gmon/165_b.webp?v=1",
+    "shiny": "img/gmon/165_s.webp?v=1",
+    "shinyBack": "img/gmon/165_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g166",
+   "no": 451,
+   "name": "ハナアルガ",
+   "types": [
+    "grass"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 82,
+    "atk": 89,
+    "def": 76,
+    "spd": 79
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_08",
+    "grass_09",
+    "normal_05",
+    "normal_08",
+    "normal_01",
+    "steel_03",
+    "steel_02",
+    "grass_06",
+    "grass_07",
+    "normal_09",
+    "normal_06",
+    "poison_03",
+    "poison_01",
+    "psychic_02",
+    "psychic_08"
+   ],
+   "desc": "ふかい森に すむ。ねむると からだから あまい においが する。",
+   "gacha": "SR",
+   "gno": 166,
+   "sprite": {
+    "seed": 2058363208,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/166.webp?v=1",
+    "back": "img/gmon/166_b.webp?v=1",
+    "shiny": "img/gmon/166_s.webp?v=1",
+    "shinyBack": "img/gmon/166_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g167",
+   "no": 452,
+   "name": "カザタココ",
+   "types": [
+    "flying"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 57,
+    "atk": 57,
+    "def": 48,
+    "spd": 71
+   },
+   "evo": {
+    "to": "g168",
+    "level": 21
+   },
+   "stage": 1,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_07",
+    "normal_10",
+    "normal_02",
+    "normal_01",
+    "rock_05",
+    "rock_01",
+    "steel_01",
+    "steel_07"
+   ],
+   "desc": "たかい空に すむ。わたりの きせつに なると むれを つくる。",
+   "gacha": "N",
+   "gno": 167,
+   "sprite": {
+    "seed": 438537732,
+    "plan": "bird",
+    "size": 1,
+    "image": "img/gmon/167.webp?v=1",
+    "back": "img/gmon/167_b.webp?v=1",
+    "shiny": "img/gmon/167_s.webp?v=1",
+    "shinyBack": "img/gmon/167_sb.webp?v=1"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "g168",
+   "no": 453,
+   "name": "カザタコガ",
+   "types": [
+    "flying"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 85,
+    "atk": 86,
+    "def": 69,
+    "spd": 109
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_07",
+    "normal_10",
+    "normal_02",
+    "normal_01",
+    "rock_05",
+    "rock_01",
+    "steel_01",
+    "steel_07",
+    "flying_05",
+    "flying_06",
+    "normal_09",
+    "normal_08",
+    "normal_05",
+    "ground_05",
+    "ground_01",
+    "dark_07",
+    "dark_05",
+    "grass_06",
+    "grass_03"
+   ],
+   "desc": "ふうしゃの丘に すむ。たかい ところから えものを さがす。",
+   "gacha": "SR",
+   "gno": 168,
+   "sprite": {
+    "seed": 438537732,
+    "plan": "bird",
+    "size": 2,
+    "image": "img/gmon/168.webp?v=1",
+    "back": "img/gmon/168_b.webp?v=1",
+    "shiny": "img/gmon/168_s.webp?v=1",
+    "shinyBack": "img/gmon/168_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g169",
+   "no": 454,
+   "name": "リュウトビコ",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 57,
+    "atk": 75,
+    "def": 50,
+    "spd": 48
+   },
+   "evo": {
+    "to": "g170",
+    "level": 20
+   },
+   "stage": 1,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_07",
+    "normal_09",
+    "normal_10",
+    "normal_08",
+    "grass_05",
+    "grass_04"
+   ],
+   "desc": "いにしえの遺跡に すむ。くもを つきやぶって とぶ。",
+   "gacha": "N",
+   "gno": 169,
+   "sprite": {
+    "seed": 529702880,
+    "plan": "quad",
+    "size": 1,
+    "image": "img/gmon/169.webp?v=1",
+    "back": "img/gmon/169_b.webp?v=1",
+    "shiny": "img/gmon/169_s.webp?v=1",
+    "shinyBack": "img/gmon/169_sb.webp?v=1"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "g170",
+   "no": 455,
+   "name": "リュウトビガ",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 89,
+    "atk": 114,
+    "def": 75,
+    "spd": 73
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_07",
+    "normal_09",
+    "normal_10",
+    "normal_08",
+    "grass_05",
+    "grass_04",
+    "dragon_04",
+    "dragon_05",
+    "dragon_06",
+    "normal_02",
+    "normal_01",
+    "fighting_04",
+    "fighting_05"
+   ],
+   "desc": "しんぴの湖に すむ。うろこは どんな やいばも とおさない。",
+   "gacha": "SR",
+   "gno": 170,
+   "sprite": {
+    "seed": 529702880,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/170.webp?v=1",
+    "back": "img/gmon/170_b.webp?v=1",
+    "shiny": "img/gmon/170_s.webp?v=1",
+    "shinyBack": "img/gmon/170_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g171",
+   "no": 456,
+   "name": "カエテンコ",
+   "types": [
+    "fire"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 66,
+    "atk": 63,
+    "def": 48,
+    "spd": 60
+   },
+   "evo": {
+    "to": "g172",
+    "level": 22
+   },
+   "stage": 1,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_08",
+    "fire_09",
+    "normal_05",
+    "normal_10",
+    "normal_03",
+    "fighting_03",
+    "fighting_01",
+    "water_07",
+    "water_03",
+    "rock_03",
+    "rock_05"
+   ],
+   "desc": "たき火のそばに すむ。ひばなを ちらして なわばりを しめす。",
+   "gacha": "N",
+   "gno": 171,
+   "sprite": {
+    "seed": 2082898413,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/171.webp?v=1",
+    "back": "img/gmon/171_b.webp?v=1",
+    "shiny": "img/gmon/171_s.webp?v=1",
+    "shinyBack": "img/gmon/171_sb.webp?v=1"
+   },
+   "expYield": 24
+  },
+  {
+   "id": "g172",
+   "no": 457,
+   "name": "カエテンガ",
+   "types": [
+    "fire"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 100,
+    "atk": 97,
+    "def": 75,
+    "spd": 93
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_08",
+    "fire_09",
+    "normal_05",
+    "normal_10",
+    "normal_03",
+    "fighting_03",
+    "fighting_01",
+    "water_07",
+    "water_03",
+    "rock_03",
+    "rock_05",
+    "fire_05",
+    "fire_06",
+    "fire_07",
+    "normal_09",
+    "rock_01",
+    "psychic_07",
+    "psychic_08"
+   ],
+   "desc": "かざんのふもとに すむ。おこると からだが まっかに もえあがる。",
+   "gacha": "SR",
+   "gno": 172,
+   "sprite": {
+    "seed": 2082898413,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/172.webp?v=1",
+    "back": "img/gmon/172_b.webp?v=1",
+    "shiny": "img/gmon/172_s.webp?v=1",
+    "shinyBack": "img/gmon/172_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g173",
+   "no": 458,
+   "name": "ゴウマナコ",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 48,
+    "atk": 61,
+    "def": 57,
+    "spd": 57
+   },
+   "evo": {
+    "to": "g174",
+    "level": 27
+   },
+   "stage": 1,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_08",
+    "normal_09",
+    "normal_08",
+    "normal_05",
+    "dark_03",
+    "dark_02",
+    "electric_04",
+    "electric_07",
+    "ground_01",
+    "ground_04"
+   ],
+   "desc": "たきつぼに すむ。しゅぎょうの ために たびを する。",
+   "gacha": "N",
+   "gno": 173,
+   "sprite": {
+    "seed": 1387514118,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/173.webp?v=1",
+    "back": "img/gmon/173_b.webp?v=1",
+    "shiny": "img/gmon/173_s.webp?v=1",
+    "shinyBack": "img/gmon/173_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g174",
+   "no": 459,
+   "name": "ゴウマナガ",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 75,
+    "atk": 91,
+    "def": 89,
+    "spd": 87
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_08",
+    "normal_09",
+    "normal_08",
+    "normal_05",
+    "dark_03",
+    "dark_02",
+    "electric_04",
+    "electric_07",
+    "ground_01",
+    "ground_04",
+    "fighting_05",
+    "fighting_06",
+    "fighting_07",
+    "normal_03",
+    "dark_04",
+    "dark_05",
+    "dragon_03",
+    "dragon_05",
+    "ghost_05",
+    "ghost_07"
+   ],
+   "desc": "たきつぼに すむ。まいにち 1000かい せいけんづきを する。",
+   "gacha": "SR",
+   "gno": 174,
+   "sprite": {
+    "seed": 1387514118,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/174.webp?v=1",
+    "back": "img/gmon/174_b.webp?v=1",
+    "shiny": "img/gmon/174_s.webp?v=1",
+    "shinyBack": "img/gmon/174_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g175",
+   "no": 460,
+   "name": "マユウシコ",
+   "types": [
+    "bug"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 61,
+    "atk": 57,
+    "def": 46,
+    "spd": 51
+   },
+   "evo": {
+    "to": "g176",
+    "level": 26
+   },
+   "stage": 1,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_07",
+    "bug_08",
+    "normal_05",
+    "normal_10",
+    "normal_08",
+    "grass_01",
+    "grass_05",
+    "fighting_03",
+    "fighting_04"
+   ],
+   "desc": "くさむらに すむ。じゅえきを もとめて あつまる。",
+   "gacha": "N",
+   "gno": 175,
+   "sprite": {
+    "seed": 669405533,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/175.webp?v=1",
+    "back": "img/gmon/175_b.webp?v=1",
+    "shiny": "img/gmon/175_s.webp?v=1",
+    "shinyBack": "img/gmon/175_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g176",
+   "no": 461,
+   "name": "マユウシガ",
+   "types": [
+    "bug"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 88,
+    "atk": 84,
+    "def": 69,
+    "spd": 81
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_07",
+    "bug_08",
+    "normal_05",
+    "normal_10",
+    "normal_08",
+    "grass_01",
+    "grass_05",
+    "fighting_03",
+    "fighting_04",
+    "bug_05",
+    "bug_06",
+    "normal_09",
+    "normal_06",
+    "ice_03",
+    "ice_08",
+    "water_04",
+    "water_07",
+    "fighting_06"
+   ],
+   "desc": "くさむらに すむ。なんども だっぴを くりかえす。",
+   "gacha": "SR",
+   "gno": 176,
+   "sprite": {
+    "seed": 669405533,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/176.webp?v=1",
+    "back": "img/gmon/176_b.webp?v=1",
+    "shiny": "img/gmon/176_s.webp?v=1",
+    "shinyBack": "img/gmon/176_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g177",
+   "no": 462,
+   "name": "テツアルコ",
+   "types": [
+    "steel"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 53,
+    "atk": 44,
+    "def": 75,
+    "spd": 43
+   },
+   "evo": {
+    "to": "g178",
+    "level": 22
+   },
+   "stage": 1,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_09",
+    "normal_05",
+    "normal_10",
+    "poison_02",
+    "poison_01"
+   ],
+   "desc": "ふるい線路に すむ。さびないように ていれを かかさない。",
+   "gacha": "N",
+   "gno": 177,
+   "sprite": {
+    "seed": 2121957251,
+    "plan": "floaty",
+    "size": 1,
+    "image": "img/gmon/177.webp?v=1",
+    "back": "img/gmon/177_b.webp?v=1",
+    "shiny": "img/gmon/177_s.webp?v=1",
+    "shinyBack": "img/gmon/177_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g178",
+   "no": 463,
+   "name": "テツアルガ",
+   "types": [
+    "steel"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 84,
+    "atk": 65,
+    "def": 108,
+    "spd": 66
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_09",
+    "normal_05",
+    "normal_10",
+    "poison_02",
+    "poison_01",
+    "steel_05",
+    "steel_06",
+    "normal_04",
+    "normal_08",
+    "ground_04",
+    "ground_03",
+    "grass_04",
+    "grass_02",
+    "ghost_04",
+    "ghost_03"
+   ],
+   "desc": "こうじょうに すむ。からだは はがねで できている。",
+   "gacha": "SR",
+   "gno": 178,
+   "sprite": {
+    "seed": 2121957251,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/178.webp?v=1",
+    "back": "img/gmon/178_b.webp?v=1",
+    "shiny": "img/gmon/178_s.webp?v=1",
+    "shinyBack": "img/gmon/178_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g179",
+   "no": 464,
+   "name": "ライタココ",
+   "types": [
+    "electric"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 54,
+    "atk": 62,
+    "def": 48,
+    "spd": 63
+   },
+   "evo": {
+    "to": "g180",
+    "level": 22
+   },
+   "stage": 1,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_07",
+    "electric_08",
+    "normal_01",
+    "normal_04",
+    "normal_03",
+    "water_08",
+    "water_05"
+   ],
+   "desc": "でんせんの上に すむ。ほおぶくろに でんきを ためる。",
+   "gacha": "N",
+   "gno": 179,
+   "sprite": {
+    "seed": 103317373,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/179.webp?v=1",
+    "back": "img/gmon/179_b.webp?v=1",
+    "shiny": "img/gmon/179_s.webp?v=1",
+    "shinyBack": "img/gmon/179_sb.webp?v=1"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "g180",
+   "no": 465,
+   "name": "ライタコガ",
+   "types": [
+    "electric"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 78,
+    "atk": 99,
+    "def": 70,
+    "spd": 90
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_07",
+    "electric_08",
+    "normal_01",
+    "normal_04",
+    "normal_03",
+    "water_08",
+    "water_05",
+    "electric_05",
+    "electric_06",
+    "normal_10",
+    "grass_05",
+    "grass_04"
+   ],
+   "desc": "はつでんしょに すむ。かみなりの よるは おおはしゃぎ。",
+   "gacha": "SR",
+   "gno": 180,
+   "sprite": {
+    "seed": 103317373,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/180.webp?v=1",
+    "back": "img/gmon/180_b.webp?v=1",
+    "shiny": "img/gmon/180_s.webp?v=1",
+    "shinyBack": "img/gmon/180_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g181",
+   "no": 466,
+   "name": "シオンスナトビコ",
+   "types": [
+    "ground"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 59,
+    "atk": 68,
+    "def": 64,
+    "spd": 40
+   },
+   "evo": {
+    "to": "g182",
+    "level": 22
+   },
+   "stage": 1,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_04",
+    "normal_05",
+    "normal_10",
+    "dark_04",
+    "dark_08",
+    "fairy_01",
+    "fairy_03"
+   ],
+   "desc": "こうやに すむ。ほねを だいじに もちあるく。",
+   "gacha": "N",
+   "gno": 181,
+   "sprite": {
+    "seed": 159887556,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/181.webp?v=1",
+    "back": "img/gmon/181_b.webp?v=1",
+    "shiny": "img/gmon/181_s.webp?v=1",
+    "shinyBack": "img/gmon/181_sb.webp?v=1"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "g182",
+   "no": 467,
+   "name": "シオンスナトビガ",
+   "types": [
+    "ground"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 85,
+    "atk": 99,
+    "def": 99,
+    "spd": 58
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_04",
+    "normal_05",
+    "normal_10",
+    "dark_04",
+    "dark_08",
+    "fairy_01",
+    "fairy_03",
+    "ground_05",
+    "ground_06",
+    "normal_01",
+    "normal_09",
+    "ghost_04",
+    "ghost_08",
+    "bug_03",
+    "bug_02"
+   ],
+   "desc": "こうやに すむ。じしんを よちできる という。",
+   "gacha": "SR",
+   "gno": 182,
+   "sprite": {
+    "seed": 159887556,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/182.webp?v=1",
+    "back": "img/gmon/182_b.webp?v=1",
+    "shiny": "img/gmon/182_s.webp?v=1",
+    "shinyBack": "img/gmon/182_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g183",
+   "no": 468,
+   "name": "ミドリカゲテンコ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 51,
+    "atk": 50,
+    "def": 61,
+    "spd": 61
+   },
+   "evo": {
+    "to": "g184",
+    "level": 18
+   },
+   "stage": 1,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_04",
+    "normal_05",
+    "normal_10",
+    "flying_01",
+    "flying_02",
+    "grass_01",
+    "grass_03"
+   ],
+   "desc": "きりの深い森に すむ。よるに なると すがたを あらわす。",
+   "gacha": "N",
+   "gno": 183,
+   "sprite": {
+    "seed": 624716311,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/183.webp?v=1",
+    "back": "img/gmon/183_b.webp?v=1",
+    "shiny": "img/gmon/183_s.webp?v=1",
+    "shinyBack": "img/gmon/183_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g184",
+   "no": 469,
+   "name": "ミドリカゲテンガ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 74,
+    "atk": 73,
+    "def": 96,
+    "spd": 88
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_04",
+    "normal_05",
+    "normal_10",
+    "flying_01",
+    "flying_02",
+    "grass_01",
+    "grass_03",
+    "ghost_05",
+    "ghost_06",
+    "normal_09",
+    "normal_01",
+    "normal_02",
+    "water_07",
+    "water_08"
+   ],
+   "desc": "きりの深い森に すむ。ふしぎな わらいごえが きこえる。",
+   "gacha": "SR",
+   "gno": 184,
+   "sprite": {
+    "seed": 624716311,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/184.webp?v=1",
+    "back": "img/gmon/184_b.webp?v=1",
+    "shiny": "img/gmon/184_s.webp?v=1",
+    "shinyBack": "img/gmon/184_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g185",
+   "no": 470,
+   "name": "ルリマルマナコ",
+   "types": [
+    "normal"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 62,
+    "atk": 57,
+    "def": 53,
+    "spd": 44
+   },
+   "evo": {
+    "to": "g186",
+    "level": 19
+   },
+   "stage": 1,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "dark_04",
+    "dark_01",
+    "bug_07",
+    "bug_01"
+   ],
+   "desc": "ひろい野原に すむ。ひとなつっこく すぐに なつく。",
+   "gacha": "N",
+   "gno": 185,
+   "sprite": {
+    "seed": 1084825708,
+    "plan": "quad",
+    "size": 1,
+    "image": "img/gmon/185.webp?v=1",
+    "back": "img/gmon/185_b.webp?v=1",
+    "shiny": "img/gmon/185_s.webp?v=1",
+    "shinyBack": "img/gmon/185_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g186",
+   "no": 471,
+   "name": "ルリマルマナガ",
+   "types": [
+    "normal"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 89,
+    "atk": 85,
+    "def": 76,
+    "spd": 67
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "dark_04",
+    "dark_01",
+    "bug_07",
+    "bug_01",
+    "normal_06",
+    "normal_07",
+    "ice_02",
+    "ice_08",
+    "rock_01",
+    "rock_05"
+   ],
+   "desc": "くさむらに すむ。げんきな なきごえで なかまを よぶ。",
+   "gacha": "SR",
+   "gno": 186,
+   "sprite": {
+    "seed": 1084825708,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/186.webp?v=1",
+    "back": "img/gmon/186_b.webp?v=1",
+    "shiny": "img/gmon/186_s.webp?v=1",
+    "shinyBack": "img/gmon/186_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g187",
+   "no": 472,
+   "name": "セキシモウシコ",
+   "types": [
+    "ice"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 49,
+    "atk": 67,
+    "def": 51,
+    "spd": 51
+   },
+   "evo": {
+    "to": "g188",
+    "level": 25
+   },
+   "stage": 1,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_02",
+    "normal_08",
+    "normal_01",
+    "rock_07",
+    "rock_02",
+    "fighting_01",
+    "fighting_02",
+    "water_03",
+    "water_07"
+   ],
+   "desc": "ゆきやまに すむ。ゆきを まとって すがたを かくす。",
+   "gacha": "N",
+   "gno": 187,
+   "sprite": {
+    "seed": 281772250,
+    "plan": "quad",
+    "size": 1,
+    "image": "img/gmon/187.webp?v=1",
+    "back": "img/gmon/187_b.webp?v=1",
+    "shiny": "img/gmon/187_s.webp?v=1",
+    "shinyBack": "img/gmon/187_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g188",
+   "no": 473,
+   "name": "セキシモウシガ",
+   "types": [
+    "ice"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 77,
+    "atk": 103,
+    "def": 78,
+    "spd": 81
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_02",
+    "normal_08",
+    "normal_01",
+    "rock_07",
+    "rock_02",
+    "fighting_01",
+    "fighting_02",
+    "water_03",
+    "water_07",
+    "ice_05",
+    "ice_06",
+    "normal_04",
+    "normal_03",
+    "grass_05",
+    "grass_03",
+    "electric_04",
+    "electric_08",
+    "fighting_06"
+   ],
+   "desc": "つめたい洞窟に すむ。ゆきを まとって すがたを かくす。",
+   "gacha": "SR",
+   "gno": 188,
+   "sprite": {
+    "seed": 281772250,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/188.webp?v=1",
+    "back": "img/gmon/188_b.webp?v=1",
+    "shiny": "img/gmon/188_s.webp?v=1",
+    "shinyBack": "img/gmon/188_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g189",
+   "no": 474,
+   "name": "スミユメアルコ",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 50,
+    "atk": 60,
+    "def": 52,
+    "spd": 56
+   },
+   "evo": {
+    "to": "g190",
+    "level": 23
+   },
+   "stage": 1,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_09",
+    "normal_10",
+    "normal_02",
+    "dark_02",
+    "dark_07",
+    "fire_01",
+    "fire_02",
+    "fairy_06",
+    "fairy_01"
+   ],
+   "desc": "ふるい図書館に すむ。ひとの ゆめに はいりこむ。",
+   "gacha": "N",
+   "gno": 189,
+   "sprite": {
+    "seed": 1797776703,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/189.webp?v=1",
+    "back": "img/gmon/189_b.webp?v=1",
+    "shiny": "img/gmon/189_s.webp?v=1",
+    "shinyBack": "img/gmon/189_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g190",
+   "no": 475,
+   "name": "スミユメアルガ",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 75,
+    "atk": 87,
+    "def": 82,
+    "spd": 86
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_09",
+    "normal_10",
+    "normal_02",
+    "dark_02",
+    "dark_07",
+    "fire_01",
+    "fire_02",
+    "fairy_06",
+    "fairy_01",
+    "psychic_05",
+    "psychic_06",
+    "normal_01",
+    "normal_04",
+    "fairy_04",
+    "ghost_03",
+    "ghost_02"
+   ],
+   "desc": "しずかな神社に すむ。すこし さきの みらいが みえる。",
+   "gacha": "SR",
+   "gno": 190,
+   "sprite": {
+    "seed": 1797776703,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/190.webp?v=1",
+    "back": "img/gmon/190_b.webp?v=1",
+    "shiny": "img/gmon/190_s.webp?v=1",
+    "shinyBack": "img/gmon/190_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g191",
+   "no": 476,
+   "name": "アカヨルタココ",
+   "types": [
+    "dark"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 63,
+    "atk": 76,
+    "def": 48,
+    "spd": 54
+   },
+   "evo": {
+    "to": "g192",
+    "level": 26
+   },
+   "stage": 1,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_02",
+    "normal_05",
+    "normal_09",
+    "grass_09",
+    "grass_01",
+    "fighting_08",
+    "fighting_03",
+    "fairy_07",
+    "fairy_03"
+   ],
+   "desc": "つきのない夜道に すむ。くらやみで めが ひかる。",
+   "gacha": "N",
+   "gno": 191,
+   "sprite": {
+    "seed": 269372911,
+    "plan": "bird",
+    "size": 1,
+    "image": "img/gmon/191.webp?v=1",
+    "back": "img/gmon/191_b.webp?v=1",
+    "shiny": "img/gmon/191_s.webp?v=1",
+    "shinyBack": "img/gmon/191_sb.webp?v=1"
+   },
+   "expYield": 24
+  },
+  {
+   "id": "g192",
+   "no": 477,
+   "name": "アカヨルタコガ",
+   "types": [
+    "dark"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 92,
+    "atk": 118,
+    "def": 71,
+    "spd": 82
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_02",
+    "normal_05",
+    "normal_09",
+    "grass_09",
+    "grass_01",
+    "fighting_08",
+    "fighting_03",
+    "fairy_07",
+    "fairy_03",
+    "dark_05",
+    "dark_06",
+    "normal_04",
+    "normal_08",
+    "psychic_02",
+    "psychic_04"
+   ],
+   "desc": "すてられた倉庫に すむ。つきのない よるに かりを する。",
+   "gacha": "SR",
+   "gno": 192,
+   "sprite": {
+    "seed": 269372911,
+    "plan": "bird",
+    "size": 2,
+    "image": "img/gmon/192.webp?v=1",
+    "back": "img/gmon/192_b.webp?v=1",
+    "shiny": "img/gmon/192_s.webp?v=1",
+    "shinyBack": "img/gmon/192_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g193",
+   "no": 478,
+   "name": "アオミナトビコ",
+   "types": [
+    "water"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 65,
+    "atk": 52,
+    "def": 60,
+    "spd": 64
+   },
+   "evo": {
+    "to": "g194",
+    "level": 22
+   },
+   "stage": 1,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_03",
+    "normal_04",
+    "normal_01",
+    "ghost_02",
+    "ghost_04",
+    "poison_06",
+    "poison_07"
+   ],
+   "desc": "いずみの底に すむ。ひとばんで みずうみを ひとまわり およぐ。",
+   "gacha": "N",
+   "gno": 193,
+   "sprite": {
+    "seed": 1910089386,
+    "plan": "fish",
+    "size": 1,
+    "image": "img/gmon/193.webp?v=1",
+    "back": "img/gmon/193_b.webp?v=1",
+    "shiny": "img/gmon/193_s.webp?v=1",
+    "shinyBack": "img/gmon/193_sb.webp?v=1"
+   },
+   "expYield": 24
+  },
+  {
+   "id": "g194",
+   "no": 479,
+   "name": "アオミナトビガ",
+   "types": [
+    "water"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 100,
+    "atk": 78,
+    "def": 94,
+    "spd": 96
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_03",
+    "normal_04",
+    "normal_01",
+    "ghost_02",
+    "ghost_04",
+    "poison_06",
+    "poison_07",
+    "water_04",
+    "water_06",
+    "normal_09",
+    "normal_10",
+    "psychic_03",
+    "psychic_05"
+   ],
+   "desc": "いずみの底に すむ。くちから すいてきを とばして えものを とる。",
+   "gacha": "SR",
+   "gno": 194,
+   "sprite": {
+    "seed": 1910089386,
+    "plan": "fish",
+    "size": 2,
+    "image": "img/gmon/194.webp?v=1",
+    "back": "img/gmon/194_b.webp?v=1",
+    "shiny": "img/gmon/194_s.webp?v=1",
+    "shinyBack": "img/gmon/194_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g195",
+   "no": 480,
+   "name": "シロドクテンコ",
+   "types": [
+    "poison"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 59,
+    "atk": 70,
+    "def": 54,
+    "spd": 53
+   },
+   "evo": {
+    "to": "g196",
+    "level": 23
+   },
+   "stage": 1,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_06",
+    "poison_07",
+    "normal_10",
+    "normal_05",
+    "normal_04",
+    "psychic_07",
+    "psychic_04"
+   ],
+   "desc": "ぬまちに すむ。ふれた くさが たちまち かれる。",
+   "gacha": "N",
+   "gno": 195,
+   "sprite": {
+    "seed": 503684169,
+    "plan": "serpent",
+    "size": 1,
+    "image": "img/gmon/195.webp?v=1",
+    "back": "img/gmon/195_b.webp?v=1",
+    "shiny": "img/gmon/195_s.webp?v=1",
+    "shinyBack": "img/gmon/195_sb.webp?v=1"
+   },
+   "expYield": 24
+  },
+  {
+   "id": "g196",
+   "no": 481,
+   "name": "シロドクテンガ",
+   "types": [
+    "poison"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 87,
+    "atk": 103,
+    "def": 82,
+    "spd": 78
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_06",
+    "poison_07",
+    "normal_10",
+    "normal_05",
+    "normal_04",
+    "psychic_07",
+    "psychic_04",
+    "poison_04",
+    "poison_05",
+    "normal_09",
+    "normal_06",
+    "ice_03",
+    "ice_02",
+    "dark_05",
+    "dark_02"
+   ],
+   "desc": "ごみすてばに すむ。くさった ものが だいこうぶつ。",
+   "gacha": "SR",
+   "gno": 196,
+   "sprite": {
+    "seed": 503684169,
+    "plan": "serpent",
+    "size": 2,
+    "image": "img/gmon/196.webp?v=1",
+    "back": "img/gmon/196_b.webp?v=1",
+    "shiny": "img/gmon/196_s.webp?v=1",
+    "shinyBack": "img/gmon/196_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g197",
+   "no": 482,
+   "name": "クロガンマナコ",
+   "types": [
+    "rock"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 62,
+    "atk": 58,
+    "def": 82,
+    "spd": 32
+   },
+   "evo": {
+    "to": "g198",
+    "level": 21
+   },
+   "stage": 1,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_09",
+    "normal_08",
+    "normal_05",
+    "electric_04",
+    "electric_03"
+   ],
+   "desc": "いせきに すむ。ぶつかると いしの かけらが とびちる。",
+   "gacha": "N",
+   "gno": 197,
+   "sprite": {
+    "seed": 1161590578,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/197.webp?v=1",
+    "back": "img/gmon/197_b.webp?v=1",
+    "shiny": "img/gmon/197_s.webp?v=1",
+    "shinyBack": "img/gmon/197_sb.webp?v=1"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "g198",
+   "no": 483,
+   "name": "クロガンマナガ",
+   "types": [
+    "rock"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 91,
+    "atk": 88,
+    "def": 122,
+    "spd": 49
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_09",
+    "normal_08",
+    "normal_05",
+    "electric_04",
+    "electric_03",
+    "rock_04",
+    "rock_06",
+    "normal_02",
+    "normal_04",
+    "normal_10",
+    "dark_05",
+    "dark_02",
+    "fairy_03",
+    "fairy_04",
+    "psychic_05",
+    "psychic_03"
+   ],
+   "desc": "いせきに すむ。ぶつかると いしの かけらが とびちる。",
+   "gacha": "SR",
+   "gno": 198,
+   "sprite": {
+    "seed": 1161590578,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/198.webp?v=1",
+    "back": "img/gmon/198_b.webp?v=1",
+    "shiny": "img/gmon/198_s.webp?v=1",
+    "shinyBack": "img/gmon/198_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g199",
+   "no": 484,
+   "name": "キンユイウシコ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 66,
+    "atk": 55,
+    "def": 55,
+    "spd": 52
+   },
+   "evo": {
+    "to": "g200",
+    "level": 22
+   },
+   "stage": 1,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_09",
+    "normal_05",
+    "normal_03",
+    "dark_02",
+    "dark_04",
+    "grass_05",
+    "grass_09"
+   ],
+   "desc": "ようせいの泉に すむ。みたものを しあわせに する。",
+   "gacha": "N",
+   "gno": 199,
+   "sprite": {
+    "seed": 1118568057,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/199.webp?v=1",
+    "back": "img/gmon/199_b.webp?v=1",
+    "shiny": "img/gmon/199_s.webp?v=1",
+    "shinyBack": "img/gmon/199_sb.webp?v=1"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "g200",
+   "no": 485,
+   "name": "キンユイウシガ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 99,
+    "atk": 82,
+    "def": 86,
+    "spd": 81
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_06",
+    "fairy_07",
+    "normal_09",
+    "normal_05",
+    "normal_03",
+    "dark_02",
+    "dark_04",
+    "grass_05",
+    "grass_09",
+    "fairy_04",
+    "fairy_05",
+    "normal_06",
+    "normal_02",
+    "normal_01",
+    "rock_04",
+    "rock_05",
+    "steel_04",
+    "steel_01"
+   ],
+   "desc": "にじのふもとに すむ。つきの ひかりを あびて おどる。",
+   "gacha": "SR",
+   "gno": 200,
+   "sprite": {
+    "seed": 1118568057,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/200.webp?v=1",
+    "back": "img/gmon/200_b.webp?v=1",
+    "shiny": "img/gmon/200_s.webp?v=1",
+    "shinyBack": "img/gmon/200_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g201",
+   "no": 486,
+   "name": "ギンハナアルコ",
+   "types": [
+    "grass"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 51,
+    "atk": 56,
+    "def": 75,
+    "spd": 47
+   },
+   "evo": {
+    "to": "g202",
+    "level": 20
+   },
+   "stage": 1,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_08",
+    "grass_09",
+    "normal_04",
+    "normal_10",
+    "normal_03",
+    "ground_01",
+    "ground_07",
+    "fire_04",
+    "fire_08",
+    "water_07",
+    "water_08"
+   ],
+   "desc": "こけむした林に すむ。ねむると からだから あまい においが する。",
+   "gacha": "N",
+   "gno": 201,
+   "sprite": {
+    "seed": 873654138,
+    "plan": "quad",
+    "size": 1,
+    "image": "img/gmon/201.webp?v=1",
+    "back": "img/gmon/201_b.webp?v=1",
+    "shiny": "img/gmon/201_s.webp?v=1",
+    "shinyBack": "img/gmon/201_sb.webp?v=1"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "g202",
+   "no": 487,
+   "name": "ギンハナアルガ",
+   "types": [
+    "grass"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 79,
+    "atk": 86,
+    "def": 113,
+    "spd": 74
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_08",
+    "grass_09",
+    "normal_04",
+    "normal_10",
+    "normal_03",
+    "ground_01",
+    "ground_07",
+    "fire_04",
+    "fire_08",
+    "water_07",
+    "water_08",
+    "grass_06",
+    "grass_07",
+    "normal_05",
+    "normal_02",
+    "electric_01",
+    "electric_02"
+   ],
+   "desc": "こけむした林に すむ。ねむると からだから あまい においが する。",
+   "gacha": "SR",
+   "gno": 202,
+   "sprite": {
+    "seed": 873654138,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/202.webp?v=1",
+    "back": "img/gmon/202_b.webp?v=1",
+    "shiny": "img/gmon/202_s.webp?v=1",
+    "shinyBack": "img/gmon/202_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g203",
+   "no": 488,
+   "name": "ホシカザタココ",
+   "types": [
+    "flying"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 53,
+    "atk": 67,
+    "def": 43,
+    "spd": 78
+   },
+   "evo": {
+    "to": "g204",
+    "level": 20
+   },
+   "stage": 1,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_07",
+    "normal_08",
+    "normal_10",
+    "normal_09",
+    "rock_07",
+    "rock_05",
+    "fighting_04",
+    "fighting_03",
+    "poison_07",
+    "poison_02"
+   ],
+   "desc": "がけの巣に すむ。かぜを よんで そらを まう。",
+   "gacha": "N",
+   "gno": 203,
+   "sprite": {
+    "seed": 1832065943,
+    "plan": "bird",
+    "size": 1,
+    "image": "img/gmon/203.webp?v=1",
+    "back": "img/gmon/203_b.webp?v=1",
+    "shiny": "img/gmon/203_s.webp?v=1",
+    "shinyBack": "img/gmon/203_sb.webp?v=1"
+   },
+   "expYield": 24
+  },
+  {
+   "id": "g204",
+   "no": 489,
+   "name": "ホシカザタコガ",
+   "types": [
+    "flying"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 76,
+    "atk": 101,
+    "def": 66,
+    "spd": 117
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_07",
+    "normal_08",
+    "normal_10",
+    "normal_09",
+    "rock_07",
+    "rock_05",
+    "fighting_04",
+    "fighting_03",
+    "poison_07",
+    "poison_02",
+    "flying_05",
+    "flying_06",
+    "normal_01",
+    "normal_04",
+    "ice_01",
+    "ice_04",
+    "ground_03",
+    "ground_04"
+   ],
+   "desc": "ふうしゃの丘に すむ。はねの おとが ここちよい。",
+   "gacha": "SR",
+   "gno": 204,
+   "sprite": {
+    "seed": 1832065943,
+    "plan": "bird",
+    "size": 2,
+    "image": "img/gmon/204.webp?v=1",
+    "back": "img/gmon/204_b.webp?v=1",
+    "shiny": "img/gmon/204_s.webp?v=1",
+    "shinyBack": "img/gmon/204_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g205",
+   "no": 490,
+   "name": "ツキリュウトビコ",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 52,
+    "atk": 57,
+    "def": 53,
+    "spd": 60
+   },
+   "evo": {
+    "to": "g206",
+    "level": 21
+   },
+   "stage": 1,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_07",
+    "normal_08",
+    "normal_10",
+    "normal_01",
+    "fighting_02",
+    "fighting_08",
+    "poison_07",
+    "poison_03",
+    "fire_03",
+    "fire_09"
+   ],
+   "desc": "けわしい峡谷に すむ。くもを つきやぶって とぶ。",
+   "gacha": "N",
+   "gno": 205,
+   "sprite": {
+    "seed": 1530083515,
+    "plan": "serpent",
+    "size": 1,
+    "image": "img/gmon/205.webp?v=1",
+    "back": "img/gmon/205_b.webp?v=1",
+    "shiny": "img/gmon/205_s.webp?v=1",
+    "shinyBack": "img/gmon/205_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g206",
+   "no": 491,
+   "name": "ツキリュウトビガ",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 74,
+    "atk": 90,
+    "def": 82,
+    "spd": 87
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_07",
+    "normal_08",
+    "normal_10",
+    "normal_01",
+    "fighting_02",
+    "fighting_08",
+    "poison_07",
+    "poison_03",
+    "fire_03",
+    "fire_09",
+    "dragon_04",
+    "dragon_05",
+    "dragon_06",
+    "normal_05",
+    "normal_03",
+    "normal_02",
+    "bug_08",
+    "bug_01",
+    "fairy_01",
+    "fairy_04",
+    "electric_04",
+    "electric_08"
+   ],
+   "desc": "けわしい峡谷に すむ。くもを つきやぶって とぶ。",
+   "gacha": "SR",
+   "gno": 206,
+   "sprite": {
+    "seed": 1530083515,
+    "plan": "serpent",
+    "size": 2,
+    "image": "img/gmon/206.webp?v=1",
+    "back": "img/gmon/206_b.webp?v=1",
+    "shiny": "img/gmon/206_s.webp?v=1",
+    "shinyBack": "img/gmon/206_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g207",
+   "no": 492,
+   "name": "ヒナカエテンコ",
+   "types": [
+    "fire"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 47,
+    "atk": 73,
+    "def": 48,
+    "spd": 67
+   },
+   "evo": {
+    "to": "g208",
+    "level": 19
+   },
+   "stage": 1,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_08",
+    "fire_09",
+    "normal_05",
+    "normal_03",
+    "normal_08",
+    "bug_08",
+    "bug_03"
+   ],
+   "desc": "あたたかい岩場に すむ。ひばなを ちらして なわばりを しめす。",
+   "gacha": "N",
+   "gno": 207,
+   "sprite": {
+    "seed": 160451876,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/207.webp?v=1",
+    "back": "img/gmon/207_b.webp?v=1",
+    "shiny": "img/gmon/207_s.webp?v=1",
+    "shinyBack": "img/gmon/207_sb.webp?v=1"
+   },
+   "expYield": 24
+  },
+  {
+   "id": "g208",
+   "no": 493,
+   "name": "ヒナカエテンガ",
+   "types": [
+    "fire"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 69,
+    "atk": 113,
+    "def": 75,
+    "spd": 104
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_08",
+    "fire_09",
+    "normal_05",
+    "normal_03",
+    "normal_08",
+    "bug_08",
+    "bug_03",
+    "fire_05",
+    "fire_06",
+    "fire_07",
+    "normal_09",
+    "normal_01",
+    "bug_05",
+    "bug_02",
+    "psychic_08",
+    "psychic_07",
+    "flying_03",
+    "flying_02"
+   ],
+   "desc": "さばくの奥に すむ。たいおんは 400ど いじょう。",
+   "gacha": "SR",
+   "gno": 208,
+   "sprite": {
+    "seed": 160451876,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/208.webp?v=1",
+    "back": "img/gmon/208_b.webp?v=1",
+    "shiny": "img/gmon/208_s.webp?v=1",
+    "shinyBack": "img/gmon/208_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g209",
+   "no": 494,
+   "name": "ヨイゴウマナコ",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 58,
+    "atk": 71,
+    "def": 47,
+    "spd": 43
+   },
+   "evo": {
+    "to": "g210",
+    "level": 19
+   },
+   "stage": 1,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_08",
+    "normal_04",
+    "normal_01",
+    "normal_08",
+    "ghost_03",
+    "ghost_01",
+    "grass_03",
+    "grass_09"
+   ],
+   "desc": "たきつぼに すむ。まいにち 1000かい せいけんづきを する。",
+   "gacha": "N",
+   "gno": 209,
+   "sprite": {
+    "seed": 532455256,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/209.webp?v=1",
+    "back": "img/gmon/209_b.webp?v=1",
+    "shiny": "img/gmon/209_s.webp?v=1",
+    "shinyBack": "img/gmon/209_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g210",
+   "no": 495,
+   "name": "ヨイゴウマナガ",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 85,
+    "atk": 103,
+    "def": 71,
+    "spd": 66
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_08",
+    "normal_04",
+    "normal_01",
+    "normal_08",
+    "ghost_03",
+    "ghost_01",
+    "grass_03",
+    "grass_09",
+    "fighting_05",
+    "fighting_06",
+    "fighting_07",
+    "normal_09",
+    "normal_03",
+    "flying_05",
+    "flying_04"
+   ],
+   "desc": "やまの道場に すむ。まいにち 1000かい せいけんづきを する。",
+   "gacha": "SR",
+   "gno": 210,
+   "sprite": {
+    "seed": 532455256,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/210.webp?v=1",
+    "back": "img/gmon/210_b.webp?v=1",
+    "shiny": "img/gmon/210_s.webp?v=1",
+    "shinyBack": "img/gmon/210_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g211",
+   "no": 496,
+   "name": "フジマユウシコ",
+   "types": [
+    "bug"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 56,
+    "atk": 60,
+    "def": 62,
+    "spd": 54
+   },
+   "evo": {
+    "to": "g212",
+    "level": 24
+   },
+   "stage": 1,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_07",
+    "bug_08",
+    "normal_08",
+    "normal_10",
+    "normal_09",
+    "ice_04",
+    "ice_02",
+    "fairy_01",
+    "fairy_06",
+    "rock_03",
+    "rock_01"
+   ],
+   "desc": "はなばたけに すむ。かたい からで みを まもる。",
+   "gacha": "N",
+   "gno": 211,
+   "sprite": {
+    "seed": 525682714,
+    "plan": "bug",
+    "size": 1,
+    "image": "img/gmon/211.webp?v=1",
+    "back": "img/gmon/211_b.webp?v=1",
+    "shiny": "img/gmon/211_s.webp?v=1",
+    "shinyBack": "img/gmon/211_sb.webp?v=1"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "g212",
+   "no": 497,
+   "name": "フジマユウシガ",
+   "types": [
+    "bug"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 88,
+    "atk": 90,
+    "def": 92,
+    "spd": 78
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_07",
+    "bug_08",
+    "normal_08",
+    "normal_10",
+    "normal_09",
+    "ice_04",
+    "ice_02",
+    "fairy_01",
+    "fairy_06",
+    "rock_03",
+    "rock_01",
+    "bug_05",
+    "bug_06",
+    "normal_05",
+    "normal_04",
+    "fairy_02"
+   ],
+   "desc": "じゅえきのでる木に すむ。なんども だっぴを くりかえす。",
+   "gacha": "SR",
+   "gno": 212,
+   "sprite": {
+    "seed": 525682714,
+    "plan": "bug",
+    "size": 2,
+    "image": "img/gmon/212.webp?v=1",
+    "back": "img/gmon/212_b.webp?v=1",
+    "shiny": "img/gmon/212_s.webp?v=1",
+    "shinyBack": "img/gmon/212_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g213",
+   "no": 498,
+   "name": "アサテツアルコ",
+   "types": [
+    "steel"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 52,
+    "atk": 52,
+    "def": 74,
+    "spd": 48
+   },
+   "evo": {
+    "to": "g214",
+    "level": 20
+   },
+   "stage": 1,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_03",
+    "normal_04",
+    "normal_10",
+    "psychic_01",
+    "psychic_02",
+    "rock_05",
+    "rock_03"
+   ],
+   "desc": "こうじょうに すむ。じしゃくに すいよせられる。",
+   "gacha": "N",
+   "gno": 213,
+   "sprite": {
+    "seed": 1096442424,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/213.webp?v=1",
+    "back": "img/gmon/213_b.webp?v=1",
+    "shiny": "img/gmon/213_s.webp?v=1",
+    "shinyBack": "img/gmon/213_sb.webp?v=1"
+   },
+   "expYield": 23
+  },
+  {
+   "id": "g214",
+   "no": 499,
+   "name": "アサテツアルガ",
+   "types": [
+    "steel"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 78,
+    "atk": 74,
+    "def": 111,
+    "spd": 75
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_07",
+    "normal_03",
+    "normal_04",
+    "normal_10",
+    "psychic_01",
+    "psychic_02",
+    "rock_05",
+    "rock_03",
+    "steel_05",
+    "steel_06",
+    "normal_09",
+    "normal_08",
+    "grass_01",
+    "grass_06",
+    "rock_07",
+    "rock_01",
+    "dark_08",
+    "dark_02"
+   ],
+   "desc": "ジャンクヤードに すむ。からだは はがねで できている。",
+   "gacha": "SR",
+   "gno": 214,
+   "sprite": {
+    "seed": 1096442424,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/214.webp?v=1",
+    "back": "img/gmon/214_b.webp?v=1",
+    "shiny": "img/gmon/214_s.webp?v=1",
+    "shinyBack": "img/gmon/214_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g215",
+   "no": 500,
+   "name": "コハクライタココ",
+   "types": [
+    "electric"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 40,
+    "atk": 57,
+    "def": 44,
+    "spd": 75
+   },
+   "evo": {
+    "to": "g216",
+    "level": 22
+   },
+   "stage": 1,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_07",
+    "electric_08",
+    "normal_09",
+    "normal_04",
+    "normal_10",
+    "fighting_03",
+    "fighting_08",
+    "ghost_07",
+    "ghost_02"
+   ],
+   "desc": "ネオン街に すむ。かみなりの よるは おおはしゃぎ。",
+   "gacha": "N",
+   "gno": 215,
+   "sprite": {
+    "seed": 1531879830,
+    "plan": "quad",
+    "size": 1,
+    "image": "img/gmon/215.webp?v=1",
+    "back": "img/gmon/215_b.webp?v=1",
+    "shiny": "img/gmon/215_s.webp?v=1",
+    "shinyBack": "img/gmon/215_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g216",
+   "no": 501,
+   "name": "コハクライタコガ",
+   "types": [
+    "electric"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 60,
+    "atk": 85,
+    "def": 67,
+    "spd": 112
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_07",
+    "electric_08",
+    "normal_09",
+    "normal_04",
+    "normal_10",
+    "fighting_03",
+    "fighting_08",
+    "ghost_07",
+    "ghost_02",
+    "electric_05",
+    "electric_06",
+    "normal_05"
+   ],
+   "desc": "かみなり雲の下に すむ。ふれると ピリッと しびれる。",
+   "gacha": "SR",
+   "gno": 216,
+   "sprite": {
+    "seed": 1531879830,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/216.webp?v=1",
+    "back": "img/gmon/216_b.webp?v=1",
+    "shiny": "img/gmon/216_s.webp?v=1",
+    "shinyBack": "img/gmon/216_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g217",
+   "no": 502,
+   "name": "シオンシオンスナトビコ",
+   "types": [
+    "ground"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 67,
+    "atk": 63,
+    "def": 67,
+    "spd": 44
+   },
+   "evo": {
+    "to": "g218",
+    "level": 23
+   },
+   "stage": 1,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_03",
+    "normal_04",
+    "normal_08",
+    "rock_07",
+    "rock_03"
+   ],
+   "desc": "こうやに すむ。ほねを だいじに もちあるく。",
+   "gacha": "N",
+   "gno": 217,
+   "sprite": {
+    "seed": 875938378,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/217.webp?v=1",
+    "back": "img/gmon/217_b.webp?v=1",
+    "shiny": "img/gmon/217_s.webp?v=1",
+    "shinyBack": "img/gmon/217_sb.webp?v=1"
+   },
+   "expYield": 24
+  },
+  {
+   "id": "g218",
+   "no": 503,
+   "name": "シオンシオンスナトビガ",
+   "types": [
+    "ground"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 99,
+    "atk": 99,
+    "def": 97,
+    "spd": 65
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_07",
+    "normal_03",
+    "normal_04",
+    "normal_08",
+    "rock_07",
+    "rock_03",
+    "ground_05",
+    "ground_06",
+    "normal_05",
+    "normal_06",
+    "fairy_03",
+    "fairy_01",
+    "grass_04",
+    "grass_05",
+    "poison_03",
+    "poison_04"
+   ],
+   "desc": "こうやに すむ。ほねを だいじに もちあるく。",
+   "gacha": "SR",
+   "gno": 218,
+   "sprite": {
+    "seed": 875938378,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/218.webp?v=1",
+    "back": "img/gmon/218_b.webp?v=1",
+    "shiny": "img/gmon/218_s.webp?v=1",
+    "shinyBack": "img/gmon/218_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g219",
+   "no": 504,
+   "name": "ミドリミドリカゲテンコ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 44,
+    "atk": 64,
+    "def": 62,
+    "spd": 66
+   },
+   "evo": {
+    "to": "g220",
+    "level": 26
+   },
+   "stage": 1,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_09",
+    "normal_10",
+    "normal_04",
+    "ground_07",
+    "ground_02"
+   ],
+   "desc": "きりの深い森に すむ。さわろうとすると すりぬける。",
+   "gacha": "N",
+   "gno": 219,
+   "sprite": {
+    "seed": 329844857,
+    "plan": "floaty",
+    "size": 1,
+    "image": "img/gmon/219.webp?v=1",
+    "back": "img/gmon/219_b.webp?v=1",
+    "shiny": "img/gmon/219_s.webp?v=1",
+    "shinyBack": "img/gmon/219_sb.webp?v=1"
+   },
+   "expYield": 24
+  },
+  {
+   "id": "g220",
+   "no": 505,
+   "name": "ミドリミドリカゲテンガ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 63,
+    "atk": 95,
+    "def": 98,
+    "spd": 99
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_07",
+    "ghost_08",
+    "normal_09",
+    "normal_10",
+    "normal_04",
+    "ground_07",
+    "ground_02",
+    "ghost_05",
+    "ghost_06",
+    "normal_06",
+    "normal_01",
+    "fire_03",
+    "fire_02"
+   ],
+   "desc": "よるの遺跡に すむ。うしろに たっていても きづかない。",
+   "gacha": "SR",
+   "gno": 220,
+   "sprite": {
+    "seed": 329844857,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/220.webp?v=1",
+    "back": "img/gmon/220_b.webp?v=1",
+    "shiny": "img/gmon/220_s.webp?v=1",
+    "shinyBack": "img/gmon/220_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g221",
+   "no": 506,
+   "name": "ルリルリマルマナコ",
+   "types": [
+    "normal"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 55,
+    "atk": 57,
+    "def": 50,
+    "spd": 58
+   },
+   "evo": {
+    "to": "g222",
+    "level": 26
+   },
+   "stage": 1,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "psychic_01",
+    "psychic_08",
+    "rock_02",
+    "rock_01"
+   ],
+   "desc": "ひろい野原に すむ。ひとなつっこく すぐに なつく。",
+   "gacha": "N",
+   "gno": 221,
+   "sprite": {
+    "seed": 1797395572,
+    "plan": "quad",
+    "size": 1,
+    "image": "img/gmon/221.webp?v=1",
+    "back": "img/gmon/221_b.webp?v=1",
+    "shiny": "img/gmon/221_s.webp?v=1",
+    "shinyBack": "img/gmon/221_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g222",
+   "no": 507,
+   "name": "ルリルリマルマナガ",
+   "types": [
+    "normal"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 79,
+    "atk": 89,
+    "def": 78,
+    "spd": 91
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "psychic_01",
+    "psychic_08",
+    "rock_02",
+    "rock_01",
+    "normal_06",
+    "normal_07",
+    "dark_02",
+    "dark_03",
+    "psychic_05"
+   ],
+   "desc": "まちはずれに すむ。ひとなつっこく すぐに なつく。",
+   "gacha": "SR",
+   "gno": 222,
+   "sprite": {
+    "seed": 1797395572,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/222.webp?v=1",
+    "back": "img/gmon/222_b.webp?v=1",
+    "shiny": "img/gmon/222_s.webp?v=1",
+    "shinyBack": "img/gmon/222_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g223",
+   "no": 508,
+   "name": "セキセキシモウシコ",
+   "types": [
+    "ice"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 49,
+    "atk": 60,
+    "def": 57,
+    "spd": 52
+   },
+   "evo": {
+    "to": "g224",
+    "level": 26
+   },
+   "stage": 1,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_01",
+    "normal_08",
+    "normal_09",
+    "water_03",
+    "water_01",
+    "poison_06",
+    "poison_07",
+    "grass_08",
+    "grass_04"
+   ],
+   "desc": "ゆきやまに すむ。いきを はくと あたりが こおりつく。",
+   "gacha": "N",
+   "gno": 223,
+   "sprite": {
+    "seed": 366758195,
+    "plan": "quad",
+    "size": 1,
+    "image": "img/gmon/223.webp?v=1",
+    "back": "img/gmon/223_b.webp?v=1",
+    "shiny": "img/gmon/223_s.webp?v=1",
+    "shinyBack": "img/gmon/223_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g224",
+   "no": 509,
+   "name": "セキセキシモウシガ",
+   "types": [
+    "ice"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 77,
+    "atk": 87,
+    "def": 89,
+    "spd": 79
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_07",
+    "ice_08",
+    "normal_01",
+    "normal_08",
+    "normal_09",
+    "water_03",
+    "water_01",
+    "poison_06",
+    "poison_07",
+    "grass_08",
+    "grass_04",
+    "ice_05",
+    "ice_06",
+    "normal_05",
+    "normal_03",
+    "normal_02",
+    "electric_02",
+    "electric_04",
+    "ghost_02",
+    "ghost_03"
+   ],
+   "desc": "ひょうがの裂け目に すむ。あたたかい ばしょが にがて。",
+   "gacha": "SR",
+   "gno": 224,
+   "sprite": {
+    "seed": 366758195,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/224.webp?v=1",
+    "back": "img/gmon/224_b.webp?v=1",
+    "shiny": "img/gmon/224_s.webp?v=1",
+    "shinyBack": "img/gmon/224_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g225",
+   "no": 510,
+   "name": "スミスミユメアルコ",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 52,
+    "atk": 61,
+    "def": 51,
+    "spd": 60
+   },
+   "evo": {
+    "to": "g226",
+    "level": 23
+   },
+   "stage": 1,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_02",
+    "normal_09",
+    "normal_04",
+    "fairy_06",
+    "fairy_03"
+   ],
+   "desc": "ふるい図書館に すむ。めを とじて めいそうを する。",
+   "gacha": "N",
+   "gno": 225,
+   "sprite": {
+    "seed": 337541658,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/225.webp?v=1",
+    "back": "img/gmon/225_b.webp?v=1",
+    "shiny": "img/gmon/225_s.webp?v=1",
+    "shinyBack": "img/gmon/225_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g226",
+   "no": 511,
+   "name": "スミスミユメアルガ",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 81,
+    "atk": 92,
+    "def": 73,
+    "spd": 89
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_07",
+    "psychic_08",
+    "normal_02",
+    "normal_09",
+    "normal_04",
+    "fairy_06",
+    "fairy_03",
+    "psychic_05",
+    "psychic_06",
+    "normal_10",
+    "normal_01",
+    "grass_06",
+    "grass_04"
+   ],
+   "desc": "しずかな神社に すむ。ひとの ゆめに はいりこむ。",
+   "gacha": "SR",
+   "gno": 226,
+   "sprite": {
+    "seed": 337541658,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/226.webp?v=1",
+    "back": "img/gmon/226_b.webp?v=1",
+    "shiny": "img/gmon/226_s.webp?v=1",
+    "shinyBack": "img/gmon/226_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g227",
+   "no": 512,
+   "name": "アカアカヨルタココ",
+   "types": [
+    "dark"
+   ],
+   "rarity": 1,
+   "legendary": false,
+   "base": {
+    "hp": 50,
+    "atk": 54,
+    "def": 47,
+    "spd": 65
+   },
+   "evo": {
+    "to": "g228",
+    "level": 19
+   },
+   "stage": 1,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_04",
+    "normal_03",
+    "normal_01",
+    "steel_03",
+    "steel_01",
+    "grass_09",
+    "grass_01",
+    "water_05",
+    "water_02"
+   ],
+   "desc": "うらろじに すむ。くらやみで めが ひかる。",
+   "gacha": "N",
+   "gno": 227,
+   "sprite": {
+    "seed": 1699711956,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/227.webp?v=1",
+    "back": "img/gmon/227_b.webp?v=1",
+    "shiny": "img/gmon/227_s.webp?v=1",
+    "shinyBack": "img/gmon/227_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g228",
+   "no": 513,
+   "name": "アカアカヨルタコガ",
+   "types": [
+    "dark"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 71,
+    "atk": 81,
+    "def": 68,
+    "spd": 96
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_07",
+    "dark_08",
+    "normal_04",
+    "normal_03",
+    "normal_01",
+    "steel_03",
+    "steel_01",
+    "grass_09",
+    "grass_01",
+    "water_05",
+    "water_02",
+    "dark_05",
+    "dark_06",
+    "normal_09",
+    "normal_10",
+    "normal_02",
+    "steel_02",
+    "ice_08",
+    "ice_01"
+   ],
+   "desc": "すてられた倉庫に すむ。ずるがしこく わなを しかける。",
+   "gacha": "SR",
+   "gno": 228,
+   "sprite": {
+    "seed": 1699711956,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/228.webp?v=1",
+    "back": "img/gmon/228_b.webp?v=1",
+    "shiny": "img/gmon/228_s.webp?v=1",
+    "shinyBack": "img/gmon/228_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g229",
+   "no": 514,
+   "name": "アオアオミナトビコ",
+   "types": [
+    "water"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 62,
+    "atk": 56,
+    "def": 74,
+    "spd": 53
+   },
+   "evo": {
+    "to": "g230",
+    "level": 22
+   },
+   "stage": 1,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_03",
+    "normal_01",
+    "normal_08",
+    "ground_01",
+    "ground_04",
+    "rock_02",
+    "rock_05",
+    "dragon_07",
+    "dragon_02"
+   ],
+   "desc": "みずうみに すむ。ひとばんで みずうみを ひとまわり およぐ。",
+   "gacha": "N",
+   "gno": 229,
+   "sprite": {
+    "seed": 582062851,
+    "plan": "fish",
+    "size": 1,
+    "image": "img/gmon/229.webp?v=1",
+    "back": "img/gmon/229_b.webp?v=1",
+    "shiny": "img/gmon/229_s.webp?v=1",
+    "shinyBack": "img/gmon/229_sb.webp?v=1"
+   },
+   "expYield": 24
+  },
+  {
+   "id": "g230",
+   "no": 515,
+   "name": "アオアオミナトビガ",
+   "types": [
+    "water"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 91,
+    "atk": 86,
+    "def": 113,
+    "spd": 84
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_05",
+    "water_07",
+    "water_08",
+    "normal_03",
+    "normal_01",
+    "normal_08",
+    "ground_01",
+    "ground_04",
+    "rock_02",
+    "rock_05",
+    "dragon_07",
+    "dragon_02",
+    "water_04",
+    "water_06",
+    "normal_05",
+    "fighting_06",
+    "fighting_02",
+    "electric_05",
+    "electric_08",
+    "ground_05"
+   ],
+   "desc": "いずみの底に すむ。ひとばんで みずうみを ひとまわり およぐ。",
+   "gacha": "SR",
+   "gno": 230,
+   "sprite": {
+    "seed": 582062851,
+    "plan": "fish",
+    "size": 2,
+    "image": "img/gmon/230.webp?v=1",
+    "back": "img/gmon/230_b.webp?v=1",
+    "shiny": "img/gmon/230_s.webp?v=1",
+    "shinyBack": "img/gmon/230_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g231",
+   "no": 516,
+   "name": "シロシロドクテンコ",
+   "types": [
+    "poison"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 54,
+    "atk": 56,
+    "def": 54,
+    "spd": 52
+   },
+   "evo": {
+    "to": "g232",
+    "level": 24
+   },
+   "stage": 1,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_06",
+    "poison_07",
+    "normal_08",
+    "normal_04",
+    "normal_10",
+    "fire_01",
+    "fire_08",
+    "water_05",
+    "water_01"
+   ],
+   "desc": "どくの湿地に すむ。ふれた くさが たちまち かれる。",
+   "gacha": "N",
+   "gno": 231,
+   "sprite": {
+    "seed": 868069861,
+    "plan": "blob",
+    "size": 1,
+    "image": "img/gmon/231.webp?v=1",
+    "back": "img/gmon/231_b.webp?v=1",
+    "shiny": "img/gmon/231_s.webp?v=1",
+    "shinyBack": "img/gmon/231_sb.webp?v=1"
+   },
+   "expYield": 22
+  },
+  {
+   "id": "g232",
+   "no": 517,
+   "name": "シロシロドクテンガ",
+   "types": [
+    "poison"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 78,
+    "atk": 85,
+    "def": 85,
+    "spd": 79
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_06",
+    "poison_07",
+    "normal_08",
+    "normal_04",
+    "normal_10",
+    "fire_01",
+    "fire_08",
+    "water_05",
+    "water_01",
+    "poison_04",
+    "poison_05",
+    "normal_03",
+    "normal_06",
+    "psychic_01",
+    "psychic_05",
+    "electric_01",
+    "electric_07",
+    "water_04",
+    "water_07"
+   ],
+   "desc": "どくの湿地に すむ。ふれた くさが たちまち かれる。",
+   "gacha": "SR",
+   "gno": 232,
+   "sprite": {
+    "seed": 868069861,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/232.webp?v=1",
+    "back": "img/gmon/232_b.webp?v=1",
+    "shiny": "img/gmon/232_s.webp?v=1",
+    "shinyBack": "img/gmon/232_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g233",
+   "no": 518,
+   "name": "クロクロガンマナコ",
+   "types": [
+    "rock"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 67,
+    "atk": 58,
+    "def": 78,
+    "spd": 38
+   },
+   "evo": {
+    "to": "g234",
+    "level": 27
+   },
+   "stage": 1,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_02",
+    "normal_05",
+    "normal_09",
+    "steel_02",
+    "steel_03",
+    "electric_07",
+    "electric_03"
+   ],
+   "desc": "どうくつに すむ。なんぜんねんも ねむっていた。",
+   "gacha": "N",
+   "gno": 233,
+   "sprite": {
+    "seed": 1258900896,
+    "plan": "biped",
+    "size": 1,
+    "image": "img/gmon/233.webp?v=1",
+    "back": "img/gmon/233_b.webp?v=1",
+    "shiny": "img/gmon/233_s.webp?v=1",
+    "shinyBack": "img/gmon/233_sb.webp?v=1"
+   },
+   "expYield": 24
+  },
+  {
+   "id": "g234",
+   "no": 519,
+   "name": "クロクロガンマナガ",
+   "types": [
+    "rock"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 106,
+    "atk": 92,
+    "def": 111,
+    "spd": 55
+   },
+   "evo": null,
+   "stage": 2,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_05",
+    "rock_07",
+    "normal_02",
+    "normal_05",
+    "normal_09",
+    "steel_02",
+    "steel_03",
+    "electric_07",
+    "electric_03",
+    "rock_04",
+    "rock_06",
+    "normal_08",
+    "normal_01",
+    "poison_06",
+    "poison_02"
+   ],
+   "desc": "いわやまに すむ。いわを たべて おおきくなる。",
+   "gacha": "SR",
+   "gno": 234,
+   "sprite": {
+    "seed": 1258900896,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/234.webp?v=1",
+    "back": "img/gmon/234_b.webp?v=1",
+    "shiny": "img/gmon/234_s.webp?v=1",
+    "shinyBack": "img/gmon/234_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g235",
+   "no": 520,
+   "name": "マユネムン",
+   "types": [
+    "bug"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 75,
+    "atk": 107,
+    "def": 95,
+    "spd": 78
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_05",
+    "bug_06",
+    "bug_07",
+    "bug_08",
+    "normal_05",
+    "normal_02",
+    "normal_04",
+    "fairy_01",
+    "fairy_03",
+    "water_08",
+    "water_03",
+    "psychic_01",
+    "psychic_05"
+   ],
+   "desc": "くさむらに すむ。じゅえきを もとめて あつまる。",
+   "gacha": "SR",
+   "gno": 235,
+   "sprite": {
+    "seed": 785428581,
+    "plan": "bug",
+    "size": 2,
+    "image": "img/gmon/235.webp?v=1",
+    "back": "img/gmon/235_b.webp?v=1",
+    "shiny": "img/gmon/235_s.webp?v=1",
+    "shinyBack": "img/gmon/235_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g236",
+   "no": 521,
+   "name": "マルウパン",
+   "types": [
+    "normal"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 92,
+    "atk": 82,
+    "def": 85,
+    "spd": 85
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_06",
+    "normal_07",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "bug_02",
+    "bug_07"
+   ],
+   "desc": "ひろい野原に すむ。ひとなつっこく すぐに なつく。",
+   "gacha": "R",
+   "gno": 236,
+   "sprite": {
+    "seed": 774074622,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/236.webp?v=1",
+    "back": "img/gmon/236_b.webp?v=1",
+    "shiny": "img/gmon/236_s.webp?v=1",
+    "shinyBack": "img/gmon/236_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g237",
+   "no": 522,
+   "name": "ドクセンン",
+   "types": [
+    "poison"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 91,
+    "atk": 89,
+    "def": 93,
+    "spd": 87
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_04",
+    "poison_05",
+    "poison_06",
+    "poison_07",
+    "normal_04",
+    "normal_05",
+    "normal_08",
+    "bug_08",
+    "bug_07",
+    "fairy_03",
+    "fairy_06"
+   ],
+   "desc": "どくの湿地に すむ。どくガスで みを まもる。",
+   "gacha": "SR",
+   "gno": 237,
+   "sprite": {
+    "seed": 1326516527,
+    "plan": "serpent",
+    "size": 2,
+    "image": "img/gmon/237.webp?v=1",
+    "back": "img/gmon/237_b.webp?v=1",
+    "shiny": "img/gmon/237_s.webp?v=1",
+    "shinyBack": "img/gmon/237_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g238",
+   "no": 523,
+   "name": "リュウパフン",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 89,
+    "atk": 80,
+    "def": 68,
+    "spd": 72
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_04",
+    "dragon_05",
+    "dragon_06",
+    "dragon_07",
+    "normal_10",
+    "normal_02",
+    "normal_04",
+    "ghost_04",
+    "ghost_03",
+    "rock_04",
+    "rock_03"
+   ],
+   "desc": "けわしい峡谷に すむ。しんわに うたわれる りゅうの すえ。",
+   "gacha": "R",
+   "gno": 238,
+   "sprite": {
+    "seed": 1880187605,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/238.webp?v=1",
+    "back": "img/gmon/238_b.webp?v=1",
+    "shiny": "img/gmon/238_s.webp?v=1",
+    "shinyBack": "img/gmon/238_sb.webp?v=1"
+   },
+   "expYield": 31
+  },
+  {
+   "id": "g239",
+   "no": 524,
+   "name": "ライトビン",
+   "types": [
+    "electric"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 52,
+    "atk": 87,
+    "def": 75,
+    "spd": 87
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_05",
+    "electric_06",
+    "electric_07",
+    "electric_08",
+    "normal_08",
+    "normal_03",
+    "normal_02",
+    "dark_01",
+    "dark_04",
+    "psychic_02",
+    "psychic_07",
+    "poison_07",
+    "poison_01"
+   ],
+   "desc": "はつでんしょに すむ。ほおぶくろに でんきを ためる。",
+   "gacha": "R",
+   "gno": 239,
+   "sprite": {
+    "seed": 493940575,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/239.webp?v=1",
+    "back": "img/gmon/239_b.webp?v=1",
+    "shiny": "img/gmon/239_s.webp?v=1",
+    "shinyBack": "img/gmon/239_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g240",
+   "no": 525,
+   "name": "ユメカメン",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 67,
+    "atk": 103,
+    "def": 68,
+    "spd": 70
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_05",
+    "psychic_06",
+    "psychic_07",
+    "psychic_08",
+    "normal_09",
+    "normal_02",
+    "normal_05",
+    "grass_08",
+    "grass_04",
+    "dark_08",
+    "dark_04"
+   ],
+   "desc": "ふるい図書館に すむ。めを とじて めいそうを する。",
+   "gacha": "R",
+   "gno": 240,
+   "sprite": {
+    "seed": 1791046082,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/240.webp?v=1",
+    "back": "img/gmon/240_b.webp?v=1",
+    "shiny": "img/gmon/240_s.webp?v=1",
+    "shinyBack": "img/gmon/240_sb.webp?v=1"
+   },
+   "expYield": 31
+  },
+  {
+   "id": "g241",
+   "no": 526,
+   "name": "ユイエビン",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 99,
+    "atk": 84,
+    "def": 75,
+    "spd": 96
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_04",
+    "fairy_05",
+    "fairy_06",
+    "fairy_07",
+    "normal_10",
+    "normal_03",
+    "normal_04",
+    "dragon_02",
+    "dragon_07",
+    "psychic_01",
+    "psychic_03"
+   ],
+   "desc": "ようせいの泉に すむ。みたものを しあわせに する。",
+   "gacha": "SR",
+   "gno": 241,
+   "sprite": {
+    "seed": 1583360483,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/241.webp?v=1",
+    "back": "img/gmon/241_b.webp?v=1",
+    "shiny": "img/gmon/241_s.webp?v=1",
+    "shinyBack": "img/gmon/241_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g242",
+   "no": 527,
+   "name": "ゴウミミン",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 76,
+    "atk": 130,
+    "def": 69,
+    "spd": 96
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_05",
+    "fighting_06",
+    "fighting_07",
+    "fighting_08",
+    "normal_02",
+    "normal_05",
+    "normal_06",
+    "flying_02",
+    "flying_03",
+    "fire_04",
+    "fire_06",
+    "dragon_05",
+    "dragon_03"
+   ],
+   "desc": "やまの道場に すむ。まいにち 1000かい せいけんづきを する。",
+   "gacha": "SR",
+   "gno": 242,
+   "sprite": {
+    "seed": 1456600794,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/242.webp?v=1",
+    "back": "img/gmon/242_b.webp?v=1",
+    "shiny": "img/gmon/242_s.webp?v=1",
+    "shinyBack": "img/gmon/242_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g243",
+   "no": 528,
+   "name": "カゲバクン",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 83,
+    "atk": 97,
+    "def": 91,
+    "spd": 89
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_05",
+    "ghost_06",
+    "ghost_07",
+    "ghost_08",
+    "normal_03",
+    "normal_02",
+    "normal_10",
+    "ice_05",
+    "ice_08",
+    "psychic_08",
+    "psychic_03"
+   ],
+   "desc": "きりの深い森に すむ。よるに なると すがたを あらわす。",
+   "gacha": "SR",
+   "gno": 243,
+   "sprite": {
+    "seed": 1207227,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/243.webp?v=1",
+    "back": "img/gmon/243_b.webp?v=1",
+    "shiny": "img/gmon/243_s.webp?v=1",
+    "shinyBack": "img/gmon/243_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g244",
+   "no": 529,
+   "name": "ミナケロン",
+   "types": [
+    "water"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 96,
+    "atk": 77,
+    "def": 78,
+    "spd": 64
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_04",
+    "water_05",
+    "water_06",
+    "water_07",
+    "water_08",
+    "normal_02",
+    "normal_03",
+    "normal_01",
+    "psychic_08",
+    "psychic_02",
+    "ghost_08",
+    "ghost_02",
+    "dragon_07",
+    "dragon_01"
+   ],
+   "desc": "いずみの底に すむ。くちから すいてきを とばして えものを とる。",
+   "gacha": "R",
+   "gno": 244,
+   "sprite": {
+    "seed": 1288389568,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/244.webp?v=1",
+    "back": "img/gmon/244_b.webp?v=1",
+    "shiny": "img/gmon/244_s.webp?v=1",
+    "shinyBack": "img/gmon/244_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g245",
+   "no": 530,
+   "name": "カザクワン",
+   "types": [
+    "flying"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 70,
+    "atk": 72,
+    "def": 77,
+    "spd": 100
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_05",
+    "flying_06",
+    "flying_07",
+    "normal_08",
+    "normal_10",
+    "normal_03",
+    "dragon_02",
+    "dragon_05"
+   ],
+   "desc": "ふうしゃの丘に すむ。はねの おとが ここちよい。",
+   "gacha": "R",
+   "gno": 245,
+   "sprite": {
+    "seed": 752381449,
+    "plan": "bird",
+    "size": 2,
+    "image": "img/gmon/245.webp?v=1",
+    "back": "img/gmon/245_b.webp?v=1",
+    "shiny": "img/gmon/245_s.webp?v=1",
+    "shinyBack": "img/gmon/245_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g246",
+   "no": 531,
+   "name": "テツヤギン",
+   "types": [
+    "steel"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 77,
+    "atk": 106,
+    "def": 130,
+    "spd": 58
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_05",
+    "steel_06",
+    "steel_07",
+    "normal_09",
+    "normal_08",
+    "normal_01",
+    "fighting_04",
+    "fighting_03"
+   ],
+   "desc": "ふるい線路に すむ。からだは はがねで できている。",
+   "gacha": "SR",
+   "gno": 246,
+   "sprite": {
+    "seed": 1236765168,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/246.webp?v=1",
+    "back": "img/gmon/246_b.webp?v=1",
+    "shiny": "img/gmon/246_s.webp?v=1",
+    "shinyBack": "img/gmon/246_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g247",
+   "no": 532,
+   "name": "シモイカン",
+   "types": [
+    "ice"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 84,
+    "atk": 114,
+    "def": 96,
+    "spd": 76
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_05",
+    "ice_06",
+    "ice_07",
+    "ice_08",
+    "normal_03",
+    "normal_01",
+    "normal_04",
+    "ground_07",
+    "ground_01"
+   ],
+   "desc": "ゆきやまに すむ。いきを はくと あたりが こおりつく。",
+   "gacha": "SR",
+   "gno": 247,
+   "sprite": {
+    "seed": 2041130162,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/247.webp?v=1",
+    "back": "img/gmon/247_b.webp?v=1",
+    "shiny": "img/gmon/247_s.webp?v=1",
+    "shinyBack": "img/gmon/247_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g248",
+   "no": 533,
+   "name": "ガンカワン",
+   "types": [
+    "rock"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 105,
+    "atk": 82,
+    "def": 124,
+    "spd": 69
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_04",
+    "rock_05",
+    "rock_06",
+    "rock_07",
+    "normal_04",
+    "normal_05",
+    "normal_06",
+    "flying_07",
+    "flying_05",
+    "psychic_07",
+    "psychic_03"
+   ],
+   "desc": "がけに すむ。からだは とても おもい。",
+   "gacha": "SR",
+   "gno": 248,
+   "sprite": {
+    "seed": 1816024018,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/248.webp?v=1",
+    "back": "img/gmon/248_b.webp?v=1",
+    "shiny": "img/gmon/248_s.webp?v=1",
+    "shinyBack": "img/gmon/248_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g249",
+   "no": 534,
+   "name": "カエウォムン",
+   "types": [
+    "fire"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 73,
+    "atk": 108,
+    "def": 59,
+    "spd": 93
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_05",
+    "fire_06",
+    "fire_07",
+    "fire_08",
+    "fire_09",
+    "normal_10",
+    "normal_04",
+    "normal_03",
+    "bug_05",
+    "bug_02"
+   ],
+   "desc": "あたたかい岩場に すむ。たいおんは 400ど いじょう。",
+   "gacha": "R",
+   "gno": 249,
+   "sprite": {
+    "seed": 1166649004,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/249.webp?v=1",
+    "back": "img/gmon/249_b.webp?v=1",
+    "shiny": "img/gmon/249_s.webp?v=1",
+    "shinyBack": "img/gmon/249_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g250",
+   "no": 535,
+   "name": "スナテンン",
+   "types": [
+    "ground"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 95,
+    "atk": 95,
+    "def": 100,
+    "spd": 59
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_05",
+    "ground_06",
+    "ground_07",
+    "normal_03",
+    "normal_01",
+    "normal_10",
+    "rock_01",
+    "rock_02"
+   ],
+   "desc": "あなぐらに すむ。じしんを よちできる という。",
+   "gacha": "R",
+   "gno": 250,
+   "sprite": {
+    "seed": 1390592971,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/250.webp?v=1",
+    "back": "img/gmon/250_b.webp?v=1",
+    "shiny": "img/gmon/250_s.webp?v=1",
+    "shinyBack": "img/gmon/250_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g251",
+   "no": 536,
+   "name": "ヨルカブン",
+   "types": [
+    "dark"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 82,
+    "atk": 79,
+    "def": 72,
+    "spd": 75
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_05",
+    "dark_06",
+    "dark_07",
+    "dark_08",
+    "normal_08",
+    "normal_06",
+    "normal_03",
+    "grass_06",
+    "grass_04",
+    "psychic_08",
+    "psychic_04",
+    "dragon_05",
+    "dragon_07"
+   ],
+   "desc": "すてられた倉庫に すむ。くらやみで めが ひかる。",
+   "gacha": "R",
+   "gno": 251,
+   "sprite": {
+    "seed": 1249593948,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/251.webp?v=1",
+    "back": "img/gmon/251_b.webp?v=1",
+    "shiny": "img/gmon/251_s.webp?v=1",
+    "shinyBack": "img/gmon/251_sb.webp?v=1"
+   },
+   "expYield": 31
+  },
+  {
+   "id": "g252",
+   "no": 537,
+   "name": "ハナリンン",
+   "types": [
+    "grass"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 84,
+    "atk": 77,
+    "def": 95,
+    "spd": 67
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_06",
+    "grass_07",
+    "grass_08",
+    "grass_09",
+    "normal_04",
+    "normal_09",
+    "normal_03",
+    "dark_08",
+    "dark_05",
+    "electric_02",
+    "electric_08",
+    "rock_04",
+    "rock_07"
+   ],
+   "desc": "ふかい森に すむ。ねむると からだから あまい においが する。",
+   "gacha": "R",
+   "gno": 252,
+   "sprite": {
+    "seed": 565170358,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/252.webp?v=1",
+    "back": "img/gmon/252_b.webp?v=1",
+    "shiny": "img/gmon/252_s.webp?v=1",
+    "shinyBack": "img/gmon/252_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g253",
+   "no": 538,
+   "name": "マユカピン",
+   "types": [
+    "bug"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 85,
+    "atk": 84,
+    "def": 68,
+    "spd": 85
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_05",
+    "bug_06",
+    "bug_07",
+    "bug_08",
+    "normal_04",
+    "normal_03",
+    "normal_05",
+    "fairy_02",
+    "fairy_04",
+    "poison_06",
+    "poison_04"
+   ],
+   "desc": "じゅえきのでる木に すむ。かたい からで みを まもる。",
+   "gacha": "R",
+   "gno": 253,
+   "sprite": {
+    "seed": 2110938416,
+    "plan": "bug",
+    "size": 2,
+    "image": "img/gmon/253.webp?v=1",
+    "back": "img/gmon/253_b.webp?v=1",
+    "shiny": "img/gmon/253_s.webp?v=1",
+    "shinyBack": "img/gmon/253_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g254",
+   "no": 539,
+   "name": "マルピカン",
+   "types": [
+    "normal"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 102,
+    "atk": 65,
+    "def": 80,
+    "spd": 81
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_06",
+    "normal_07",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "flying_05",
+    "flying_03"
+   ],
+   "desc": "ひろい野原に すむ。ひとなつっこく すぐに なつく。",
+   "gacha": "R",
+   "gno": 254,
+   "sprite": {
+    "seed": 664441016,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/254.webp?v=1",
+    "back": "img/gmon/254_b.webp?v=1",
+    "shiny": "img/gmon/254_s.webp?v=1",
+    "shinyBack": "img/gmon/254_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g255",
+   "no": 540,
+   "name": "ドクハシン",
+   "types": [
+    "poison"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 115,
+    "atk": 99,
+    "def": 87,
+    "spd": 77
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_04",
+    "poison_05",
+    "poison_06",
+    "poison_07",
+    "normal_09",
+    "normal_04",
+    "normal_10",
+    "psychic_03",
+    "psychic_01",
+    "flying_05",
+    "flying_02"
+   ],
+   "desc": "どくの湿地に すむ。ふれた くさが たちまち かれる。",
+   "gacha": "SR",
+   "gno": 255,
+   "sprite": {
+    "seed": 1716734409,
+    "plan": "serpent",
+    "size": 2,
+    "image": "img/gmon/255.webp?v=1",
+    "back": "img/gmon/255_b.webp?v=1",
+    "shiny": "img/gmon/255_s.webp?v=1",
+    "shinyBack": "img/gmon/255_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g256",
+   "no": 541,
+   "name": "リュウヤモン",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 79,
+    "atk": 85,
+    "def": 64,
+    "spd": 74
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_04",
+    "dragon_05",
+    "dragon_06",
+    "dragon_07",
+    "normal_10",
+    "normal_06",
+    "normal_08",
+    "poison_06",
+    "poison_04",
+    "fighting_02",
+    "fighting_04"
+   ],
+   "desc": "いにしえの遺跡に すむ。くもを つきやぶって とぶ。",
+   "gacha": "R",
+   "gno": 256,
+   "sprite": {
+    "seed": 702606874,
+    "plan": "serpent",
+    "size": 2,
+    "image": "img/gmon/256.webp?v=1",
+    "back": "img/gmon/256_b.webp?v=1",
+    "shiny": "img/gmon/256_s.webp?v=1",
+    "shinyBack": "img/gmon/256_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g257",
+   "no": 542,
+   "name": "ライナウン",
+   "types": [
+    "electric"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 80,
+    "atk": 92,
+    "def": 70,
+    "spd": 89
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_05",
+    "electric_06",
+    "electric_07",
+    "electric_08",
+    "normal_01",
+    "normal_03",
+    "normal_05",
+    "flying_05",
+    "flying_07",
+    "grass_01",
+    "grass_08"
+   ],
+   "desc": "はつでんしょに すむ。でんぱで なかまと はなしを する。",
+   "gacha": "R",
+   "gno": 257,
+   "sprite": {
+    "seed": 1544757939,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/257.webp?v=1",
+    "back": "img/gmon/257_b.webp?v=1",
+    "shiny": "img/gmon/257_s.webp?v=1",
+    "shinyBack": "img/gmon/257_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g258",
+   "no": 543,
+   "name": "ユメツチン",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 75,
+    "atk": 106,
+    "def": 85,
+    "spd": 103
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_05",
+    "psychic_06",
+    "psychic_07",
+    "psychic_08",
+    "normal_08",
+    "normal_04",
+    "normal_03",
+    "rock_04",
+    "rock_05",
+    "steel_02",
+    "steel_05"
+   ],
+   "desc": "ふるい図書館に すむ。すこし さきの みらいが みえる。",
+   "gacha": "SR",
+   "gno": 258,
+   "sprite": {
+    "seed": 18533032,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/258.webp?v=1",
+    "back": "img/gmon/258_b.webp?v=1",
+    "shiny": "img/gmon/258_s.webp?v=1",
+    "shinyBack": "img/gmon/258_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g259",
+   "no": 544,
+   "name": "ユイモモン",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 96,
+    "atk": 72,
+    "def": 86,
+    "spd": 85
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_04",
+    "fairy_05",
+    "fairy_06",
+    "fairy_07",
+    "normal_02",
+    "normal_08",
+    "normal_01",
+    "ghost_05",
+    "ghost_04",
+    "dark_08",
+    "dark_02"
+   ],
+   "desc": "ようせいの泉に すむ。みたものを しあわせに する。",
+   "gacha": "R",
+   "gno": 259,
+   "sprite": {
+    "seed": 558843529,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/259.webp?v=1",
+    "back": "img/gmon/259_b.webp?v=1",
+    "shiny": "img/gmon/259_s.webp?v=1",
+    "shinyBack": "img/gmon/259_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g260",
+   "no": 545,
+   "name": "ゴウクモン",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 79,
+    "atk": 101,
+    "def": 85,
+    "spd": 67
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_05",
+    "fighting_06",
+    "fighting_07",
+    "fighting_08",
+    "normal_03",
+    "normal_01",
+    "normal_02",
+    "steel_01",
+    "steel_02"
+   ],
+   "desc": "ふるい修行場に すむ。まいにち 1000かい せいけんづきを する。",
+   "gacha": "R",
+   "gno": 260,
+   "sprite": {
+    "seed": 829834820,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/260.webp?v=1",
+    "back": "img/gmon/260_b.webp?v=1",
+    "shiny": "img/gmon/260_s.webp?v=1",
+    "shinyBack": "img/gmon/260_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g261",
+   "no": 546,
+   "name": "カゲマナン",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 74,
+    "atk": 104,
+    "def": 94,
+    "spd": 87
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_05",
+    "ghost_06",
+    "ghost_07",
+    "ghost_08",
+    "normal_08",
+    "normal_01",
+    "normal_04",
+    "fighting_08",
+    "fighting_04",
+    "water_02",
+    "water_04"
+   ],
+   "desc": "きりの深い森に すむ。うしろに たっていても きづかない。",
+   "gacha": "SR",
+   "gno": 261,
+   "sprite": {
+    "seed": 1282680965,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/261.webp?v=1",
+    "back": "img/gmon/261_b.webp?v=1",
+    "shiny": "img/gmon/261_s.webp?v=1",
+    "shinyBack": "img/gmon/261_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g262",
+   "no": 547,
+   "name": "ミナカズン",
+   "types": [
+    "water"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 101,
+    "atk": 69,
+    "def": 93,
+    "spd": 72
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_04",
+    "water_05",
+    "water_06",
+    "water_07",
+    "water_08",
+    "normal_02",
+    "normal_10",
+    "normal_06",
+    "rock_01",
+    "rock_03",
+    "fighting_01",
+    "fighting_02"
+   ],
+   "desc": "きよらかな川に すむ。みずを はじく つやつやの ひふ。",
+   "gacha": "R",
+   "gno": 262,
+   "sprite": {
+    "seed": 614765763,
+    "plan": "fish",
+    "size": 2,
+    "image": "img/gmon/262.webp?v=1",
+    "back": "img/gmon/262_b.webp?v=1",
+    "shiny": "img/gmon/262_s.webp?v=1",
+    "shinyBack": "img/gmon/262_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g263",
+   "no": 548,
+   "name": "カザハリン",
+   "types": [
+    "flying"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 74,
+    "atk": 83,
+    "def": 70,
+    "spd": 95
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_05",
+    "flying_06",
+    "flying_07",
+    "normal_10",
+    "normal_02",
+    "normal_03",
+    "rock_02",
+    "rock_03",
+    "poison_01",
+    "poison_02"
+   ],
+   "desc": "たかい空に すむ。はねの おとが ここちよい。",
+   "gacha": "R",
+   "gno": 263,
+   "sprite": {
+    "seed": 855197092,
+    "plan": "bird",
+    "size": 2,
+    "image": "img/gmon/263.webp?v=1",
+    "back": "img/gmon/263_b.webp?v=1",
+    "shiny": "img/gmon/263_s.webp?v=1",
+    "shinyBack": "img/gmon/263_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g264",
+   "no": 549,
+   "name": "テツマンン",
+   "types": [
+    "steel"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 82,
+    "atk": 80,
+    "def": 101,
+    "spd": 65
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_05",
+    "steel_06",
+    "steel_07",
+    "normal_09",
+    "normal_10",
+    "normal_05",
+    "bug_02",
+    "bug_07",
+    "ground_05",
+    "ground_07",
+    "water_03",
+    "water_08"
+   ],
+   "desc": "ジャンクヤードに すむ。じしゃくに すいよせられる。",
+   "gacha": "R",
+   "gno": 264,
+   "sprite": {
+    "seed": 1888588791,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/264.webp?v=1",
+    "back": "img/gmon/264_b.webp?v=1",
+    "shiny": "img/gmon/264_s.webp?v=1",
+    "shinyBack": "img/gmon/264_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g265",
+   "no": 550,
+   "name": "シモユキン",
+   "types": [
+    "ice"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 80,
+    "atk": 94,
+    "def": 111,
+    "spd": 77
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_05",
+    "ice_06",
+    "ice_07",
+    "ice_08",
+    "normal_02",
+    "normal_03",
+    "normal_01",
+    "poison_07",
+    "poison_01",
+    "rock_02",
+    "rock_05",
+    "water_03",
+    "water_07"
+   ],
+   "desc": "こおった湖に すむ。からだの けっしょうは とけない。",
+   "gacha": "SR",
+   "gno": 265,
+   "sprite": {
+    "seed": 42121478,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/265.webp?v=1",
+    "back": "img/gmon/265_b.webp?v=1",
+    "shiny": "img/gmon/265_s.webp?v=1",
+    "shinyBack": "img/gmon/265_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g266",
+   "no": 551,
+   "name": "ガンヤスン",
+   "types": [
+    "rock"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 100,
+    "atk": 93,
+    "def": 114,
+    "spd": 71
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_04",
+    "rock_05",
+    "rock_06",
+    "rock_07",
+    "normal_06",
+    "normal_01",
+    "normal_04",
+    "psychic_04",
+    "psychic_07",
+    "bug_07",
+    "bug_08"
+   ],
+   "desc": "いわやまに すむ。いわを たべて おおきくなる。",
+   "gacha": "SR",
+   "gno": 266,
+   "sprite": {
+    "seed": 969270800,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/266.webp?v=1",
+    "back": "img/gmon/266_b.webp?v=1",
+    "shiny": "img/gmon/266_s.webp?v=1",
+    "shinyBack": "img/gmon/266_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g267",
+   "no": 552,
+   "name": "カエトゲン",
+   "types": [
+    "fire"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 87,
+    "atk": 94,
+    "def": 82,
+    "spd": 107
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_05",
+    "fire_06",
+    "fire_07",
+    "fire_08",
+    "fire_09",
+    "normal_05",
+    "normal_10",
+    "normal_02",
+    "dark_07",
+    "dark_03",
+    "dragon_05",
+    "dragon_04"
+   ],
+   "desc": "さばくの奥に すむ。ひばなを ちらして なわばりを しめす。",
+   "gacha": "SR",
+   "gno": 267,
+   "sprite": {
+    "seed": 1006371488,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/267.webp?v=1",
+    "back": "img/gmon/267_b.webp?v=1",
+    "shiny": "img/gmon/267_s.webp?v=1",
+    "shinyBack": "img/gmon/267_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g268",
+   "no": 553,
+   "name": "スナサイン",
+   "types": [
+    "ground"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 108,
+    "atk": 89,
+    "def": 115,
+    "spd": 65
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_05",
+    "ground_06",
+    "ground_07",
+    "normal_02",
+    "normal_06",
+    "normal_09",
+    "fire_09",
+    "fire_06",
+    "psychic_08",
+    "psychic_03",
+    "fighting_03",
+    "fighting_04"
+   ],
+   "desc": "すなはまに すむ。ほねを だいじに もちあるく。",
+   "gacha": "SR",
+   "gno": 268,
+   "sprite": {
+    "seed": 1042727305,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/268.webp?v=1",
+    "back": "img/gmon/268_b.webp?v=1",
+    "shiny": "img/gmon/268_s.webp?v=1",
+    "shinyBack": "img/gmon/268_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g269",
+   "no": 554,
+   "name": "ヨルイソン",
+   "types": [
+    "dark"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 73,
+    "atk": 77,
+    "def": 67,
+    "spd": 87
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_05",
+    "dark_06",
+    "dark_07",
+    "dark_08",
+    "normal_03",
+    "normal_10",
+    "normal_06",
+    "water_02",
+    "water_04",
+    "poison_02",
+    "poison_07",
+    "ground_01",
+    "ground_04"
+   ],
+   "desc": "うらろじに すむ。つきのない よるに かりを する。",
+   "gacha": "R",
+   "gno": 269,
+   "sprite": {
+    "seed": 2101248908,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/269.webp?v=1",
+    "back": "img/gmon/269_b.webp?v=1",
+    "shiny": "img/gmon/269_s.webp?v=1",
+    "shinyBack": "img/gmon/269_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g270",
+   "no": 555,
+   "name": "ハナイモン",
+   "types": [
+    "grass"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 96,
+    "atk": 90,
+    "def": 97,
+    "spd": 77
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_06",
+    "grass_07",
+    "grass_08",
+    "grass_09",
+    "normal_01",
+    "normal_03",
+    "normal_06",
+    "psychic_02",
+    "psychic_04",
+    "ice_01",
+    "ice_05"
+   ],
+   "desc": "たんぼのあぜに すむ。せなかの はっぱで ひかりを たべる。",
+   "gacha": "SR",
+   "gno": 270,
+   "sprite": {
+    "seed": 378069070,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/270.webp?v=1",
+    "back": "img/gmon/270_b.webp?v=1",
+    "shiny": "img/gmon/270_s.webp?v=1",
+    "shinyBack": "img/gmon/270_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g271",
+   "no": 556,
+   "name": "マユビンン",
+   "types": [
+    "bug"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 88,
+    "atk": 93,
+    "def": 90,
+    "spd": 77
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_05",
+    "bug_06",
+    "bug_07",
+    "bug_08",
+    "normal_08",
+    "normal_05",
+    "normal_01",
+    "fire_02",
+    "fire_08",
+    "electric_03",
+    "electric_01",
+    "poison_02",
+    "poison_03"
+   ],
+   "desc": "もりの奥に すむ。ちいさな はねで すばやく とぶ。",
+   "gacha": "R",
+   "gno": 271,
+   "sprite": {
+    "seed": 769488958,
+    "plan": "bug",
+    "size": 2,
+    "image": "img/gmon/271.webp?v=1",
+    "back": "img/gmon/271_b.webp?v=1",
+    "shiny": "img/gmon/271_s.webp?v=1",
+    "shinyBack": "img/gmon/271_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g272",
+   "no": 557,
+   "name": "マルウシン",
+   "types": [
+    "normal"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 93,
+    "atk": 60,
+    "def": 73,
+    "spd": 75
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_06",
+    "normal_07",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "poison_06",
+    "poison_03",
+    "fighting_08",
+    "fighting_01"
+   ],
+   "desc": "くさむらに すむ。ひとなつっこく すぐに なつく。",
+   "gacha": "R",
+   "gno": 272,
+   "sprite": {
+    "seed": 973139438,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/272.webp?v=1",
+    "back": "img/gmon/272_b.webp?v=1",
+    "shiny": "img/gmon/272_s.webp?v=1",
+    "shinyBack": "img/gmon/272_sb.webp?v=1"
+   },
+   "expYield": 30
+  },
+  {
+   "id": "g273",
+   "no": 558,
+   "name": "ドクヤツン",
+   "types": [
+    "poison"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 72,
+    "atk": 71,
+    "def": 85,
+    "spd": 94
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_04",
+    "poison_05",
+    "poison_06",
+    "poison_07",
+    "normal_10",
+    "normal_03",
+    "normal_05",
+    "grass_06",
+    "grass_02",
+    "ghost_04",
+    "ghost_01"
+   ],
+   "desc": "ごみすてばに すむ。どくガスで みを まもる。",
+   "gacha": "R",
+   "gno": 273,
+   "sprite": {
+    "seed": 58075357,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/273.webp?v=1",
+    "back": "img/gmon/273_b.webp?v=1",
+    "shiny": "img/gmon/273_s.webp?v=1",
+    "shinyBack": "img/gmon/273_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g274",
+   "no": 559,
+   "name": "リュウシオン",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 79,
+    "atk": 87,
+    "def": 83,
+    "spd": 93
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_04",
+    "dragon_05",
+    "dragon_06",
+    "dragon_07",
+    "normal_09",
+    "normal_04",
+    "normal_03",
+    "ground_05",
+    "ground_01"
+   ],
+   "desc": "いにしえの遺跡に すむ。うろこは どんな やいばも とおさない。",
+   "gacha": "R",
+   "gno": 274,
+   "sprite": {
+    "seed": 1119315349,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/274.webp?v=1",
+    "back": "img/gmon/274_b.webp?v=1",
+    "shiny": "img/gmon/274_s.webp?v=1",
+    "shinyBack": "img/gmon/274_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g275",
+   "no": 560,
+   "name": "ライウツン",
+   "types": [
+    "electric"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 70,
+    "atk": 75,
+    "def": 63,
+    "spd": 110
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_05",
+    "electric_06",
+    "electric_07",
+    "electric_08",
+    "normal_09",
+    "normal_10",
+    "normal_06",
+    "fighting_06",
+    "fighting_02",
+    "flying_07",
+    "flying_05",
+    "psychic_07",
+    "psychic_04"
+   ],
+   "desc": "ネオン街に すむ。ふれると ピリッと しびれる。",
+   "gacha": "R",
+   "gno": 275,
+   "sprite": {
+    "seed": 490296093,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/275.webp?v=1",
+    "back": "img/gmon/275_b.webp?v=1",
+    "shiny": "img/gmon/275_s.webp?v=1",
+    "shinyBack": "img/gmon/275_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g276",
+   "no": 561,
+   "name": "ユメシファン",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 71,
+    "atk": 95,
+    "def": 74,
+    "spd": 97
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_05",
+    "psychic_06",
+    "psychic_07",
+    "psychic_08",
+    "normal_06",
+    "normal_09",
+    "normal_01",
+    "fire_06",
+    "fire_09"
+   ],
+   "desc": "ゆめのなかに すむ。めを とじて めいそうを する。",
+   "gacha": "R",
+   "gno": 276,
+   "sprite": {
+    "seed": 1907264615,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/276.webp?v=1",
+    "back": "img/gmon/276_b.webp?v=1",
+    "shiny": "img/gmon/276_s.webp?v=1",
+    "shinyBack": "img/gmon/276_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g277",
+   "no": 562,
+   "name": "ユイグラン",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 82,
+    "atk": 80,
+    "def": 85,
+    "spd": 78
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_04",
+    "fairy_05",
+    "fairy_06",
+    "fairy_07",
+    "normal_08",
+    "normal_04",
+    "normal_06",
+    "psychic_07",
+    "psychic_03",
+    "ghost_02",
+    "ghost_07",
+    "flying_01",
+    "flying_05"
+   ],
+   "desc": "おはなばたけに すむ。ほしくずを まとって とぶ。",
+   "gacha": "R",
+   "gno": 277,
+   "sprite": {
+    "seed": 1250447638,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/277.webp?v=1",
+    "back": "img/gmon/277_b.webp?v=1",
+    "shiny": "img/gmon/277_s.webp?v=1",
+    "shinyBack": "img/gmon/277_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g278",
+   "no": 563,
+   "name": "ゴウランン",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 107,
+    "atk": 107,
+    "def": 74,
+    "spd": 78
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_05",
+    "fighting_06",
+    "fighting_07",
+    "fighting_08",
+    "normal_02",
+    "normal_04",
+    "normal_03",
+    "dragon_03",
+    "dragon_04",
+    "dark_05",
+    "dark_04",
+    "flying_03",
+    "flying_05"
+   ],
+   "desc": "やまの道場に すむ。まいにち 1000かい せいけんづきを する。",
+   "gacha": "SR",
+   "gno": 278,
+   "sprite": {
+    "seed": 1305988950,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/278.webp?v=1",
+    "back": "img/gmon/278_b.webp?v=1",
+    "shiny": "img/gmon/278_s.webp?v=1",
+    "shinyBack": "img/gmon/278_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g279",
+   "no": 564,
+   "name": "カゲイノン",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 78,
+    "atk": 78,
+    "def": 85,
+    "spd": 75
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_05",
+    "ghost_06",
+    "ghost_07",
+    "ghost_08",
+    "normal_05",
+    "normal_08",
+    "normal_01",
+    "bug_08",
+    "bug_01",
+    "steel_05",
+    "steel_02"
+   ],
+   "desc": "はいおくに すむ。さわろうとすると すりぬける。",
+   "gacha": "R",
+   "gno": 279,
+   "sprite": {
+    "seed": 648924809,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/279.webp?v=1",
+    "back": "img/gmon/279_b.webp?v=1",
+    "shiny": "img/gmon/279_s.webp?v=1",
+    "shinyBack": "img/gmon/279_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g280",
+   "no": 565,
+   "name": "ミナモグン",
+   "types": [
+    "water"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 85,
+    "atk": 103,
+    "def": 82,
+    "spd": 81
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_04",
+    "water_05",
+    "water_06",
+    "water_07",
+    "water_08",
+    "normal_03",
+    "normal_08",
+    "normal_04",
+    "steel_05",
+    "steel_07",
+    "fire_03",
+    "fire_05"
+   ],
+   "desc": "うみべに すむ。みずを はじく つやつやの ひふ。",
+   "gacha": "SR",
+   "gno": 280,
+   "sprite": {
+    "seed": 1960211887,
+    "plan": "fish",
+    "size": 2,
+    "image": "img/gmon/280.webp?v=1",
+    "back": "img/gmon/280_b.webp?v=1",
+    "shiny": "img/gmon/280_s.webp?v=1",
+    "shinyBack": "img/gmon/280_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g281",
+   "no": 566,
+   "name": "カザバジン",
+   "types": [
+    "flying"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 78,
+    "atk": 95,
+    "def": 61,
+    "spd": 102
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_05",
+    "flying_06",
+    "flying_07",
+    "normal_09",
+    "normal_02",
+    "normal_03",
+    "steel_07",
+    "steel_04",
+    "rock_05",
+    "rock_01"
+   ],
+   "desc": "がけの巣に すむ。かぜを よんで そらを まう。",
+   "gacha": "R",
+   "gno": 281,
+   "sprite": {
+    "seed": 1769724288,
+    "plan": "bird",
+    "size": 2,
+    "image": "img/gmon/281.webp?v=1",
+    "back": "img/gmon/281_b.webp?v=1",
+    "shiny": "img/gmon/281_s.webp?v=1",
+    "shinyBack": "img/gmon/281_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g282",
+   "no": 567,
+   "name": "テツノコン",
+   "types": [
+    "steel"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 87,
+    "atk": 93,
+    "def": 102,
+    "spd": 72
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_05",
+    "steel_06",
+    "steel_07",
+    "normal_08",
+    "normal_03",
+    "normal_04",
+    "poison_03",
+    "poison_04",
+    "fire_06",
+    "fire_04"
+   ],
+   "desc": "ジャンクヤードに すむ。さびないように ていれを かかさない。",
+   "gacha": "SR",
+   "gno": 282,
+   "sprite": {
+    "seed": 1945833178,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/282.webp?v=1",
+    "back": "img/gmon/282_b.webp?v=1",
+    "shiny": "img/gmon/282_s.webp?v=1",
+    "shinyBack": "img/gmon/282_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g283",
+   "no": 568,
+   "name": "シモアルン",
+   "types": [
+    "ice"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 85,
+    "atk": 76,
+    "def": 91,
+    "spd": 68
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_05",
+    "ice_06",
+    "ice_07",
+    "ice_08",
+    "normal_02",
+    "normal_04",
+    "normal_06",
+    "dragon_02",
+    "dragon_07"
+   ],
+   "desc": "ゆきやまに すむ。あたたかい ばしょが にがて。",
+   "gacha": "R",
+   "gno": 283,
+   "sprite": {
+    "seed": 1277340043,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/283.webp?v=1",
+    "back": "img/gmon/283_b.webp?v=1",
+    "shiny": "img/gmon/283_s.webp?v=1",
+    "shinyBack": "img/gmon/283_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g284",
+   "no": 569,
+   "name": "ガンレッサン",
+   "types": [
+    "rock"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 75,
+    "atk": 83,
+    "def": 99,
+    "spd": 52
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_04",
+    "rock_05",
+    "rock_06",
+    "rock_07",
+    "normal_05",
+    "normal_02",
+    "normal_03",
+    "psychic_07",
+    "psychic_02"
+   ],
+   "desc": "いわやまに すむ。からだは とても おもい。",
+   "gacha": "R",
+   "gno": 284,
+   "sprite": {
+    "seed": 2025918147,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/284.webp?v=1",
+    "back": "img/gmon/284_b.webp?v=1",
+    "shiny": "img/gmon/284_s.webp?v=1",
+    "shinyBack": "img/gmon/284_sb.webp?v=1"
+   },
+   "expYield": 31
+  },
+  {
+   "id": "g285",
+   "no": 570,
+   "name": "カエサケン",
+   "types": [
+    "fire"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 79,
+    "atk": 106,
+    "def": 71,
+    "spd": 86
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_05",
+    "fire_06",
+    "fire_07",
+    "fire_08",
+    "fire_09",
+    "normal_04",
+    "normal_10",
+    "normal_01",
+    "electric_03",
+    "electric_08",
+    "ground_03",
+    "ground_05"
+   ],
+   "desc": "あたたかい岩場に すむ。たいおんは 400ど いじょう。",
+   "gacha": "R",
+   "gno": 285,
+   "sprite": {
+    "seed": 1826547823,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/285.webp?v=1",
+    "back": "img/gmon/285_b.webp?v=1",
+    "shiny": "img/gmon/285_s.webp?v=1",
+    "shinyBack": "img/gmon/285_sb.webp?v=1"
+   },
+   "expYield": 34
+  },
+  {
+   "id": "g286",
+   "no": 571,
+   "name": "スナヤドン",
+   "types": [
+    "ground"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 106,
+    "atk": 81,
+    "def": 87,
+    "spd": 58
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_05",
+    "ground_06",
+    "ground_07",
+    "normal_09",
+    "normal_08",
+    "normal_05",
+    "grass_01",
+    "grass_06",
+    "poison_01",
+    "poison_06"
+   ],
+   "desc": "すなはまに すむ。ほねを だいじに もちあるく。",
+   "gacha": "R",
+   "gno": 286,
+   "sprite": {
+    "seed": 990756602,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/286.webp?v=1",
+    "back": "img/gmon/286_b.webp?v=1",
+    "shiny": "img/gmon/286_s.webp?v=1",
+    "shinyBack": "img/gmon/286_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g287",
+   "no": 572,
+   "name": "ヨルギボン",
+   "types": [
+    "dark"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 79,
+    "atk": 105,
+    "def": 73,
+    "spd": 106
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_05",
+    "dark_06",
+    "dark_07",
+    "dark_08",
+    "normal_10",
+    "normal_01",
+    "normal_03",
+    "poison_04",
+    "poison_01",
+    "fighting_02",
+    "fighting_08",
+    "flying_07",
+    "flying_05"
+   ],
+   "desc": "すてられた倉庫に すむ。つきのない よるに かりを する。",
+   "gacha": "SR",
+   "gno": 287,
+   "sprite": {
+    "seed": 1781660829,
+    "plan": "quad",
+    "size": 2,
+    "image": "img/gmon/287.webp?v=1",
+    "back": "img/gmon/287_b.webp?v=1",
+    "shiny": "img/gmon/287_s.webp?v=1",
+    "shinyBack": "img/gmon/287_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g288",
+   "no": 573,
+   "name": "ハナウミン",
+   "types": [
+    "grass"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 77,
+    "atk": 97,
+    "def": 79,
+    "spd": 75
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_06",
+    "grass_07",
+    "grass_08",
+    "grass_09",
+    "normal_06",
+    "normal_03",
+    "normal_04",
+    "bug_01",
+    "bug_04",
+    "water_02",
+    "water_08"
+   ],
+   "desc": "こけむした林に すむ。あめあがりに おおきく せいちょうする。",
+   "gacha": "R",
+   "gno": 288,
+   "sprite": {
+    "seed": 449946561,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/288.webp?v=1",
+    "back": "img/gmon/288_b.webp?v=1",
+    "shiny": "img/gmon/288_s.webp?v=1",
+    "shinyBack": "img/gmon/288_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g289",
+   "no": 574,
+   "name": "マユサラン",
+   "types": [
+    "bug"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 84,
+    "atk": 106,
+    "def": 85,
+    "spd": 92
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_05",
+    "bug_06",
+    "bug_07",
+    "bug_08",
+    "normal_09",
+    "normal_08",
+    "normal_03",
+    "dark_03",
+    "dark_04",
+    "electric_08",
+    "electric_07"
+   ],
+   "desc": "くさむらに すむ。なんども だっぴを くりかえす。",
+   "gacha": "SR",
+   "gno": 289,
+   "sprite": {
+    "seed": 828500852,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/289.webp?v=1",
+    "back": "img/gmon/289_b.webp?v=1",
+    "shiny": "img/gmon/289_s.webp?v=1",
+    "shinyBack": "img/gmon/289_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g290",
+   "no": 575,
+   "name": "マルミチン",
+   "types": [
+    "normal"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 118,
+    "atk": 68,
+    "def": 98,
+    "spd": 84
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_06",
+    "normal_07",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "electric_07",
+    "electric_08"
+   ],
+   "desc": "まちはずれに すむ。ひとなつっこく すぐに なつく。",
+   "gacha": "SR",
+   "gno": 290,
+   "sprite": {
+    "seed": 1124847572,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/290.webp?v=1",
+    "back": "img/gmon/290_b.webp?v=1",
+    "shiny": "img/gmon/290_s.webp?v=1",
+    "shinyBack": "img/gmon/290_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g291",
+   "no": 576,
+   "name": "ドクヤマン",
+   "types": [
+    "poison"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 89,
+    "atk": 82,
+    "def": 87,
+    "spd": 115
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_04",
+    "poison_05",
+    "poison_06",
+    "poison_07",
+    "normal_10",
+    "normal_04",
+    "normal_02",
+    "ice_04",
+    "ice_01",
+    "fighting_06",
+    "fighting_02"
+   ],
+   "desc": "ごみすてばに すむ。ふれた くさが たちまち かれる。",
+   "gacha": "SR",
+   "gno": 291,
+   "sprite": {
+    "seed": 1671428204,
+    "plan": "serpent",
+    "size": 2,
+    "image": "img/gmon/291.webp?v=1",
+    "back": "img/gmon/291_b.webp?v=1",
+    "shiny": "img/gmon/291_s.webp?v=1",
+    "shinyBack": "img/gmon/291_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g292",
+   "no": 577,
+   "name": "リュウクラン",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 83,
+    "atk": 82,
+    "def": 68,
+    "spd": 77
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_04",
+    "dragon_05",
+    "dragon_06",
+    "dragon_07",
+    "normal_02",
+    "normal_08",
+    "normal_09",
+    "ice_03",
+    "ice_02",
+    "poison_07",
+    "poison_02"
+   ],
+   "desc": "くものうえに すむ。ほこりたかく めったに ひとに なつかない。",
+   "gacha": "R",
+   "gno": 292,
+   "sprite": {
+    "seed": 1454237320,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/292.webp?v=1",
+    "back": "img/gmon/292_b.webp?v=1",
+    "shiny": "img/gmon/292_s.webp?v=1",
+    "shinyBack": "img/gmon/292_sb.webp?v=1"
+   },
+   "expYield": 31
+  },
+  {
+   "id": "g293",
+   "no": 578,
+   "name": "ライクドン",
+   "types": [
+    "electric"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 68,
+    "atk": 81,
+    "def": 76,
+    "spd": 133
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_05",
+    "electric_06",
+    "electric_07",
+    "electric_08",
+    "normal_08",
+    "normal_03",
+    "normal_06",
+    "dark_04",
+    "dark_07",
+    "ghost_07",
+    "ghost_03"
+   ],
+   "desc": "でんせんの上に すむ。かみなりの よるは おおはしゃぎ。",
+   "gacha": "SR",
+   "gno": 293,
+   "sprite": {
+    "seed": 110767281,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/293.webp?v=1",
+    "back": "img/gmon/293_b.webp?v=1",
+    "shiny": "img/gmon/293_s.webp?v=1",
+    "shinyBack": "img/gmon/293_sb.webp?v=1"
+   },
+   "expYield": 36
+  },
+  {
+   "id": "g294",
+   "no": 579,
+   "name": "ユメタコン",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 84,
+    "atk": 100,
+    "def": 66,
+    "spd": 80
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_05",
+    "psychic_06",
+    "psychic_07",
+    "psychic_08",
+    "normal_04",
+    "normal_03",
+    "normal_01",
+    "grass_09",
+    "grass_01",
+    "bug_08",
+    "bug_01"
+   ],
+   "desc": "ゆめのなかに すむ。ねんりきで ものを うかせる。",
+   "gacha": "R",
+   "gno": 294,
+   "sprite": {
+    "seed": 2101738478,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/294.webp?v=1",
+    "back": "img/gmon/294_b.webp?v=1",
+    "shiny": "img/gmon/294_s.webp?v=1",
+    "shinyBack": "img/gmon/294_sb.webp?v=1"
+   },
+   "expYield": 33
+  },
+  {
+   "id": "g295",
+   "no": 580,
+   "name": "ユイトガン",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 85,
+    "atk": 96,
+    "def": 86,
+    "spd": 100
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_04",
+    "fairy_05",
+    "fairy_06",
+    "fairy_07",
+    "normal_04",
+    "normal_09",
+    "normal_01",
+    "ghost_02",
+    "ghost_07",
+    "dark_02",
+    "dark_08"
+   ],
+   "desc": "ようせいの泉に すむ。つきの ひかりを あびて おどる。",
+   "gacha": "SR",
+   "gno": 295,
+   "sprite": {
+    "seed": 2030256864,
+    "plan": "blob",
+    "size": 2,
+    "image": "img/gmon/295.webp?v=1",
+    "back": "img/gmon/295_b.webp?v=1",
+    "shiny": "img/gmon/295_s.webp?v=1",
+    "shinyBack": "img/gmon/295_sb.webp?v=1"
+   },
+   "expYield": 37
+  },
+  {
+   "id": "g296",
+   "no": 581,
+   "name": "ゴウセミン",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 4,
+   "legendary": false,
+   "base": {
+    "hp": 98,
+    "atk": 115,
+    "def": 70,
+    "spd": 67
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_05",
+    "fighting_06",
+    "fighting_07",
+    "fighting_08",
+    "normal_03",
+    "normal_02",
+    "normal_10",
+    "dragon_02",
+    "dragon_01",
+    "dark_02",
+    "dark_04"
+   ],
+   "desc": "やまの道場に すむ。しゅぎょうの ために たびを する。",
+   "gacha": "SR",
+   "gno": 296,
+   "sprite": {
+    "seed": 1523334088,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/296.webp?v=1",
+    "back": "img/gmon/296_b.webp?v=1",
+    "shiny": "img/gmon/296_s.webp?v=1",
+    "shinyBack": "img/gmon/296_sb.webp?v=1"
+   },
+   "expYield": 35
+  },
+  {
+   "id": "g297",
+   "no": 582,
+   "name": "カゲカワウン",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 3,
+   "legendary": false,
+   "base": {
+    "hp": 77,
+    "atk": 76,
+    "def": 83,
+    "spd": 79
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_05",
+    "ghost_06",
+    "ghost_07",
+    "ghost_08",
+    "normal_05",
+    "normal_03",
+    "normal_06",
+    "ground_05",
+    "ground_03",
+    "flying_05",
+    "flying_04"
+   ],
+   "desc": "はいおくに すむ。うしろに たっていても きづかない。",
+   "gacha": "R",
+   "gno": 297,
+   "sprite": {
+    "seed": 95392997,
+    "plan": "floaty",
+    "size": 2,
+    "image": "img/gmon/297.webp?v=1",
+    "back": "img/gmon/297_b.webp?v=1",
+    "shiny": "img/gmon/297_s.webp?v=1",
+    "shinyBack": "img/gmon/297_sb.webp?v=1"
+   },
+   "expYield": 32
+  },
+  {
+   "id": "g298",
+   "no": 583,
+   "name": "ミナヨタン",
+   "types": [
+    "water"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 68,
+    "atk": 84,
+    "def": 70,
+    "spd": 87
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_04",
+    "water_05",
+    "water_06",
+    "water_07",
+    "water_08",
+    "normal_02",
+    "normal_01",
+    "normal_03",
+    "fighting_08",
+    "fighting_06",
+    "fairy_07",
+    "fairy_02"
+   ],
+   "desc": "きよらかな川に すむ。みずを はじく つやつやの ひふ。",
+   "gacha": "R",
+   "gno": 298,
+   "sprite": {
+    "seed": 1983115023,
+    "plan": "fish",
+    "size": 2,
+    "image": "img/gmon/298.webp?v=1",
+    "back": "img/gmon/298_b.webp?v=1",
+    "shiny": "img/gmon/298_s.webp?v=1",
+    "shinyBack": "img/gmon/298_sb.webp?v=1"
+   },
+   "expYield": 31
+  },
+  {
+   "id": "g299",
+   "no": 584,
+   "name": "カザカブトン",
+   "types": [
+    "flying"
+   ],
+   "rarity": 2,
+   "legendary": false,
+   "base": {
+    "hp": 65,
+    "atk": 79,
+    "def": 75,
+    "spd": 88
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_05",
+    "flying_06",
+    "flying_07",
+    "normal_09",
+    "normal_03",
+    "normal_06",
+    "ghost_02",
+    "ghost_07"
+   ],
+   "desc": "がけの巣に すむ。たかい ところから えものを さがす。",
+   "gacha": "R",
+   "gno": 299,
+   "sprite": {
+    "seed": 45137482,
+    "plan": "bird",
+    "size": 2,
+    "image": "img/gmon/299.webp?v=1",
+    "back": "img/gmon/299_b.webp?v=1",
+    "shiny": "img/gmon/299_s.webp?v=1",
+    "shinyBack": "img/gmon/299_sb.webp?v=1"
+   },
+   "expYield": 31
+  },
+  {
+   "id": "g300",
+   "no": 585,
+   "name": "テツヘラン",
+   "types": [
+    "steel"
+   ],
+   "rarity": 5,
+   "legendary": false,
+   "base": {
+    "hp": 91,
+    "atk": 88,
+    "def": 122,
+    "spd": 78
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_05",
+    "steel_06",
+    "steel_07",
+    "normal_06",
+    "normal_02",
+    "normal_05",
+    "water_04",
+    "water_07",
+    "grass_08",
+    "grass_05"
+   ],
+   "desc": "ふるい線路に すむ。さびないように ていれを かかさない。",
+   "gacha": "SR",
+   "gno": 300,
+   "sprite": {
+    "seed": 1128324480,
+    "plan": "biped",
+    "size": 2,
+    "image": "img/gmon/300.webp?v=1",
+    "back": "img/gmon/300_b.webp?v=1",
+    "shiny": "img/gmon/300_s.webp?v=1",
+    "shinyBack": "img/gmon/300_sb.webp?v=1"
+   },
+   "expYield": 38
+  },
+  {
+   "id": "g301",
+   "no": 586,
+   "name": "テンガクオン",
+   "types": [
+    "normal"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 124,
+    "atk": 106,
+    "def": 88,
+    "spd": 125
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_06",
+    "normal_07",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "ground_03",
+    "ground_05",
+    "flying_05",
+    "flying_01",
+    "dark_03",
+    "dark_01"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。なにを たべても げんき。",
+   "gacha": "UR",
+   "gno": 301,
+   "sprite": {
+    "seed": 973739512,
+    "plan": "quad",
+    "size": 4,
+    "image": "img/gmon/301.webp?v=1",
+    "back": "img/gmon/301_b.webp?v=1",
+    "shiny": "img/gmon/301_s.webp?v=1",
+    "shinyBack": "img/gmon/301_sb.webp?v=1"
+   },
+   "expYield": 44
+  },
+  {
+   "id": "g302",
+   "no": 587,
+   "name": "エンコウラ",
+   "types": [
+    "fire"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 104,
+    "atk": 123,
+    "def": 105,
+    "spd": 124
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_05",
+    "fire_06",
+    "fire_07",
+    "fire_08",
+    "fire_09",
+    "normal_04",
+    "normal_01",
+    "normal_02",
+    "ghost_02",
+    "ghost_07",
+    "fighting_03",
+    "fighting_04"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。おこると からだが まっかに もえあがる。",
+   "gacha": "UR",
+   "gno": 302,
+   "sprite": {
+    "seed": 297661086,
+    "plan": "blob",
+    "size": 4,
+    "image": "img/gmon/302.webp?v=1",
+    "back": "img/gmon/302_b.webp?v=1",
+    "shiny": "img/gmon/302_s.webp?v=1",
+    "shinyBack": "img/gmon/302_sb.webp?v=1"
+   },
+   "expYield": 46
+  },
+  {
+   "id": "g303",
+   "no": 588,
+   "name": "シオノミヤ",
+   "types": [
+    "water"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 120,
+    "atk": 91,
+    "def": 124,
+    "spd": 106
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_04",
+    "water_05",
+    "water_06",
+    "water_07",
+    "water_08",
+    "normal_02",
+    "normal_01",
+    "normal_06",
+    "bug_01",
+    "bug_03",
+    "poison_07",
+    "poison_06"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。くちから すいてきを とばして えものを とる。",
+   "gacha": "UR",
+   "gno": 303,
+   "sprite": {
+    "seed": 1283741302,
+    "plan": "serpent",
+    "size": 4,
+    "image": "img/gmon/303.webp?v=1",
+    "back": "img/gmon/303_b.webp?v=1",
+    "shiny": "img/gmon/303_s.webp?v=1",
+    "shinyBack": "img/gmon/303_sb.webp?v=1"
+   },
+   "expYield": 44
+  },
+  {
+   "id": "g304",
+   "no": 589,
+   "name": "ライゼンガ",
+   "types": [
+    "electric"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 106,
+    "atk": 125,
+    "def": 97,
+    "spd": 137
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_05",
+    "electric_06",
+    "electric_07",
+    "electric_08",
+    "normal_09",
+    "normal_02",
+    "normal_01",
+    "dragon_01",
+    "dragon_04",
+    "water_03",
+    "water_08"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。でんぱで なかまと はなしを する。",
+   "gacha": "UR",
+   "gno": 304,
+   "sprite": {
+    "seed": 1832207818,
+    "plan": "blob",
+    "size": 4,
+    "image": "img/gmon/304.webp?v=1",
+    "back": "img/gmon/304_b.webp?v=1",
+    "shiny": "img/gmon/304_s.webp?v=1",
+    "shinyBack": "img/gmon/304_sb.webp?v=1"
+   },
+   "expYield": 46
+  },
+  {
+   "id": "g305",
+   "no": 590,
+   "name": "ジュラクシン",
+   "types": [
+    "grass"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 143,
+    "atk": 117,
+    "def": 128,
+    "spd": 88
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_06",
+    "grass_07",
+    "grass_08",
+    "grass_09",
+    "normal_05",
+    "normal_04",
+    "normal_02",
+    "ice_07",
+    "ice_04",
+    "dragon_03",
+    "dragon_07"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。つちの なかで ふゆを こす。",
+   "gacha": "UR",
+   "gno": 305,
+   "sprite": {
+    "seed": 1602732649,
+    "plan": "quad",
+    "size": 4,
+    "image": "img/gmon/305.webp?v=1",
+    "back": "img/gmon/305_b.webp?v=1",
+    "shiny": "img/gmon/305_s.webp?v=1",
+    "shinyBack": "img/gmon/305_sb.webp?v=1"
+   },
+   "expYield": 48
+  },
+  {
+   "id": "g306",
+   "no": 591,
+   "name": "ヒョウレンカ",
+   "types": [
+    "ice"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 125,
+    "atk": 120,
+    "def": 121,
+    "spd": 110
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_05",
+    "ice_06",
+    "ice_07",
+    "ice_08",
+    "normal_09",
+    "normal_10",
+    "normal_08",
+    "bug_07",
+    "bug_04",
+    "flying_03",
+    "flying_01"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。あたたかい ばしょが にがて。",
+   "gacha": "UR",
+   "gno": 306,
+   "sprite": {
+    "seed": 1443005660,
+    "plan": "blob",
+    "size": 4,
+    "image": "img/gmon/306.webp?v=1",
+    "back": "img/gmon/306_b.webp?v=1",
+    "shiny": "img/gmon/306_s.webp?v=1",
+    "shinyBack": "img/gmon/306_sb.webp?v=1"
+   },
+   "expYield": 48
+  },
+  {
+   "id": "g307",
+   "no": 592,
+   "name": "コンゴウジュ",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 112,
+    "atk": 146,
+    "def": 106,
+    "spd": 101
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_05",
+    "fighting_06",
+    "fighting_07",
+    "fighting_08",
+    "normal_03",
+    "normal_09",
+    "normal_01",
+    "rock_07",
+    "rock_05",
+    "grass_04",
+    "grass_05"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。つよい あいてを みると わくわくする。",
+   "gacha": "UR",
+   "gno": 307,
+   "sprite": {
+    "seed": 1541997408,
+    "plan": "biped",
+    "size": 4,
+    "image": "img/gmon/307.webp?v=1",
+    "back": "img/gmon/307_b.webp?v=1",
+    "shiny": "img/gmon/307_s.webp?v=1",
+    "shinyBack": "img/gmon/307_sb.webp?v=1"
+   },
+   "expYield": 46
+  },
+  {
+   "id": "g308",
+   "no": 593,
+   "name": "ドクラクヨウ",
+   "types": [
+    "poison"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 120,
+    "atk": 124,
+    "def": 115,
+    "spd": 115
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_04",
+    "poison_05",
+    "poison_06",
+    "poison_07",
+    "normal_01",
+    "normal_10",
+    "normal_03",
+    "fighting_04",
+    "fighting_06",
+    "flying_01",
+    "flying_02",
+    "rock_03",
+    "rock_01"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。くさった ものが だいこうぶつ。",
+   "gacha": "UR",
+   "gno": 308,
+   "sprite": {
+    "seed": 175446928,
+    "plan": "blob",
+    "size": 4,
+    "image": "img/gmon/308.webp?v=1",
+    "back": "img/gmon/308_b.webp?v=1",
+    "shiny": "img/gmon/308_s.webp?v=1",
+    "shinyBack": "img/gmon/308_sb.webp?v=1"
+   },
+   "expYield": 47
+  },
+  {
+   "id": "g309",
+   "no": 594,
+   "name": "サジンリュウ",
+   "types": [
+    "ground"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 106,
+    "atk": 121,
+    "def": 143,
+    "spd": 96
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_05",
+    "ground_06",
+    "ground_07",
+    "normal_08",
+    "normal_05",
+    "normal_02",
+    "dark_02",
+    "dark_05",
+    "fighting_01",
+    "fighting_05"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。じしんを よちできる という。",
+   "gacha": "UR",
+   "gno": 309,
+   "sprite": {
+    "seed": 1140448315,
+    "plan": "quad",
+    "size": 4,
+    "image": "img/gmon/309.webp?v=1",
+    "back": "img/gmon/309_b.webp?v=1",
+    "shiny": "img/gmon/309_s.webp?v=1",
+    "shinyBack": "img/gmon/309_sb.webp?v=1"
+   },
+   "expYield": 47
+  },
+  {
+   "id": "g310",
+   "no": 595,
+   "name": "フウラクテン",
+   "types": [
+    "flying"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 120,
+    "atk": 114,
+    "def": 102,
+    "spd": 133
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_05",
+    "flying_06",
+    "flying_07",
+    "normal_10",
+    "normal_03",
+    "normal_04",
+    "dark_04",
+    "dark_02",
+    "fire_08",
+    "fire_05",
+    "water_05",
+    "water_04"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。わたりの きせつに なると むれを つくる。",
+   "gacha": "UR",
+   "gno": 310,
+   "sprite": {
+    "seed": 1465966871,
+    "plan": "bird",
+    "size": 4,
+    "image": "img/gmon/310.webp?v=1",
+    "back": "img/gmon/310_b.webp?v=1",
+    "shiny": "img/gmon/310_s.webp?v=1",
+    "shinyBack": "img/gmon/310_sb.webp?v=1"
+   },
+   "expYield": 47
+  },
+  {
+   "id": "g311",
+   "no": 596,
+   "name": "セイラミト",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 115,
+    "atk": 121,
+    "def": 109,
+    "spd": 122
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_05",
+    "psychic_06",
+    "psychic_07",
+    "psychic_08",
+    "normal_04",
+    "normal_08",
+    "normal_09",
+    "fighting_04",
+    "fighting_08"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。ねんりきで ものを うかせる。",
+   "gacha": "UR",
+   "gno": 311,
+   "sprite": {
+    "seed": 514380640,
+    "plan": "biped",
+    "size": 4,
+    "image": "img/gmon/311.webp?v=1",
+    "back": "img/gmon/311_b.webp?v=1",
+    "shiny": "img/gmon/311_s.webp?v=1",
+    "shinyBack": "img/gmon/311_sb.webp?v=1"
+   },
+   "expYield": 47
+  },
+  {
+   "id": "g312",
+   "no": 597,
+   "name": "コハクオウ",
+   "types": [
+    "bug"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 89,
+    "atk": 101,
+    "def": 125,
+    "spd": 131
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_05",
+    "bug_06",
+    "bug_07",
+    "bug_08",
+    "normal_10",
+    "normal_03",
+    "normal_05",
+    "grass_04",
+    "grass_06",
+    "water_01",
+    "water_05"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。じゅえきを もとめて あつまる。",
+   "gacha": "UR",
+   "gno": 312,
+   "sprite": {
+    "seed": 2071668707,
+    "plan": "bug",
+    "size": 4,
+    "image": "img/gmon/312.webp?v=1",
+    "back": "img/gmon/312_b.webp?v=1",
+    "shiny": "img/gmon/312_s.webp?v=1",
+    "shinyBack": "img/gmon/312_sb.webp?v=1"
+   },
+   "expYield": 45
+  },
+  {
+   "id": "g313",
+   "no": 598,
+   "name": "ガンリョウガ",
+   "types": [
+    "rock"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 100,
+    "atk": 144,
+    "def": 128,
+    "spd": 72
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_04",
+    "rock_05",
+    "rock_06",
+    "rock_07",
+    "normal_04",
+    "normal_10",
+    "normal_08",
+    "steel_02",
+    "steel_07"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。なんぜんねんも ねむっていた。",
+   "gacha": "UR",
+   "gno": 313,
+   "sprite": {
+    "seed": 1333251475,
+    "plan": "biped",
+    "size": 4,
+    "image": "img/gmon/313.webp?v=1",
+    "back": "img/gmon/313_b.webp?v=1",
+    "shiny": "img/gmon/313_s.webp?v=1",
+    "shinyBack": "img/gmon/313_sb.webp?v=1"
+   },
+   "expYield": 44
+  },
+  {
+   "id": "g314",
+   "no": 599,
+   "name": "メイカイラ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 101,
+    "atk": 131,
+    "def": 113,
+    "spd": 120
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_05",
+    "ghost_06",
+    "ghost_07",
+    "ghost_08",
+    "normal_03",
+    "normal_01",
+    "normal_08",
+    "rock_07",
+    "rock_01"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。さわろうとすると すりぬける。",
+   "gacha": "UR",
+   "gno": 314,
+   "sprite": {
+    "seed": 386688991,
+    "plan": "floaty",
+    "size": 4,
+    "image": "img/gmon/314.webp?v=1",
+    "back": "img/gmon/314_b.webp?v=1",
+    "shiny": "img/gmon/314_s.webp?v=1",
+    "shinyBack": "img/gmon/314_sb.webp?v=1"
+   },
+   "expYield": 46
+  },
+  {
+   "id": "g315",
+   "no": 600,
+   "name": "リュウホウジン",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 126,
+    "atk": 117,
+    "def": 90,
+    "spd": 121
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_04",
+    "dragon_05",
+    "dragon_06",
+    "dragon_07",
+    "normal_08",
+    "normal_05",
+    "normal_06",
+    "rock_05",
+    "rock_04",
+    "fighting_02",
+    "fighting_08",
+    "electric_02",
+    "electric_01"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。ほこりたかく めったに ひとに なつかない。",
+   "gacha": "UR",
+   "gno": 315,
+   "sprite": {
+    "seed": 1136329430,
+    "plan": "bird",
+    "size": 4,
+    "image": "img/gmon/315.webp?v=1",
+    "back": "img/gmon/315_b.webp?v=1",
+    "shiny": "img/gmon/315_s.webp?v=1",
+    "shinyBack": "img/gmon/315_sb.webp?v=1"
+   },
+   "expYield": 45
+  },
+  {
+   "id": "g316",
+   "no": 601,
+   "name": "ヤミノオボロ",
+   "types": [
+    "dark"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 102,
+    "atk": 154,
+    "def": 88,
+    "spd": 120
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_05",
+    "dark_06",
+    "dark_07",
+    "dark_08",
+    "normal_05",
+    "normal_08",
+    "normal_03",
+    "ground_05",
+    "ground_02",
+    "grass_05",
+    "grass_03"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。くらやみで めが ひかる。",
+   "gacha": "UR",
+   "gno": 316,
+   "sprite": {
+    "seed": 303085786,
+    "plan": "biped",
+    "size": 4,
+    "image": "img/gmon/316.webp?v=1",
+    "back": "img/gmon/316_b.webp?v=1",
+    "shiny": "img/gmon/316_s.webp?v=1",
+    "shinyBack": "img/gmon/316_sb.webp?v=1"
+   },
+   "expYield": 46
+  },
+  {
+   "id": "g317",
+   "no": 602,
+   "name": "テッコウキリン",
+   "types": [
+    "steel"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 86,
+    "atk": 117,
+    "def": 175,
+    "spd": 95
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_05",
+    "steel_06",
+    "steel_07",
+    "normal_01",
+    "normal_04",
+    "normal_05",
+    "poison_02",
+    "poison_07",
+    "electric_02",
+    "electric_01",
+    "ghost_02",
+    "ghost_03"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。じしゃくに すいよせられる。",
+   "gacha": "UR",
+   "gno": 317,
+   "sprite": {
+    "seed": 975847142,
+    "plan": "floaty",
+    "size": 4,
+    "image": "img/gmon/317.webp?v=1",
+    "back": "img/gmon/317_b.webp?v=1",
+    "shiny": "img/gmon/317_s.webp?v=1",
+    "shinyBack": "img/gmon/317_sb.webp?v=1"
+   },
+   "expYield": 47
+  },
+  {
+   "id": "g318",
+   "no": 603,
+   "name": "ハナユメミヤ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 104,
+    "atk": 109,
+    "def": 131,
+    "spd": 99
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_04",
+    "fairy_05",
+    "fairy_06",
+    "fairy_07",
+    "normal_09",
+    "normal_02",
+    "normal_10",
+    "dark_04",
+    "dark_07"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。ほしくずを まとって とぶ。",
+   "gacha": "UR",
+   "gno": 318,
+   "sprite": {
+    "seed": 1743747996,
+    "plan": "biped",
+    "size": 4,
+    "image": "img/gmon/318.webp?v=1",
+    "back": "img/gmon/318_b.webp?v=1",
+    "shiny": "img/gmon/318_s.webp?v=1",
+    "shinyBack": "img/gmon/318_sb.webp?v=1"
+   },
+   "expYield": 44
+  },
+  {
+   "id": "g319",
+   "no": 604,
+   "name": "ニチリンガ",
+   "types": [
+    "fire"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 115,
+    "atk": 104,
+    "def": 99,
+    "spd": 133
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_05",
+    "fire_06",
+    "fire_07",
+    "fire_08",
+    "fire_09",
+    "normal_05",
+    "normal_02",
+    "normal_08",
+    "flying_01",
+    "flying_07",
+    "rock_07",
+    "rock_05"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。しっぽの ほのおは きもちで いろが かわる。",
+   "gacha": "UR",
+   "gno": 319,
+   "sprite": {
+    "seed": 1683129469,
+    "plan": "biped",
+    "size": 4,
+    "image": "img/gmon/319.webp?v=1",
+    "back": "img/gmon/319_b.webp?v=1",
+    "shiny": "img/gmon/319_s.webp?v=1",
+    "shinyBack": "img/gmon/319_sb.webp?v=1"
+   },
+   "expYield": 45
+  },
+  {
+   "id": "g320",
+   "no": 605,
+   "name": "ゲツエイラ",
+   "types": [
+    "ghost"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 94,
+    "atk": 99,
+    "def": 111,
+    "spd": 137
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ghost_01",
+    "ghost_02",
+    "ghost_03",
+    "ghost_04",
+    "ghost_05",
+    "ghost_06",
+    "ghost_07",
+    "ghost_08",
+    "normal_03",
+    "normal_08",
+    "normal_04",
+    "ice_02",
+    "ice_05",
+    "dark_01",
+    "dark_03",
+    "fighting_06",
+    "fighting_08"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。よるに なると すがたを あらわす。",
+   "gacha": "UR",
+   "gno": 320,
+   "sprite": {
+    "seed": 1564940670,
+    "plan": "floaty",
+    "size": 4,
+    "image": "img/gmon/320.webp?v=1",
+    "back": "img/gmon/320_b.webp?v=1",
+    "shiny": "img/gmon/320_s.webp?v=1",
+    "shinyBack": "img/gmon/320_sb.webp?v=1"
+   },
+   "expYield": 44
+  },
+  {
+   "id": "g321",
+   "no": 606,
+   "name": "トキワナウト",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 114,
+    "atk": 103,
+    "def": 114,
+    "spd": 110
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_05",
+    "psychic_06",
+    "psychic_07",
+    "psychic_08",
+    "normal_09",
+    "normal_05",
+    "normal_02",
+    "flying_04",
+    "flying_05"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。めを とじて めいそうを する。",
+   "gacha": "UR",
+   "gno": 321,
+   "sprite": {
+    "seed": 1288258991,
+    "plan": "floaty",
+    "size": 4,
+    "image": "img/gmon/321.webp?v=1",
+    "back": "img/gmon/321_b.webp?v=1",
+    "shiny": "img/gmon/321_s.webp?v=1",
+    "shinyBack": "img/gmon/321_sb.webp?v=1"
+   },
+   "expYield": 44
+  },
+  {
+   "id": "g322",
+   "no": 607,
+   "name": "ハジマリノア",
+   "types": [
+    "normal"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 136,
+    "atk": 105,
+    "def": 102,
+    "spd": 124
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "normal_01",
+    "normal_02",
+    "normal_03",
+    "normal_04",
+    "normal_05",
+    "normal_06",
+    "normal_07",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "ice_03",
+    "ice_02",
+    "poison_04",
+    "poison_07",
+    "fighting_02",
+    "fighting_03"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。なにを たべても げんき。",
+   "gacha": "UR",
+   "gno": 322,
+   "sprite": {
+    "seed": 630684198,
+    "plan": "biped",
+    "size": 4,
+    "image": "img/gmon/322.webp?v=1",
+    "back": "img/gmon/322_b.webp?v=1",
+    "shiny": "img/gmon/322_s.webp?v=1",
+    "shinyBack": "img/gmon/322_sb.webp?v=1"
+   },
+   "expYield": 47
+  },
+  {
+   "id": "g323",
+   "no": 608,
+   "name": "シンカイオト",
+   "types": [
+    "water"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 108,
+    "atk": 141,
+    "def": 107,
+    "spd": 123
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_04",
+    "water_05",
+    "water_06",
+    "water_07",
+    "water_08",
+    "normal_03",
+    "normal_10",
+    "normal_01",
+    "dragon_07",
+    "dragon_03",
+    "grass_09",
+    "grass_01",
+    "ground_07",
+    "ground_01"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。みずを はじく つやつやの ひふ。",
+   "gacha": "UR",
+   "gno": 323,
+   "sprite": {
+    "seed": 673578519,
+    "plan": "blob",
+    "size": 4,
+    "image": "img/gmon/323.webp?v=1",
+    "back": "img/gmon/323_b.webp?v=1",
+    "shiny": "img/gmon/323_s.webp?v=1",
+    "shinyBack": "img/gmon/323_sb.webp?v=1"
+   },
+   "expYield": 48
+  },
+  {
+   "id": "g324",
+   "no": 609,
+   "name": "ソウヘキリュウ",
+   "types": [
+    "dragon"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 122,
+    "atk": 123,
+    "def": 104,
+    "spd": 116
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "dragon_01",
+    "dragon_02",
+    "dragon_03",
+    "dragon_04",
+    "dragon_05",
+    "dragon_06",
+    "dragon_07",
+    "normal_04",
+    "normal_02",
+    "normal_05",
+    "ice_04",
+    "ice_07",
+    "bug_01",
+    "bug_04"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。うろこは どんな やいばも とおさない。",
+   "gacha": "UR",
+   "gno": 324,
+   "sprite": {
+    "seed": 702991598,
+    "plan": "biped",
+    "size": 4,
+    "image": "img/gmon/324.webp?v=1",
+    "back": "img/gmon/324_b.webp?v=1",
+    "shiny": "img/gmon/324_s.webp?v=1",
+    "shinyBack": "img/gmon/324_sb.webp?v=1"
+   },
+   "expYield": 46
+  },
+  {
+   "id": "g325",
+   "no": 610,
+   "name": "カミナリヅチ",
+   "types": [
+    "electric"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 85,
+    "atk": 115,
+    "def": 96,
+    "spd": 168
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "electric_01",
+    "electric_02",
+    "electric_03",
+    "electric_04",
+    "electric_05",
+    "electric_06",
+    "electric_07",
+    "electric_08",
+    "normal_09",
+    "normal_06",
+    "normal_02",
+    "ghost_01",
+    "ghost_08",
+    "bug_03",
+    "bug_08"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。かみなりの よるは おおはしゃぎ。",
+   "gacha": "UR",
+   "gno": 325,
+   "sprite": {
+    "seed": 541733615,
+    "plan": "blob",
+    "size": 4,
+    "image": "img/gmon/325.webp?v=1",
+    "back": "img/gmon/325_b.webp?v=1",
+    "shiny": "img/gmon/325_s.webp?v=1",
+    "shinyBack": "img/gmon/325_sb.webp?v=1"
+   },
+   "expYield": 46
+  },
+  {
+   "id": "g326",
+   "no": 611,
+   "name": "ユキトコシエ",
+   "types": [
+    "ice"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 99,
+    "atk": 121,
+    "def": 138,
+    "spd": 121
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ice_01",
+    "ice_02",
+    "ice_03",
+    "ice_04",
+    "ice_05",
+    "ice_06",
+    "ice_07",
+    "ice_08",
+    "normal_08",
+    "normal_06",
+    "normal_02",
+    "dragon_05",
+    "dragon_03",
+    "fire_09",
+    "fire_06",
+    "grass_02",
+    "grass_08"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。あたたかい ばしょが にがて。",
+   "gacha": "UR",
+   "gno": 326,
+   "sprite": {
+    "seed": 1775333050,
+    "plan": "quad",
+    "size": 4,
+    "image": "img/gmon/326.webp?v=1",
+    "back": "img/gmon/326_b.webp?v=1",
+    "shiny": "img/gmon/326_s.webp?v=1",
+    "shinyBack": "img/gmon/326_sb.webp?v=1"
+   },
+   "expYield": 48
+  },
+  {
+   "id": "g327",
+   "no": 612,
+   "name": "サクラノウズ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 128,
+    "atk": 101,
+    "def": 122,
+    "spd": 105
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_04",
+    "fairy_05",
+    "fairy_06",
+    "fairy_07",
+    "normal_09",
+    "normal_08",
+    "normal_01",
+    "flying_02",
+    "flying_04",
+    "grass_08",
+    "grass_06"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。ほしくずを まとって とぶ。",
+   "gacha": "UR",
+   "gno": 327,
+   "sprite": {
+    "seed": 171797557,
+    "plan": "floaty",
+    "size": 4,
+    "image": "img/gmon/327.webp?v=1",
+    "back": "img/gmon/327_b.webp?v=1",
+    "shiny": "img/gmon/327_s.webp?v=1",
+    "shinyBack": "img/gmon/327_sb.webp?v=1"
+   },
+   "expYield": 46
+  },
+  {
+   "id": "g328",
+   "no": 613,
+   "name": "シンリンザン",
+   "types": [
+    "grass"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 135,
+    "atk": 111,
+    "def": 129,
+    "spd": 79
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "grass_01",
+    "grass_02",
+    "grass_03",
+    "grass_04",
+    "grass_05",
+    "grass_06",
+    "grass_07",
+    "grass_08",
+    "grass_09",
+    "normal_04",
+    "normal_03",
+    "normal_06",
+    "psychic_04",
+    "psychic_01",
+    "fairy_06",
+    "fairy_04"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。あめあがりに おおきく せいちょうする。",
+   "gacha": "UR",
+   "gno": 328,
+   "sprite": {
+    "seed": 1445738601,
+    "plan": "blob",
+    "size": 4,
+    "image": "img/gmon/328.webp?v=1",
+    "back": "img/gmon/328_b.webp?v=1",
+    "shiny": "img/gmon/328_s.webp?v=1",
+    "shinyBack": "img/gmon/328_sb.webp?v=1"
+   },
+   "expYield": 45
+  },
+  {
+   "id": "g329",
+   "no": 614,
+   "name": "コウヤホウ",
+   "types": [
+    "ground"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 101,
+    "atk": 121,
+    "def": 137,
+    "spd": 100
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "ground_01",
+    "ground_02",
+    "ground_03",
+    "ground_04",
+    "ground_05",
+    "ground_06",
+    "ground_07",
+    "normal_09",
+    "normal_08",
+    "normal_02",
+    "rock_03",
+    "rock_01"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。すなを まきあげて てきを まどわす。",
+   "gacha": "UR",
+   "gno": 329,
+   "sprite": {
+    "seed": 642127548,
+    "plan": "blob",
+    "size": 4,
+    "image": "img/gmon/329.webp?v=1",
+    "back": "img/gmon/329_b.webp?v=1",
+    "shiny": "img/gmon/329_s.webp?v=1",
+    "shinyBack": "img/gmon/329_sb.webp?v=1"
+   },
+   "expYield": 46
+  },
+  {
+   "id": "g330",
+   "no": 615,
+   "name": "テンライオロチ",
+   "types": [
+    "flying"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 86,
+    "atk": 132,
+    "def": 109,
+    "spd": 149
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "flying_01",
+    "flying_02",
+    "flying_03",
+    "flying_04",
+    "flying_05",
+    "flying_06",
+    "flying_07",
+    "normal_08",
+    "normal_04",
+    "normal_02",
+    "water_08",
+    "water_07",
+    "psychic_02",
+    "psychic_03"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。たかい ところから えものを さがす。",
+   "gacha": "UR",
+   "gno": 330,
+   "sprite": {
+    "seed": 1725176221,
+    "plan": "bird",
+    "size": 4,
+    "image": "img/gmon/330.webp?v=1",
+    "back": "img/gmon/330_b.webp?v=1",
+    "shiny": "img/gmon/330_s.webp?v=1",
+    "shinyBack": "img/gmon/330_sb.webp?v=1"
+   },
+   "expYield": 48
+  },
+  {
+   "id": "g331",
+   "no": 616,
+   "name": "ガンショウジン",
+   "types": [
+    "rock"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 101,
+    "atk": 115,
+    "def": 150,
+    "spd": 88
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "rock_01",
+    "rock_02",
+    "rock_03",
+    "rock_04",
+    "rock_05",
+    "rock_06",
+    "rock_07",
+    "normal_02",
+    "normal_06",
+    "normal_01",
+    "water_03",
+    "water_05",
+    "bug_01",
+    "bug_02"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。からだは とても おもい。",
+   "gacha": "UR",
+   "gno": 331,
+   "sprite": {
+    "seed": 2004339358,
+    "plan": "biped",
+    "size": 4,
+    "image": "img/gmon/331.webp?v=1",
+    "back": "img/gmon/331_b.webp?v=1",
+    "shiny": "img/gmon/331_s.webp?v=1",
+    "shinyBack": "img/gmon/331_sb.webp?v=1"
+   },
+   "expYield": 45
+  },
+  {
+   "id": "g332",
+   "no": 617,
+   "name": "ムクロハク",
+   "types": [
+    "poison"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 143,
+    "atk": 97,
+    "def": 113,
+    "spd": 117
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "poison_01",
+    "poison_02",
+    "poison_03",
+    "poison_04",
+    "poison_05",
+    "poison_06",
+    "poison_07",
+    "normal_03",
+    "normal_04",
+    "normal_02",
+    "rock_02",
+    "rock_04",
+    "steel_04",
+    "steel_01"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。からだの もようは もうどくの しるし。",
+   "gacha": "UR",
+   "gno": 332,
+   "sprite": {
+    "seed": 1429323564,
+    "plan": "serpent",
+    "size": 4,
+    "image": "img/gmon/332.webp?v=1",
+    "back": "img/gmon/332_b.webp?v=1",
+    "shiny": "img/gmon/332_s.webp?v=1",
+    "shinyBack": "img/gmon/332_sb.webp?v=1"
+   },
+   "expYield": 47
+  },
+  {
+   "id": "g333",
+   "no": 618,
+   "name": "オウコガネ",
+   "types": [
+    "bug"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 111,
+    "atk": 108,
+    "def": 109,
+    "spd": 131
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "bug_01",
+    "bug_02",
+    "bug_03",
+    "bug_04",
+    "bug_05",
+    "bug_06",
+    "bug_07",
+    "bug_08",
+    "normal_04",
+    "normal_05",
+    "normal_10",
+    "ground_07",
+    "ground_03",
+    "ice_01",
+    "ice_07"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。なんども だっぴを くりかえす。",
+   "gacha": "UR",
+   "gno": 333,
+   "sprite": {
+    "seed": 1690565744,
+    "plan": "blob",
+    "size": 4,
+    "image": "img/gmon/333.webp?v=1",
+    "back": "img/gmon/333_b.webp?v=1",
+    "shiny": "img/gmon/333_s.webp?v=1",
+    "shinyBack": "img/gmon/333_sb.webp?v=1"
+   },
+   "expYield": 46
+  },
+  {
+   "id": "g334",
+   "no": 619,
+   "name": "カゲツムギ",
+   "types": [
+    "dark"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 109,
+    "atk": 135,
+    "def": 109,
+    "spd": 115
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "dark_01",
+    "dark_02",
+    "dark_03",
+    "dark_04",
+    "dark_05",
+    "dark_06",
+    "dark_07",
+    "dark_08",
+    "normal_08",
+    "normal_09",
+    "normal_10",
+    "ice_07",
+    "ice_04",
+    "fairy_03",
+    "fairy_06"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。ずるがしこく わなを しかける。",
+   "gacha": "UR",
+   "gno": 334,
+   "sprite": {
+    "seed": 1781999387,
+    "plan": "bird",
+    "size": 4,
+    "image": "img/gmon/334.webp?v=1",
+    "back": "img/gmon/334_b.webp?v=1",
+    "shiny": "img/gmon/334_s.webp?v=1",
+    "shinyBack": "img/gmon/334_sb.webp?v=1"
+   },
+   "expYield": 47
+  },
+  {
+   "id": "g335",
+   "no": 620,
+   "name": "ギンセイロク",
+   "types": [
+    "steel"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 101,
+    "atk": 132,
+    "def": 146,
+    "spd": 97
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "steel_01",
+    "steel_02",
+    "steel_03",
+    "steel_04",
+    "steel_05",
+    "steel_06",
+    "steel_07",
+    "normal_08",
+    "normal_10",
+    "normal_01",
+    "fairy_04",
+    "fairy_06",
+    "ground_02",
+    "ground_05"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。じしゃくに すいよせられる。",
+   "gacha": "UR",
+   "gno": 335,
+   "sprite": {
+    "seed": 1935664290,
+    "plan": "blob",
+    "size": 4,
+    "image": "img/gmon/335.webp?v=1",
+    "back": "img/gmon/335_b.webp?v=1",
+    "shiny": "img/gmon/335_s.webp?v=1",
+    "shinyBack": "img/gmon/335_sb.webp?v=1"
+   },
+   "expYield": 48
+  },
+  {
+   "id": "g336",
+   "no": 621,
+   "name": "ソラミガミ",
+   "types": [
+    "psychic"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 87,
+    "atk": 148,
+    "def": 90,
+    "spd": 131
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "psychic_01",
+    "psychic_02",
+    "psychic_03",
+    "psychic_04",
+    "psychic_05",
+    "psychic_06",
+    "psychic_07",
+    "psychic_08",
+    "normal_06",
+    "normal_04",
+    "normal_09",
+    "bug_04",
+    "bug_07",
+    "ice_03",
+    "ice_01",
+    "fire_02",
+    "fire_01"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。めを とじて めいそうを する。",
+   "gacha": "UR",
+   "gno": 336,
+   "sprite": {
+    "seed": 1251042108,
+    "plan": "blob",
+    "size": 4,
+    "image": "img/gmon/336.webp?v=1",
+    "back": "img/gmon/336_b.webp?v=1",
+    "shiny": "img/gmon/336_s.webp?v=1",
+    "shinyBack": "img/gmon/336_sb.webp?v=1"
+   },
+   "expYield": 46
+  },
+  {
+   "id": "g337",
+   "no": 622,
+   "name": "トウコンオウ",
+   "types": [
+    "fighting"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 105,
+    "atk": 154,
+    "def": 106,
+    "spd": 106
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fighting_01",
+    "fighting_02",
+    "fighting_03",
+    "fighting_04",
+    "fighting_05",
+    "fighting_06",
+    "fighting_07",
+    "fighting_08",
+    "normal_01",
+    "normal_04",
+    "normal_08",
+    "rock_05",
+    "rock_03",
+    "dark_02",
+    "dark_03",
+    "bug_01",
+    "bug_03"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。つよい あいてを みると わくわくする。",
+   "gacha": "UR",
+   "gno": 337,
+   "sprite": {
+    "seed": 1061670970,
+    "plan": "biped",
+    "size": 4,
+    "image": "img/gmon/337.webp?v=1",
+    "back": "img/gmon/337_b.webp?v=1",
+    "shiny": "img/gmon/337_s.webp?v=1",
+    "shinyBack": "img/gmon/337_sb.webp?v=1"
+   },
+   "expYield": 47
+  },
+  {
+   "id": "g338",
+   "no": 623,
+   "name": "ホムラツバサ",
+   "types": [
+    "fire"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 98,
+    "atk": 123,
+    "def": 109,
+    "spd": 121
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fire_01",
+    "fire_02",
+    "fire_03",
+    "fire_04",
+    "fire_05",
+    "fire_06",
+    "fire_07",
+    "fire_08",
+    "fire_09",
+    "normal_09",
+    "normal_02",
+    "normal_06",
+    "grass_05",
+    "grass_02",
+    "fighting_05",
+    "fighting_02"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。たいおんは 400ど いじょう。",
+   "gacha": "UR",
+   "gno": 338,
+   "sprite": {
+    "seed": 1562015687,
+    "plan": "quad",
+    "size": 4,
+    "image": "img/gmon/338.webp?v=1",
+    "back": "img/gmon/338_b.webp?v=1",
+    "shiny": "img/gmon/338_s.webp?v=1",
+    "shinyBack": "img/gmon/338_sb.webp?v=1"
+   },
+   "expYield": 45
+  },
+  {
+   "id": "g339",
+   "no": 624,
+   "name": "ナミノオウカ",
+   "types": [
+    "water"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 120,
+    "atk": 103,
+    "def": 127,
+    "spd": 116
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "water_01",
+    "water_02",
+    "water_03",
+    "water_04",
+    "water_05",
+    "water_06",
+    "water_07",
+    "water_08",
+    "normal_02",
+    "normal_04",
+    "normal_05",
+    "fire_01",
+    "fire_03",
+    "ghost_03",
+    "ghost_07",
+    "grass_09",
+    "grass_08"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。みずを はじく つやつやの ひふ。",
+   "gacha": "UR",
+   "gno": 339,
+   "sprite": {
+    "seed": 1142943075,
+    "plan": "serpent",
+    "size": 4,
+    "image": "img/gmon/339.webp?v=1",
+    "back": "img/gmon/339_b.webp?v=1",
+    "shiny": "img/gmon/339_s.webp?v=1",
+    "shinyBack": "img/gmon/339_sb.webp?v=1"
+   },
+   "expYield": 47
+  },
+  {
+   "id": "g340",
+   "no": 625,
+   "name": "ユウゲンジュ",
+   "types": [
+    "fairy"
+   ],
+   "rarity": 5,
+   "legendary": true,
+   "base": {
+    "hp": 118,
+    "atk": 111,
+    "def": 126,
+    "spd": 87
+   },
+   "evo": null,
+   "stage": 1,
+   "learnset": [
+    "fairy_01",
+    "fairy_02",
+    "fairy_03",
+    "fairy_04",
+    "fairy_05",
+    "fairy_06",
+    "fairy_07",
+    "normal_01",
+    "normal_03",
+    "normal_04",
+    "ground_02",
+    "ground_04",
+    "steel_03",
+    "steel_01",
+    "ice_04",
+    "ice_07"
+   ],
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。ほしくずを まとって とぶ。",
+   "gacha": "UR",
+   "gno": 340,
+   "sprite": {
+    "seed": 502504314,
+    "plan": "blob",
+    "size": 4,
+    "image": "img/gmon/340.webp?v=1",
+    "back": "img/gmon/340_b.webp?v=1",
+    "shiny": "img/gmon/340_s.webp?v=1",
+    "shinyBack": "img/gmon/340_sb.webp?v=1"
+   },
+   "expYield": 44
   }
  ],
  "items": [

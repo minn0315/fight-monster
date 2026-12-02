@@ -142,7 +142,24 @@ const Eng = {
     const lvBase = st.lv[0] + (st.lv[1] - st.lv[0]) * progress;
     const lv = Math.max(2, Math.round(lvBase + U.ri(-1, 2)));
     // 御三家（最初のパートナーの系統）はのらに出ない
-    const pool = DB.data.monsters.filter(m => !m.legendary && !DB.prevo[m.id] && !Eng.isStarterLine(m.id));
+    // ガチャで でた ファイモン（手に入れた すがたの まま 出てくる。しんわは ステージ2から まれに）
+    const gp = GMons.wildPool();
+    if (gp.length) {
+      const leg = gp.filter(m => m.legendary), nor = gp.filter(m => !m.legendary);
+      let gs = null;
+      if (leg.length && stage >= 2 && Math.random() < .015) gs = U.pick(leg);
+      else if (nor.length && Math.random() < Math.min(.35, .12 + nor.length * .005)) {
+        const tc = nor.filter(m => m.types.some(t => st.wildTypes.includes(t)));
+        gs = U.pick(tc.length && Math.random() < .7 ? tc : nor);
+      }
+      if (gs) {
+        const miss = [[2, 3], [2, 3], [1, 2], [0, 1], [0, 1]][Math.min(4, stage)];
+        let id = gs.id; const g0 = DB.mon(id);
+        if (g0.evo && lv >= g0.evo.level && Math.random() < .5) id = g0.evo.to;
+        return Eng.createMon(id, lv + (opt.lvBonus || 0), { miss: gs.legendary ? 0 : U.ri(miss[0], miss[1]), shiny: Eng.rollShiny(opt.shinyBonus || 1) });
+      }
+    }
+    const pool = DB.data.monsters.filter(m => !m.gacha && !m.legendary && !DB.prevo[m.id] && !Eng.isStarterLine(m.id));
     const useStageTypes = Math.random() < .88;
     let cand = useStageTypes ? pool.filter(m => m.types.some(t => st.wildTypes.includes(t))) : pool;
     if (!cand.length) cand = pool;
@@ -182,7 +199,7 @@ const Eng = {
       const g = U.pick(org.grunts);
       const st = d.stages[stage - 1];
       const lv = Math.round(st.lv[0] + (st.lv[1] - st.lv[0]) * progress) + (strong ? 2 : 0);
-      const pool = d.monsters.filter(m => !m.legendary && !DB.prevo[m.id] && !Eng.isStarterLine(m.id) && m.types.some(t => org.types.includes(t)));
+      const pool = d.monsters.filter(m => !m.gacha && !m.legendary && !DB.prevo[m.id] && !Eng.isStarterLine(m.id) && m.types.some(t => org.types.includes(t)));
       const team = [];
       for (let i = 0, n = U.ri(2, 3); i < n; i++) {
         const sp = U.weighted(pool, m => Eng.RAR_W[m.rarity]); const L = Math.max(2, lv + U.ri(-2, 0));
@@ -196,11 +213,11 @@ const Eng = {
     const st = d.stages[stage - 1];
     const lv = Math.round(st.lv[0] + (st.lv[1] - st.lv[0]) * progress) + (strong ? 2 : 0);
     const types = cls.types && cls.types.length ? cls.types : U.shuffle(d.types.map(t => t.id)).slice(0, 2);
-    const pool = d.monsters.filter(m => !m.legendary && !DB.prevo[m.id] && !Eng.isStarterLine(m.id) && m.types.some(t => types.includes(t)));
+    const pool = d.monsters.filter(m => !m.gacha && !m.legendary && !DB.prevo[m.id] && !Eng.isStarterLine(m.id) && m.types.some(t => types.includes(t)));
     const n = stage === 1 ? (progress < .3 ? 1 : progress < .6 ? U.ri(1, 2) : 2) : U.ri(2, 3);
     const team = [];
     for (let i = 0; i < n; i++) {
-      const sp = U.weighted(pool.length ? pool : d.monsters.filter(m => !m.legendary), m => Eng.RAR_W[m.rarity]);
+      const sp = U.weighted(pool.length ? pool : d.monsters.filter(m => !m.gacha && !m.legendary), m => Eng.RAR_W[m.rarity]);
       const L = Math.max(2, lv + U.ri(-2, 0));
       team.push(Eng.createMon(Eng.normalizeSpecies(sp.id, L), L, { miss: Eng.trainerMiss(stage, strong) }));
     }

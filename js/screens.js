@@ -24,8 +24,10 @@ const Screens = {
   title() {
     Sound.playBgm('title');
     const dex = Save.dex();
-    const regCount = Object.keys(dex.reg).length;
-    const pool = DB.data.monsters.filter(m => !m.legendary);
+    const regCount = DB.data.monsters.filter(m => !m.gacha && dex.reg[m.id]).length;
+    const mainN = DB.data.monsters.filter(m => !m.gacha).length;
+    const gOwn = GMons.owned();
+    const pool = DB.data.monsters.filter(m => !m.legendary && (!m.gacha || gOwn[m.id]));
     const parade = h('div', { class: 'parade' });
     U.shuffle(pool).slice(0, 9).forEach((m, i) => {
       const im = UI.monImg(m.id, 96, 'pmon', true);
@@ -44,7 +46,7 @@ const Screens = {
       h('div', { class: 'tmenu' },
         h('button', { class: 'btn primary big', onclick: () => Game.newRun() }, 'はじめから'),
         h('button', { class: 'btn big', disabled: !has, onclick: () => Game.continueRun() }, 'つづきから'),
-        h('button', { class: 'btn', onclick: () => Screens.dex() }, `ノート  ${regCount}/${DB.data.monsters.length}`),
+        h('button', { class: 'btn', onclick: () => Screens.dex() }, `ノート  ${regCount}/${mainN}`),
         h('button', { class: 'btn', onclick: () => Screens.ranking() }, '無限の塔 ランキング'),
         h('button', { class: 'btn gachabtn', onclick: () => Gacha.screen() }, 'ガチャ'),
         h('button', { class: 'btn', onclick: () => Screens.chars() }, 'キャラせってい'),
@@ -170,26 +172,34 @@ const Screens = {
   dex() {
     const dex = Save.dex();
     const list = DB.data.monsters.slice().sort((a, b) => a.no - b.no);
+    const gOwn = GMons.owned();
+    // ガチャファイモンは ガチャで でた時点で 中身が わかる
+    const known = m => !!dex.reg[m.id] || !!(m.gacha && gOwn[m.id]);
+    const cnt = h('span', { class: 'dcount' });
     let filter = 'all';
     const grid = h('div', { class: 'dexgrid' });
     const detail = h('div', { class: 'dexdetail' }, h('div', { class: 'dexempty' }, 'ファイモンを えらんでね'));
     const draw = () => {
       grid.innerHTML = '';
-      list.filter(m => filter === 'all' || (filter === 'reg' && dex.reg[m.id]) || (filter === 'leg' && m.legendary)).forEach(m => {
-        const reg = !!dex.reg[m.id];
+      const g = filter === 'gacha';
+      const sub = list.filter(m => g ? m.gacha : !m.gacha);
+      cnt.textContent = g ? `でた ${sub.filter(m => gOwn[m.id]).length} / ${sub.length}` : `とうろく ${sub.filter(m => dex.reg[m.id]).length} / ${sub.length}`;
+      sub.filter(m => filter === 'all' || g || (filter === 'reg' && dex.reg[m.id]) || (filter === 'leg' && m.legendary)).forEach(m => {
+        const reg = known(m);
         const cell = h('button', { class: 'dexcell' + (reg ? ' reg' : '') + (m.legendary ? ' leg' : ''), onclick: () => show(m) },
-          h('span', { class: 'dno' }, String(m.no).padStart(3, '0')),
+          h('span', { class: 'dno' }, m.gacha ? 'G' + String(m.gno).padStart(3, '0') : String(m.no).padStart(3, '0')),
           UI.monImg(m.id, 48, reg ? '' : 'sil'),
           h('span', { class: 'dnm' }, reg ? m.name : '？？？'));
         grid.appendChild(cell);
       });
     };
     const show = m => {
-      const reg = !!dex.reg[m.id];
+      const reg = known(m);
+      const noTxt = m.gacha ? 'G' + String(m.gno).padStart(3, '0') : String(m.no).padStart(3, '0');
       detail.innerHTML = '';
       if (!reg) {
-        detail.append(h('div', { class: 'dexhead' }, UI.monImg(m.id, 160, 'sil')), h('h3', null, `No.${String(m.no).padStart(3, '0')} ？？？`),
-          h('p', { class: 'muted' }, dex.seen[m.id] ? 'みかけた ことが ある クリアした ときの てもちに いれると とうろく される' : 'まだ データが ない'));
+        detail.append(h('div', { class: 'dexhead' }, UI.monImg(m.id, 160, 'sil')), h('h3', null, `No.${noTxt} ？？？`),
+          h('p', { class: 'muted' }, m.gacha ? 'ガチャで でると わかる' : dex.seen[m.id] ? 'みかけた ことが ある クリアした ときの てもちに いれると とうろく される' : 'まだ データが ない'));
         return;
       }
       const b = m.base;
@@ -197,20 +207,20 @@ const Screens = {
       const chain = DB.evoChain(m.id);
       detail.append(
         h('div', { class: 'dexhead' }, UI.monImg(m.id, 160), (dex.shiny || {})[m.id] ? h('div', { class: 'dexshiny' }, UI.monImg(m.id, 80, '', false, { shiny: true }), h('small', null, '★レアカラー')) : null),
-        h('h3', null, `No.${String(m.no).padStart(3, '0')} ${m.name}`, m.legendary ? h('span', { class: 'legtag' }, 'しんわ') : null),
+        h('h3', null, `No.${noTxt} ${m.name}`, m.legendary ? h('span', { class: 'legtag' }, 'しんわ') : null, m.gacha ? h('span', { class: 'legtag gtag' }, 'ガチャ ' + m.gacha) : null),
         h('div', { class: 'dtypes' }, m.types.map(t => UI.typeBadge(t)), h('span', { class: 'rar' }, 'レア度 ', UI.stars(m.rarity))),
         h('p', { class: 'ddesc' }, m.desc),
         h('div', { class: 'stats' }, ['hp', 'atk', 'def', 'spd'].map(k => bar(k, b[k]))),
-        chain.length > 1 ? h('div', { class: 'evochain' }, chain.map((id, i) => [i ? h('span', { class: 'arr' }, `→Lv${DB.mon(chain[i - 1]).evo.level}`) : null, h('div', { class: 'evo' }, UI.monImg(id, 48, dex.reg[id] ? '' : 'sil'), h('small', null, dex.reg[id] ? DB.mon(id).name : '？？？'))])) : '',
+        chain.length > 1 ? h('div', { class: 'evochain' }, chain.map((id, i) => [i ? h('span', { class: 'arr' }, `→Lv${DB.mon(chain[i - 1]).evo.level}`) : null, h('div', { class: 'evo' }, UI.monImg(id, 48, known(DB.mon(id)) ? '' : 'sil'), h('small', null, known(DB.mon(id)) ? DB.mon(id).name : '？？？'))])) : '',
         h('div', { class: 'dlearn' }, h('b', null, 'おぼえる アーツ: '), m.learnset.slice(0, 40).map(id => { const mv = DB.move(id); return h('span', { class: 'lchip', style: { borderColor: DB.type(mv.type).color } }, mv.name); })));
     };
-    const tabs = h('div', { class: 'seg' }, [['all', 'すべて'], ['reg', 'とうろくずみ'], ['leg', 'しんわ']].map(([k, l]) => h('button', {
+    const tabs = h('div', { class: 'seg' }, [['all', 'すべて'], ['reg', 'とうろくずみ'], ['leg', 'しんわ'], ['gacha', 'ガチャ']].map(([k, l]) => h('button', {
       class: 'segb' + (k === filter ? ' on' : ''), onclick: e => { filter = k; $$('.segb', tabs).forEach(b => b.classList.remove('on')); e.currentTarget.classList.add('on'); draw(); },
     }, l)));
     const hof = h('button', { class: 'btn sm', onclick: () => Screens.hof() }, 'えいゆうにんてい');
     const el = h('div', { class: 'dexscr' },
       h('div', { class: 'dextop' }, h('button', { class: 'btn sm cancel', onclick: () => Screens.title() }, '◀ もどる'), h('h2', null, 'ファイモンノート'),
-        h('span', { class: 'dcount' }, `とうろく ${Object.keys(dex.reg).length} / ${list.length}`), tabs, hof),
+        cnt, tabs, hof),
       h('div', { class: 'dexbody' }, grid, detail));
     UI.setScreen(el, 'scr-dex');
     draw();

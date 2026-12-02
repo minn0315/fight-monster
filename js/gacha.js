@@ -31,6 +31,21 @@ const Tickets = {
   NAME: { gacha_t1: 'ガチャチケット', gacha_t10: '10れんガチャチケット' },
 };
 
+// ===== ガチャファイモン：ガチャで でると、つぎの冒険から のらとして 出てくるようになる（冒険が おわっても なくならない） =====
+const GMons = {
+  owned() { try { return JSON.parse(localStorage.getItem('fm_gmons')) || {}; } catch (e) { return {}; } },
+  has(id) { return !!GMons.owned()[id]; },
+  all() { return (DB.data.monsters || []).filter(m => m.gacha); },
+  // 手に入れた ガチャファイモン（のら・しんわの でばんに つかう）
+  wildPool() { const o = GMons.owned(); return GMons.all().filter(m => o[m.id]); },
+  // かぶりなら コインに かえる（返り値: もらったコイン数／0=NEW）
+  give(id) {
+    const o = GMons.owned(), m = DB.mon(id);
+    if (o[id]) { o[id]++; localStorage.setItem('fm_gmons', JSON.stringify(o)); return Coins.add(Skins.REFUND[m ? m.gacha : 'N'] || 50); }
+    o[id] = 1; localStorage.setItem('fm_gmons', JSON.stringify(o)); return 0;
+  },
+};
+
 // ===== ガチャキャラ（主人公の見た目）：所持・属性ごとの設定 =====
 const Skins = {
   REFUND: { N: 50, R: 100, SR: 300, SSR: 1000, UR: 3000 },
@@ -76,10 +91,16 @@ const Gacha = (() => {
   const SYMS = ['7', 'BAR', '★', '🎲', '🍒', '◆'];
   // レア度から そのレア度の キャラを1人えらぶ
   const pickChar = r => { const pool = (DB.data.gachaChars || []).filter(c => c.rarity === r); return pool.length ? U.pick(pool) : null; };
+  // 景品：そのレア度の キャラ と ガチャファイモン から 1つ
+  const pickPrize = r => {
+    const cs = (DB.data.gachaChars || []).filter(c => c.rarity === r), ms = GMons.all().filter(m => m.gacha === r);
+    const k = U.ri(0, cs.length + ms.length - 1);
+    return k < cs.length ? { c: cs[k] } : { m: ms[k - cs.length] };
+  };
   // 以前（景品が未実装だったころ）に引いた分を キャラに 交換する
   function migrate() {
     const l = log(); let n = 0;
-    l.forEach(x => { if (!x.c) { const c = pickChar(x.r); if (c) { x.c = c.id; Skins.give(c.id); n++; } } });
+    l.forEach(x => { if (!x.c && !x.m) { const c = pickChar(x.r); if (c) { x.c = c.id; Skins.give(c.id); n++; } } });
     if (n) { saveLog(l); UI.toast(`いままでの ガチャ ${n}かいぶんの キャラを うけとった！`, 3000); }
   }
   const roll = () => { let r = Math.random() * 100; for (const [k, w] of RATES) { if (r < w) return k; r -= w; } return 'N'; };
@@ -118,8 +139,8 @@ const Gacha = (() => {
         h('button', { class: 'btn big gc-pull gc-tkt', disabled: tk.t1 < 1, onclick: () => pull(1, 't1') }, 'チケットで1かい', h('small', null, `チケット 1まい（のこり ${tk.t1}）`)),
         h('button', { class: 'btn big gc-pull gc-tkt', disabled: tk.t1 < 10, onclick: () => pull(10, 't1') }, 'チケットで10れん', h('small', null, 'チケット 10まい')),
         tk.t10 ? h('button', { class: 'btn big gc-pull gc-tkt gc-ten', onclick: () => pull(10, 't10') }, '10れんチケット', h('small', null, `10れんチケット 1まい（のこり ${tk.t10}）`)) : null] : null))(Tickets.get()),
-      h('div', { class: 'gc-info' }, 'はいしゅつりつ UR 1% ・ SSR 4% ・ SR 12% ・ R 28% ・ N 55%　しゅじんこうの みための キャラが でる（かぶりは コインに）'),
-      h('div', { class: 'gc-hist' }, `しょじ キャラ ${Object.keys(Skins.owned()).length} / ${(DB.data.gachaChars || []).length}　・　これまで ${hist.length}かい`, h('button', { class: 'btn sm', onclick: () => Screens.chars() }, 'キャラせってい')));
+      h('div', { class: 'gc-info' }, 'はいしゅつりつ UR 1% ・ SSR 4% ・ SR 12% ・ R 28% ・ N 55%　キャラ か ファイモンが でる（ファイモンは のらで あらわれるように なる）'),
+      h('div', { class: 'gc-hist' }, `キャラ ${Object.keys(Skins.owned()).length} / ${(DB.data.gachaChars || []).length}　・　ファイモン ${GMons.wildPool().length} / ${GMons.all().length}　・　これまで ${hist.length}かい`, h('button', { class: 'btn sm', onclick: () => Screens.chars() }, 'キャラせってい')));
     UI.setScreen(el, 'scr-gacha', 'fade');
     let busy = false;
 
@@ -138,8 +159,8 @@ const Gacha = (() => {
       const res = [...Array(n)].map(roll);
       if (n === 10 && !res.some(r => RANK[r] >= 2)) res[9] = 'SR'; // 10連は SR以上 1つ確定
       const best = res.reduce((a, b) => RANK[b] > RANK[a] ? b : a, 'N');
-      const got = res.map(r => { const c = pickChar(r); const refund = c ? Skins.give(c.id) : 0; return { r, c, refund }; });
-      const l = log(); got.forEach(g => l.push({ r: g.r, c: g.c && g.c.id, t: Date.now() })); saveLog(l);
+      const got = res.map(r => { const p = pickPrize(r); const refund = p.c ? Skins.give(p.c.id) : p.m ? GMons.give(p.m.id) : 0; return { r, c: p.c, m: p.m, refund }; });
+      const l = log(); got.forEach(g => l.push(g.m ? { r: g.r, m: g.m.id, t: Date.now() } : { r: g.r, c: g.c && g.c.id, t: Date.now() })); saveLog(l);
       await spin(best);
       await showResult(got, best);
       busy = false;
@@ -202,11 +223,14 @@ const Gacha = (() => {
       const res = got.map(g => g.r);
       return new Promise(resolve => {
         const grid = h('div', { class: 'gc-results' });
-        const body = h('div', { class: 'gc-resbody' }, grid, h('p', { class: 'gc-note' }, 'でた キャラは タイトルの「キャラせってい」で しゅじんこうの みためにできる（かぶりは コインに かわる）'));
+        const body = h('div', { class: 'gc-resbody' }, grid, h('p', { class: 'gc-note' }, 'キャラは タイトルの「キャラせってい」で しゅじんこうの みためにできる　ファイモンは つぎの ぼうけんから のらで あらわれる（かぶりは コインに かわる）'));
         const m = UI.modal(body, { title: res.length === 10 ? '10れん けっか' : 'けっか', cls: 'wide' });
         res.forEach((r, i) => {
-          const g = got[i], c = g.c;
-          const card = h('div', { class: 'gc-card r-' + r, onclick: () => c && Screens.personInfo(Object.assign({ title: c.title, ability: (DB.data.heroes.find(x => x.type === c.type) || {}).ability }, c), {}) },
+          const g = got[i], c = g.c, mm = g.m;
+          const card = mm ? h('div', { class: 'gc-card gc-mon r-' + r },
+            UI.monImg(mm.id, 72, 'gc-face'),
+            h('b', null, r), h('small', null, mm.name), h('span', { class: 'gc-type' }, mm.types.map(t => UI.typeBadge(t, true))),
+            g.refund ? h('span', { class: 'gc-dup' }, `かぶり +${g.refund}🪙`) : h('span', { class: 'gc-new' }, 'NEW')) : h('div', { class: 'gc-card r-' + r, onclick: () => c && Screens.personInfo(Object.assign({ title: c.title, ability: (DB.data.heroes.find(x => x.type === c.type) || {}).ability }, c), {}) },
             c ? h('img', { class: 'gc-face', src: Sprites.portraitURL(c) }) : h('div', { class: 'gc-cap' }),
             h('b', null, r), h('small', null, c ? c.name : '？？？'), c ? h('span', { class: 'gc-type' }, UI.typeBadge(c.type, true)) : null,
             g.refund ? h('span', { class: 'gc-dup' }, `かぶり +${g.refund}🪙`) : h('span', { class: 'gc-new' }, 'NEW'));

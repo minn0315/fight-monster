@@ -45,7 +45,9 @@ const Game = {
     };
     run.gymId = U.pick(d.gymLeaders).id;
     run.orgId = U.pick(d.evilOrgs).id;
-    run.legendId = U.pick(d.monsters.filter(m => m.legendary)).id;
+    // しんわ：ガチャで でた しんわが いれば 6わりで そちらが 出る
+    const gLeg = GMons.wildPool().filter(m => m.legendary);
+    run.legendId = (gLeg.length && Math.random() < .6 ? U.pick(gLeg) : U.pick(d.monsters.filter(m => m.legendary && !m.gacha))).id;
     const el = U.shuffle(d.eliteFour).slice(0, 4);
     run.eliteIds = el.map(x => x.id);
     run.champId = U.pick(d.champions.filter(c => !el.some(e => e.type === c.type)).concat(d.champions).slice(0, 18)).id;
@@ -57,7 +59,7 @@ const Game = {
     UI.setScreen(h('div', { class: 'labbg' }, h('img', { class: 'profbig', src: Sprites.professorFull() })), 'scr-lab');
     await Game.prof(d.story.intro);
     // 御三家
-    const starters = d.monsters.filter(m => m.starter).length >= 3 ? d.monsters.filter(m => m.starter) : d.monsters.filter(m => m.starter || (m.evo && !DB.prevo[m.id] && DB.evoChain(m.id).length === 3));
+    const starters = d.monsters.filter(m => m.starter).length >= 3 ? d.monsters.filter(m => m.starter) : d.monsters.filter(m => !m.gacha && (m.starter || m.evo && !DB.prevo[m.id] && DB.evoChain(m.id).length === 3));
     const picks = []; const usedT = new Set();
     const ht = (DB.heroMap[run.hero] || {}).type; // 主人公のぞくせいの御三家は必ず候補に入る
     const own = starters.find(m => m.starter && m.types[0] === ht);
