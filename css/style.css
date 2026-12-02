@@ -1059,3 +1059,10 @@ img.mimg.shue { filter: hue-rotate(150deg) saturate(1.3); }
 .gc-btns.withtk .btn small { display: block; font-size: 10px; }
 .pt .gc-btns.withtk { flex-direction: row; width: 96%; }
 .pt .gc-btns.withtk .btn.big { flex: 1 1 45%; }
+
+/* アカウント */
+.acbox { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+.acbox .nameinp { width: min(280px, 80vw); font-size: 17px; }
+.acbox p { margin: 2px 0; }
+.acbtns { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.acerr { color: #d43b3b; min-height: 1.2em; font-size: 14px; }
