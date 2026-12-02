@@ -100,7 +100,19 @@ const UI = {
     const shiny = !!(o.shiny ?? (ind && ind.shiny));
     const real = !!(sp && sp.sprite && sp.sprite.image);
     const back = !!(o.back && real && sp.sprite.back);
-    const el = h('img', { class: 'mimg ' + cls + (real ? ' hd' : '') + (shiny ? ' shiny' : '') + (shiny && !real ? ' shue' : ''), src: Sprites.monURL(sp, back ? false : flip, { shiny, back }), width: size, height: size, draggable: 'false', alt: sp ? sp.name : '' });
+    const src = Sprites.monURL(sp, back ? false : flip, { shiny, back });
+    const el = h('img', { class: 'mimg ' + cls + (real ? ' hd' : '') + (shiny ? ' shiny' : '') + (shiny && !real ? ' shue' : ''), src, width: size, height: size, draggable: 'false', alt: sp ? sp.name : '' });
+    // 読みこみに 失敗したら 2回まで 取りなおし、それでも だめなら 自動生成の 絵に きりかえる（名前の 文字だけに ならないように）
+    if (real) {
+      let tries = 0;
+      el.onerror = () => {
+        tries++;
+        if (tries <= 2) { setTimeout(() => { el.src = src + (src.includes('?') ? '&' : '?') + 'retry=' + tries + '_' + Date.now(); }, 400 * tries); return; }
+        el.onerror = null;
+        el.classList.remove('hd');
+        el.src = Sprites.monURL(Object.assign({}, sp, { sprite: Object.assign({}, sp.sprite, { image: null }) }), flip);
+      };
+    }
     return el;
   },
   hpBar(cur, max, wide) {

@@ -350,6 +350,12 @@ const Game = {
     return true;
   },
 
+  // たおれた ファイモンの 経験値の わりあい: 1ターン目で たおれると 10%、生きた ターン 1つごとに +8%（さいだい 50%）／ はじめから たおれていたら 5%
+  faintExpRate(p) {
+    const [b, per, cap, none] = DB.bal.faintExp || [.1, .08, .5, .05];
+    if (!p.ftn) return none;
+    return Math.min(cap, b + per * (p.ftn - 1));
+  },
   async rewards(res, cfg) {
     const run = Game.run;
     const he = Game.heroEff();
@@ -368,9 +374,11 @@ const Game = {
       const held = p.held && DB.item(p.held);
       const m = (held && held.effect.expMult || 1) * (p.fileus ? (DB.bal.fileusExp || 1.2) : 1);
       let g = Math.max(1, Math.floor(pool * p.lv / wsum * m));
-      if (p.hp <= 0) g = Math.floor(g / 2);
+      // たおれた ファイモンは 大きく へる（生きのこった ターンが 長いほど 多め）
+      if (p.hp <= 0) g = Math.floor(g * Game.faintExpRate(p));
       return { p, g };
     });
+    party.forEach(p => delete p.ftn);
     // お金
     let money = 0;
     res.defeated.forEach(d => money += d.lv * (cfg.kind === 'wild' ? 6 : cfg.kind === 'boss' ? 40 : 16));

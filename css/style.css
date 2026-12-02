@@ -597,7 +597,7 @@ img { -webkit-user-drag: none; user-drag: none; pointer-events: auto; }
 .parade { position: absolute; top: 258px; left: 0; right: 0; height: 110px; overflow: hidden; overflow-x: clip; overflow-y: visible; display: block; }
 @supports not (overflow: clip) { .parade { top: 218px; height: 160px; } .parade .walker { top: 40px; } }
 .walker { position: absolute; left: 0; top: 0; animation: walk 23s linear infinite; }
-@keyframes walk { from { transform: translateX(-120px); } to { transform: translateX(1000px); } }
+@keyframes walk { from { transform: translateX(1000px); } to { transform: translateX(-120px); } }
 .walker .pmon { animation: hop .5s ease-in-out infinite; }
 .tmenu { z-index: 2; }
 .tmenu .btn { animation: rowin .4s both; }

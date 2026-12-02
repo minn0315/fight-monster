@@ -30,8 +30,10 @@ const Screens = {
     const pool = DB.data.monsters.filter(m => !m.legendary && (!m.gacha || gOwn[m.id]));
     const parade = h('div', { class: 'parade' });
     U.shuffle(pool).slice(0, 9).forEach((m, i) => {
-      const im = UI.monImg(m.id, 96, 'pmon', true);
+      const im = UI.monImg(m.id, 96, 'pmon');
       const w = h('div', { class: 'walker', style: { animationDelay: (-i * 2.6) + 's' } }, im);
+      // 絵が 読みこめるまでは かくしておく（名前の 文字だけが 出ないように）
+      if (!(im.complete && im.naturalWidth) && !im.src.startsWith('data:')) { w.style.visibility = 'hidden'; im.addEventListener('load', () => { if (im.naturalWidth) w.style.visibility = ''; }); }
       im.style.animationDelay = (i * .17) + 's';
       parade.appendChild(w);
     });
@@ -119,7 +121,7 @@ const Screens = {
       sec('アーツスロット', '各ファイモンは 1〜6 の アーツスロットを もっています 「ミス」の 目が でると なにも しません レベルアップで あたらしい アーツを おぼえられますが 強い アーツほど「+ミス」も いっしょに おぼえる ことが あります'),
       sec('つかまえる', 'のらの ファイモンは ホカクダイスで つかまえられます HPが 少ないほど 状態異常のときほど つかまえやすく なります てもちが 4体に なったら 1体 にがします'),
       sec('マス', '🌿のら / 👤テイマー / 🛍ショップ / ✚ファイモンケアハウス（回復・はいち変更） / ？イベント / 宝箱'),
-      sec('けいけんち', 'たたかいの あとの 経験値は てもち みんなで わけます てもちが すくないほど 1体あたりが おおく（1体だけなら いちばん おおい） レベルが たかい ファイモンほど おおめに もらえます'),
+      sec('けいけんち', 'たたかいの あとの 経験値は てもち みんなで わけます てもちが すくないほど 1体あたりが おおく（1体だけなら いちばん おおい） レベルが たかい ファイモンほど おおめに もらえます たおれた ファイモンは 大きく へり（1ターン目で たおれると 1わり） 生きのこった ターンが 長いほど 多く もらえます（さいだい 5わり）'),
       sec('しんか', 'きまった レベルに なると 進化できます 進化は キャンセルも できます 進化すると つよく なりますが レベルアップに 必要な 経験値が ふえます'),
       sec('ノート', 'ゲームを クリアすると その時の てもちが ノートに とうろくされます'));
     UI.modal(body, { title: 'あそびかた', closable: true, cls: 'wide' });

@@ -70859,6 +70859,12 @@ window.FM_DATA = {
    1.9,
    2.4
   ],
+  "faintExp": [
+   0.1,
+   0.08,
+   0.5,
+   0.05
+  ],
   "damageDiv": 42,
   "shinyRate": 0.0078125,
   "shinyStatMult": 1.12,

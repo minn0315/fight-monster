@@ -361,6 +361,7 @@ const Battle = (() => {
     refresh(t);
     await msg(`${nameOf(t)}は たおれた！`, 550);
     t.fainting = false;
+    if (t.side === 0) t.mon.ftn = S.turn; // たおれた ターン（経験値の けいさんに つかう）
     if (t.side === 1) {
       S.defeated.push(t.mon);
       t.gone = true;
@@ -674,6 +675,8 @@ const Battle = (() => {
       S.turn = cfg.resume.turn || 1; S.defeated = cfg.resume.defeated || []; S.caught = cfg.resume.caught || [];
       S.enemyAll = cfg.enemies.concat(S.defeated, S.caught);
     }
+    // たおれた ターンの きろく（はじめから たおれていた ファイモンは 0）
+    if (!cfg.resume) run.party.forEach(mon => { if (mon.hp <= 0) mon.ftn = 0; else delete mon.ftn; });
     // 配置
     run.party.forEach(mon => { const b = mkBattler(mon, 0, mon.slot ?? 0); S.slots[0][b.slot] = b; });
     const en = cfg.enemies.slice();
