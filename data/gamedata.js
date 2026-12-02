@@ -49277,7 +49277,7 @@ window.FM_DATA = {
   {
    "id": "g181",
    "no": 466,
-   "name": "シオンスナトビコ",
+   "name": "フェネッサ",
    "types": [
     "ground"
    ],
@@ -49325,7 +49325,7 @@ window.FM_DATA = {
   {
    "id": "g182",
    "no": 467,
-   "name": "シオンスナトビガ",
+   "name": "フェネガルド",
    "types": [
     "ground"
    ],
@@ -49378,7 +49378,7 @@ window.FM_DATA = {
   {
    "id": "g183",
    "no": 468,
-   "name": "ミドリカゲテンコ",
+   "name": "ヨミコン",
    "types": [
     "ghost"
    ],
@@ -49427,7 +49427,7 @@ window.FM_DATA = {
   {
    "id": "g184",
    "no": 469,
-   "name": "ミドリカゲテンガ",
+   "name": "ヨミコンゲツ",
    "types": [
     "ghost"
    ],
@@ -49480,7 +49480,7 @@ window.FM_DATA = {
   {
    "id": "g185",
    "no": 470,
-   "name": "ルリマルマナコ",
+   "name": "アザラモチ",
    "types": [
     "normal"
    ],
@@ -49528,7 +49528,7 @@ window.FM_DATA = {
   {
    "id": "g186",
    "no": 471,
-   "name": "ルリマルマナガ",
+   "name": "アザラドン",
    "types": [
     "normal"
    ],
@@ -49579,7 +49579,7 @@ window.FM_DATA = {
   {
    "id": "g187",
    "no": 472,
-   "name": "セキシモウシコ",
+   "name": "ツララヤク",
    "types": [
     "ice"
    ],
@@ -49630,7 +49630,7 @@ window.FM_DATA = {
   {
    "id": "g188",
    "no": 473,
-   "name": "セキシモウシガ",
+   "name": "ツララヤクモ",
    "types": [
     "ice"
    ],
@@ -49687,7 +49687,7 @@ window.FM_DATA = {
   {
    "id": "g189",
    "no": 474,
-   "name": "スミユメアルコ",
+   "name": "ネンダマル",
    "types": [
     "psychic"
    ],
@@ -49738,7 +49738,7 @@ window.FM_DATA = {
   {
    "id": "g190",
    "no": 475,
-   "name": "スミユメアルガ",
+   "name": "ネンダマルス",
    "types": [
     "psychic"
    ],
@@ -49793,7 +49793,7 @@ window.FM_DATA = {
   {
    "id": "g191",
    "no": 476,
-   "name": "アカヨルタココ",
+   "name": "クロフード",
    "types": [
     "dark"
    ],
@@ -49844,7 +49844,7 @@ window.FM_DATA = {
   {
    "id": "g192",
    "no": 477,
-   "name": "アカヨルタコガ",
+   "name": "クロフードン",
    "types": [
     "dark"
    ],
@@ -49898,7 +49898,7 @@ window.FM_DATA = {
   {
    "id": "g193",
    "no": 478,
-   "name": "アオミナトビコ",
+   "name": "ミナモッピ",
    "types": [
     "water"
    ],
@@ -49947,7 +49947,7 @@ window.FM_DATA = {
   {
    "id": "g194",
    "no": 479,
-   "name": "アオミナトビガ",
+   "name": "ミナモスピア",
    "types": [
     "water"
    ],
@@ -49999,7 +49999,7 @@ window.FM_DATA = {
   {
    "id": "g195",
    "no": 480,
-   "name": "シロドクテンコ",
+   "name": "マキガイタチ",
    "types": [
     "poison"
    ],
@@ -50045,7 +50045,7 @@ window.FM_DATA = {
   {
    "id": "g196",
    "no": 481,
-   "name": "シロドクテンガ",
+   "name": "マキガイタチオ",
    "types": [
     "poison"
    ],
@@ -50096,7 +50096,7 @@ window.FM_DATA = {
   {
    "id": "g197",
    "no": 482,
-   "name": "クロガンマナコ",
+   "name": "セキマナトン",
    "types": [
     "rock"
    ],
@@ -50142,7 +50142,7 @@ window.FM_DATA = {
   {
    "id": "g198",
    "no": 483,
-   "name": "クロガンマナガ",
+   "name": "セキマナゴウ",
    "types": [
     "rock"
    ],
@@ -50196,7 +50196,7 @@ window.FM_DATA = {
   {
    "id": "g199",
    "no": 484,
-   "name": "キンユイウシコ",
+   "name": "コーラムー",
    "types": [
     "fairy"
    ],
@@ -50244,7 +50244,7 @@ window.FM_DATA = {
   {
    "id": "g200",
    "no": 485,
-   "name": "キンユイウシガ",
+   "name": "コーラムーナ",
    "types": [
     "fairy"
    ],
@@ -50298,7 +50298,7 @@ window.FM_DATA = {
   {
    "id": "g201",
    "no": 486,
-   "name": "ギンハナアルコ",
+   "name": "ホムギゾウ",
    "types": [
     "grass"
    ],
@@ -50350,7 +50350,7 @@ window.FM_DATA = {
   {
    "id": "g202",
    "no": 487,
-   "name": "ギンハナアルガ",
+   "name": "ホムギザウル",
    "types": [
     "grass"
    ],
@@ -50405,7 +50405,7 @@ window.FM_DATA = {
   {
    "id": "g203",
    "no": 488,
-   "name": "ホシカザタココ",
+   "name": "カザミダコ",
    "types": [
     "flying"
    ],
@@ -50455,7 +50455,7 @@ window.FM_DATA = {
   {
    "id": "g204",
    "no": 489,
-   "name": "ホシカザタコガ",
+   "name": "カザミダコール",
    "types": [
     "flying"
    ],
@@ -50510,7 +50510,7 @@ window.FM_DATA = {
   {
    "id": "g205",
    "no": 490,
-   "name": "ツキリュウトビコ",
+   "name": "ツキノウサ",
    "types": [
     "dragon"
    ],
@@ -50559,7 +50559,7 @@ window.FM_DATA = {
   {
    "id": "g206",
    "no": 491,
-   "name": "ツキリュウトビガ",
+   "name": "ツキノリュウガ",
    "types": [
     "dragon"
    ],
@@ -50617,7 +50617,7 @@ window.FM_DATA = {
   {
    "id": "g207",
    "no": 492,
-   "name": "ヒナカエテンコ",
+   "name": "ホノコン",
    "types": [
     "fire"
    ],
@@ -50664,7 +50664,7 @@ window.FM_DATA = {
   {
    "id": "g208",
    "no": 493,
-   "name": "ヒナカエテンガ",
+   "name": "ホノコンガ",
    "types": [
     "fire"
    ],
@@ -50719,7 +50719,7 @@ window.FM_DATA = {
   {
    "id": "g209",
    "no": 494,
-   "name": "ヨイゴウマナコ",
+   "name": "ハスゴウラ",
    "types": [
     "fighting"
    ],
@@ -50767,7 +50767,7 @@ window.FM_DATA = {
   {
    "id": "g210",
    "no": 495,
-   "name": "ヨイゴウマナガ",
+   "name": "ハスゴウライ",
    "types": [
     "fighting"
    ],
@@ -50819,7 +50819,7 @@ window.FM_DATA = {
   {
    "id": "g211",
    "no": 496,
-   "name": "フジマユウシコ",
+   "name": "カマギュウ",
    "types": [
     "bug"
    ],
@@ -50870,7 +50870,7 @@ window.FM_DATA = {
   {
    "id": "g212",
    "no": 497,
-   "name": "フジマユウシガ",
+   "name": "カマギュウジン",
    "types": [
     "bug"
    ],
@@ -50923,7 +50923,7 @@ window.FM_DATA = {
   {
    "id": "g213",
    "no": 498,
-   "name": "アサテツアルコ",
+   "name": "ギアマキ",
    "types": [
     "steel"
    ],
@@ -50971,7 +50971,7 @@ window.FM_DATA = {
   {
    "id": "g214",
    "no": 499,
-   "name": "アサテツアルガ",
+   "name": "ギアマキナ",
    "types": [
     "steel"
    ],
@@ -51026,7 +51026,7 @@ window.FM_DATA = {
   {
    "id": "g215",
    "no": 500,
-   "name": "コハクライタココ",
+   "name": "ビリダコ",
    "types": [
     "electric"
    ],
@@ -51075,7 +51075,7 @@ window.FM_DATA = {
   {
    "id": "g216",
    "no": 501,
-   "name": "コハクライタコガ",
+   "name": "ビリダコーン",
    "types": [
     "electric"
    ],
@@ -51124,7 +51124,7 @@ window.FM_DATA = {
   {
    "id": "g217",
    "no": 502,
-   "name": "シオンシオンスナトビコ",
+   "name": "カラミミ",
    "types": [
     "ground"
    ],
@@ -51170,7 +51170,7 @@ window.FM_DATA = {
   {
    "id": "g218",
    "no": 503,
-   "name": "シオンシオンスナトビガ",
+   "name": "カラミミオン",
    "types": [
     "ground"
    ],
@@ -51223,7 +51223,7 @@ window.FM_DATA = {
   {
    "id": "g219",
    "no": 504,
-   "name": "ミドリミドリカゲテンコ",
+   "name": "オボロコン",
    "types": [
     "ghost"
    ],
@@ -51270,7 +51270,7 @@ window.FM_DATA = {
   {
    "id": "g220",
    "no": 505,
-   "name": "ミドリミドリカゲテンガ",
+   "name": "オボロコンゲ",
    "types": [
     "ghost"
    ],
@@ -51320,7 +51320,7 @@ window.FM_DATA = {
   {
    "id": "g221",
    "no": 506,
-   "name": "ルリルリマルマナコ",
+   "name": "ヒゲモチ",
    "types": [
     "normal"
    ],
@@ -51368,7 +51368,7 @@ window.FM_DATA = {
   {
    "id": "g222",
    "no": 507,
-   "name": "ルリルリマルマナガ",
+   "name": "ヒゲモチドン",
    "types": [
     "normal"
    ],
@@ -51418,7 +51418,7 @@ window.FM_DATA = {
   {
    "id": "g223",
    "no": 508,
-   "name": "セキセキシモウシコ",
+   "name": "ヒョウモー",
    "types": [
     "ice"
    ],
@@ -51469,7 +51469,7 @@ window.FM_DATA = {
   {
    "id": "g224",
    "no": 509,
-   "name": "セキセキシモウシガ",
+   "name": "ヒョウモーガ",
    "types": [
     "ice"
    ],
@@ -51526,7 +51526,7 @@ window.FM_DATA = {
   {
    "id": "g225",
    "no": 510,
-   "name": "スミスミユメアルコ",
+   "name": "ミライマル",
    "types": [
     "psychic"
    ],
@@ -51573,7 +51573,7 @@ window.FM_DATA = {
   {
    "id": "g226",
    "no": 511,
-   "name": "スミスミユメアルガ",
+   "name": "ミライマルガ",
    "types": [
     "psychic"
    ],
@@ -51623,7 +51623,7 @@ window.FM_DATA = {
   {
    "id": "g227",
    "no": 512,
-   "name": "アカアカヨルタココ",
+   "name": "ノロイダコ",
    "types": [
     "dark"
    ],
@@ -51674,7 +51674,7 @@ window.FM_DATA = {
   {
    "id": "g228",
    "no": 513,
-   "name": "アカアカヨルタコガ",
+   "name": "ノロイダゴン",
    "types": [
     "dark"
    ],
@@ -51730,7 +51730,7 @@ window.FM_DATA = {
   {
    "id": "g229",
    "no": 514,
-   "name": "アオアオミナトビコ",
+   "name": "アワピョン",
    "types": [
     "water"
    ],
@@ -51781,7 +51781,7 @@ window.FM_DATA = {
   {
    "id": "g230",
    "no": 515,
-   "name": "アオアオミナトビガ",
+   "name": "アワピョンヌ",
    "types": [
     "water"
    ],
@@ -51837,7 +51837,7 @@ window.FM_DATA = {
   {
    "id": "g231",
    "no": 516,
-   "name": "シロシロドクテンコ",
+   "name": "ツブイタチ",
    "types": [
     "poison"
    ],
@@ -51885,7 +51885,7 @@ window.FM_DATA = {
   {
    "id": "g232",
    "no": 517,
-   "name": "シロシロドクテンガ",
+   "name": "ツブイタチガ",
    "types": [
     "poison"
    ],
@@ -51940,7 +51940,7 @@ window.FM_DATA = {
   {
    "id": "g233",
    "no": 518,
-   "name": "クロクロガンマナコ",
+   "name": "ゴツマナ",
    "types": [
     "rock"
    ],
@@ -51988,7 +51988,7 @@ window.FM_DATA = {
   {
    "id": "g234",
    "no": 519,
-   "name": "クロクロガンマナガ",
+   "name": "ゴツマナゴン",
    "types": [
     "rock"
    ],
