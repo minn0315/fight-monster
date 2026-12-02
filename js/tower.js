@@ -1,6 +1,6 @@
 'use strict';
-// ===== 無限の塔（殿堂入り後のエンドコンテンツ） =====
-// ・ほかのプレイヤー（＋初期100組）の殿堂入りパーティと連戦
+// ===== 無限の塔（英雄認定後のエンドコンテンツ） =====
+// ・ほかのプレイヤー（＋初期100組）の英雄認定パーティと連戦
 // ・階が上がるほど相手のレベルが上がる（Lv100 以降は HP 倍率が上がる）
 // ・体力は自動回復しない。勝つと経験値・お金、数階ごとに道具
 // ・負けるか リタイアで終了 → レートを算出してランキングへ
@@ -28,10 +28,10 @@ const Tower = {
     if (p.name) return Promise.resolve();
     return new Promise(res => {
       const hero = DB.heroMap[Game.run.hero] || {};
-      const inp = h('input', { class: 'nameinp', maxlength: 10, value: hero.name || '', placeholder: 'トレーナーめい' });
-      const body = h('div', { class: 'namebox' }, h('p', null, 'ランキングに のる トレーナーめいを きめてください（10もじまで）'), inp);
-      const m = UI.modal(body, { title: 'トレーナーめい', cls: 'small' });
-      body.appendChild(h('button', { class: 'btn primary', onclick: () => { Online.setName(inp.value.trim() || hero.name || 'トレーナー'); m.close(); } }, 'けってい'));
+      const inp = h('input', { class: 'nameinp', maxlength: 10, value: hero.name || '', placeholder: 'テイマーめい' });
+      const body = h('div', { class: 'namebox' }, h('p', null, 'ランキングに のる テイマーめいを きめてください（10もじまで）'), inp);
+      const m = UI.modal(body, { title: 'テイマーめい', cls: 'small' });
+      body.appendChild(h('button', { class: 'btn primary', onclick: () => { Online.setName(inp.value.trim() || hero.name || 'テイマー'); m.close(); } }, 'けってい'));
       m.onclose = res;
       setTimeout(() => inp.focus(), 50);
     });
@@ -58,7 +58,7 @@ const Tower = {
       return mon;
     });
     return {
-      name: e.name || 'トレーナー', title: `でんどういり トレーナー`, gender: hero.gender, type: hero.type,
+      name: e.name || 'テイマー', title: `えいゆうにんてい テイマー`, gender: hero.gender, type: hero.type,
       portrait: hero.portrait, portraitUrl: Sprites.portraitURL(hero), ability: hero.ability, effects: (hero.ability && hero.ability.effects) || [],
       team, intro: U.pick(['てんどういりの ちから みせてあげる！', 'この とうの うえで まっていたよ！', 'さあ さいこうの バトルを しよう！', 'ここから さきへは いかせない！']),
       lose: U.pick(['まけた… きみは ほんものだ！', 'つぎの かいでも がんばって！', 'くやしい！ でも たのしかった！']), fromOnline: !e.seed,
@@ -81,7 +81,7 @@ const Tower = {
         h('span', { class: 'tw-rate' }, `いまの レート ${Online.rateOf(t.floor - 1)}`), best ? h('span', { class: 'tw-best' }, `じこベスト ${best.rate}（${best.floor}F）`) : null),
       h('div', { class: 'tw-vs' },
         h('img', { class: 'tw-opp', src: Sprites.trainerURL(opp) }),
-        h('div', { class: 'tw-oppinfo' }, h('small', null, opp.fromOnline ? 'ほかの プレイヤーの でんどういり' : 'でんどういり トレーナー'), h('b', null, opp.name),
+        h('div', { class: 'tw-oppinfo' }, h('small', null, opp.fromOnline ? 'ほかの プレイヤーの えいゆうにんてい' : 'えいゆうにんてい テイマー'), h('b', null, opp.name),
           h('div', { class: 'tw-oteam' }, opp.team.map(m => h('div', null, UI.monImg(m, 48), h('small', null, `${DB.mon(m.sp).name}`)))),
           h('small', null, `あいての レベル ${L}` + (hm > 1 ? `・HP ×${hm.toFixed(2)}` : '')))),
       partyEl,
@@ -91,7 +91,7 @@ const Tower = {
         h('button', { class: 'btn', onclick: () => Screens.party('view').then(() => Tower.lobby()) }, 'てもち'),
         h('button', { class: 'btn cancel', onclick: () => Tower.retire() }, 'リタイア'),
         h('button', { class: 'btn sm', onclick: () => { Game.save(); Game.run = null; Screens.title(); } }, 'セーブして おわる')),
-      Tower.poolOnline ? null : h('div', { class: 'tw-off' }, Online.enabled() ? 'オンラインに つながりません（この端末の きろくで あそべます）' : 'オフライン：この端末の きろく＋ 100くみの トレーナー'));
+      Tower.poolOnline ? null : h('div', { class: 'tw-off' }, Online.enabled() ? 'オンラインに つながりません（この端末の きろくで あそべます）' : 'オフライン：この端末の きろく＋ 100くみの テイマー'));
     UI.setScreen(el, 'scr-tower', 'fade');
   },
 

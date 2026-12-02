@@ -2,7 +2,7 @@
 // ===== ロードマップ（あみだくじ型） =====
 const MapGen = {
   LANES: 5,
-  NODE_JP: { wild: 'やせいの ファイモン', trainer: 'トレーナー', shop: 'アイテムショップ', center: 'ファイモンセンター', event: 'ふしぎな できごと', treasure: 'たからばこ', boss: 'ボス' },
+  NODE_JP: { wild: 'のらの ファイモン', trainer: 'テイマー', shop: 'アイテムショップ', center: 'ファイモンケアハウス', event: 'ふしぎな できごと', treasure: 'たからばこ', boss: 'ボス' },
   gen(stageNo, seed) {
     const r = U.rng(seed);
     const st = DB.data.stages[stageNo - 1];

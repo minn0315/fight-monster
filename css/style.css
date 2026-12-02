@@ -59,7 +59,7 @@ button { font-family: var(--font); }
 @keyframes dland { 0% { transform: scale(1.35) } 60% { transform: scale(.92) } 100% { transform: scale(1) } }
 .bigdie { width: 110px; height: 110px; padding: 12px; border-radius: 22px; margin: 20px auto; }
 
-/* ---- わざスロット ---- */
+/* ---- アーツスロット ---- */
 .mstrip { display: flex; gap: 2px; margin-top: 3px; }
 .mslot { flex: 1; font-size: 10px; text-align: center; color: #fff; border-radius: 3px; line-height: 14px; text-shadow: 0 1px 0 #0007; border: 1px solid #0003; transition: transform .15s; }
 .mslot.miss { color: #555; text-shadow: none; background-image: repeating-linear-gradient(45deg, transparent 0 3px, #fff6 3px 5px) !important; }
@@ -377,7 +377,7 @@ button { font-family: var(--font); }
 .eventscr h2 { font-size: 34px; -webkit-text-stroke: 3px #fff; paint-order: stroke fill; }
 .evicon { width: 120px; height: 120px; animation: hop 1.4s infinite; }
 
-/* ---- 図鑑 ---- */
+/* ---- ノート ---- */
 .dexscr { position: absolute; inset: 0; background: linear-gradient(var(--red) 0 70px, #f3f0e6 70px); display: flex; flex-direction: column; }
 .dextop { height: 70px; display: flex; align-items: center; gap: 14px; padding: 0 14px; color: #fff; }
 .dextop h2 { margin: 0; font-size: 26px; text-shadow: 0 3px 0 #0004; }
@@ -455,7 +455,7 @@ html, body, #stage, #stage * { -webkit-user-select: none; user-select: none; -we
 input, textarea, select { -webkit-user-select: text; user-select: text; }
 img { -webkit-user-drag: none; user-drag: none; pointer-events: auto; }
 
-/* ---- わざ演出 ---- */
+/* ---- アーツ演出 ---- */
 .fxdim { position: absolute; inset: 0; z-index: 6; pointer-events: none; opacity: 0; transition: opacity .25s; }
 .fxdim.on { opacity: 1; }
 .cutin { position: absolute; left: 0; right: 0; top: 150px; height: 130px; z-index: 30; pointer-events: none; overflow: hidden; }
@@ -594,7 +594,8 @@ img { -webkit-user-drag: none; user-drag: none; pointer-events: auto; }
 .logo-main { position: relative; display: inline-block; }
 .logo-main::after { content: ''; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 40%, #fff9 50%, transparent 60%); background-size: 250% 100%; animation: shine 3.5s 1s ease-in-out infinite; mix-blend-mode: overlay; pointer-events: none; }
 @keyframes shine { 0% { background-position: 150% 0; } 40%, 100% { background-position: -100% 0; } }
-.parade { position: absolute; top: 258px; left: 0; right: 0; height: 110px; overflow: hidden; display: block; }
+.parade { position: absolute; top: 258px; left: 0; right: 0; height: 110px; overflow: hidden; overflow-x: clip; overflow-y: visible; display: block; }
+@supports not (overflow: clip) { .parade { top: 218px; height: 160px; } .parade .walker { top: 40px; } }
 .walker { position: absolute; left: 0; top: 0; animation: walk 23s linear infinite; }
 @keyframes walk { from { transform: translateX(-120px); } to { transform: translateX(1000px); } }
 .walker .pmon { animation: hop .5s ease-in-out infinite; }
@@ -655,7 +656,7 @@ img[src^="img/"], img.hd { image-rendering: auto !important; object-fit: contain
 .vsp, .profbig, .itrainer, .ihero, .tcard img, .herocard img, .hhero img, .bossrow img, .dportrait, .pportrait { object-fit: contain; }
 .hdwalk { width: 45px; height: 55px; }
 .hdwalk .wsheet { position: absolute; left: 50%; bottom: 0; background-repeat: no-repeat; transform-origin: 50% 100%; }
-/* 色違い */
+/* レアカラー */
 .shinymark { color: #ffb400; margin-left: 3px; text-shadow: 0 0 4px #fff, 0 1px 0 #a66; font-size: .95em; animation: shinytw 1.6s ease-in-out infinite; display: inline-block; }
 @keyframes shinytw { 50% { transform: scale(1.25) rotate(15deg); filter: brightness(1.4); } }
 .shinynote { background: linear-gradient(90deg, #fff6c7, #ffe3f3); border: 2px solid #f3c64b; border-radius: 8px; padding: 3px 8px; font-size: 12px; margin: 4px 0; }
@@ -665,7 +666,7 @@ img.mimg.shue { filter: hue-rotate(150deg) saturate(1.3); }
 .dexshiny small { display: block; color: #b8860b; font-weight: bold; }
 .dexhead { position: relative; }
 
-/* ===== 斜め配置（トレーナーは右上と左下で向き合う／ファイモンも右上・左下に寄せて斜めに向き合う） ===== */
+/* ===== 斜め配置（テイマーは右上と左下で向き合う／ファイモンも右上・左下に寄せて斜めに向き合う） ===== */
 .itrainer { left: 74%; top: 6px; }
 .ihero { left: 25%; bottom: -10px; }
 .brow { gap: 6px; align-items: flex-start; } .brow.mine { align-items: flex-end; }
@@ -684,7 +685,7 @@ img.mimg.shue { filter: hue-rotate(150deg) saturate(1.3); }
 .lvup .mimg { display: block; margin: 0 auto; }
 .lvup { overflow: hidden; } .lvmodal .mbody { overflow: hidden; }
 
-/* 色違いのきらきら */
+/* レアカラーのきらきら */
 .shinyfx { position: absolute; inset: -20px; pointer-events: none; z-index: 6; }
 .shinyfx i { position: absolute; width: 22px; height: 22px; margin: -11px 0 0 -11px; transform: scale(0); animation: shinystar 1.1s ease-out both;
   background: radial-gradient(circle, #fff 0 18%, transparent 20%), conic-gradient(from 0deg, transparent 0 10%, #fff8b0 12%, transparent 14% 35%, #fff 37%, transparent 39% 60%, #fff8b0 62%, transparent 64% 85%, #fff 87%, transparent 89%);
@@ -830,7 +831,8 @@ img.mimg.shue { filter: hue-rotate(150deg) saturate(1.3); }
 .pt .hcard { top: calc(44% + 66px); }
 /* 縦画面：ポップアップの中身を1列に */
 .pt .mondetail { grid-template-columns: 1fr; }
-.pt .mdright .mcards, .pt .mdright > div:last-child { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.pt .mdright .mcards { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.pt .mdright .mcards .mcard { margin: 0; }
 .pt .formation { gap: 4px; } .pt .fslot { width: 158px; padding: 4px 4px 6px; }
 .pt .lslots { grid-template-columns: 1fr; }
 .pt .shophead { flex-wrap: wrap; }
@@ -844,7 +846,7 @@ img.mimg.shue { filter: hue-rotate(150deg) saturate(1.3); }
 .flipx { scale: -1 1; }
 .sttable .dope { color: #d35400; font-weight: bold; }
 
-/* ===== わざ：タイプ別の場の雰囲気 ===== */
+/* ===== アーツ：ぞくせい別の場の雰囲気 ===== */
 .fxatm { position: absolute; inset: 0; z-index: 6; pointer-events: none; opacity: 0; animation: atm 1.2s ease-out forwards; mix-blend-mode: screen; }
 .fxatm.strong { animation-name: atm2; }
 @keyframes atm { 15% { opacity: .55; } 100% { opacity: 0; } }

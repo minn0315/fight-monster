@@ -1,6 +1,6 @@
 'use strict';
 // ===== 手続き型ドット絵ジェネレーター =====
-// ファイモン/トレーナー/アイコンを seed から自動生成。sprite.image にパスを入れると差し替え可能。
+// ファイモン/テイマー/アイコンを seed から自動生成。sprite.image にパスを入れると差し替え可能。
 const Sprites = (() => {
   const N = 32;
   const cache = {};
@@ -139,7 +139,7 @@ const Sprites = (() => {
       B = { h: 9.5, rx: 6, ry: 8 }; H = { h: 11.5, rx: 6, ry: 6, noEars: true };
     }
     const top = H.h + H.ry;
-    // ---- タイプ別アクセサリー ----
+    // ---- ぞくせい別アクセサリー ----
     function acc(t, strong) {
       const q = rv();
       switch (t) {
@@ -297,7 +297,7 @@ const Sprites = (() => {
     return cvs;
   }
 
-  // ---- トレーナー肖像 ----
+  // ---- テイマー肖像 ----
   const SKIN = ['#FFE0C4', '#F6CFA9', '#E7B48A', '#C98E62', '#9A6644'];
   const HAIR = ['#2B2233', '#5A3A2A', '#8E5A2E', '#D9A441', '#E8E2D0', '#B7413E', '#3E5BA9', '#6B3FA0', '#2F7D4F', '#F07FB0'];
   function genPortrait(seed, typeId, gender, opts = {}) {
@@ -393,7 +393,7 @@ const Sprites = (() => {
         if (o.shiny && s.shiny) return s.shiny;
         return s.image;
       }
-      if (o.shiny) flip = !!flip; // 自動生成絵の色違いは色相をずらして表現（CSS）
+      if (o.shiny) flip = !!flip; // 自動生成絵のレアカラーは色相をずらして表現（CSS）
       const k = [sp.id, s.seed, s.plan, s.size, sp.types.join('/'), sp.legendary ? 1 : 0, s.style || '', flip ? 'f' : ''].join(':');
       if (!cache[k]) {
         let cvs = (s.style !== 'retro' && typeof MonArt !== 'undefined') ? MonArt.gen(sp) : genMonster(sp);
@@ -461,7 +461,7 @@ const Sprites = (() => {
       }
       return cache[k];
     },
-    PROF: { id: 'prof', role: 'prof', name: 'はかせ', gender: 'f', type: 'psychic', portrait: { seed: 777, full: 'img/people/prof_full.webp?v=4', back: 'img/people/prof_back.webp?v=4', image: 'img/people/prof_face.webp?v=4', walk: 'img/people/prof_walk.webp?v=4' } },
+    PROF: { id: 'prof', role: 'prof', name: 'せんせい', gender: 'f', type: 'psychic', portrait: { seed: 777, full: 'img/people/prof_full.webp?v=4', back: 'img/people/prof_back.webp?v=4', image: 'img/people/prof_face.webp?v=4', walk: 'img/people/prof_walk.webp?v=4' } },
     get prof() { const p = DB.data.professor; return p && p.portrait ? p : Sprites.PROF; },
     professorURL() { return Sprites.portraitURL(Sprites.prof); },
     professorFull() { return Sprites.trainerURL(Sprites.prof); },

@@ -1,6 +1,6 @@
 'use strict';
-// ===== わざエフェクト（パーティクル演出） =====
-// わざデータの fx に下記の名前を指定すると その演出が出る（エディタで変更可）
+// ===== アーツエフェクト（パーティクル演出） =====
+// アーツデータの fx に下記の名前を指定すると その演出が出る（エディタで変更可）
 const FX = (() => {
   let cvs = null, ctx = null, field = null, parts = [], raf = null, last = 0;
   let W = 960, H = 480;
@@ -255,7 +255,7 @@ const FX = (() => {
   };
   const LIST = Object.keys(T);
 
-  // ================= わざごとの個別エフェクト（fxs 仕様から組み立て） =================
+  // ================= アーツごとの個別エフェクト（fxs 仕様から組み立て） =================
   const C3 = s => s.c && s.c.length ? s.c : ['#fff', '#ffd23f', '#e8434a'];
   const col = s => pick(C3(s));
   function pathPos(a, b, f, path, i, n) {
@@ -384,12 +384,12 @@ const FX = (() => {
     c.classList.add('out'); await wait(200); c.remove();
   }
   // =====================================================================
-  // タイプ別の「シグネチャー演出」と「場の雰囲気」
-  //  ・同じタイプでも技ごとに 4種類から選ばれる（技名で固定）
-  //  ・攻撃技のときは タイプごとに 画面全体の色・動き（雰囲気）が変わる
+  // ぞくせい別の「シグネチャー演出」と「場の雰囲気」
+  //  ・同じぞくせいでも技ごとに 4種類から選ばれる（技名で固定）
+  //  ・攻撃技のときは ぞくせいごとに 画面全体の色・動き（雰囲気）が変わる
   // =====================================================================
   const FW = () => W, FH = () => H;
-  // --- 汎用パーツ（タイプごとに形・色・動きを変えて使う） ---
+  // --- 汎用パーツ（ぞくせいごとに形・色・動きを変えて使う） ---
   const G = {
     // 画面全体を横切る嵐（風・吹雪・砂嵐・葉っぱ・虫の群れ など）
     storm(ts, o) {
@@ -473,7 +473,7 @@ const FX = (() => {
           follow: p => { const f = Math.min(1, p.life / 400); const an = ph + i * .5 + f * 3; p.x = t.x + Math.cos(an) * 36; p.y = t.y + 40 - i * 4.4 * f + Math.sin(an) * 8; } }); } });
     },
   };
-  // --- タイプ別の色 ---
+  // --- ぞくせい別の色 ---
   const TC = {
     normal: ['#ffffff', '#f2efe4', '#bdb8a6'], fire: ['#ff6a1a', '#ffd23f', '#ff2d1a'], water: ['#3fa9f5', '#bfe9ff', '#1d5fd1'], grass: ['#5fd06a', '#c8f7a0', '#2f8f3a'],
     electric: ['#ffe14a', '#ffffff', '#ffb800'], ice: ['#bff3ff', '#ffffff', '#6fd6ff'], fighting: ['#ff5a3a', '#ffe0c0', '#c22e28'], poison: ['#b04fd0', '#e1a8ff', '#6d2a8a'],
@@ -481,7 +481,7 @@ const FX = (() => {
     rock: ['#b6a136', '#e6d8a0', '#6d5a3a'], ghost: ['#8a6ad0', '#d8c8ff', '#3b2a6a'], dragon: ['#7a4bff', '#ffd23f', '#3b1fb0'], dark: ['#5a4a6a', '#c8b8d8', '#1d1a24'],
     steel: ['#c8d0e0', '#ffffff', '#7a8296'], fairy: ['#ff9ad8', '#ffffff', '#ff5aa8'],
   };
-  // --- タイプ別シグネチャー（各4種） ---
+  // --- ぞくせい別シグネチャー（各4種） ---
   const SIG = {
     normal: [ts => G.nova(ts, { shape: 'star', colors: TC.normal, n: 14, size: 7, glow: true }), ts => G.rush(ts, { shape: 'star', colors: TC.normal, size: 12, glow: true }),
       (ts, u) => G.chain(u, ts, { colors: ['#fff', '#fffbe0'] }), ts => G.storm(ts, { shape: 'line', colors: ['#ffffff', '#ffffffaa'], size: 22, speed: 22, n: 30, lw: 3 })],
@@ -525,6 +525,42 @@ const FX = (() => {
     fairy: [ts => G.bigObj(ts, { shape: 'crescent', colors: ['#fff6b0', '#ffffff', '#ff9ad8'], size: 34, fromTop: true, glow: true, chip: 'sparkle' }), ts => G.nova(ts, { shape: 'heart', colors: TC.fairy, n: 14, size: 10, glow: true }),
       ts => G.storm(ts, { shape: 'sparkle', colors: ['#ffffff', '#ffd0ec', '#fff6b0'], size: 8, speed: 7, n: 50, glow: true }), ts => G.vortex(ts, { shape: 'heart', colors: TC.fairy, size: 8, glow: true, lift: true })],
   };
+  // --- アーツごとの固有シグネチャー（データの fxs.sg で 種類・形・強さ・向きが決まる。同じぞくせいでも 1つずつ ちがう） ---
+  const GEN = {
+    storm: (ts, u, o) => G.storm(ts, { shape: o.sh, colors: o.c, size: 9 * o.k, speed: 10 * o.k, n: Math.round(40 * o.k), glow: o.glow, spin: true, dir: o.dir > 0 ? 'right' : 'left' }),
+    stormL: (ts, u, o) => G.storm(ts, { shape: o.sh, colors: o.c, size: 12 * o.k, speed: 6, n: Math.round(26 * o.k), glow: o.glow, vy: -2 * o.dir, dir: o.dir > 0 ? 'left' : 'right' }),
+    rain: (ts, u, o) => G.skyFall(ts, { shape: o.sh, colors: o.c, size: 10 * o.k, count: Math.round(8 * o.k), chip: o.sh, glow: o.glow, big: o.k > 1.05 }),
+    spikes: (ts, u, o) => G.groundRise(ts, { shape: o.sh, colors: o.c, size: 15 * o.k, count: Math.round(6 * o.k), rot: o.dir > 0 ? -Math.PI / 2 : 0, glow: o.glow }),
+    column: (ts, u, o) => G.column(ts, { shape: o.sh, colors: o.c, size: 10 * o.k, width: 2.4 * o.k, n: Math.round(26 * o.k), glow: o.glow, spin: true }),
+    vortexIn: (ts, u, o) => G.vortex(ts, { shape: o.sh, colors: o.c, size: 9 * o.k, n: Math.round(26 * o.k), dir: o.dir, glow: o.glow }),
+    vortexOut: (ts, u, o) => G.vortex(ts, { shape: o.sh, colors: o.c, size: 9 * o.k, n: Math.round(24 * o.k), dir: o.dir, glow: o.glow, out: true }),
+    vortexLift: (ts, u, o) => G.vortex(ts, { shape: o.sh, colors: o.c, size: 9 * o.k, n: Math.round(24 * o.k), dir: o.dir, glow: o.glow, lift: true }),
+    nova: (ts, u, o) => G.nova(ts, { shape: o.sh, colors: o.c, n: Math.round(16 * o.k), size: 9 * o.k, speed: 5 + 3 * o.k, glow: o.glow, rings: o.dir > 0 ? 2 : 3, spin: true }),
+    meteor: (ts, u, o) => G.bigObj(ts, { shape: o.sh, colors: o.c, size: 26 * o.k, fromTop: true, glow: o.glow, chip: o.sh, shake: true, spin: .1 * o.dir }),
+    ram: (ts, u, o) => G.bigObj(ts, { shape: o.sh, colors: o.c, size: 28 * o.k, fromSide: true, glow: o.glow, chip: o.sh, shake: true, spin: .2 * o.dir }),
+    swell: (ts, u, o) => G.bigObj(ts, { shape: o.sh, colors: o.c, size: 6, grow: 1.2 + .5 * o.k, glow: o.glow, chip: o.sh }),
+    rush: (ts, u, o) => G.rush(ts, { shape: o.sh, colors: o.c, size: 12 * o.k, n: Math.round(6 * o.k), glow: o.glow }),
+    chain: (ts, u, o) => { G.chain(u, ts, { colors: o.c }); G.nova(ts, { shape: o.sh, colors: o.c, n: 8, size: 7 * o.k, speed: 5, rings: 1, glow: true }); },
+    wave: (ts, u, o) => G.wave(ts, { shape: o.sh, colors: o.c, size: 12 * o.k, glow: o.glow }),
+    bind: (ts, u, o) => { G.bind(ts, { colors: o.c, n: Math.round(3 * o.k), size: 3 + o.k, glow: o.glow }); G.rush(ts, { shape: o.sh, colors: o.c, size: 8, n: 3 }); },
+    bolts: (ts, u, o) => { for (const t of ts) for (let k = 0; k < Math.round(4 * o.k); k++) { const P = []; let x = t.x + R(-70, 70); for (let y = -10; y < t.y; y += 18) { P.push([x, y]); x += R(-20, 20); } P.push([t.x + R(-20, 20), t.y]); add({ shape: 'bolt', pts: P, color: pick(o.c), lw: 5, max: 240, delay: k * 70, glow: true }); } G.nova(ts, { shape: o.sh, colors: o.c, n: 8, size: 7, speed: 5, rings: 1 }); },
+    rings: (ts, u, o) => { for (const t of ts) for (let i = 0; i < Math.round(5 * o.k); i++) add({ x: t.x, y: t.y, shape: 'ring', size: 4, grow: 2.6 * o.k, color: pick(o.c), lw: 5, max: 520, delay: i * 80, glow: true }); G.vortex(ts, { shape: o.sh, colors: o.c, size: 6, n: 10, dir: o.dir }); },
+    eyes: (ts, u, o) => { for (const t of ts) { add({ x: t.x - 18, y: t.y - 30, shape: o.sh, size: 6 * o.k, color: o.c[0], max: 520, glow: true }); add({ x: t.x + 18, y: t.y - 30, shape: o.sh, size: 6 * o.k, color: o.c[0], max: 520, glow: true }); } G.nova(ts, { shape: 'smoke', colors: o.c, n: 12, size: 10, speed: 4 }); },
+    crescents: (ts, u, o) => { for (const t of ts) for (let i = 0; i < Math.round(3 * o.k); i++) add({ x: t.x, y: t.y, shape: 'crescent', size: 24 * o.k, rot: i * 1.2, color: pick(o.c), max: 320, delay: i * 90, vr: .25 * o.dir }); G.rush(ts, { shape: o.sh, colors: o.c, size: 8, n: 3 }); },
+    cracks: (ts, u, o) => { for (const t of ts) for (let i = 0; i < Math.round(6 * o.k); i++) add({ x: t.x - 70 + i * 24, y: t.y + 50, shape: 'line', size: 6, grow: 1.4, rot: R(-.6, .6), color: o.c[3] || '#5a3a1a', lw: 4, max: 600, delay: i * 40 }); G.groundRise(ts, { shape: o.sh, colors: o.c, size: 10, count: 4 }); UI.shake(field); },
+    breath: (ts, u, o) => { for (const t of ts) for (let i = 0; i < Math.round(20 * o.k); i++) add({ x: u.x, y: u.y, vx: (t.x - u.x) / 22 + R(-1.5, 1.5), vy: (t.y - u.y) / 22 + R(-1.5, 1.5), shape: o.sh, size: R(7, 13) * o.k, grow: .3, color: pick(o.c), max: 420, delay: i * 15, glow: o.glow }); },
+    spiralOut: (ts, u, o) => { for (const t of ts) for (let i = 0; i < 16; i++) { const a0 = i / 16 * Math.PI * 2; add({ shape: o.sh, size: 7 * o.k, color: pick(o.c), max: 600, glow: o.glow, delay: i * 12, follow: p => { const f = p.life / p.max; const an = a0 + f * 6 * o.dir; p.x = t.x + Math.cos(an) * f * 90 * o.k; p.y = t.y + Math.sin(an) * f * 60 * o.k; p.rot = an; } }); } },
+    cross: (ts, u, o) => { for (const t of ts) { for (let k = 0; k < 2; k++) add({ x: t.x, y: t.y, shape: 'line', size: 6, grow: 3.4 * o.k, rot: k ? .8 : -.8, color: o.c[k], lw: 7, max: 320, delay: k * 120, glow: true }); } G.nova(ts, { shape: o.sh, colors: o.c, n: 10, size: 8, speed: 7, rings: 1 }); },
+    fountain: (ts, u, o) => { for (const t of ts) for (let i = 0; i < Math.round(22 * o.k); i++) add({ x: t.x + R(-10, 10), y: t.y + 30, vx: R(-3, 3), vy: R(-9, -5), ay: .35, shape: o.sh, size: R(5, 9) * o.k, color: pick(o.c), max: 700, delay: i * 18, glow: o.glow }); },
+    halo: (ts, u, o) => { for (const t of ts) { add({ x: t.x, y: t.y - 56, shape: 'ring', size: 16 * o.k, grow: .2, color: o.c[0], lw: 4, max: 700, glow: true }); for (let i = 0; i < 10; i++) add({ x: t.x + R(-30, 30), y: t.y - 60, vy: R(1, 2.5), shape: o.sh, size: 6 * o.k, color: pick(o.c), max: 600, delay: i * 40, glow: true }); } },
+  };
+  function playSig(sg, type, s, ts, u) {
+    const g = GEN[sg.g]; if (!g) return false;
+    const base = TC[type] || TC.normal;
+    const c = [C3(s)[0], base[0], C3(s)[1] || base[1], base[2]];
+    g(ts, u, { sh: sg.sh || s.sh, c, k: sg.k || 1, dir: sg.dir || 1, glow: s.glow });
+    return true;
+  }
   const hashStr = t => { let x = 7; for (const c of String(t || '')) x = (x * 31 + c.charCodeAt(0)) >>> 0; return x; };
   // 場の雰囲気（DOMオーバーレイ）
   function atmos(type, strong) {
@@ -549,13 +585,17 @@ const FX = (() => {
       userEl.classList.remove('pre-' + s.pre); userEl.style.animationDuration = '';
     }
     const attack = opt.kind === 'attack';
-    // タイプの雰囲気（攻撃技のみ。強い技ほど濃く）
+    // ぞくせいの雰囲気（攻撃技のみ。強い技ほど濃く）
     if (attack && opt.type) atmos(opt.type, (opt.tier || 1) >= 3);
     const car = CAR[s.car] || CAR.proj;
     await car(u, ts, s, opt);
-    // タイプ別シグネチャー（技名で4種から決まる）
-    const sigs = attack && SIG[opt.type];
-    if (sigs) { try { sigs[(s.sig != null ? s.sig : hashStr(opt.moveName)) % sigs.length](ts, u); } catch (e) { console.warn('sig', e); } }
+    // アーツごとの固有シグネチャー（なければ ぞくせい別の4種から）
+    try {
+      if (!(s.sg && opt.type && playSig(s.sg, opt.type, s, ts, u))) {
+        const sigs = attack && SIG[opt.type];
+        if (sigs) sigs[(s.sig != null ? s.sig : hashStr(opt.moveName)) % sigs.length](ts, u);
+      }
+    } catch (e) { console.warn('sig', e); }
     // 着弾
     ts.forEach(t => { if (s.fl) flash(t, '#fff', 30 + s.sz * 2); (s.imp || ['burst']).forEach(k => (IMP[k] || IMP.burst)(t, s)); });
     if (s.shk >= 1) UI.shake(field);
@@ -583,11 +623,11 @@ const FX = (() => {
     flash(b, '#fff', 46); burst(b, { n: 14, color: ['#fff', '#ffe36b', '#ffd6ec'], shape: 'sparkle', speed: 5, size: 7, glow: true });
     if (typeof Sound !== 'undefined') Sound.se('pop');
   }
-  // 色違い登場のきらめき
+  // レアカラー登場のきらめき
   function sparkle(el) {
     if (!cvs || !field || !el) return;
     const c = center(el);
     for (let i = 0; i < 3; i++) setTimeout(() => burst({ x: c.x + (Math.random() - .5) * 70, y: c.y + (Math.random() - .5) * 60 }, { n: 8, color: ['#fff', '#fff6a8', '#bfe9ff'], shape: 'sparkle', speed: 3, size: 9, glow: true }), i * 140);
   }
-  return { attach, play, toss, sparkle, SIG_TYPES: Object.keys(SIG), LIST, CARRIERS: Object.keys(CAR), IMPACTS: Object.keys(IMP), dim };
+  return { attach, play, toss, sparkle, SIG_TYPES: Object.keys(SIG), GENS: Object.keys(GEN), LIST, CARRIERS: Object.keys(CAR), IMPACTS: Object.keys(IMP), dim };
 })();

@@ -1,5 +1,5 @@
 'use strict';
-// ===== 殿堂入りパーティ・レートの共有 =====
+// ===== 英雄認定パーティ・レートの共有 =====
 // data.online = { provider: 'supabase', url: 'https://xxxx.supabase.co', key: '<anon key>' } を設定すると全プレイヤーで共有。
 // 未設定のときは この端末内の記録 ＋ 初期データ（towerSeeds）で動く。
 const Online = (() => {
@@ -37,10 +37,10 @@ const Online = (() => {
   const packParty = party => party.slice().sort((a, b) => (a.slot ?? 0) - (b.slot ?? 0)).slice(0, 3)
     .map(p => ({ sp: p.sp, lv: p.lv, moves: p.moves.slice(), shiny: !!p.shiny, held: p.held || null }));
 
-  // ---- 殿堂入り ----
+  // ---- 英雄認定 ----
   async function submitHof(run, src = 'hof') {
     const p = me();
-    const entry = { pid: p.pid, name: p.name || (DB.heroMap[run.hero] || {}).name || 'トレーナー', hero: Skins.heroField(run), party: packParty(run.party), created_at: new Date().toISOString() };
+    const entry = { pid: p.pid, name: p.name || (DB.heroMap[run.hero] || {}).name || 'テイマー', hero: Skins.heroField(run), party: packParty(run.party), created_at: new Date().toISOString() };
     const local = load(LS_HOF, []); local.push(entry); store(LS_HOF, local.slice(-50));
     if (!enabled()) return { online: false };
     try { await api('hof', { method: 'POST', body: entry, headers: { Prefer: 'return=minimal' } }); return { online: true }; }
@@ -64,7 +64,7 @@ const Online = (() => {
   async function submitScore(run, cleared) {
     const p = me();
     const rate = rateOf(cleared);
-    const entry = { pid: p.pid, name: p.name || (DB.heroMap[run.hero] || {}).name || 'トレーナー', hero: Skins.heroField(run), rate, floor: cleared, party: packParty(run.party), updated_at: new Date().toISOString() };
+    const entry = { pid: p.pid, name: p.name || (DB.heroMap[run.hero] || {}).name || 'テイマー', hero: Skins.heroField(run), rate, floor: cleared, party: packParty(run.party), updated_at: new Date().toISOString() };
     const scores = load(LS_SCORE, {});
     const prev = scores[p.pid];
     const best = !prev || prev.rate < rate;

@@ -26,7 +26,7 @@ const Game = {
     const hero = DB.heroMap[r.hero];
     return { hero: hero ? hero.name : '', starter: r.starter ? DB.mon(r.starter).name : '', org: org ? org.org : '', legend: leg ? leg.name : '' };
   },
-  prof(lines) { return UI.dialog(lines, { name: DB.data.story.professor || 'はかせ', portrait: Sprites.professorURL(), vars: Game.vars() }); },
+  prof(lines) { return UI.dialog(lines, { name: DB.data.story.professor || 'せんせい', portrait: Sprites.professorURL(), vars: Game.vars() }); },
   say(lines, name) { return UI.dialog(lines, { name, vars: Game.vars() }); },
   giveItem(id, n = 1) { const b = Game.run.bag; b[id] = (b[id] || 0) + n; },
   takeItem(id, n = 1) { const b = Game.run.bag; b[id] = (b[id] || 0) - n; if (b[id] <= 0) delete b[id]; },
@@ -59,7 +59,7 @@ const Game = {
     // 御三家
     const starters = d.monsters.filter(m => m.starter).length >= 3 ? d.monsters.filter(m => m.starter) : d.monsters.filter(m => m.starter || (m.evo && !DB.prevo[m.id] && DB.evoChain(m.id).length === 3));
     const picks = []; const usedT = new Set();
-    const ht = (DB.heroMap[run.hero] || {}).type; // 主人公のタイプの御三家は必ず候補に入る
+    const ht = (DB.heroMap[run.hero] || {}).type; // 主人公のぞくせいの御三家は必ず候補に入る
     const own = starters.find(m => m.starter && m.types[0] === ht);
     if (own) { picks.push(own.id); usedT.add(ht); }
     for (const m of U.shuffle(starters)) { if (!usedT.has(m.types[0])) { picks.push(m.id); usedT.add(m.types[0]); } if (picks.length === 3) break; }
@@ -160,7 +160,7 @@ const Game = {
     const list = h('div', { class: 'bosslist' });
     st.bosses.forEach((b, i) => {
       const p = Game.bossDef(b.kind, i);
-      if (!p) { list.appendChild(h('div', { class: 'bossrow' }, h('div', { class: 'bq' }, '？'), h('div', null, h('b', null, 'でんせつの ファイモン'), h('small', null, ` Lv${b.lv}前後`), h('p', { class: 'muted' }, 'すがたは まだ わからない…')))); return; }
+      if (!p) { list.appendChild(h('div', { class: 'bossrow' }, h('div', { class: 'bq' }, '？'), h('div', null, h('b', null, 'しんわの ファイモン'), h('small', null, ` Lv${b.lv}前後`), h('p', { class: 'muted' }, 'すがたは まだ わからない…')))); return; }
       list.appendChild(h('button', { class: 'bossrow', onclick: () => Screens.personInfo(p, { teamHidden: (p.team || []).length }) },
         h('img', { src: Sprites.portraitURL(p) }),
         h('div', null, h('small', null, p.title), h('b', null, ' ', p.name), ' ', p.type ? UI.typeBadge(p.type, true) : null, h('small', null, ` Lv${b.lv}前後`),
@@ -171,12 +171,12 @@ const Game = {
   bossLabel(kind, idx) {
     const run = Game.run; const d = DB.data;
     const org = d.evilOrgs.find(o => o.id === run.orgId);
-    if (kind === 'gym') { const g = d.gymLeaders.find(x => x.id === run.gymId); return g ? `${g.title} ${g.name}` : 'ジムリーダー'; }
+    if (kind === 'gym') { const g = d.gymLeaders.find(x => x.id === run.gymId); return g ? `${g.title} ${g.name}` : 'アリーナマスター'; }
     if (kind === 'evilExec') return `${org ? org.org : ''} かんぶ`;
     if (kind === 'evilBoss') return `${org ? org.org : ''} ボス`;
-    if (kind === 'legend') return 'でんせつの ファイモン';
-    if (kind === 'elite') { const bosses = d.stages[run.stage - 1].bosses; const ei = bosses.slice(0, idx).filter(b => b.kind === 'elite').length; const e = d.eliteFour.find(x => x.id === (run.eliteIds || [])[ei]); return `してんのう${ei + 1}` + (e ? ` ${e.name}（${(DB.type(e.type) || {}).name}）` : ''); }
-    if (kind === 'champ') return 'チャンピオン';
+    if (kind === 'legend') return 'しんわの ファイモン';
+    if (kind === 'elite') { const bosses = d.stages[run.stage - 1].bosses; const ei = bosses.slice(0, idx).filter(b => b.kind === 'elite').length; const e = d.eliteFour.find(x => x.id === (run.eliteIds || [])[ei]); return `よつぼし${ei + 1}` + (e ? ` ${e.name}（${(DB.type(e.type) || {}).name}）` : ''); }
+    if (kind === 'champ') return 'おうじゃ';
     return 'ボス';
   },
 
@@ -297,7 +297,7 @@ const Game = {
     else if (b.kind === 'elite') {
       const ei = st.bosses.slice(0, node.bossIdx).filter(x => x.kind === 'elite').length;
       t = Game.mkBoss(d.eliteFour.find(x => x.id === run.eliteIds[ei]) || d.eliteFour[ei], b.lv, missB);
-      if (ei === 0) await Game.say(['てんくうの せいでんに ついた…！', 'ここから さきは してんのうが まちうけている かくごを きめよう！']);
+      if (ei === 0) await Game.say(['てんくうの せいでんに ついた…！', 'ここから さきは よつぼしが まちうけている かくごを きめよう！']);
     }
     else if (b.kind === 'champ') { t = Game.mkBoss(d.champions.find(x => x.id === run.champId) || d.champions[0], b.lv, missB); bgm = 'champion'; }
     UI.setScreen(h('div', { class: 'vsscr boss' }, h('img', { class: 'vsp', src: Sprites.trainerURL(t) }), h('div', { class: 'vsname' }, h('small', null, t.title), t.name),
@@ -324,7 +324,14 @@ const Game = {
     if (Game.run === run) delete run.battle;
     if (res.result === 'lose') { if (run.tower) await Tower.finish(false); else await Game.gameOver(); return false; }
     if (res.result === 'ran') { Game.save(); return true; }
-    // トレーナーの負けセリフ
+    // つかまえた時点で戦闘終了：経験値・お金は もらえない
+    if (res.result === 'caught') {
+      if (cfg.kind === 'legend') await Game.say(DB.data.story.legendCaught || []);
+      for (const mon of res.caught) { run.stats.caught++; await Game.addMon(mon); }
+      Game.save();
+      return true;
+    }
+    // テイマーの負けセリフ
     if (cfg.trainer) {
       await UI.dialog([cfg.trainer.lose], { name: `${cfg.trainer.title} ${cfg.trainer.name}`, portrait: cfg.trainer.portraitUrl });
     }
@@ -360,7 +367,7 @@ const Game = {
     run.money += money;
     // アイテム
     const items = [];
-    // トレーナーに勝つと たまに ドーピングアイテム（ボスは かならず）
+    // テイマーに勝つと たまに ドーピングアイテム（ボスは かならず）
     if (cfg.kind === 'trainer' && !run.tower && Math.random() < .12) items.push(U.pick(['dope_hp', 'dope_atk', 'dope_def', 'dope_spd']));
     if (cfg.kind === 'boss') items.push(Math.random() < .15 ? 'dope_all' : U.pick(['dope_hp', 'dope_atk', 'dope_def', 'dope_spd']));
     if (cfg.kind === 'trainer' && Math.random() < .3) items.push(U.weighted(DB.data.items.filter(i => i.shop && i.rarity <= run.stage + 1), x => ({ 1: 6, 2: 4, 3: 2 }[x.rarity] || .5)).id);
@@ -379,10 +386,11 @@ const Game = {
     await new Promise(r => { const m = UI.modal(body, { title: 'しょうり！' }); body.appendChild(h('button', { class: 'btn primary', onclick: () => m.close() }, 'OK')); m.onclose = r; });
     // レベルアップ処理
     for (const { p, g } of gains) await Game.addExp(p, g);
-    // 戦闘後回復とくせい
-    const ab = Eng.sumEff(he, 'afterBattleHeal', 'pct', 0, 'add') + (DB.bal.postBattleRegen ?? .15);
+    // 戦闘後回復スキル
+    // 通常の戦闘後は 自動で回復しない（スキルによる回復だけ。たおれた ファイモンは 復活しない）
+    const ab = Eng.sumEff(he, 'afterBattleHeal', 'pct', 0, 'add') + (DB.bal.postBattleRegen || 0);
     if (ab > 0 && !run.tower) // 無限の塔では回復しない
-      run.party.forEach(p => { p.hp = Math.min(Eng.maxHp(p), p.hp + Math.max(1, Math.floor(Eng.maxHp(p) * ab))); });
+      run.party.forEach(p => { if (p.hp > 0) p.hp = Math.min(Eng.maxHp(p), p.hp + Math.max(1, Math.floor(Eng.maxHp(p) * ab))); });
   },
 
   async addExp(p, g) {
@@ -413,20 +421,20 @@ const Game = {
       m.onclose = r;
     });
   },
-  // わざ習得：+ミスなら2スロット必要
+  // アーツ習得：+ミスなら2スロット必要
   learnFlow(p, learn) {
     return new Promise(resolve => {
       const sp = DB.mon(p.sp);
       const mv = DB.move(learn.move);
       let step = 0, slotA = null, slotB = null;
       const body = h('div', { class: 'learn' });
-      const m = UI.modal(body, { title: 'あたらしい わざ', cls: 'wide' });
+      const m = UI.modal(body, { title: 'あたらしい アーツ', cls: 'wide' });
       m.onclose = () => resolve();
       const draw = () => {
         body.innerHTML = '';
         body.append(h('div', { class: 'lhead' }, UI.monImg(p, 72),
-          h('div', null, h('p', null, `${sp.name}は あたらしく`), UI.moveCard(learn.move, null, { cls: 'new' }), Eng.isExtraMove(p, learn.move) ? h('div', { class: 'xmove' }, '★ いろちがいの ちからで ほんらい おぼえない わざを ひらめいた！') : null, learn.needMiss ? h('div', { class: 'plusmiss' }, '＋ ', UI.moveCard('miss', null)) : null,
-            h('p', null, learn.needMiss ? 'を おぼえようとしている！（つよい わざなので「ミス」も いっしょに おぼえる ひつようが ある）' : 'を おぼえようとしている！'))));
+          h('div', null, h('p', null, `${sp.name}は あたらしく`), UI.moveCard(learn.move, null, { cls: 'new' }), Eng.isExtraMove(p, learn.move) ? h('div', { class: 'xmove' }, '★ レアカラーの ちからで ほんらい おぼえない アーツを ひらめいた！') : null, learn.needMiss ? h('div', { class: 'plusmiss' }, '＋ ', UI.moveCard('miss', null)) : null,
+            h('p', null, learn.needMiss ? 'を おぼえようとしている！（つよい アーツなので「ミス」も いっしょに おぼえる ひつようが ある）' : 'を おぼえようとしている！'))));
         const prompt = step === 0 ? `「${mv.name}」を いれる スロット（1〜6）を えらんでね` : '「ミス」を いれる スロットを えらんでね（べつの スロット）';
         body.appendChild(h('div', { class: 'lprompt' }, prompt));
         const list = h('div', { class: 'lslots' });
@@ -595,7 +603,7 @@ const Game = {
     Sound.playBgm('gameover');
     const dex = Save.dex(); dex.best = Math.max(dex.best || 0, run.stage); Save.saveDex(dex);
     Save.clearRun();
-    const el = h('div', { class: 'gameover' }, h('h1', null, 'GAME OVER'), h('p', null, (DB.data.story.gameover || ['めのまえが まっしろに なった…'])[0]),
+    const el = h('div', { class: 'gameover' }, h('h1', null, 'GAME OVER'), h('p', null, (DB.data.story.gameover || ['てもちが ぜんめつして ぼうけんは ここで おわった…'])[0]),
       h('div', { class: 'goinfo' }, h('div', null, `とうたつ: STAGE ${run.stage} ${DB.data.stages[run.stage - 1].name}`), h('div', null, `バトル ${run.stats.battles}かい ・ つかまえた ${run.stats.caught}ひき`)),
       h('div', { class: 'goparty' }, run.party.map(p => h('div', null, UI.monImg(p, 64, 'gray'), h('small', null, `${DB.mon(p.sp).name} Lv${p.lv}`)))),
       coins ? h('div', { class: 'coinget' }, `🪙 ${coins} コインを てにいれた！`) : null,
@@ -612,23 +620,23 @@ const Game = {
     dex.hof.push({ date: new Date().toLocaleDateString('ja-JP'), hero: run.hero, party: run.party.map(p => ({ sp: p.sp, lv: p.lv })) });
     Save.saveDex(dex);
     Save.clearRun();
-    const hofSend = Online.submitHof(run); // 殿堂入りパーティを共有（無限の塔の対戦相手になる）
+    const hofSend = Online.submitHof(run); // 英雄認定パーティを共有（無限の塔の対戦相手になる）
     const coins = Coins.award(run);
-    UI.setScreen(h('div', { class: 'ending' }, h('div', { class: 'confetti' }), h('h1', null, 'でんどういり'), h('div', { class: 'hofparty' }, run.party.map(p => h('div', { class: 'hofmon' }, UI.monImg(p, 128, 'bob'), h('b', null, DB.mon(p.sp).name), h('small', null, 'Lv' + p.lv))))), 'scr-ending');
+    UI.setScreen(h('div', { class: 'ending' }, h('div', { class: 'confetti' }), h('h1', null, 'えいゆうにんてい'), h('div', { class: 'hofparty' }, run.party.map(p => h('div', { class: 'hofmon' }, UI.monImg(p, 128, 'bob'), h('b', null, DB.mon(p.sp).name), h('small', null, 'Lv' + p.lv))))), 'scr-ending');
     Sound.se('fanfare');
     await UI.sleep(1200);
     await Game.say(DB.data.story.ending || []);
     const el = h('div', { class: 'ending' }, h('div', { class: 'confetti' }), h('h1', null, 'CONGRATULATIONS!'),
-      h('div', { class: 'hofparty' }, run.party.map(p => h('div', { class: 'hofmon' }, UI.monImg(p, 128, 'bob'), h('b', null, DB.mon(p.sp).name), h('small', null, 'Lv' + p.lv), newly.includes(p.sp) ? h('span', { class: 'newtag' }, 'ずかん とうろく！') : null))),
+      h('div', { class: 'hofparty' }, run.party.map(p => h('div', { class: 'hofmon' }, UI.monImg(p, 128, 'bob'), h('b', null, DB.mon(p.sp).name), h('small', null, 'Lv' + p.lv), newly.includes(p.sp) ? h('span', { class: 'newtag' }, 'ノート とうろく！') : null))),
       h('p', null, `クリアタイム ${Math.round((Date.now() - run.stats.start) / 60000)}ふん ・ バトル ${run.stats.battles}かい ・ つかまえた ${run.stats.caught}ひき`),
       h('div', { class: 'credits' }, h('b', null, 'ファイトモンスター'), h('div', null, 'Game Design / Program / Pixel Art / Music: Fight Monster Project'), h('div', null, 'Thank you for playing!')),
       h('div', { class: 'endbtns' },
         h('button', { class: 'btn primary big tower-go', onclick: () => Tower.start(run) }, '無限の塔に ちょうせん！'),
         h('button', { class: 'btn big', onclick: () => { Game.run = null; Screens.title(); } }, 'タイトルへ')),
       coins ? h('div', { class: 'coinget' }, `🪙 ${coins} コインを てにいれた！`) : null,
-      h('small', { class: 'hofsend' }, 'でんどういり パーティを とうろく ちゅう…'));
+      h('small', { class: 'hofsend' }, 'えいゆうにんてい パーティを とうろく ちゅう…'));
     UI.setScreen(el, 'scr-ending');
-    hofSend.then(r => { const s = el.querySelector('.hofsend'); if (s) s.textContent = r.online ? 'でんどういり パーティが みんなの 無限の塔に とうろく されました！' : 'でんどういり パーティを この端末に きろく しました'; });
+    hofSend.then(r => { const s = el.querySelector('.hofsend'); if (s) s.textContent = r.online ? 'えいゆうにんてい パーティが みんなの 無限の塔に とうろく されました！' : 'えいゆうにんてい パーティを この端末に きろく しました'; });
   },
 };
 

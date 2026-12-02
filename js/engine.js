@@ -2,7 +2,7 @@
 // ===== ゲームロジック（UI非依存） =====
 const Eng = {
   STAT_JP: { hp: 'たいりょく', atk: 'こうげき', def: 'ぼうぎょ', spd: 'すばやさ' },
-  STATUS_JP: { poison: 'どく', burn: 'やけど', paralyze: 'まひ', sleep: 'ねむり', freeze: 'こおり' },
+  STATUS_JP: { poison: 'ちゅうどく', burn: 'ねっしょう', paralyze: 'しびれ', sleep: 'すいみん', freeze: 'とうけつ' },
   STATUS_COL: { poison: '#A33EA1', burn: '#EE8130', paralyze: '#D4A800', sleep: '#7A7A8C', freeze: '#4CB8C4' },
   LEARN_W: { 0: 0, 1: 100, 2: 45, 3: 18, 4: 7, 5: 2.5 },
 
@@ -16,8 +16,8 @@ const Eng = {
       spd: Math.floor(b.spd * 2 * L / 100) + 5,
     };
     if (mon.bonus) for (const x in mon.bonus) if (s[x] != null) s[x] += mon.bonus[x]; // ドーピング（永続）
-    if (mon.shiny) { const k = DB.bal.shinyStatMult ?? 1.12; for (const x in s) s[x] = Math.floor(s[x] * k); } // 色違いボーナス
-    if (mon.own) { const k = DB.bal.ownStatMult ?? 1.25; for (const x in s) s[x] = Math.floor(s[x] * k); } // トレーナーボーナス
+    if (mon.shiny) { const k = DB.bal.shinyStatMult ?? 1.12; for (const x in s) s[x] = Math.floor(s[x] * k); } // レアカラーボーナス
+    if (mon.own) { const k = DB.bal.ownStatMult ?? 1.25; for (const x in s) s[x] = Math.floor(s[x] * k); } // テイマーボーナス
     const it = mon.held && DB.item(mon.held);
     if (it && it.effect.statMult) for (const k in it.effect.statMult) s[k] = Math.floor(s[k] * it.effect.statMult[k]);
     return s;
@@ -35,7 +35,7 @@ const Eng = {
   },
 
   // ---------- 個体生成 ----------
-  // 色違いは本来覚えられない技（ほかのタイプの技）も候補に入る
+  // レアカラーは本来覚えられない技（ほかのぞくせいの技）も候補に入る
   learnPool(mon) {
     const sp = DB.mon(mon.sp);
     const base = sp.learnset.map(id => DB.move(id)).filter(m => m && m.id !== 'miss');
@@ -94,7 +94,7 @@ const Eng = {
     return cur;
   },
 
-  // ---------- わざ習得 ----------
+  // ---------- アーツ習得 ----------
   randomLearn(mon) {
     const all = Eng.learnPool(mon);
     let pool = all.filter(m => !mon.moves.includes(m.id));
@@ -135,13 +135,13 @@ const Eng = {
     return U.clamp(base * m * hpF * st * lvF * (ctx.catchMult || 1) * (DB.bal.catchMult || 1), 0, 1);
   },
 
-  // ---------- 野生・トレーナー生成 ----------
+  // ---------- のら・テイマー生成 ----------
   RAR_W: { 1: 40, 2: 28, 3: 16, 4: 8, 5: 3 },
   pickWild(stage, progress, opt = {}) {
     const st = DB.data.stages[stage - 1];
     const lvBase = st.lv[0] + (st.lv[1] - st.lv[0]) * progress;
     const lv = Math.max(2, Math.round(lvBase + U.ri(-1, 2)));
-    // 御三家（最初のパートナーの系統）は野生に出ない
+    // 御三家（最初のパートナーの系統）はのらに出ない
     const pool = DB.data.monsters.filter(m => !m.legendary && !DB.prevo[m.id] && !Eng.isStarterLine(m.id));
     const useStageTypes = Math.random() < .88;
     let cand = useStageTypes ? pool.filter(m => m.types.some(t => st.wildTypes.includes(t))) : pool;
@@ -151,7 +151,7 @@ const Eng = {
     const sp = U.weighted(cand, m => Eng.RAR_W[m.rarity] * (1 + rb * (m.rarity - 1)) * (single(m) ? (stage === 1 ? .25 : .7) : 1));
     const id = Eng.normalizeSpecies(sp.id, lv, true);
     const L = lv + (opt.lvBonus || 0) - (single(sp) && stage === 1 ? 1 : 0);
-    // 野生のミス：ステージが進むほど減る（1: 2〜3 / 2: 1〜2 / 3: 0〜1 / 4: 0〜1）
+    // のらのミス：ステージが進むほど減る（1: 2〜3 / 2: 1〜2 / 3: 0〜1 / 4: 0〜1）
     const miss = [[2, 3], [2, 3], [1, 2], [0, 1], [0, 1]][Math.min(4, stage)];
     return Eng.createMon(id, Math.max(2, L), { miss: U.ri(miss[0], miss[1]), shiny: Eng.rollShiny(opt.shinyBonus || 1) });
   },
@@ -161,10 +161,10 @@ const Eng = {
       return Eng.createMon(Eng.normalizeSpecies(id, L), L, { miss });
     });
   },
-  // トレーナーの「ミス」の数：ステージが進むほど・格が上がるほど減る（後半の強敵はミスなし）
+  // テイマーの「ミス」の数：ステージが進むほど・格が上がるほど減る（後半の強敵はミスなし）
   trainerMiss(stage, strong) { return Math.max(0, [2, 2, 1, 1, 0][Math.min(4, stage)] - (strong ? 1 : 0)); },
   bossMiss(kind, stage) { return { gym: stage <= 1 ? 1 : 0, evilExec: stage <= 2 ? 1 : 0, evilBoss: 0, elite: 0, champ: 0 }[kind] ?? 0; },
-  // 一般トレーナーの名前：毎回ランダム。同じ冒険の中では なるべく同じ名前を使わない
+  // 一般テイマーの名前：毎回ランダム。同じ冒険の中では なるべく同じ名前を使わない
   freshName(gender) {
     const d = DB.data, list = d.trainerNames[gender] || d.trainerNames.m;
     const run = typeof Game !== 'undefined' && Game.run;
@@ -210,8 +210,8 @@ const Eng = {
     };
   },
 
-  // ---------- 相手トレーナーの持ち物 ----------
-  // 性格（タイプ）・格・ステージで中身が変わり、毎回ランダムに組み直される
+  // ---------- 相手テイマーの持ち物 ----------
+  // 性格（ぞくせい）・格・ステージで中身が変わり、毎回ランダムに組み直される
   TR_STYLE: { normal: 'heal', water: 'heal', grass: 'heal', fairy: 'heal', bug: 'heal', fire: 'atk', fighting: 'atk', dragon: 'atk', ice: 'atk',
     rock: 'def', steel: 'def', ground: 'def', electric: 'spd', flying: 'spd', poison: 'trick', dark: 'trick', ghost: 'trick', psychic: 'trick' },
   genTrainerBag(tr, rank, stage) {
@@ -250,8 +250,8 @@ const Eng = {
   effText(e) {
     const T = t => (DB.type(t) || {}).name || t, S = Eng.STAT_JP, ST = Eng.STATUS_JP, P = x => Math.round(x * 100) + '%';
     switch (e.k) {
-      case 'typePower': return `${T(e.type)}タイプの わざの いりょく ×${e.mult}`;
-      case 'allPower': return `すべての わざの いりょく ×${e.mult}`;
+      case 'typePower': return `${T(e.type)}ぞくせいの アーツの いりょく ×${e.mult}`;
+      case 'allPower': return `すべての アーツの いりょく ×${e.mult}`;
       case 'startStage': return `せんとう かいし時 みかたの ${S[e.stat]} ${e.n > 0 ? '+' : ''}${e.n}`;
       case 'enemyStartStage': return `せんとう かいし時 あいての ${S[e.stat]} ${e.n > 0 ? '+' : ''}${e.n}`;
       case 'turnHeal': return `まいターン みかたの HPが ${P(e.pct)} かいふく`;
@@ -261,14 +261,14 @@ const Eng = {
       case 'moneyMult': return `もらえる おかね ×${e.mult}`;
       case 'catchMult': return `つかまえやすさ ×${e.mult}`;
       case 'healItemMult': return `かいふく アイテムの こうか ×${e.mult}`;
-      case 'critUp': return `きゅうしょりつ アップ（+${e.n}だんかい）`;
+      case 'critUp': return `クリティカルりつ アップ（+${e.n}だんかい）`;
       case 'inflictOnHit': return `こうげき時 ${P(e.chance)}で あいてを ${ST[e.status]}に する`;
       case 'damageTaken': return `うける ダメージ ×${e.mult}`;
       case 'endure': return `たおれる ダメージを ${P(e.chance)}で HP1で たえる`;
       case 'statusImmune': return `${(e.statuses || []).map(x => ST[x]).join('・')} に ならない`;
       case 'reroll': return `1せんとうに ${e.n}かい サイコロを ふりなおせる`;
       case 'chooseDice': return `1せんとうに ${e.n}かい サイコロの 目を えらべる`;
-      case 'missReroll': return `「ミス」が でても ${P(e.chance)}で べつの わざを だす`;
+      case 'missReroll': return `「ミス」が でても ${P(e.chance)}で べつの アーツを だす`;
       case 'firstStrike': return 'つねに 先攻を とる';
       default: return e.k;
     }

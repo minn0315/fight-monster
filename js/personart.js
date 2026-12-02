@@ -1,5 +1,5 @@
 'use strict';
-// ===== 人物ドット絵ジェネレーター（携帯機世代のトレーナー全身絵風） =====
+// ===== 人物ドット絵ジェネレーター（携帯機世代のテイマー全身絵風） =====
 // 80x80 全身（正面／背面）・顔アップ切り抜き・マップ用ミニキャラ（歩行アニメ）
 const PersonArt = (() => {
   const N = 80;
@@ -21,9 +21,9 @@ const PersonArt = (() => {
     if (p.role) return p.role;
     const id = p.id || '', t = p.title || '';
     if (id.startsWith('hero_')) return 'hero';
-    if (t.includes('チャンピオン')) return 'champ';
-    if (t.includes('してんのう')) return 'elite';
-    if (t.includes('ジムリーダー')) return 'gym';
+    if (t.includes('おうじゃ')) return 'champ';
+    if (t.includes('よつぼし')) return 'elite';
+    if (t.includes('アリーナマスター')) return 'gym';
     if (t.includes('かんぶ')) return 'exec';
     if (t.includes('ボス')) return 'evilboss';
     return 'common';

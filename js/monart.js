@@ -192,7 +192,7 @@ const MonArt = (() => {
     function ear(x, h, z, dx, dh, w, inner = 'belly', f) { C(x, h, z, x + dx, h + dh, z, w, .5, 'body', f); if (!f) C(x + dx * .15, h + dh * .2, z + 1.2, x + dx * .75, h + dh * .7, z + 1.2, w * .5, .3, inner); }
     function spikesAlong(n, role = 'horn') { if (!BACK) return; for (let i = 0; i < n; i++) { const x = BACK.x - 4 + i * 4, h = BACK.h - i * 1.5; horn(x, h - 1, -3, 2.5, 5 + (i % 2) * 2, 1.8, role); } }
 
-    // ---------- タイプ別パーツ ----------
+    // ---------- ぞくせい別パーツ ----------
     const hx = HEAD.x, hz = HEAD.z, hr = HEAD.r;
     function accessories(t, main) {
       const q = r();

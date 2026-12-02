@@ -229,7 +229,7 @@ const UI = {
     for (let i = 1; i <= 9; i++) d.appendChild(h('span', { class: pips.includes(i) ? 'pip' : '' }));
     return d;
   },
-  // わざスロット（1〜6）表示
+  // アーツスロット（1〜6）表示
   moveStrip(mon, hl) {
     const row = h('div', { class: 'mstrip' });
     mon.moves.forEach((id, i) => {

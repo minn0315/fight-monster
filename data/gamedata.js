@@ -5,92 +5,92 @@ window.FM_DATA = {
  "types": [
   {
    "id": "normal",
-   "name": "ノーマル",
+   "name": "ふつう",
    "color": "#A8A77A"
   },
   {
    "id": "fire",
-   "name": "ほのお",
+   "name": "かえん",
    "color": "#EE8130"
   },
   {
    "id": "water",
-   "name": "みず",
+   "name": "すいりゅう",
    "color": "#6390F0"
   },
   {
    "id": "grass",
-   "name": "くさ",
+   "name": "しんりょく",
    "color": "#7AC74C"
   },
   {
    "id": "electric",
-   "name": "でんき",
+   "name": "いかずち",
    "color": "#F7D02C"
   },
   {
    "id": "ice",
-   "name": "こおり",
+   "name": "ひょうせつ",
    "color": "#96D9D6"
   },
   {
    "id": "fighting",
-   "name": "かくとう",
+   "name": "ぶとう",
    "color": "#C22E28"
   },
   {
    "id": "poison",
-   "name": "どく",
+   "name": "どくそ",
    "color": "#A33EA1"
   },
   {
    "id": "ground",
-   "name": "じめん",
+   "name": "だいち",
    "color": "#E2BF65"
   },
   {
    "id": "flying",
-   "name": "ひこう",
+   "name": "てんくう",
    "color": "#A98FF3"
   },
   {
    "id": "psychic",
-   "name": "エスパー",
+   "name": "ちょうのう",
    "color": "#F95587"
   },
   {
    "id": "bug",
-   "name": "むし",
+   "name": "こんちゅう",
    "color": "#A6B91A"
   },
   {
    "id": "rock",
-   "name": "いわ",
+   "name": "がんせき",
    "color": "#B6A136"
   },
   {
    "id": "ghost",
-   "name": "ゴースト",
+   "name": "れいかい",
    "color": "#735797"
   },
   {
    "id": "dragon",
-   "name": "ドラゴン",
+   "name": "りゅう",
    "color": "#6F35FC"
   },
   {
    "id": "dark",
-   "name": "あく",
+   "name": "やみ",
    "color": "#705746"
   },
   {
    "id": "steel",
-   "name": "はがね",
+   "name": "こうてつ",
    "color": "#B7B7CE"
   },
   {
    "id": "fairy",
-   "name": "フェアリー",
+   "name": "ようせい",
    "color": "#D685AD"
   }
  ],
@@ -297,7 +297,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.1
+    "spin": 0.1,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "sparkle",
+     "k": 1.01,
+     "dir": -1
+    }
    }
   },
   {
@@ -333,7 +339,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.29
+    "spin": 0.29,
+    "sg": {
+     "g": "storm",
+     "sh": "square",
+     "k": 0.83,
+     "dir": 1
+    }
    }
   },
   {
@@ -369,7 +381,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.36
+    "spin": -0.36,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "circle",
+     "k": 0.87,
+     "dir": -1
+    }
    }
   },
   {
@@ -405,7 +423,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.05
+    "spin": -0.05,
+    "sg": {
+     "g": "wave",
+     "sh": "circle",
+     "k": 0.9,
+     "dir": 1
+    }
    }
   },
   {
@@ -442,7 +466,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.36
+    "spin": 0.36,
+    "sg": {
+     "g": "cross",
+     "sh": "square",
+     "k": 0.99,
+     "dir": -1
+    }
    }
   },
   {
@@ -484,7 +514,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": 0.23
+    "spin": 0.23,
+    "sg": {
+     "g": "spikes",
+     "sh": "star",
+     "k": 0.97,
+     "dir": 1
+    }
    }
   },
   {
@@ -522,7 +558,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": 0.08
+    "spin": 0.08,
+    "sg": {
+     "g": "eyes",
+     "sh": "circle",
+     "k": 1.2,
+     "dir": 1
+    }
    }
   },
   {
@@ -561,7 +603,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.3
+    "spin": -0.3,
+    "sg": {
+     "g": "swell",
+     "sh": "ring",
+     "k": 0.86,
+     "dir": 1
+    }
    }
   },
   {
@@ -600,7 +648,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.05
+    "spin": 0.05,
+    "sg": {
+     "g": "fountain",
+     "sh": "circle",
+     "k": 0.81,
+     "dir": -1
+    }
    }
   },
   {
@@ -638,7 +692,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.18
+    "spin": 0.18,
+    "sg": {
+     "g": "nova",
+     "sh": "circle",
+     "k": 1.16,
+     "dir": -1
+    }
    }
   },
   {
@@ -652,7 +712,7 @@ window.FM_DATA = {
    "missRisk": 0.0,
    "status": "burn",
    "chance": 0.1,
-   "desc": "正面の相手に威力40の攻撃。10%でやけどにする。",
+   "desc": "正面の相手に威力40の攻撃。10%でねっしょうにする。",
    "fx": "fireball",
    "fxs": {
     "car": "beam",
@@ -676,7 +736,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.12
+    "spin": -0.12,
+    "sg": {
+     "g": "breath",
+     "sh": "star",
+     "k": 1.07,
+     "dir": 1
+    }
    }
   },
   {
@@ -690,7 +756,7 @@ window.FM_DATA = {
    "missRisk": 0.1,
    "status": "burn",
    "chance": 0.1,
-   "desc": "正面の相手に威力55の攻撃。10%でやけどにする。",
+   "desc": "正面の相手に威力55の攻撃。10%でねっしょうにする。",
    "fx": "claw",
    "fxs": {
     "car": "slashes",
@@ -714,7 +780,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.12
+    "spin": 0.12,
+    "sg": {
+     "g": "swell",
+     "sh": "sparkle",
+     "k": 0.97,
+     "dir": 1
+    }
    }
   },
   {
@@ -750,7 +822,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.33
+    "spin": -0.33,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "circle",
+     "k": 1.21,
+     "dir": 1
+    }
    }
   },
   {
@@ -764,7 +842,7 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "status": "burn",
    "chance": 0.15,
-   "desc": "正面の相手に威力75の攻撃。15%でやけどにする。",
+   "desc": "正面の相手に威力75の攻撃。15%でねっしょうにする。",
    "fx": "fireball",
    "fxs": {
     "car": "volley",
@@ -789,7 +867,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.24
+    "spin": -0.24,
+    "sg": {
+     "g": "eyes",
+     "sh": "star",
+     "k": 0.85,
+     "dir": 1
+    }
    }
   },
   {
@@ -803,7 +887,7 @@ window.FM_DATA = {
    "missRisk": 0.55,
    "status": "burn",
    "chance": 0.2,
-   "desc": "正面の相手に威力90の攻撃。20%でやけどにする。",
+   "desc": "正面の相手に威力90の攻撃。20%でねっしょうにする。",
    "fx": "blast",
    "fxs": {
     "car": "proj",
@@ -828,7 +912,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.08
+    "spin": -0.08,
+    "sg": {
+     "g": "crescents",
+     "sh": "square",
+     "k": 0.86,
+     "dir": 1
+    }
    }
   },
   {
@@ -842,7 +932,7 @@ window.FM_DATA = {
    "missRisk": 0.55,
    "status": "burn",
    "chance": 0.1,
-   "desc": "相手全体に威力75の攻撃。10%でやけどにする。",
+   "desc": "相手全体に威力75の攻撃。10%でねっしょうにする。",
    "fx": "flame",
    "fxs": {
     "car": "rise",
@@ -867,7 +957,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.36
+    "spin": 0.36,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "sparkle",
+     "k": 1.16,
+     "dir": 1
+    }
    }
   },
   {
@@ -875,12 +971,12 @@ window.FM_DATA = {
    "name": "メテオフレア",
    "type": "fire",
    "kind": "attack",
-   "power": 120,
+   "power": 125,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
    "recoil": 0.25,
-   "desc": "正面の相手に威力120の攻撃。与えたダメージの25%を受ける。",
+   "desc": "正面の相手に威力125の攻撃。与えたダメージの25%を受ける。",
    "fx": "blast",
    "fxs": {
     "car": "none",
@@ -905,7 +1001,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.39
+    "spin": 0.39,
+    "sg": {
+     "g": "stormL",
+     "sh": "circle",
+     "k": 1.28,
+     "dir": 1
+    }
    }
   },
   {
@@ -945,7 +1047,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.24
+    "spin": 0.24,
+    "sg": {
+     "g": "nova",
+     "sh": "flame",
+     "k": 0.86,
+     "dir": 1
+    }
    }
   },
   {
@@ -959,7 +1067,7 @@ window.FM_DATA = {
    "missRisk": 0.1,
    "status": "burn",
    "chance": 0.85,
-   "desc": "正面の相手を85%の確率でやけどにする。",
+   "desc": "正面の相手を85%の確率でねっしょうにする。",
    "fx": "status",
    "fxs": {
     "car": "mist",
@@ -983,7 +1091,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.1
+    "spin": -0.1,
+    "sg": {
+     "g": "rings",
+     "sh": "square",
+     "k": 0.83,
+     "dir": -1
+    }
    }
   },
   {
@@ -991,11 +1105,11 @@ window.FM_DATA = {
    "name": "みずしぶき",
    "type": "water",
    "kind": "attack",
-   "power": 40,
+   "power": 45,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力45の攻撃。",
    "fx": "bubble",
    "fxs": {
     "car": "beam",
@@ -1019,7 +1133,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.31
+    "spin": 0.31,
+    "sg": {
+     "g": "rings",
+     "sh": "drop",
+     "k": 0.76,
+     "dir": -1
+    }
    }
   },
   {
@@ -1032,7 +1152,7 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.1,
    "crit": true,
-   "desc": "正面の相手に威力55の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力55の攻撃。クリティカルが出やすい。",
    "fx": "slash",
    "fxs": {
     "car": "slashes",
@@ -1056,7 +1176,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.3
+    "spin": -0.3,
+    "sg": {
+     "g": "wave",
+     "sh": "sparkle",
+     "k": 0.99,
+     "dir": -1
+    }
    }
   },
   {
@@ -1098,7 +1224,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.18
+    "spin": -0.18,
+    "sg": {
+     "g": "stormL",
+     "sh": "sparkle",
+     "k": 0.81,
+     "dir": 1
+    }
    }
   },
   {
@@ -1135,7 +1267,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": -0.29
+    "spin": -0.29,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "circle",
+     "k": 0.94,
+     "dir": -1
+    }
    }
   },
   {
@@ -1172,7 +1310,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.06
+    "spin": 0.06,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "drop",
+     "k": 0.77,
+     "dir": -1
+    }
    }
   },
   {
@@ -1209,7 +1353,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": 0.11
+    "spin": 0.11,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "bubble",
+     "k": 0.96,
+     "dir": 1
+    }
    }
   },
   {
@@ -1247,7 +1397,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.07
+    "spin": -0.07,
+    "sg": {
+     "g": "nova",
+     "sh": "drop",
+     "k": 1.12,
+     "dir": -1
+    }
    }
   },
   {
@@ -1286,7 +1442,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.18
+    "spin": -0.18,
+    "sg": {
+     "g": "fountain",
+     "sh": "bubble",
+     "k": 1.25,
+     "dir": -1
+    }
    }
   },
   {
@@ -1299,7 +1461,7 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.0,
    "crit": true,
-   "desc": "正面の相手に威力40の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力40の攻撃。クリティカルが出やすい。",
    "fx": "slash",
    "fxs": {
     "car": "slashes",
@@ -1323,7 +1485,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.03
+    "spin": 0.03,
+    "sg": {
+     "g": "chain",
+     "sh": "star",
+     "k": 1.08,
+     "dir": 1
+    }
    }
   },
   {
@@ -1360,7 +1528,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.18
+    "spin": -0.18,
+    "sg": {
+     "g": "rush",
+     "sh": "star",
+     "k": 1.18,
+     "dir": 1
+    }
    }
   },
   {
@@ -1396,7 +1570,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.17
+    "spin": -0.17,
+    "sg": {
+     "g": "rain",
+     "sh": "sparkle",
+     "k": 0.95,
+     "dir": -1
+    }
    }
   },
   {
@@ -1433,7 +1613,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.32
+    "spin": -0.32,
+    "sg": {
+     "g": "breath",
+     "sh": "star",
+     "k": 0.96,
+     "dir": -1
+    }
    }
   },
   {
@@ -1471,7 +1657,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.23
+    "spin": 0.23,
+    "sg": {
+     "g": "eyes",
+     "sh": "leaf",
+     "k": 0.99,
+     "dir": 1
+    }
    }
   },
   {
@@ -1479,11 +1671,11 @@ window.FM_DATA = {
    "name": "じゅかいのいかり",
    "type": "grass",
    "kind": "attack",
-   "power": 90,
+   "power": 95,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
-   "desc": "正面の相手に威力90の攻撃。",
+   "desc": "正面の相手に威力95の攻撃。",
    "fx": "leaf",
    "fxs": {
     "car": "beam",
@@ -1508,7 +1700,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.34
+    "spin": 0.34,
+    "sg": {
+     "g": "crescents",
+     "sh": "star",
+     "k": 0.96,
+     "dir": 1
+    }
    }
   },
   {
@@ -1545,7 +1743,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": -0.13
+    "spin": -0.13,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "sparkle",
+     "k": 1.04,
+     "dir": -1
+    }
    }
   },
   {
@@ -1583,7 +1787,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.38
+    "spin": -0.38,
+    "sg": {
+     "g": "fountain",
+     "sh": "circle",
+     "k": 0.78,
+     "dir": -1
+    }
    }
   },
   {
@@ -1597,7 +1807,7 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "status": "sleep",
    "chance": 0.75,
-   "desc": "正面の相手を75%の確率でねむりにする。",
+   "desc": "正面の相手を75%の確率ですいみんにする。",
    "fx": "status",
    "fxs": {
     "car": "mist",
@@ -1622,7 +1832,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.35
+    "spin": -0.35,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "square",
+     "k": 1.06,
+     "dir": 1
+    }
    }
   },
   {
@@ -1636,7 +1852,7 @@ window.FM_DATA = {
    "missRisk": 0.0,
    "status": "paralyze",
    "chance": 0.1,
-   "desc": "正面の相手に威力40の攻撃。10%でまひにする。",
+   "desc": "正面の相手に威力40の攻撃。10%でしびれにする。",
    "fx": "spark",
    "fxs": {
     "car": "beam",
@@ -1660,7 +1876,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.28
+    "spin": 0.28,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "line",
+     "k": 0.88,
+     "dir": -1
+    }
    }
   },
   {
@@ -1668,11 +1890,11 @@ window.FM_DATA = {
    "name": "スパークボール",
    "type": "electric",
    "kind": "attack",
-   "power": 55,
+   "power": 50,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
-   "desc": "正面の相手に威力55の攻撃。",
+   "desc": "正面の相手に威力50の攻撃。",
    "fx": "spark",
    "fxs": {
     "car": "proj",
@@ -1696,7 +1918,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.05
+    "spin": 0.05,
+    "sg": {
+     "g": "breath",
+     "sh": "square",
+     "k": 1.25,
+     "dir": -1
+    }
    }
   },
   {
@@ -1710,7 +1938,7 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "status": "paralyze",
    "chance": 0.1,
-   "desc": "相手全体に威力55の攻撃。10%でまひにする。",
+   "desc": "相手全体に威力55の攻撃。10%でしびれにする。",
    "fx": "thunder",
    "fxs": {
     "car": "beam",
@@ -1735,7 +1963,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.19
+    "spin": -0.19,
+    "sg": {
+     "g": "column",
+     "sh": "line",
+     "k": 1.09,
+     "dir": -1
+    }
    }
   },
   {
@@ -1749,7 +1983,7 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "status": "paralyze",
    "chance": 0.1,
-   "desc": "正面の相手に威力70の攻撃。10%でまひにする。",
+   "desc": "正面の相手に威力70の攻撃。10%でしびれにする。",
    "fx": "kick",
    "fxs": {
     "car": "kick",
@@ -1774,7 +2008,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.0
+    "spin": -0.0,
+    "sg": {
+     "g": "bind",
+     "sh": "circle",
+     "k": 1.23,
+     "dir": 1
+    }
    }
   },
   {
@@ -1788,7 +2028,7 @@ window.FM_DATA = {
    "missRisk": 0.55,
    "status": "paralyze",
    "chance": 0.1,
-   "desc": "正面の相手に威力90の攻撃。10%でまひにする。",
+   "desc": "正面の相手に威力90の攻撃。10%でしびれにする。",
    "fx": "beam",
    "fxs": {
     "car": "beam",
@@ -1813,7 +2053,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.35
+    "spin": 0.35,
+    "sg": {
+     "g": "cracks",
+     "sh": "spark",
+     "k": 1.22,
+     "dir": 1
+    }
    }
   },
   {
@@ -1821,12 +2067,12 @@ window.FM_DATA = {
    "name": "ギガボルテージ",
    "type": "electric",
    "kind": "attack",
-   "power": 120,
+   "power": 115,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
    "recoil": 0.25,
-   "desc": "正面の相手に威力120の攻撃。与えたダメージの25%を受ける。",
+   "desc": "正面の相手に威力115の攻撃。与えたダメージの25%を受ける。",
    "fx": "spark",
    "fxs": {
     "car": "volley",
@@ -1851,7 +2097,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.13
+    "spin": 0.13,
+    "sg": {
+     "g": "spikes",
+     "sh": "star",
+     "k": 0.98,
+     "dir": 1
+    }
    }
   },
   {
@@ -1892,12 +2144,18 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.05
+    "spin": -0.05,
+    "sg": {
+     "g": "storm",
+     "sh": "square",
+     "k": 0.97,
+     "dir": 1
+    }
    }
   },
   {
    "id": "electric_08",
-   "name": "まひのひかり",
+   "name": "しびれのひかり",
    "type": "electric",
    "kind": "inflict",
    "power": 0,
@@ -1906,7 +2164,7 @@ window.FM_DATA = {
    "missRisk": 0.1,
    "status": "paralyze",
    "chance": 0.9,
-   "desc": "正面の相手を90%の確率でまひにする。",
+   "desc": "正面の相手を90%の確率でしびれにする。",
    "fx": "status",
    "fxs": {
     "car": "mist",
@@ -1930,7 +2188,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.13
+    "spin": -0.13,
+    "sg": {
+     "g": "halo",
+     "sh": "spark",
+     "k": 1.01,
+     "dir": 1
+    }
    }
   },
   {
@@ -1938,11 +2202,11 @@ window.FM_DATA = {
    "name": "つららパンチ",
    "type": "ice",
    "kind": "attack",
-   "power": 45,
+   "power": 35,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
-   "desc": "正面の相手に威力45の攻撃。",
+   "desc": "正面の相手に威力35の攻撃。",
    "fx": "punch",
    "fxs": {
     "car": "fist",
@@ -1966,7 +2230,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.21
+    "spin": 0.21,
+    "sg": {
+     "g": "column",
+     "sh": "circle",
+     "k": 1.23,
+     "dir": -1
+    }
    }
   },
   {
@@ -1980,7 +2250,7 @@ window.FM_DATA = {
    "missRisk": 0.1,
    "status": "freeze",
    "chance": 0.1,
-   "desc": "正面の相手に威力55の攻撃。10%でこおりにする。",
+   "desc": "正面の相手に威力55の攻撃。10%でとうけつにする。",
    "fx": "ice",
    "fxs": {
     "car": "spiral",
@@ -2004,7 +2274,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.39
+    "spin": 0.39,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "square",
+     "k": 1.04,
+     "dir": 1
+    }
    }
   },
   {
@@ -2018,7 +2294,7 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "status": "freeze",
    "chance": 0.1,
-   "desc": "相手全体に威力55の攻撃。10%でこおりにする。",
+   "desc": "相手全体に威力55の攻撃。10%でとうけつにする。",
    "fx": "snow",
    "fxs": {
     "car": "rain",
@@ -2043,7 +2319,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.25
+    "spin": -0.25,
+    "sg": {
+     "g": "rush",
+     "sh": "square",
+     "k": 0.8,
+     "dir": 1
+    }
    }
   },
   {
@@ -2056,7 +2338,7 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.3,
    "crit": true,
-   "desc": "正面の相手に威力70の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力70の攻撃。クリティカルが出やすい。",
    "fx": "slash",
    "fxs": {
     "car": "slashes",
@@ -2081,7 +2363,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.09
+    "spin": -0.09,
+    "sg": {
+     "g": "chain",
+     "sh": "sparkle",
+     "k": 1.25,
+     "dir": -1
+    }
    }
   },
   {
@@ -2095,7 +2383,7 @@ window.FM_DATA = {
    "missRisk": 0.55,
    "status": "freeze",
    "chance": 0.1,
-   "desc": "正面の相手に威力90の攻撃。10%でこおりにする。",
+   "desc": "正面の相手に威力90の攻撃。10%でとうけつにする。",
    "fx": "ice",
    "fxs": {
     "car": "proj",
@@ -2120,7 +2408,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.38
+    "spin": -0.38,
+    "sg": {
+     "g": "spikes",
+     "sh": "crystal",
+     "k": 0.83,
+     "dir": 1
+    }
    }
   },
   {
@@ -2134,7 +2428,7 @@ window.FM_DATA = {
    "missRisk": 0.8,
    "status": "freeze",
    "chance": 0.2,
-   "desc": "正面の相手に威力115の攻撃。20%でこおりにする。",
+   "desc": "正面の相手に威力115の攻撃。20%でとうけつにする。",
    "fx": "ice",
    "fxs": {
     "car": "spiral",
@@ -2159,7 +2453,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.22
+    "spin": 0.22,
+    "sg": {
+     "g": "nova",
+     "sh": "sparkle",
+     "k": 1.16,
+     "dir": 1
+    }
    }
   },
   {
@@ -2198,7 +2498,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.32
+    "spin": 0.32,
+    "sg": {
+     "g": "halo",
+     "sh": "shard",
+     "k": 0.91,
+     "dir": -1
+    }
    }
   },
   {
@@ -2211,9 +2517,9 @@ window.FM_DATA = {
    "target": "all",
    "missRisk": 0.1,
    "stats": {
-    "spd": -1
+    "atk": -1
    },
-   "desc": "相手全員のすばやさを1段階下げる。",
+   "desc": "相手全員のこうげきを1段階下げる。",
    "fx": "debuff",
    "fxs": {
     "car": "down",
@@ -2237,7 +2543,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.16
+    "spin": 0.16,
+    "sg": {
+     "g": "rings",
+     "sh": "shard",
+     "k": 0.96,
+     "dir": -1
+    }
    }
   },
   {
@@ -2245,11 +2557,11 @@ window.FM_DATA = {
    "name": "パンチラッシュ",
    "type": "fighting",
    "kind": "attack",
-   "power": 40,
+   "power": 30,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力30の攻撃。",
    "fx": "punch",
    "fxs": {
     "car": "fist",
@@ -2273,7 +2585,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.09
+    "spin": -0.09,
+    "sg": {
+     "g": "eyes",
+     "sh": "circle",
+     "k": 0.83,
+     "dir": -1
+    }
    }
   },
   {
@@ -2314,7 +2632,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.34
+    "spin": 0.34,
+    "sg": {
+     "g": "storm",
+     "sh": "star",
+     "k": 0.83,
+     "dir": -1
+    }
    }
   },
   {
@@ -2322,11 +2646,11 @@ window.FM_DATA = {
    "name": "せいけんづき",
    "type": "fighting",
    "kind": "attack",
-   "power": 60,
+   "power": 65,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
-   "desc": "正面の相手に威力60の攻撃。",
+   "desc": "正面の相手に威力65の攻撃。",
    "fx": "punch",
    "fxs": {
     "car": "fist",
@@ -2350,7 +2674,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.29
+    "spin": 0.29,
+    "sg": {
+     "g": "bind",
+     "sh": "square",
+     "k": 0.75,
+     "dir": -1
+    }
    }
   },
   {
@@ -2363,7 +2693,7 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.3,
    "crit": true,
-   "desc": "正面の相手に威力75の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力75の攻撃。クリティカルが出やすい。",
    "fx": "kick",
    "fxs": {
     "car": "kick",
@@ -2388,7 +2718,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.07
+    "spin": -0.07,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "circle",
+     "k": 0.93,
+     "dir": -1
+    }
    }
   },
   {
@@ -2396,11 +2732,11 @@ window.FM_DATA = {
    "name": "はどうしょうてい",
    "type": "fighting",
    "kind": "attack",
-   "power": 90,
+   "power": 85,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
-   "desc": "正面の相手に威力90の攻撃。",
+   "desc": "正面の相手に威力85の攻撃。",
    "fx": "punch",
    "fxs": {
     "car": "fist",
@@ -2425,7 +2761,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": 0.28
+    "spin": 0.28,
+    "sg": {
+     "g": "ram",
+     "sh": "sparkle",
+     "k": 0.78,
+     "dir": -1
+    }
    }
   },
   {
@@ -2462,7 +2804,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.29
+    "spin": 0.29,
+    "sg": {
+     "g": "cracks",
+     "sh": "sparkle",
+     "k": 1.11,
+     "dir": -1
+    }
    }
   },
   {
@@ -2500,7 +2848,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.2
+    "spin": 0.2,
+    "sg": {
+     "g": "column",
+     "sh": "square",
+     "k": 1.02,
+     "dir": 1
+    }
    }
   },
   {
@@ -2540,7 +2894,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.27
+    "spin": -0.27,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "ring",
+     "k": 0.81,
+     "dir": 1
+    }
    }
   },
   {
@@ -2554,7 +2914,7 @@ window.FM_DATA = {
    "missRisk": 0.0,
    "status": "poison",
    "chance": 0.3,
-   "desc": "正面の相手に威力40の攻撃。30%でどくにする。",
+   "desc": "正面の相手に威力40の攻撃。30%でちゅうどくにする。",
    "fx": "sludge",
    "fxs": {
     "car": "spiral",
@@ -2578,7 +2938,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.34
+    "spin": -0.34,
+    "sg": {
+     "g": "spikes",
+     "sh": "star",
+     "k": 0.79,
+     "dir": 1
+    }
    }
   },
   {
@@ -2592,7 +2958,7 @@ window.FM_DATA = {
    "missRisk": 0.1,
    "status": "poison",
    "chance": 0.2,
-   "desc": "正面の相手に威力55の攻撃。20%でどくにする。",
+   "desc": "正面の相手に威力55の攻撃。20%でちゅうどくにする。",
    "fx": "sludge",
    "fxs": {
     "car": "proj",
@@ -2616,7 +2982,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.15
+    "spin": -0.15,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "wisp",
+     "k": 1.23,
+     "dir": 1
+    }
    }
   },
   {
@@ -2630,7 +3002,7 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "status": "poison",
    "chance": 0.2,
-   "desc": "相手全体に威力50の攻撃。20%でどくにする。",
+   "desc": "相手全体に威力50の攻撃。20%でちゅうどくにする。",
    "fx": "blast",
    "fxs": {
     "car": "none",
@@ -2655,7 +3027,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.3
+    "spin": 0.3,
+    "sg": {
+     "g": "column",
+     "sh": "sparkle",
+     "k": 0.83,
+     "dir": -1
+    }
    }
   },
   {
@@ -2669,7 +3047,7 @@ window.FM_DATA = {
    "missRisk": 0.55,
    "status": "poison",
    "chance": 0.3,
-   "desc": "正面の相手に威力80の攻撃。30%でどくにする。",
+   "desc": "正面の相手に威力80の攻撃。30%でちゅうどくにする。",
    "fx": "bite",
    "fxs": {
     "car": "bite",
@@ -2694,7 +3072,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": -0.38
+    "spin": -0.38,
+    "sg": {
+     "g": "meteor",
+     "sh": "circle",
+     "k": 1.03,
+     "dir": 1
+    }
    }
   },
   {
@@ -2708,7 +3092,7 @@ window.FM_DATA = {
    "missRisk": 0.8,
    "status": "poison",
    "chance": 0.3,
-   "desc": "相手全体に威力85の攻撃。30%でどくにする。",
+   "desc": "相手全体に威力85の攻撃。30%でちゅうどくにする。",
    "fx": "poison",
    "fxs": {
     "car": "rain",
@@ -2733,7 +3117,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": -0.11
+    "spin": -0.11,
+    "sg": {
+     "g": "wave",
+     "sh": "drop",
+     "k": 1.3,
+     "dir": -1
+    }
    }
   },
   {
@@ -2747,7 +3137,7 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "status": "poison",
    "chance": 0.6,
-   "desc": "相手全員を60%の確率でどくにする。",
+   "desc": "相手全員を60%の確率でちゅうどくにする。",
    "fx": "status",
    "fxs": {
     "car": "mist",
@@ -2772,7 +3162,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.33
+    "spin": -0.33,
+    "sg": {
+     "g": "swell",
+     "sh": "square",
+     "k": 1.14,
+     "dir": -1
+    }
    }
   },
   {
@@ -2785,9 +3181,9 @@ window.FM_DATA = {
    "target": "self",
    "missRisk": 0.1,
    "stats": {
-    "def": 2
+    "def": 1
    },
-   "desc": "自分のぼうぎょを2段階上げる。",
+   "desc": "自分のぼうぎょを1段階上げる。",
    "fx": "buff",
    "fxs": {
     "car": "up",
@@ -2811,7 +3207,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.21
+    "spin": -0.21,
+    "sg": {
+     "g": "halo",
+     "sh": "bubble",
+     "k": 1.1,
+     "dir": -1
+    }
    }
   },
   {
@@ -2852,7 +3254,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.23
+    "spin": 0.23,
+    "sg": {
+     "g": "column",
+     "sh": "star",
+     "k": 0.84,
+     "dir": 1
+    }
    }
   },
   {
@@ -2860,11 +3268,12 @@ window.FM_DATA = {
    "name": "ひびわれパンチ",
    "type": "ground",
    "kind": "attack",
-   "power": 55,
+   "power": 60,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
-   "desc": "正面の相手に威力55の攻撃。",
+   "desc": "正面の相手に威力60の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fx": "punch",
    "fxs": {
     "car": "fist",
@@ -2888,7 +3297,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.24
+    "spin": 0.24,
+    "sg": {
+     "g": "ram",
+     "sh": "square",
+     "k": 1.0,
+     "dir": 1
+    }
    }
   },
   {
@@ -2925,7 +3340,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.36
+    "spin": -0.36,
+    "sg": {
+     "g": "rings",
+     "sh": "star",
+     "k": 1.17,
+     "dir": 1
+    }
    }
   },
   {
@@ -2962,7 +3383,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.07
+    "spin": -0.07,
+    "sg": {
+     "g": "spikes",
+     "sh": "sparkle",
+     "k": 1.29,
+     "dir": 1
+    }
    }
   },
   {
@@ -2970,11 +3397,11 @@ window.FM_DATA = {
    "name": "グランドクラッシュ",
    "type": "ground",
    "kind": "attack",
-   "power": 90,
+   "power": 100,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
-   "desc": "正面の相手に威力90の攻撃。",
+   "desc": "正面の相手に威力100の攻撃。",
    "fx": "blast",
    "fxs": {
     "car": "pillar",
@@ -2999,7 +3426,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": 0.34
+    "spin": 0.34,
+    "sg": {
+     "g": "eyes",
+     "sh": "star",
+     "k": 0.89,
+     "dir": -1
+    }
    }
   },
   {
@@ -3036,7 +3469,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": 0.27
+    "spin": 0.27,
+    "sg": {
+     "g": "chain",
+     "sh": "square",
+     "k": 1.3,
+     "dir": -1
+    }
    }
   },
   {
@@ -3049,9 +3488,9 @@ window.FM_DATA = {
    "target": "self",
    "missRisk": 0.1,
    "stats": {
-    "def": 2
+    "spd": 1
    },
-   "desc": "自分のぼうぎょを2段階上げる。",
+   "desc": "自分のすばやさを1段階上げる。",
    "fx": "buff",
    "fxs": {
     "car": "up",
@@ -3075,7 +3514,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.33
+    "spin": 0.33,
+    "sg": {
+     "g": "bind",
+     "sh": "circle",
+     "k": 0.78,
+     "dir": 1
+    }
    }
   },
   {
@@ -3083,11 +3528,11 @@ window.FM_DATA = {
    "name": "かぜきり",
    "type": "flying",
    "kind": "attack",
-   "power": 40,
+   "power": 25,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力25の攻撃。",
    "fx": "wind",
    "fxs": {
     "car": "proj",
@@ -3111,7 +3556,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.15
+    "spin": 0.15,
+    "sg": {
+     "g": "bind",
+     "sh": "arc",
+     "k": 0.79,
+     "dir": 1
+    }
    }
   },
   {
@@ -3119,12 +3570,12 @@ window.FM_DATA = {
    "name": "そよかぜカッター",
    "type": "flying",
    "kind": "attack",
-   "power": 55,
+   "power": 50,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "crit": true,
-   "desc": "正面の相手に威力55の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力50の攻撃。クリティカルが出やすい。",
    "fx": "slash",
    "fxs": {
     "car": "slashes",
@@ -3148,7 +3599,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.18
+    "spin": -0.18,
+    "sg": {
+     "g": "column",
+     "sh": "square",
+     "k": 0.83,
+     "dir": 1
+    }
    }
   },
   {
@@ -3185,7 +3642,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.21
+    "spin": -0.21,
+    "sg": {
+     "g": "cross",
+     "sh": "star",
+     "k": 1.06,
+     "dir": 1
+    }
    }
   },
   {
@@ -3193,11 +3656,11 @@ window.FM_DATA = {
    "name": "せんかいアタック",
    "type": "flying",
    "kind": "attack",
-   "power": 75,
+   "power": 80,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
-   "desc": "正面の相手に威力75の攻撃。",
+   "desc": "正面の相手に威力80の攻撃。",
    "fx": "wind",
    "fxs": {
     "car": "volley",
@@ -3222,7 +3685,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.05
+    "spin": 0.05,
+    "sg": {
+     "g": "bolts",
+     "sh": "line",
+     "k": 0.89,
+     "dir": 1
+    }
    }
   },
   {
@@ -3230,11 +3699,11 @@ window.FM_DATA = {
    "name": "スカイダイブ",
    "type": "flying",
    "kind": "attack",
-   "power": 90,
+   "power": 105,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
-   "desc": "正面の相手に威力90の攻撃。",
+   "desc": "正面の相手に威力105の攻撃。",
    "fx": "wind",
    "fxs": {
     "car": "beam",
@@ -3259,7 +3728,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": -0.13
+    "spin": -0.13,
+    "sg": {
+     "g": "swell",
+     "sh": "circle",
+     "k": 1.13,
+     "dir": 1
+    }
    }
   },
   {
@@ -3296,7 +3771,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": -0.36
+    "spin": -0.36,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "star",
+     "k": 0.78,
+     "dir": 1
+    }
    }
   },
   {
@@ -3335,7 +3816,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.01
+    "spin": -0.01,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "star",
+     "k": 1.17,
+     "dir": 1
+    }
    }
   },
   {
@@ -3343,11 +3830,11 @@ window.FM_DATA = {
    "name": "ねんのタッチ",
    "type": "psychic",
    "kind": "attack",
-   "power": 40,
+   "power": 20,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力20の攻撃。",
    "fx": "psy",
    "fxs": {
     "car": "beam",
@@ -3371,7 +3858,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.35
+    "spin": -0.35,
+    "sg": {
+     "g": "bolts",
+     "sh": "square",
+     "k": 1.05,
+     "dir": 1
+    }
    }
   },
   {
@@ -3379,11 +3872,12 @@ window.FM_DATA = {
    "name": "マインドショット",
    "type": "psychic",
    "kind": "attack",
-   "power": 55,
+   "power": 65,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
-   "desc": "正面の相手に威力55の攻撃。",
+   "desc": "正面の相手に威力65の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fx": "psy",
    "fxs": {
     "car": "converge",
@@ -3407,7 +3901,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.1
+    "spin": -0.1,
+    "sg": {
+     "g": "crescents",
+     "sh": "star",
+     "k": 1.29,
+     "dir": -1
+    }
    }
   },
   {
@@ -3449,7 +3949,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.04
+    "spin": -0.04,
+    "sg": {
+     "g": "bind",
+     "sh": "ring",
+     "k": 1.15,
+     "dir": 1
+    }
    }
   },
   {
@@ -3457,11 +3963,11 @@ window.FM_DATA = {
    "name": "ねんどうウェーブ",
    "type": "psychic",
    "kind": "attack",
-   "power": 60,
+   "power": 65,
    "tier": 3,
    "target": "all",
    "missRisk": 0.3,
-   "desc": "相手全体に威力60の攻撃。",
+   "desc": "相手全体に威力65の攻撃。",
    "fx": "psy",
    "fxs": {
     "car": "ripple",
@@ -3486,7 +3992,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.13
+    "spin": -0.13,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "ring",
+     "k": 1.15,
+     "dir": -1
+    }
    }
   },
   {
@@ -3494,11 +4006,11 @@ window.FM_DATA = {
    "name": "ちょうのうりょくばくは",
    "type": "psychic",
    "kind": "attack",
-   "power": 90,
+   "power": 110,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
-   "desc": "正面の相手に威力90の攻撃。",
+   "desc": "正面の相手に威力110の攻撃。",
    "fx": "blast",
    "fxs": {
     "car": "proj",
@@ -3523,7 +4035,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.16
+    "spin": -0.16,
+    "sg": {
+     "g": "breath",
+     "sh": "square",
+     "k": 1.23,
+     "dir": -1
+    }
    }
   },
   {
@@ -3560,7 +4078,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.05
+    "spin": 0.05,
+    "sg": {
+     "g": "chain",
+     "sh": "circle",
+     "k": 0.78,
+     "dir": -1
+    }
    }
   },
   {
@@ -3573,10 +4097,9 @@ window.FM_DATA = {
    "target": "self",
    "missRisk": 0.1,
    "stats": {
-    "atk": 1,
-    "spd": 1
+    "spd": 2
    },
-   "desc": "自分のこうげきを1段階・すばやさを1段階上げる。",
+   "desc": "自分のすばやさを2段階上げる。",
    "fx": "buff",
    "fxs": {
     "car": "up",
@@ -3600,7 +4123,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.3
+    "spin": -0.3,
+    "sg": {
+     "g": "rings",
+     "sh": "square",
+     "k": 1.02,
+     "dir": 1
+    }
    }
   },
   {
@@ -3614,7 +4143,7 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "status": "sleep",
    "chance": 0.7,
-   "desc": "正面の相手を70%の確率でねむりにする。",
+   "desc": "正面の相手を70%の確率ですいみんにする。",
    "fx": "status",
    "fxs": {
     "car": "mist",
@@ -3639,7 +4168,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.08
+    "spin": 0.08,
+    "sg": {
+     "g": "storm",
+     "sh": "ring",
+     "k": 1.11,
+     "dir": 1
+    }
    }
   },
   {
@@ -3647,11 +4182,12 @@ window.FM_DATA = {
    "name": "むしのかみつき",
    "type": "bug",
    "kind": "attack",
-   "power": 40,
+   "power": 45,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力45の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fx": "bite",
    "fxs": {
     "car": "bite",
@@ -3675,7 +4211,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.12
+    "spin": 0.12,
+    "sg": {
+     "g": "nova",
+     "sh": "line",
+     "k": 1.03,
+     "dir": -1
+    }
    }
   },
   {
@@ -3683,12 +4225,12 @@ window.FM_DATA = {
    "name": "はさみぎり",
    "type": "bug",
    "kind": "attack",
-   "power": 55,
+   "power": 35,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "crit": true,
-   "desc": "正面の相手に威力55の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力35の攻撃。クリティカルが出やすい。",
    "fx": "slash",
    "fxs": {
     "car": "slashes",
@@ -3712,7 +4254,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.11
+    "spin": -0.11,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "star",
+     "k": 1.29,
+     "dir": 1
+    }
    }
   },
   {
@@ -3720,11 +4268,11 @@ window.FM_DATA = {
    "name": "はねのざわめき",
    "type": "bug",
    "kind": "attack",
-   "power": 55,
+   "power": 45,
    "tier": 3,
    "target": "all",
    "missRisk": 0.3,
-   "desc": "相手全体に威力55の攻撃。",
+   "desc": "相手全体に威力45の攻撃。",
    "fx": "swarm",
    "fxs": {
     "car": "converge",
@@ -3749,7 +4297,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.18
+    "spin": -0.18,
+    "sg": {
+     "g": "spikes",
+     "sh": "circle",
+     "k": 0.84,
+     "dir": -1
+    }
    }
   },
   {
@@ -3763,7 +4317,7 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "status": "poison",
    "chance": 0.2,
-   "desc": "ランダムな相手に威力65の攻撃。20%でどくにする。",
+   "desc": "ランダムな相手に威力65の攻撃。20%でちゅうどくにする。",
    "fx": "sting",
    "fxs": {
     "car": "beam",
@@ -3788,7 +4342,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.3
+    "spin": -0.3,
+    "sg": {
+     "g": "rain",
+     "sh": "sparkle",
+     "k": 1.27,
+     "dir": 1
+    }
    }
   },
   {
@@ -3800,7 +4360,8 @@ window.FM_DATA = {
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
-   "desc": "正面の相手に威力90の攻撃。",
+   "desc": "正面の相手に威力90の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fx": "sting",
    "fxs": {
     "car": "beam",
@@ -3825,7 +4386,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.31
+    "spin": -0.31,
+    "sg": {
+     "g": "cracks",
+     "sh": "star",
+     "k": 1.03,
+     "dir": 1
+    }
    }
   },
   {
@@ -3833,11 +4400,11 @@ window.FM_DATA = {
    "name": "むれのいかり",
    "type": "bug",
    "kind": "attack",
-   "power": 110,
+   "power": 125,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
-   "desc": "正面の相手に威力110の攻撃。",
+   "desc": "正面の相手に威力125の攻撃。",
    "fx": "sting",
    "fxs": {
     "car": "spiral",
@@ -3862,7 +4429,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": -0.05
+    "spin": -0.05,
+    "sg": {
+     "g": "crescents",
+     "sh": "star",
+     "k": 1.24,
+     "dir": -1
+    }
    }
   },
   {
@@ -3901,7 +4474,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.31
+    "spin": -0.31,
+    "sg": {
+     "g": "bind",
+     "sh": "star",
+     "k": 0.88,
+     "dir": -1
+    }
    }
   },
   {
@@ -3914,9 +4493,10 @@ window.FM_DATA = {
    "target": "self",
    "missRisk": 0.1,
    "stats": {
-    "def": 2
+    "def": 1,
+    "spd": 1
    },
-   "desc": "自分のぼうぎょを2段階上げる。",
+   "desc": "自分のぼうぎょを1段階・すばやさを1段階上げる。",
    "fx": "buff",
    "fxs": {
     "car": "up",
@@ -3940,7 +4520,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.08
+    "spin": 0.08,
+    "sg": {
+     "g": "column",
+     "sh": "star",
+     "k": 1.02,
+     "dir": -1
+    }
    }
   },
   {
@@ -3976,7 +4562,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.0
+    "spin": 0.0,
+    "sg": {
+     "g": "cross",
+     "sh": "square",
+     "k": 1.04,
+     "dir": -1
+    }
    }
   },
   {
@@ -3988,7 +4580,12 @@ window.FM_DATA = {
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
-   "desc": "正面の相手に威力55の攻撃。",
+   "desc": "正面の相手に威力55の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fx": "rock",
    "fxs": {
     "car": "proj",
@@ -4012,7 +4609,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.36
+    "spin": -0.36,
+    "sg": {
+     "g": "bolts",
+     "sh": "sparkle",
+     "k": 1.0,
+     "dir": 1
+    }
    }
   },
   {
@@ -4020,11 +4623,11 @@ window.FM_DATA = {
    "name": "がけくずれ",
    "type": "rock",
    "kind": "attack",
-   "power": 60,
+   "power": 75,
    "tier": 3,
    "target": "all",
    "missRisk": 0.3,
-   "desc": "相手全体に威力60の攻撃。",
+   "desc": "相手全体に威力75の攻撃。",
    "fx": "rockfall",
    "fxs": {
     "car": "pillar",
@@ -4049,7 +4652,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.11
+    "spin": -0.11,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "rockchip",
+     "k": 0.8,
+     "dir": -1
+    }
    }
   },
   {
@@ -4057,12 +4666,12 @@ window.FM_DATA = {
    "name": "とがりいわ",
    "type": "rock",
    "kind": "attack",
-   "power": 90,
+   "power": 95,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
    "crit": true,
-   "desc": "正面の相手に威力90の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力95の攻撃。クリティカルが出やすい。",
    "fx": "rock",
    "fxs": {
     "car": "proj",
@@ -4087,7 +4696,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": 0.37
+    "spin": 0.37,
+    "sg": {
+     "g": "nova",
+     "sh": "circle",
+     "k": 1.21,
+     "dir": -1
+    }
    }
   },
   {
@@ -4095,11 +4710,12 @@ window.FM_DATA = {
    "name": "ごろごろタックル",
    "type": "rock",
    "kind": "attack",
-   "power": 70,
+   "power": 80,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
-   "desc": "正面の相手に威力70の攻撃。",
+   "desc": "正面の相手に威力80の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fx": "rock",
    "fxs": {
     "car": "proj",
@@ -4124,7 +4740,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.1
+    "spin": -0.1,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "shard",
+     "k": 1.17,
+     "dir": 1
+    }
    }
   },
   {
@@ -4132,12 +4754,12 @@ window.FM_DATA = {
    "name": "メテオインパクト",
    "type": "rock",
    "kind": "attack",
-   "power": 120,
+   "power": 130,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
    "recoil": 0.25,
-   "desc": "正面の相手に威力120の攻撃。与えたダメージの25%を受ける。",
+   "desc": "正面の相手に威力130の攻撃。与えたダメージの25%を受ける。",
    "fx": "blast",
    "fxs": {
     "car": "proj",
@@ -4162,7 +4784,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": -0.4
+    "spin": -0.4,
+    "sg": {
+     "g": "spikes",
+     "sh": "circle",
+     "k": 1.3,
+     "dir": 1
+    }
    }
   },
   {
@@ -4175,9 +4803,11 @@ window.FM_DATA = {
    "target": "self",
    "missRisk": 0.1,
    "stats": {
-    "def": 2
+    "atk": 1,
+    "def": 1,
+    "spd": 1
    },
-   "desc": "自分のぼうぎょを2段階上げる。",
+   "desc": "自分のこうげきを1段階・ぼうぎょを1段階・すばやさを1段階上げる。",
    "fx": "buff",
    "fxs": {
     "car": "up",
@@ -4201,7 +4831,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.36
+    "spin": 0.36,
+    "sg": {
+     "g": "fountain",
+     "sh": "rockchip",
+     "k": 0.97,
+     "dir": -1
+    }
    }
   },
   {
@@ -4209,11 +4845,12 @@ window.FM_DATA = {
    "name": "ひやっとタッチ",
    "type": "ghost",
    "kind": "attack",
-   "power": 40,
+   "power": 30,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力30の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fx": "shadow",
    "fxs": {
     "car": "orbit",
@@ -4237,7 +4874,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.24
+    "spin": -0.24,
+    "sg": {
+     "g": "meteor",
+     "sh": "sparkle",
+     "k": 1.05,
+     "dir": 1
+    }
    }
   },
   {
@@ -4245,11 +4888,16 @@ window.FM_DATA = {
    "name": "ゆうれいだま",
    "type": "ghost",
    "kind": "attack",
-   "power": 55,
+   "power": 60,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
-   "desc": "正面の相手に威力55の攻撃。",
+   "desc": "正面の相手に威力60の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fx": "shadow",
    "fxs": {
     "car": "orbit",
@@ -4273,7 +4921,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.08
+    "spin": 0.08,
+    "sg": {
+     "g": "chain",
+     "sh": "star",
+     "k": 1.19,
+     "dir": 1
+    }
    }
   },
   {
@@ -4281,11 +4935,11 @@ window.FM_DATA = {
    "name": "のろいのうた",
    "type": "ghost",
    "kind": "attack",
-   "power": 55,
+   "power": 40,
    "tier": 3,
    "target": "all",
    "missRisk": 0.3,
-   "desc": "相手全体に威力55の攻撃。",
+   "desc": "相手全体に威力40の攻撃。",
    "fx": "shadow",
    "fxs": {
     "car": "converge",
@@ -4310,7 +4964,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.03
+    "spin": -0.03,
+    "sg": {
+     "g": "cracks",
+     "sh": "crescent",
+     "k": 1.07,
+     "dir": 1
+    }
    }
   },
   {
@@ -4347,7 +5007,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.25
+    "spin": -0.25,
+    "sg": {
+     "g": "nova",
+     "sh": "wisp",
+     "k": 0.79,
+     "dir": 1
+    }
    }
   },
   {
@@ -4355,11 +5021,12 @@ window.FM_DATA = {
    "name": "かげのほうげき",
    "type": "ghost",
    "kind": "attack",
-   "power": 90,
+   "power": 85,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
-   "desc": "正面の相手に威力90の攻撃。",
+   "desc": "正面の相手に威力85の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fx": "shadow",
    "fxs": {
     "car": "orbit",
@@ -4384,7 +5051,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.35
+    "spin": 0.35,
+    "sg": {
+     "g": "eyes",
+     "sh": "crescent",
+     "k": 1.12,
+     "dir": 1
+    }
    }
   },
   {
@@ -4392,11 +5065,11 @@ window.FM_DATA = {
    "name": "ナイトメアゲート",
    "type": "ghost",
    "kind": "attack",
-   "power": 115,
+   "power": 130,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
-   "desc": "正面の相手に威力115の攻撃。",
+   "desc": "正面の相手に威力130の攻撃。",
    "fx": "shadow",
    "fxs": {
     "car": "orbit",
@@ -4421,7 +5094,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.15
+    "spin": 0.15,
+    "sg": {
+     "g": "cross",
+     "sh": "wisp",
+     "k": 0.93,
+     "dir": 1
+    }
    }
   },
   {
@@ -4434,9 +5113,9 @@ window.FM_DATA = {
    "target": "all",
    "missRisk": 0.1,
    "stats": {
-    "atk": -1
+    "def": -1
    },
-   "desc": "相手全員のこうげきを1段階下げる。",
+   "desc": "相手全員のぼうぎょを1段階下げる。",
    "fx": "debuff",
    "fxs": {
     "car": "down",
@@ -4460,7 +5139,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.16
+    "spin": -0.16,
+    "sg": {
+     "g": "fountain",
+     "sh": "sparkle",
+     "k": 0.76,
+     "dir": -1
+    }
    }
   },
   {
@@ -4473,8 +5158,8 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.1,
    "status": "burn",
-   "chance": 0.85,
-   "desc": "正面の相手を85%の確率でやけどにする。",
+   "chance": 0.9,
+   "desc": "正面の相手を90%の確率でねっしょうにする。",
    "fx": "status",
    "fxs": {
     "car": "mist",
@@ -4498,7 +5183,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.25
+    "spin": -0.25,
+    "sg": {
+     "g": "swell",
+     "sh": "sparkle",
+     "k": 1.12,
+     "dir": 1
+    }
    }
   },
   {
@@ -4506,11 +5197,12 @@ window.FM_DATA = {
    "name": "ちびりゅうパンチ",
    "type": "dragon",
    "kind": "attack",
-   "power": 40,
+   "power": 25,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力25の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fx": "punch",
    "fxs": {
     "car": "fist",
@@ -4534,7 +5226,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.24
+    "spin": -0.24,
+    "sg": {
+     "g": "column",
+     "sh": "star",
+     "k": 1.07,
+     "dir": 1
+    }
    }
   },
   {
@@ -4542,11 +5240,16 @@ window.FM_DATA = {
    "name": "りゅうのツメあと",
    "type": "dragon",
    "kind": "attack",
-   "power": 60,
+   "power": 65,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
-   "desc": "正面の相手に威力60の攻撃。",
+   "desc": "正面の相手に威力65の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fx": "claw",
    "fxs": {
     "car": "slashes",
@@ -4570,7 +5273,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.19
+    "spin": 0.19,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "scale",
+     "k": 1.16,
+     "dir": -1
+    }
    }
   },
   {
@@ -4582,7 +5291,12 @@ window.FM_DATA = {
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
-   "desc": "正面の相手に威力75の攻撃。",
+   "desc": "正面の相手に威力75の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fx": "slash",
    "fxs": {
     "car": "slashes",
@@ -4607,7 +5321,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.02
+    "spin": -0.02,
+    "sg": {
+     "g": "rings",
+     "sh": "star",
+     "k": 0.91,
+     "dir": -1
+    }
    }
   },
   {
@@ -4615,11 +5335,11 @@ window.FM_DATA = {
    "name": "りゅうのおたけび",
    "type": "dragon",
    "kind": "attack",
-   "power": 75,
+   "power": 80,
    "tier": 4,
    "target": "all",
    "missRisk": 0.55,
-   "desc": "相手全体に威力75の攻撃。",
+   "desc": "相手全体に威力80の攻撃。",
    "fx": "dragon",
    "fxs": {
     "car": "sweep",
@@ -4644,7 +5364,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.12
+    "spin": -0.12,
+    "sg": {
+     "g": "rain",
+     "sh": "star",
+     "k": 1.24,
+     "dir": -1
+    }
    }
   },
   {
@@ -4652,11 +5378,12 @@ window.FM_DATA = {
    "name": "りゅうのとっしん",
    "type": "dragon",
    "kind": "attack",
-   "power": 95,
+   "power": 100,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
-   "desc": "正面の相手に威力95の攻撃。",
+   "desc": "正面の相手に威力100の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fx": "dragon",
    "fxs": {
     "car": "proj",
@@ -4681,7 +5408,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.07
+    "spin": 0.07,
+    "sg": {
+     "g": "rush",
+     "sh": "flame",
+     "k": 0.92,
+     "dir": 1
+    }
    }
   },
   {
@@ -4689,12 +5422,12 @@ window.FM_DATA = {
    "name": "ドラゴンフィナーレ",
    "type": "dragon",
    "kind": "attack",
-   "power": 125,
+   "power": 130,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
    "recoil": 0.3,
-   "desc": "正面の相手に威力125の攻撃。与えたダメージの30%を受ける。",
+   "desc": "正面の相手に威力130の攻撃。与えたダメージの30%を受ける。",
    "fx": "blast",
    "fxs": {
     "car": "none",
@@ -4719,7 +5452,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": -0.15
+    "spin": -0.15,
+    "sg": {
+     "g": "stormL",
+     "sh": "sparkle",
+     "k": 0.92,
+     "dir": -1
+    }
    }
   },
   {
@@ -4732,10 +5471,10 @@ window.FM_DATA = {
    "target": "self",
    "missRisk": 0.3,
    "stats": {
-    "atk": 1,
+    "atk": 2,
     "spd": 1
    },
-   "desc": "自分のこうげきを1段階・すばやさを1段階上げる。",
+   "desc": "自分のこうげきを2段階・すばやさを1段階上げる。",
    "fx": "buff",
    "fxs": {
     "car": "up",
@@ -4760,7 +5499,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.28
+    "spin": 0.28,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "star",
+     "k": 0.89,
+     "dir": -1
+    }
    }
   },
   {
@@ -4768,11 +5513,12 @@ window.FM_DATA = {
    "name": "こっそりキック",
    "type": "dark",
    "kind": "attack",
-   "power": 40,
+   "power": 20,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力20の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fx": "kick",
    "fxs": {
     "car": "kick",
@@ -4796,7 +5542,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.0
+    "spin": -0.0,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "square",
+     "k": 0.97,
+     "dir": 1
+    }
    }
   },
   {
@@ -4809,7 +5561,12 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.1,
    "crit": true,
-   "desc": "正面の相手に威力55の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力55の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fx": "bite",
    "fxs": {
     "car": "bite",
@@ -4833,7 +5590,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.37
+    "spin": 0.37,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "star",
+     "k": 1.26,
+     "dir": -1
+    }
    }
   },
   {
@@ -4841,11 +5604,11 @@ window.FM_DATA = {
    "name": "とどめのいちげき",
    "type": "dark",
    "kind": "attack",
-   "power": 70,
+   "power": 75,
    "tier": 3,
    "target": "lowest",
    "missRisk": 0.3,
-   "desc": "一番HPが少ない相手に威力70の攻撃。",
+   "desc": "一番HPが少ない相手に威力75の攻撃。",
    "fx": "slash",
    "fxs": {
     "car": "slashes",
@@ -4870,7 +5633,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.02
+    "spin": -0.02,
+    "sg": {
+     "g": "swell",
+     "sh": "shard",
+     "k": 0.99,
+     "dir": 1
+    }
    }
   },
   {
@@ -4882,7 +5651,12 @@ window.FM_DATA = {
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
-   "desc": "正面の相手に威力70の攻撃。",
+   "desc": "正面の相手に威力70の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fx": "claw",
    "fxs": {
     "car": "slashes",
@@ -4907,7 +5681,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.28
+    "spin": 0.28,
+    "sg": {
+     "g": "nova",
+     "sh": "shard",
+     "k": 1.03,
+     "dir": 1
+    }
    }
   },
   {
@@ -4915,11 +5695,11 @@ window.FM_DATA = {
    "name": "やみのうずまき",
    "type": "dark",
    "kind": "attack",
-   "power": 80,
+   "power": 100,
    "tier": 4,
    "target": "all",
    "missRisk": 0.55,
-   "desc": "相手全体に威力80の攻撃。",
+   "desc": "相手全体に威力100の攻撃。",
    "fx": "dark",
    "fxs": {
     "car": "slashes",
@@ -4944,7 +5724,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": -0.31
+    "spin": -0.31,
+    "sg": {
+     "g": "rush",
+     "sh": "line",
+     "k": 1.12,
+     "dir": -1
+    }
    }
   },
   {
@@ -4952,11 +5738,11 @@ window.FM_DATA = {
    "name": "ダークネスエンド",
    "type": "dark",
    "kind": "attack",
-   "power": 120,
+   "power": 135,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
-   "desc": "正面の相手に威力120の攻撃。",
+   "desc": "正面の相手に威力135の攻撃。",
    "fx": "blast",
    "fxs": {
     "car": "pillar",
@@ -4981,7 +5767,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": -0.21
+    "spin": -0.21,
+    "sg": {
+     "g": "spikes",
+     "sh": "crescent",
+     "k": 1.03,
+     "dir": 1
+    }
    }
   },
   {
@@ -4994,9 +5786,10 @@ window.FM_DATA = {
    "target": "all",
    "missRisk": 0.0,
    "stats": {
+    "atk": -1,
     "def": -1
    },
-   "desc": "相手全員のぼうぎょを1段階下げる。",
+   "desc": "相手全員のこうげきを1段階・ぼうぎょを1段階下げる。",
    "fx": "debuff",
    "fxs": {
     "car": "down",
@@ -5020,7 +5813,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.38
+    "spin": 0.38,
+    "sg": {
+     "g": "bind",
+     "sh": "square",
+     "k": 0.8,
+     "dir": 1
+    }
    }
   },
   {
@@ -5033,9 +5832,10 @@ window.FM_DATA = {
    "target": "self",
    "missRisk": 0.3,
    "stats": {
-    "atk": 2
+    "def": 2,
+    "atk": 1
    },
-   "desc": "自分のこうげきを2段階上げる。",
+   "desc": "自分のぼうぎょを2段階・こうげきを1段階上げる。",
    "fx": "buff",
    "fxs": {
     "car": "up",
@@ -5060,7 +5860,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.05
+    "spin": 0.05,
+    "sg": {
+     "g": "column",
+     "sh": "circle",
+     "k": 1.12,
+     "dir": 1
+    }
    }
   },
   {
@@ -5072,7 +5878,12 @@ window.FM_DATA = {
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
-   "desc": "正面の相手に威力45の攻撃。",
+   "desc": "正面の相手に威力45の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fx": "metal",
    "fxs": {
     "car": "proj",
@@ -5096,7 +5907,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.1
+    "spin": 0.1,
+    "sg": {
+     "g": "eyes",
+     "sh": "star",
+     "k": 0.77,
+     "dir": 1
+    }
    }
   },
   {
@@ -5104,11 +5921,16 @@ window.FM_DATA = {
    "name": "てっこうクロー",
    "type": "steel",
    "kind": "attack",
-   "power": 55,
+   "power": 50,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
-   "desc": "正面の相手に威力55の攻撃。",
+   "desc": "正面の相手に威力50の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fx": "claw",
    "fxs": {
     "car": "slashes",
@@ -5132,7 +5954,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.31
+    "spin": -0.31,
+    "sg": {
+     "g": "wave",
+     "sh": "circle",
+     "k": 1.17,
+     "dir": -1
+    }
    }
   },
   {
@@ -5140,11 +5968,11 @@ window.FM_DATA = {
    "name": "てっこうスピン",
    "type": "steel",
    "kind": "attack",
-   "power": 55,
+   "power": 35,
    "tier": 3,
    "target": "all",
    "missRisk": 0.3,
-   "desc": "相手全体に威力55の攻撃。",
+   "desc": "相手全体に威力35の攻撃。",
    "fx": "metal",
    "fxs": {
     "car": "orbit",
@@ -5169,7 +5997,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.36
+    "spin": -0.36,
+    "sg": {
+     "g": "column",
+     "sh": "star",
+     "k": 0.85,
+     "dir": 1
+    }
    }
   },
   {
@@ -5182,7 +6016,12 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.3,
    "crit": true,
-   "desc": "正面の相手に威力75の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力75の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fx": "slash",
    "fxs": {
     "car": "slashes",
@@ -5207,7 +6046,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.23
+    "spin": 0.23,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "sparkle",
+     "k": 1.0,
+     "dir": 1
+    }
    }
   },
   {
@@ -5249,7 +6094,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": 0.03
+    "spin": 0.03,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "sparkle",
+     "k": 1.16,
+     "dir": -1
+    }
    }
   },
   {
@@ -5257,11 +6108,11 @@ window.FM_DATA = {
    "name": "ギガントプレス",
    "type": "steel",
    "kind": "attack",
-   "power": 120,
+   "power": 140,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
-   "desc": "正面の相手に威力120の攻撃。",
+   "desc": "正面の相手に威力140の攻撃。",
    "fx": "blast",
    "fxs": {
     "car": "none",
@@ -5286,7 +6137,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.38
+    "spin": 0.38,
+    "sg": {
+     "g": "spikes",
+     "sh": "circle",
+     "k": 0.93,
+     "dir": -1
+    }
    }
   },
   {
@@ -5299,9 +6156,9 @@ window.FM_DATA = {
    "target": "allies",
    "missRisk": 0.3,
    "stats": {
-    "def": 1
+    "atk": 1
    },
-   "desc": "味方全員のぼうぎょを1段階上げる。",
+   "desc": "味方全員のこうげきを1段階上げる。",
    "fx": "buff",
    "fxs": {
     "car": "up",
@@ -5326,7 +6183,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.13
+    "spin": 0.13,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "sparkle",
+     "k": 1.07,
+     "dir": -1
+    }
    }
   },
   {
@@ -5334,11 +6197,16 @@ window.FM_DATA = {
    "name": "キラキラタッチ",
    "type": "fairy",
    "kind": "attack",
-   "power": 40,
+   "power": 35,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力35の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fx": "sparkle",
    "fxs": {
     "car": "orbit",
@@ -5362,7 +6230,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.21
+    "spin": 0.21,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "circle",
+     "k": 1.01,
+     "dir": -1
+    }
    }
   },
   {
@@ -5370,11 +6244,11 @@ window.FM_DATA = {
    "name": "ほしくずシャワー",
    "type": "fairy",
    "kind": "attack",
-   "power": 45,
+   "power": 30,
    "tier": 2,
    "target": "all",
    "missRisk": 0.1,
-   "desc": "相手全体に威力45の攻撃。",
+   "desc": "相手全体に威力30の攻撃。",
    "fx": "sparkle",
    "fxs": {
     "car": "rain",
@@ -5398,7 +6272,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.31
+    "spin": -0.31,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "circle",
+     "k": 0.98,
+     "dir": 1
+    }
    }
   },
   {
@@ -5440,7 +6320,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.12
+    "spin": -0.12,
+    "sg": {
+     "g": "meteor",
+     "sh": "circle",
+     "k": 0.96,
+     "dir": -1
+    }
    }
   },
   {
@@ -5448,11 +6334,12 @@ window.FM_DATA = {
    "name": "つきあかりビーム",
    "type": "fairy",
    "kind": "attack",
-   "power": 90,
+   "power": 105,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
-   "desc": "正面の相手に威力90の攻撃。",
+   "desc": "正面の相手に威力105の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fx": "beam",
    "fxs": {
     "car": "spiral",
@@ -5477,7 +6364,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.24
+    "spin": -0.24,
+    "sg": {
+     "g": "cross",
+     "sh": "star",
+     "k": 1.25,
+     "dir": -1
+    }
    }
   },
   {
@@ -5489,7 +6382,8 @@ window.FM_DATA = {
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
-   "desc": "正面の相手に威力120の攻撃。",
+   "desc": "正面の相手に威力120の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fx": "beam",
    "fxs": {
     "car": "beam",
@@ -5514,7 +6408,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.02
+    "spin": 0.02,
+    "sg": {
+     "g": "breath",
+     "sh": "sparkle",
+     "k": 0.98,
+     "dir": -1
+    }
    }
   },
   {
@@ -5552,7 +6452,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.24
+    "spin": -0.24,
+    "sg": {
+     "g": "storm",
+     "sh": "star",
+     "k": 0.95,
+     "dir": 1
+    }
    }
   },
   {
@@ -5591,7 +6497,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.0
+    "spin": -0.0,
+    "sg": {
+     "g": "column",
+     "sh": "heart",
+     "k": 0.88,
+     "dir": -1
+    }
    }
   },
   {
@@ -5628,7 +6540,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.24
+    "spin": -0.24,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "circle",
+     "k": 1.22,
+     "dir": -1
+    }
    }
   },
   {
@@ -5668,7 +6586,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.04
+    "spin": 0.04,
+    "sg": {
+     "g": "meteor",
+     "sh": "star",
+     "k": 1.25,
+     "dir": 1
+    }
    }
   },
   {
@@ -5676,12 +6600,17 @@ window.FM_DATA = {
    "name": "もりもりファング",
    "type": "normal",
    "kind": "attack",
-   "power": 40,
+   "power": 30,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "bite",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力30の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "bite",
     "pre": "glow",
@@ -5704,7 +6633,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.32
+    "spin": -0.32,
+    "sg": {
+     "g": "bind",
+     "sh": "square",
+     "k": 1.23,
+     "dir": 1
+    }
    }
   },
   {
@@ -5712,12 +6647,17 @@ window.FM_DATA = {
    "name": "ドタバタキック",
    "type": "normal",
    "kind": "attack",
-   "power": 45,
+   "power": 25,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "kick",
-   "desc": "正面の相手に威力45の攻撃。",
+   "desc": "正面の相手に威力25の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "kick",
     "pre": "spin",
@@ -5740,7 +6680,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.3
+    "spin": -0.3,
+    "sg": {
+     "g": "breath",
+     "sh": "ring",
+     "k": 0.91,
+     "dir": -1
+    }
    }
   },
   {
@@ -5753,7 +6699,12 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.1,
    "fx": "star",
-   "desc": "正面の相手に威力55の攻撃。",
+   "desc": "正面の相手に威力55の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "proj",
     "pre": "none",
@@ -5776,7 +6727,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.1
+    "spin": -0.1,
+    "sg": {
+     "g": "rush",
+     "sh": "sparkle",
+     "k": 0.95,
+     "dir": -1
+    }
    }
   },
   {
@@ -5813,7 +6770,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.23
+    "spin": 0.23,
+    "sg": {
+     "g": "stormL",
+     "sh": "ring",
+     "k": 1.25,
+     "dir": -1
+    }
    }
   },
   {
@@ -5853,7 +6816,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.17
+    "spin": 0.17,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "square",
+     "k": 0.99,
+     "dir": -1
+    }
    }
   },
   {
@@ -5889,7 +6858,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.06
+    "spin": -0.06,
+    "sg": {
+     "g": "rings",
+     "sh": "circle",
+     "k": 0.82,
+     "dir": -1
+    }
    }
   },
   {
@@ -5927,7 +6902,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.06
+    "spin": 0.06,
+    "sg": {
+     "g": "rain",
+     "sh": "ring",
+     "k": 1.05,
+     "dir": -1
+    }
    }
   },
   {
@@ -5941,7 +6922,12 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "fx": "slash",
    "crit": true,
-   "desc": "正面の相手に威力65の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力65の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "slashes",
     "pre": "jump",
@@ -5965,7 +6951,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.11
+    "spin": 0.11,
+    "sg": {
+     "g": "bolts",
+     "sh": "circle",
+     "k": 0.8,
+     "dir": 1
+    }
    }
   },
   {
@@ -5978,7 +6970,8 @@ window.FM_DATA = {
    "target": "all",
    "missRisk": 0.3,
    "fx": "blast",
-   "desc": "相手全体に威力60の攻撃。",
+   "desc": "相手全体に威力60の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "none",
     "pre": "none",
@@ -6002,7 +6995,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.05
+    "spin": -0.05,
+    "sg": {
+     "g": "crescents",
+     "sh": "ring",
+     "k": 0.95,
+     "dir": -1
+    }
    }
   },
   {
@@ -6015,7 +7014,12 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.55,
    "fx": "punch",
-   "desc": "正面の相手に威力85の攻撃。",
+   "desc": "正面の相手に威力85の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "fist",
     "pre": "none",
@@ -6039,7 +7043,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.01
+    "spin": -0.01,
+    "sg": {
+     "g": "cracks",
+     "sh": "sparkle",
+     "k": 1.12,
+     "dir": 1
+    }
    }
   },
   {
@@ -6076,7 +7086,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.02
+    "spin": -0.02,
+    "sg": {
+     "g": "ram",
+     "sh": "circle",
+     "k": 0.92,
+     "dir": -1
+    }
    }
   },
   {
@@ -6084,12 +7100,13 @@ window.FM_DATA = {
    "name": "まっすぐビーム",
    "type": "normal",
    "kind": "attack",
-   "power": 120,
+   "power": 125,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
    "fx": "beam",
-   "desc": "正面の相手に威力120の攻撃。",
+   "desc": "正面の相手に威力125の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "spiral",
     "pre": "spin",
@@ -6113,7 +7130,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": -0.24
+    "spin": -0.24,
+    "sg": {
+     "g": "column",
+     "sh": "circle",
+     "k": 1.08,
+     "dir": 1
+    }
    }
   },
   {
@@ -6121,12 +7144,12 @@ window.FM_DATA = {
    "name": "わんぱくストーム",
    "type": "normal",
    "kind": "attack",
-   "power": 100,
+   "power": 105,
    "tier": 5,
    "target": "all",
    "missRisk": 0.8,
    "fx": "blast",
-   "desc": "相手全体に威力100の攻撃。",
+   "desc": "相手全体に威力105の攻撃。",
    "fxs": {
     "car": "pillar",
     "pre": "jump",
@@ -6150,7 +7173,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": 0.39
+    "spin": 0.39,
+    "sg": {
+     "g": "chain",
+     "sh": "square",
+     "k": 0.85,
+     "dir": 1
+    }
    }
   },
   {
@@ -6187,7 +7216,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.34
+    "spin": -0.34,
+    "sg": {
+     "g": "halo",
+     "sh": "square",
+     "k": 0.9,
+     "dir": -1
+    }
    }
   },
   {
@@ -6200,10 +7235,11 @@ window.FM_DATA = {
    "kind": "debuff",
    "target": "all",
    "stats": {
-    "def": -1
+    "atk": -1,
+    "spd": -1
    },
    "fx": "debuff",
-   "desc": "相手全員のぼうぎょを1段階下げる。",
+   "desc": "相手全員のこうげきを1段階・すばやさを1段階下げる。",
    "fxs": {
     "car": "down",
     "pre": "glow",
@@ -6226,7 +7262,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.12
+    "spin": 0.12,
+    "sg": {
+     "g": "bind",
+     "sh": "ring",
+     "k": 0.82,
+     "dir": -1
+    }
    }
   },
   {
@@ -6241,7 +7283,7 @@ window.FM_DATA = {
    "fx": "punch",
    "status": "burn",
    "chance": 0.2,
-   "desc": "正面の相手に威力40の攻撃。20%でやけどにする。",
+   "desc": "正面の相手に威力40の攻撃。20%でねっしょうにする。",
    "fxs": {
     "car": "fist",
     "pre": "none",
@@ -6264,7 +7306,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.35
+    "spin": -0.35,
+    "sg": {
+     "g": "chain",
+     "sh": "star",
+     "k": 1.27,
+     "dir": -1
+    }
    }
   },
   {
@@ -6272,12 +7320,12 @@ window.FM_DATA = {
    "name": "ほむらスピン",
    "type": "fire",
    "kind": "attack",
-   "power": 30,
+   "power": 25,
    "tier": 1,
    "target": "all",
    "missRisk": 0.0,
    "fx": "flame",
-   "desc": "相手全体に威力30の攻撃。",
+   "desc": "相手全体に威力25の攻撃。",
    "fxs": {
     "car": "rain",
     "pre": "shake",
@@ -6300,7 +7348,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.32
+    "spin": -0.32,
+    "sg": {
+     "g": "meteor",
+     "sh": "sparkle",
+     "k": 1.2,
+     "dir": 1
+    }
    }
   },
   {
@@ -6340,7 +7394,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.29
+    "spin": -0.29,
+    "sg": {
+     "g": "bolts",
+     "sh": "circle",
+     "k": 1.0,
+     "dir": -1
+    }
    }
   },
   {
@@ -6356,7 +7416,7 @@ window.FM_DATA = {
    "fx": "dice",
    "status": "burn",
    "chance": 0.1,
-   "desc": "正面の相手に威力20＋出目×4の攻撃。10%でやけどにする。",
+   "desc": "正面の相手に威力20＋出目×4の攻撃。10%でねっしょうにする。",
    "fxs": {
     "car": "dice",
     "pre": "jump",
@@ -6379,7 +7439,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.3
+    "spin": 0.3,
+    "sg": {
+     "g": "cracks",
+     "sh": "square",
+     "k": 0.77,
+     "dir": 1
+    }
    }
   },
   {
@@ -6387,12 +7453,17 @@ window.FM_DATA = {
    "name": "ほむらキック",
    "type": "fire",
    "kind": "attack",
-   "power": 60,
+   "power": 80,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "kick",
-   "desc": "正面の相手に威力60の攻撃。",
+   "desc": "正面の相手に威力80の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "kick",
     "pre": "spin",
@@ -6415,7 +7486,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.35
+    "spin": -0.35,
+    "sg": {
+     "g": "rush",
+     "sh": "square",
+     "k": 0.77,
+     "dir": 1
+    }
    }
   },
   {
@@ -6423,12 +7500,12 @@ window.FM_DATA = {
    "name": "いろりスナイプ",
    "type": "fire",
    "kind": "attack",
-   "power": 50,
+   "power": 45,
    "tier": 2,
    "target": "lowest",
    "missRisk": 0.1,
    "fx": "fireball",
-   "desc": "一番HPが少ない相手に威力50の攻撃。",
+   "desc": "一番HPが少ない相手に威力45の攻撃。",
    "fxs": {
     "car": "proj",
     "pre": "glow",
@@ -6451,7 +7528,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.29
+    "spin": 0.29,
+    "sg": {
+     "g": "wave",
+     "sh": "star",
+     "k": 1.05,
+     "dir": -1
+    }
    }
   },
   {
@@ -6467,7 +7550,7 @@ window.FM_DATA = {
    "statusBoost": true,
    "status": "burn",
    "chance": 0.2,
-   "desc": "正面の相手に威力60の攻撃。20%でやけどにする。相手が状態異常だと威力2倍。",
+   "desc": "正面の相手に威力60の攻撃。20%でねっしょうにする。相手が状態異常だと威力2倍。",
    "fxs": {
     "car": "proj",
     "pre": "glow",
@@ -6490,7 +7573,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.21
+    "spin": -0.21,
+    "sg": {
+     "g": "storm",
+     "sh": "circle",
+     "k": 1.0,
+     "dir": 1
+    }
    }
   },
   {
@@ -6498,7 +7587,7 @@ window.FM_DATA = {
    "name": "いろりラッシュ",
    "type": "fire",
    "kind": "attack",
-   "power": 20,
+   "power": 25,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
@@ -6507,7 +7596,7 @@ window.FM_DATA = {
     2,
     4
    ],
-   "desc": "正面の相手に威力20の攻撃。2〜4回連続で攻撃。",
+   "desc": "正面の相手に威力25の攻撃。2〜4回連続で攻撃。",
    "fxs": {
     "car": "proj",
     "pre": "none",
@@ -6530,7 +7619,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.12
+    "spin": 0.12,
+    "sg": {
+     "g": "spikes",
+     "sh": "sparkle",
+     "k": 1.15,
+     "dir": -1
+    }
    }
   },
   {
@@ -6568,7 +7663,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.39
+    "spin": -0.39,
+    "sg": {
+     "g": "bind",
+     "sh": "star",
+     "k": 1.19,
+     "dir": 1
+    }
    }
   },
   {
@@ -6584,7 +7685,7 @@ window.FM_DATA = {
    "drain": 0.5,
    "status": "burn",
    "chance": 0.2,
-   "desc": "正面の相手に威力60の攻撃。20%でやけどにする。与えたダメージの50%回復。",
+   "desc": "正面の相手に威力60の攻撃。20%でねっしょうにする。与えたダメージの50%回復。",
    "fxs": {
     "car": "drain",
     "pre": "stretch",
@@ -6608,7 +7709,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.27
+    "spin": -0.27,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "flame",
+     "k": 0.79,
+     "dir": 1
+    }
    }
   },
   {
@@ -6623,7 +7730,7 @@ window.FM_DATA = {
    "fx": "beam",
    "status": "burn",
    "chance": 0.1,
-   "desc": "正面の相手に威力75の攻撃。10%でやけどにする。",
+   "desc": "正面の相手に威力75の攻撃。10%でねっしょうにする。",
    "fxs": {
     "car": "spiral",
     "pre": "none",
@@ -6647,7 +7754,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.06
+    "spin": -0.06,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "circle",
+     "k": 1.06,
+     "dir": 1
+    }
    }
   },
   {
@@ -6662,7 +7775,7 @@ window.FM_DATA = {
    "fx": "flame",
    "status": "burn",
    "chance": 0.2,
-   "desc": "相手全体に威力80の攻撃。20%でやけどにする。",
+   "desc": "相手全体に威力80の攻撃。20%でねっしょうにする。",
    "fxs": {
     "car": "rain",
     "pre": "shake",
@@ -6686,7 +7799,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.24
+    "spin": -0.24,
+    "sg": {
+     "g": "cross",
+     "sh": "sparkle",
+     "k": 1.06,
+     "dir": -1
+    }
    }
   },
   {
@@ -6726,7 +7845,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.37
+    "spin": -0.37,
+    "sg": {
+     "g": "rain",
+     "sh": "circle",
+     "k": 1.15,
+     "dir": -1
+    }
    }
   },
   {
@@ -6740,7 +7865,7 @@ window.FM_DATA = {
    "missRisk": 0.8,
    "fx": "slash",
    "crit": true,
-   "desc": "正面の相手に威力115の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力115の攻撃。クリティカルが出やすい。",
    "fxs": {
     "car": "slashes",
     "pre": "charge",
@@ -6764,7 +7889,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": -0.39
+    "spin": -0.39,
+    "sg": {
+     "g": "ram",
+     "sh": "flame",
+     "k": 1.19,
+     "dir": 1
+    }
    }
   },
   {
@@ -6802,7 +7933,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": -0.2
+    "spin": -0.2,
+    "sg": {
+     "g": "column",
+     "sh": "flame",
+     "k": 1.22,
+     "dir": 1
+    }
    }
   },
   {
@@ -6814,9 +7951,9 @@ window.FM_DATA = {
    "missRisk": 0.1,
    "kind": "heal",
    "target": "lowestAlly",
-   "pct": 0.45,
+   "pct": 0.5,
    "fx": "heal",
-   "desc": "いちばんHPが少ない味方のHPを45%回復する。",
+   "desc": "いちばんHPが少ない味方のHPを50%回復する。",
    "fxs": {
     "car": "up",
     "pre": "glow",
@@ -6839,7 +7976,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.17
+    "spin": 0.17,
+    "sg": {
+     "g": "halo",
+     "sh": "circle",
+     "k": 0.84,
+     "dir": -1
+    }
    }
   },
   {
@@ -6851,9 +7994,9 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "kind": "heal",
    "target": "allies",
-   "pct": 0.25,
+   "pct": 0.2,
    "fx": "heal",
-   "desc": "味方全員のHPを25%回復する。",
+   "desc": "味方全員のHPを20%回復する。",
    "fxs": {
     "car": "up",
     "pre": "glow",
@@ -6877,7 +8020,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.22
+    "spin": -0.22,
+    "sg": {
+     "g": "fountain",
+     "sh": "circle",
+     "k": 1.01,
+     "dir": 1
+    }
    }
   },
   {
@@ -6885,7 +8034,7 @@ window.FM_DATA = {
    "name": "みなもアロー",
    "type": "water",
    "kind": "attack",
-   "power": 20,
+   "power": 25,
    "tier": 1,
    "target": "random",
    "missRisk": 0.0,
@@ -6894,7 +8043,7 @@ window.FM_DATA = {
     2,
     3
    ],
-   "desc": "ランダムな相手に威力20の攻撃。2〜3回連続で攻撃。",
+   "desc": "ランダムな相手に威力25の攻撃。2〜3回連続で攻撃。",
    "fxs": {
     "car": "proj",
     "pre": "spin",
@@ -6917,7 +8066,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.31
+    "spin": 0.31,
+    "sg": {
+     "g": "rain",
+     "sh": "sparkle",
+     "k": 1.07,
+     "dir": -1
+    }
    }
   },
   {
@@ -6957,7 +8112,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.38
+    "spin": 0.38,
+    "sg": {
+     "g": "column",
+     "sh": "sparkle",
+     "k": 1.28,
+     "dir": 1
+    }
    }
   },
   {
@@ -6965,12 +8126,12 @@ window.FM_DATA = {
    "name": "しんかいスピン",
    "type": "water",
    "kind": "attack",
-   "power": 25,
+   "power": 20,
    "tier": 1,
    "target": "all",
    "missRisk": 0.0,
    "fx": "wave",
-   "desc": "相手全体に威力25の攻撃。",
+   "desc": "相手全体に威力20の攻撃。",
    "fxs": {
     "car": "sweep",
     "pre": "none",
@@ -6993,7 +8154,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.1
+    "spin": -0.1,
+    "sg": {
+     "g": "breath",
+     "sh": "bubble",
+     "k": 0.85,
+     "dir": 1
+    }
    }
   },
   {
@@ -7001,12 +8168,17 @@ window.FM_DATA = {
    "name": "うずまきショット",
    "type": "water",
    "kind": "attack",
-   "power": 40,
+   "power": 20,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "bubble",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力20の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "spiral",
     "pre": "jump",
@@ -7029,7 +8201,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.24
+    "spin": 0.24,
+    "sg": {
+     "g": "storm",
+     "sh": "bubble",
+     "k": 1.24,
+     "dir": -1
+    }
    }
   },
   {
@@ -7066,7 +8244,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.23
+    "spin": -0.23,
+    "sg": {
+     "g": "rush",
+     "sh": "bubble",
+     "k": 1.2,
+     "dir": 1
+    }
    }
   },
   {
@@ -7079,7 +8263,12 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.1,
    "fx": "bite",
-   "desc": "正面の相手に威力60の攻撃。",
+   "desc": "正面の相手に威力60の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "bite",
     "pre": "none",
@@ -7102,7 +8291,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.1
+    "spin": -0.1,
+    "sg": {
+     "g": "crescents",
+     "sh": "bubble",
+     "k": 1.27,
+     "dir": 1
+    }
    }
   },
   {
@@ -7110,13 +8305,18 @@ window.FM_DATA = {
    "name": "おおなみスラッシュ",
    "type": "water",
    "kind": "attack",
-   "power": 55,
+   "power": 60,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "slash",
    "crit": true,
-   "desc": "正面の相手に威力55の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力60の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "slashes",
     "pre": "none",
@@ -7139,7 +8339,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.14
+    "spin": 0.14,
+    "sg": {
+     "g": "bind",
+     "sh": "sparkle",
+     "k": 1.01,
+     "dir": -1
+    }
    }
   },
   {
@@ -7176,7 +8382,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.17
+    "spin": 0.17,
+    "sg": {
+     "g": "cross",
+     "sh": "drop",
+     "k": 0.96,
+     "dir": -1
+    }
    }
   },
   {
@@ -7214,7 +8426,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.14
+    "spin": 0.14,
+    "sg": {
+     "g": "meteor",
+     "sh": "drop",
+     "k": 1.12,
+     "dir": 1
+    }
    }
   },
   {
@@ -7222,12 +8440,13 @@ window.FM_DATA = {
    "name": "アワストーム",
    "type": "water",
    "kind": "attack",
-   "power": 60,
+   "power": 65,
    "tier": 3,
    "target": "all",
    "missRisk": 0.3,
    "fx": "wave",
-   "desc": "相手全体に威力60の攻撃。",
+   "desc": "相手全体に威力65の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "sweep",
     "pre": "glow",
@@ -7251,7 +8470,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.15
+    "spin": -0.15,
+    "sg": {
+     "g": "bolts",
+     "sh": "star",
+     "k": 1.29,
+     "dir": 1
+    }
    }
   },
   {
@@ -7259,12 +8484,17 @@ window.FM_DATA = {
    "name": "しぶきパンチ",
    "type": "water",
    "kind": "attack",
-   "power": 75,
+   "power": 90,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
    "fx": "punch",
-   "desc": "正面の相手に威力75の攻撃。",
+   "desc": "正面の相手に威力90の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "fist",
     "pre": "charge",
@@ -7288,7 +8518,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.19
+    "spin": 0.19,
+    "sg": {
+     "g": "cracks",
+     "sh": "circle",
+     "k": 0.78,
+     "dir": -1
+    }
    }
   },
   {
@@ -7326,7 +8562,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.38
+    "spin": 0.38,
+    "sg": {
+     "g": "spikes",
+     "sh": "bubble",
+     "k": 0.98,
+     "dir": 1
+    }
    }
   },
   {
@@ -7364,7 +8606,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.25
+    "spin": 0.25,
+    "sg": {
+     "g": "chain",
+     "sh": "star",
+     "k": 0.96,
+     "dir": -1
+    }
    }
   },
   {
@@ -7372,12 +8620,13 @@ window.FM_DATA = {
    "name": "うしおビーム",
    "type": "water",
    "kind": "attack",
-   "power": 115,
+   "power": 110,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
    "fx": "beam",
-   "desc": "正面の相手に威力115の攻撃。",
+   "desc": "正面の相手に威力110の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "spiral",
     "pre": "stretch",
@@ -7401,7 +8650,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.17
+    "spin": 0.17,
+    "sg": {
+     "g": "eyes",
+     "sh": "circle",
+     "k": 0.97,
+     "dir": -1
+    }
    }
   },
   {
@@ -7441,7 +8696,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": -0.27
+    "spin": -0.27,
+    "sg": {
+     "g": "swell",
+     "sh": "circle",
+     "k": 0.96,
+     "dir": 1
+    }
    }
   },
   {
@@ -7454,10 +8715,11 @@ window.FM_DATA = {
    "kind": "debuff",
    "target": "all",
    "stats": {
-    "atk": -1
+    "def": -1,
+    "spd": -1
    },
    "fx": "debuff",
-   "desc": "相手全員のこうげきを1段階下げる。",
+   "desc": "相手全員のぼうぎょを1段階・すばやさを1段階下げる。",
    "fxs": {
     "car": "down",
     "pre": "glow",
@@ -7480,7 +8742,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.34
+    "spin": 0.34,
+    "sg": {
+     "g": "halo",
+     "sh": "drop",
+     "k": 0.83,
+     "dir": 1
+    }
    }
   },
   {
@@ -7492,9 +8760,9 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "kind": "heal",
    "target": "allies",
-   "pct": 0.25,
+   "pct": 0.35,
    "fx": "heal",
-   "desc": "味方全員のHPを25%回復する。",
+   "desc": "味方全員のHPを35%回復する。",
    "fxs": {
     "car": "up",
     "pre": "glow",
@@ -7518,7 +8786,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.3
+    "spin": -0.3,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "circle",
+     "k": 0.79,
+     "dir": 1
+    }
    }
   },
   {
@@ -7526,12 +8800,12 @@ window.FM_DATA = {
    "name": "いばらショット",
    "type": "grass",
    "kind": "attack",
-   "power": 35,
+   "power": 15,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "leaf",
-   "desc": "正面の相手に威力35の攻撃。",
+   "desc": "正面の相手に威力15の攻撃。",
    "fxs": {
     "car": "spiral",
     "pre": "jump",
@@ -7554,7 +8828,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.26
+    "spin": -0.26,
+    "sg": {
+     "g": "nova",
+     "sh": "leaf",
+     "k": 0.78,
+     "dir": -1
+    }
    }
   },
   {
@@ -7567,7 +8847,12 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.0,
    "fx": "punch",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力40の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "fist",
     "pre": "jump",
@@ -7590,7 +8875,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.26
+    "spin": -0.26,
+    "sg": {
+     "g": "spikes",
+     "sh": "square",
+     "k": 1.26,
+     "dir": -1
+    }
    }
   },
   {
@@ -7605,7 +8896,7 @@ window.FM_DATA = {
    "fx": "bite",
    "status": "sleep",
    "chance": 0.1,
-   "desc": "正面の相手に威力45の攻撃。10%でねむりにする。",
+   "desc": "正面の相手に威力45の攻撃。10%ですいみんにする。",
    "fxs": {
     "car": "bite",
     "pre": "none",
@@ -7628,7 +8919,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.26
+    "spin": -0.26,
+    "sg": {
+     "g": "stormL",
+     "sh": "circle",
+     "k": 1.17,
+     "dir": -1
+    }
    }
   },
   {
@@ -7636,12 +8933,17 @@ window.FM_DATA = {
    "name": "もりのタックル",
    "type": "grass",
    "kind": "attack",
-   "power": 40,
+   "power": 35,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "hit",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力35の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "none",
     "pre": "jump",
@@ -7664,7 +8966,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.31
+    "spin": -0.31,
+    "sg": {
+     "g": "swell",
+     "sh": "square",
+     "k": 0.84,
+     "dir": 1
+    }
    }
   },
   {
@@ -7701,7 +9009,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.07
+    "spin": 0.07,
+    "sg": {
+     "g": "cross",
+     "sh": "circle",
+     "k": 1.07,
+     "dir": -1
+    }
    }
   },
   {
@@ -7737,7 +9051,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.27
+    "spin": 0.27,
+    "sg": {
+     "g": "storm",
+     "sh": "leaf",
+     "k": 1.14,
+     "dir": -1
+    }
    }
   },
   {
@@ -7750,7 +9070,8 @@ window.FM_DATA = {
    "target": "all",
    "missRisk": 0.1,
    "fx": "petal",
-   "desc": "相手全体に威力40の攻撃。",
+   "desc": "相手全体に威力40の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "orbit",
     "pre": "charge",
@@ -7773,7 +9094,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.38
+    "spin": -0.38,
+    "sg": {
+     "g": "rings",
+     "sh": "square",
+     "k": 1.09,
+     "dir": -1
+    }
    }
   },
   {
@@ -7789,7 +9116,7 @@ window.FM_DATA = {
    "crit": true,
    "status": "sleep",
    "chance": 0.2,
-   "desc": "正面の相手に威力50の攻撃。20%でねむりにする。急所に当たりやすい。",
+   "desc": "正面の相手に威力50の攻撃。20%ですいみんにする。クリティカルが出やすい。",
    "fxs": {
     "car": "slashes",
     "pre": "charge",
@@ -7812,7 +9139,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.16
+    "spin": -0.16,
+    "sg": {
+     "g": "cracks",
+     "sh": "leaf",
+     "k": 1.1,
+     "dir": 1
+    }
    }
   },
   {
@@ -7828,7 +9161,7 @@ window.FM_DATA = {
    "crit": true,
    "status": "sleep",
    "chance": 0.2,
-   "desc": "正面の相手に威力65の攻撃。20%でねむりにする。急所に当たりやすい。",
+   "desc": "正面の相手に威力65の攻撃。20%ですいみんにする。クリティカルが出やすい。",
    "fxs": {
     "car": "slashes",
     "pre": "shake",
@@ -7852,7 +9185,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.15
+    "spin": 0.15,
+    "sg": {
+     "g": "meteor",
+     "sh": "circle",
+     "k": 1.25,
+     "dir": 1
+    }
    }
   },
   {
@@ -7890,7 +9229,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.09
+    "spin": -0.09,
+    "sg": {
+     "g": "ram",
+     "sh": "square",
+     "k": 0.87,
+     "dir": 1
+    }
    }
   },
   {
@@ -7930,7 +9275,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.11
+    "spin": -0.11,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "petal",
+     "k": 0.81,
+     "dir": -1
+    }
    }
   },
   {
@@ -7970,7 +9321,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.13
+    "spin": 0.13,
+    "sg": {
+     "g": "column",
+     "sh": "circle",
+     "k": 1.25,
+     "dir": 1
+    }
    }
   },
   {
@@ -7983,7 +9340,8 @@ window.FM_DATA = {
    "target": "all",
    "missRisk": 0.55,
    "fx": "petal",
-   "desc": "相手全体に威力70の攻撃。",
+   "desc": "相手全体に威力70の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "orbit",
     "pre": "none",
@@ -8007,7 +9365,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.15
+    "spin": -0.15,
+    "sg": {
+     "g": "bolts",
+     "sh": "circle",
+     "k": 0.76,
+     "dir": 1
+    }
    }
   },
   {
@@ -8023,7 +9387,7 @@ window.FM_DATA = {
    "recoil": 0.33,
    "status": "sleep",
    "chance": 0.2,
-   "desc": "正面の相手に威力135の攻撃。20%でねむりにする。与えたダメージの33%を受ける。",
+   "desc": "正面の相手に威力135の攻撃。20%ですいみんにする。与えたダメージの33%を受ける。",
    "fxs": {
     "car": "none",
     "pre": "charge",
@@ -8047,7 +9411,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": 0.21
+    "spin": 0.21,
+    "sg": {
+     "g": "wave",
+     "sh": "leaf",
+     "k": 0.86,
+     "dir": -1
+    }
    }
   },
   {
@@ -8087,7 +9457,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": -0.13
+    "spin": -0.13,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "circle",
+     "k": 0.89,
+     "dir": 1
+    }
    }
   },
   {
@@ -8099,9 +9475,9 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "kind": "heal",
    "target": "allies",
-   "pct": 0.25,
+   "pct": 0.15,
    "fx": "heal",
-   "desc": "味方全員のHPを25%回復する。",
+   "desc": "味方全員のHPを15%回復する。",
    "fxs": {
     "car": "up",
     "pre": "glow",
@@ -8125,7 +9501,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.24
+    "spin": 0.24,
+    "sg": {
+     "g": "halo",
+     "sh": "circle",
+     "k": 1.17,
+     "dir": -1
+    }
    }
   },
   {
@@ -8161,7 +9543,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.33
+    "spin": 0.33,
+    "sg": {
+     "g": "bind",
+     "sh": "square",
+     "k": 1.29,
+     "dir": 1
+    }
    }
   },
   {
@@ -8176,7 +9564,7 @@ window.FM_DATA = {
    "fx": "punch",
    "status": "paralyze",
    "chance": 0.1,
-   "desc": "正面の相手に威力45の攻撃。10%でまひにする。",
+   "desc": "正面の相手に威力45の攻撃。10%でしびれにする。",
    "fxs": {
     "car": "fist",
     "pre": "shake",
@@ -8199,7 +9587,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.06
+    "spin": -0.06,
+    "sg": {
+     "g": "wave",
+     "sh": "square",
+     "k": 0.92,
+     "dir": 1
+    }
    }
   },
   {
@@ -8207,12 +9601,17 @@ window.FM_DATA = {
    "name": "いなびかりキック",
    "type": "electric",
    "kind": "attack",
-   "power": 40,
+   "power": 50,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "kick",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力50の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "kick",
     "pre": "spin",
@@ -8235,7 +9634,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.15
+    "spin": 0.15,
+    "sg": {
+     "g": "rings",
+     "sh": "circle",
+     "k": 1.12,
+     "dir": -1
+    }
    }
   },
   {
@@ -8243,7 +9648,7 @@ window.FM_DATA = {
    "name": "ひばしらラッシュ",
    "type": "electric",
    "kind": "attack",
-   "power": 15,
+   "power": 10,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
@@ -8252,7 +9657,7 @@ window.FM_DATA = {
     2,
     4
    ],
-   "desc": "正面の相手に威力15の攻撃。2〜4回連続で攻撃。",
+   "desc": "正面の相手に威力10の攻撃。2〜4回連続で攻撃。",
    "fxs": {
     "car": "proj",
     "pre": "none",
@@ -8275,7 +9680,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.22
+    "spin": -0.22,
+    "sg": {
+     "g": "nova",
+     "sh": "square",
+     "k": 1.27,
+     "dir": -1
+    }
    }
   },
   {
@@ -8283,12 +9694,17 @@ window.FM_DATA = {
    "name": "パチパチタックル",
    "type": "electric",
    "kind": "attack",
-   "power": 40,
+   "power": 30,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "hit",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力30の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "none",
     "pre": "none",
@@ -8311,7 +9727,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.18
+    "spin": -0.18,
+    "sg": {
+     "g": "swell",
+     "sh": "square",
+     "k": 0.92,
+     "dir": 1
+    }
    }
   },
   {
@@ -8348,7 +9770,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.06
+    "spin": 0.06,
+    "sg": {
+     "g": "rain",
+     "sh": "sparkle",
+     "k": 0.76,
+     "dir": 1
+    }
    }
   },
   {
@@ -8356,13 +9784,18 @@ window.FM_DATA = {
    "name": "でんきクロー",
    "type": "electric",
    "kind": "attack",
-   "power": 55,
+   "power": 50,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "claw",
    "crit": true,
-   "desc": "正面の相手に威力55の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力50の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "slashes",
     "pre": "stretch",
@@ -8385,7 +9818,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.0
+    "spin": -0.0,
+    "sg": {
+     "g": "chain",
+     "sh": "sparkle",
+     "k": 1.01,
+     "dir": 1
+    }
    }
   },
   {
@@ -8422,7 +9861,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.07
+    "spin": -0.07,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "circle",
+     "k": 1.06,
+     "dir": -1
+    }
    }
   },
   {
@@ -8437,7 +9882,7 @@ window.FM_DATA = {
    "fx": "spark",
    "status": "paralyze",
    "chance": 0.1,
-   "desc": "一番HPが少ない相手に威力55の攻撃。10%でまひにする。",
+   "desc": "一番HPが少ない相手に威力55の攻撃。10%でしびれにする。",
    "fxs": {
     "car": "proj",
     "pre": "stretch",
@@ -8460,7 +9905,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.06
+    "spin": -0.06,
+    "sg": {
+     "g": "cross",
+     "sh": "circle",
+     "k": 1.25,
+     "dir": 1
+    }
    }
   },
   {
@@ -8468,13 +9919,18 @@ window.FM_DATA = {
    "name": "でんきスラッシュ",
    "type": "electric",
    "kind": "attack",
-   "power": 75,
+   "power": 80,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
    "fx": "slash",
    "crit": true,
-   "desc": "正面の相手に威力75の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力80の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "slashes",
     "pre": "stretch",
@@ -8498,7 +9954,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.33
+    "spin": 0.33,
+    "sg": {
+     "g": "meteor",
+     "sh": "circle",
+     "k": 1.22,
+     "dir": -1
+    }
    }
   },
   {
@@ -8513,7 +9975,7 @@ window.FM_DATA = {
    "fx": "beam",
    "status": "paralyze",
    "chance": 0.2,
-   "desc": "正面の相手に威力80の攻撃。20%でまひにする。",
+   "desc": "正面の相手に威力80の攻撃。20%でしびれにする。",
    "fxs": {
     "car": "beam",
     "pre": "spin",
@@ -8537,7 +9999,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.17
+    "spin": -0.17,
+    "sg": {
+     "g": "rush",
+     "sh": "line",
+     "k": 1.02,
+     "dir": -1
+    }
    }
   },
   {
@@ -8552,7 +10020,7 @@ window.FM_DATA = {
    "fx": "thunder",
    "status": "paralyze",
    "chance": 0.15,
-   "desc": "相手全体に威力50の攻撃。15%でまひにする。",
+   "desc": "相手全体に威力50の攻撃。15%でしびれにする。",
    "fxs": {
     "car": "beam",
     "pre": "none",
@@ -8576,7 +10044,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.31
+    "spin": -0.31,
+    "sg": {
+     "g": "bolts",
+     "sh": "square",
+     "k": 1.24,
+     "dir": -1
+    }
    }
   },
   {
@@ -8614,7 +10088,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.19
+    "spin": -0.19,
+    "sg": {
+     "g": "stormL",
+     "sh": "line",
+     "k": 0.77,
+     "dir": -1
+    }
    }
   },
   {
@@ -8629,7 +10109,7 @@ window.FM_DATA = {
    "fx": "bite",
    "status": "paralyze",
    "chance": 0.2,
-   "desc": "正面の相手に威力85の攻撃。20%でまひにする。",
+   "desc": "正面の相手に威力85の攻撃。20%でしびれにする。",
    "fxs": {
     "car": "bite",
     "pre": "glow",
@@ -8653,7 +10133,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.0
+    "spin": 0.0,
+    "sg": {
+     "g": "ram",
+     "sh": "circle",
+     "k": 1.03,
+     "dir": -1
+    }
    }
   },
   {
@@ -8691,7 +10177,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": -0.02
+    "spin": -0.02,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "line",
+     "k": 1.0,
+     "dir": -1
+    }
    }
   },
   {
@@ -8728,7 +10220,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.28
+    "spin": 0.28,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "line",
+     "k": 1.0,
+     "dir": -1
+    }
    }
   },
   {
@@ -8741,11 +10239,11 @@ window.FM_DATA = {
    "kind": "buff",
    "target": "self",
    "stats": {
-    "atk": 1,
-    "spd": 1
+    "spd": 2,
+    "def": 1
    },
    "fx": "buff",
-   "desc": "自分のこうげきを1段階・すばやさを1段階上げる。",
+   "desc": "自分のすばやさを2段階・ぼうぎょを1段階上げる。",
    "fxs": {
     "car": "up",
     "pre": "spin",
@@ -8769,7 +10267,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.26
+    "spin": -0.26,
+    "sg": {
+     "g": "fountain",
+     "sh": "sparkle",
+     "k": 0.93,
+     "dir": -1
+    }
    }
   },
   {
@@ -8782,7 +10286,8 @@ window.FM_DATA = {
    "kind": "cleanse",
    "target": "allies",
    "fx": "cleanse",
-   "desc": "味方全員の状態異常と能力ダウンを治す。",
+   "desc": "味方全員の状態異常と能力ダウンを治す。さらに自分のHPを10%回復する。",
+   "healPct": 0.1,
    "fxs": {
     "car": "up",
     "pre": "none",
@@ -8805,7 +10310,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.39
+    "spin": -0.39,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "square",
+     "k": 1.05,
+     "dir": 1
+    }
    }
   },
   {
@@ -8813,12 +10324,17 @@ window.FM_DATA = {
    "name": "ひょうけつファング",
    "type": "ice",
    "kind": "attack",
-   "power": 45,
+   "power": 65,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "bite",
-   "desc": "正面の相手に威力45の攻撃。",
+   "desc": "正面の相手に威力65の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "bite",
     "pre": "shake",
@@ -8841,7 +10357,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.06
+    "spin": 0.06,
+    "sg": {
+     "g": "stormL",
+     "sh": "sparkle",
+     "k": 0.8,
+     "dir": -1
+    }
    }
   },
   {
@@ -8849,12 +10371,13 @@ window.FM_DATA = {
    "name": "きょっこうパンチ",
    "type": "ice",
    "kind": "attack",
-   "power": 35,
+   "power": 15,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "punch",
-   "desc": "正面の相手に威力35の攻撃。",
+   "desc": "正面の相手に威力15の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "fist",
     "pre": "glow",
@@ -8877,7 +10400,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.15
+    "spin": 0.15,
+    "sg": {
+     "g": "wave",
+     "sh": "sparkle",
+     "k": 1.23,
+     "dir": -1
+    }
    }
   },
   {
@@ -8885,12 +10414,17 @@ window.FM_DATA = {
    "name": "きょっこうショット",
    "type": "ice",
    "kind": "attack",
-   "power": 40,
+   "power": 25,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "ice",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力25の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "volley",
     "pre": "stretch",
@@ -8913,7 +10447,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.28
+    "spin": -0.28,
+    "sg": {
+     "g": "rain",
+     "sh": "square",
+     "k": 0.99,
+     "dir": -1
+    }
    }
   },
   {
@@ -8921,7 +10461,7 @@ window.FM_DATA = {
    "name": "つららアロー",
    "type": "ice",
    "kind": "attack",
-   "power": 15,
+   "power": 10,
    "tier": 1,
    "target": "random",
    "missRisk": 0.0,
@@ -8930,7 +10470,7 @@ window.FM_DATA = {
     2,
     3
    ],
-   "desc": "ランダムな相手に威力15の攻撃。2〜3回連続で攻撃。",
+   "desc": "ランダムな相手に威力10の攻撃。2〜3回連続で攻撃。",
    "fxs": {
     "car": "spiral",
     "pre": "stretch",
@@ -8953,7 +10493,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.38
+    "spin": 0.38,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "crystal",
+     "k": 0.87,
+     "dir": 1
+    }
    }
   },
   {
@@ -8968,7 +10514,7 @@ window.FM_DATA = {
    "fx": "snow",
    "status": "freeze",
    "chance": 0.2,
-   "desc": "相手全体に威力35の攻撃。20%でこおりにする。",
+   "desc": "相手全体に威力35の攻撃。20%でとうけつにする。",
    "fxs": {
     "car": "rain",
     "pre": "jump",
@@ -8991,7 +10537,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.34
+    "spin": 0.34,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "shard",
+     "k": 0.83,
+     "dir": 1
+    }
    }
   },
   {
@@ -8999,13 +10551,13 @@ window.FM_DATA = {
    "name": "れいきカウンター",
    "type": "ice",
    "kind": "attack",
-   "power": 55,
+   "power": 60,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "punch",
    "lowHpBoost": true,
-   "desc": "正面の相手に威力55の攻撃。自分のHPが1/3以下だと威力2倍。",
+   "desc": "正面の相手に威力60の攻撃。自分のHPが1/3以下だと威力2倍。",
    "fxs": {
     "car": "fist",
     "pre": "glow",
@@ -9028,7 +10580,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.21
+    "spin": -0.21,
+    "sg": {
+     "g": "meteor",
+     "sh": "sparkle",
+     "k": 1.06,
+     "dir": 1
+    }
    }
   },
   {
@@ -9065,7 +10623,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.04
+    "spin": 0.04,
+    "sg": {
+     "g": "cracks",
+     "sh": "star",
+     "k": 0.9,
+     "dir": -1
+    }
    }
   },
   {
@@ -9073,13 +10637,18 @@ window.FM_DATA = {
    "name": "ゆきのスラッシュ",
    "type": "ice",
    "kind": "attack",
-   "power": 55,
+   "power": 45,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "slash",
    "crit": true,
-   "desc": "正面の相手に威力55の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力45の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "slashes",
     "pre": "none",
@@ -9102,7 +10671,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.35
+    "spin": 0.35,
+    "sg": {
+     "g": "ram",
+     "sh": "star",
+     "k": 1.02,
+     "dir": 1
+    }
    }
   },
   {
@@ -9117,7 +10692,7 @@ window.FM_DATA = {
    "fx": "kick",
    "status": "freeze",
    "chance": 0.1,
-   "desc": "正面の相手に威力70の攻撃。10%でこおりにする。",
+   "desc": "正面の相手に威力70の攻撃。10%でとうけつにする。",
    "fxs": {
     "car": "kick",
     "pre": "charge",
@@ -9141,7 +10716,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.09
+    "spin": 0.09,
+    "sg": {
+     "g": "storm",
+     "sh": "star",
+     "k": 0.98,
+     "dir": -1
+    }
    }
   },
   {
@@ -9157,7 +10738,7 @@ window.FM_DATA = {
    "fx": "dice",
    "status": "freeze",
    "chance": 0.1,
-   "desc": "正面の相手に威力40＋出目×9の攻撃。10%でこおりにする。",
+   "desc": "正面の相手に威力40＋出目×9の攻撃。10%でとうけつにする。",
    "fxs": {
     "car": "dice",
     "pre": "none",
@@ -9181,7 +10762,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.04
+    "spin": -0.04,
+    "sg": {
+     "g": "bind",
+     "sh": "square",
+     "k": 1.12,
+     "dir": -1
+    }
    }
   },
   {
@@ -9189,7 +10776,7 @@ window.FM_DATA = {
    "name": "ひょうがラッシュ",
    "type": "ice",
    "kind": "attack",
-   "power": 30,
+   "power": 35,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
@@ -9198,7 +10785,7 @@ window.FM_DATA = {
     2,
     4
    ],
-   "desc": "正面の相手に威力30の攻撃。2〜4回連続で攻撃。",
+   "desc": "正面の相手に威力35の攻撃。2〜4回連続で攻撃。",
    "fxs": {
     "car": "volley",
     "pre": "none",
@@ -9221,7 +10808,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.05
+    "spin": -0.05,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "crystal",
+     "k": 1.21,
+     "dir": -1
+    }
    }
   },
   {
@@ -9234,7 +10827,12 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.55,
    "fx": "beam",
-   "desc": "正面の相手に威力95の攻撃。",
+   "desc": "正面の相手に威力95の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "spiral",
     "pre": "spin",
@@ -9258,7 +10856,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.16
+    "spin": -0.16,
+    "sg": {
+     "g": "eyes",
+     "sh": "star",
+     "k": 0.93,
+     "dir": 1
+    }
    }
   },
   {
@@ -9295,7 +10899,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.05
+    "spin": -0.05,
+    "sg": {
+     "g": "crescents",
+     "sh": "square",
+     "k": 1.28,
+     "dir": 1
+    }
    }
   },
   {
@@ -9333,7 +10943,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.19
+    "spin": 0.19,
+    "sg": {
+     "g": "breath",
+     "sh": "sparkle",
+     "k": 0.91,
+     "dir": 1
+    }
    }
   },
   {
@@ -9348,7 +10964,7 @@ window.FM_DATA = {
    "fx": "snow",
    "status": "freeze",
    "chance": 0.1,
-   "desc": "相手全体に威力90の攻撃。10%でこおりにする。",
+   "desc": "相手全体に威力90の攻撃。10%でとうけつにする。",
    "fxs": {
     "car": "rain",
     "pre": "jump",
@@ -9372,7 +10988,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": -0.22
+    "spin": -0.22,
+    "sg": {
+     "g": "bolts",
+     "sh": "square",
+     "k": 1.15,
+     "dir": 1
+    }
    }
   },
   {
@@ -9385,10 +11007,12 @@ window.FM_DATA = {
    "kind": "debuff",
    "target": "all",
    "stats": {
-    "def": -1
+    "atk": -1,
+    "def": -1,
+    "spd": -1
    },
    "fx": "debuff",
-   "desc": "相手全員のぼうぎょを1段階下げる。",
+   "desc": "相手全員のこうげきを1段階・ぼうぎょを1段階・すばやさを1段階下げる。",
    "fxs": {
     "car": "down",
     "pre": "none",
@@ -9411,7 +11035,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.25
+    "spin": 0.25,
+    "sg": {
+     "g": "fountain",
+     "sh": "sparkle",
+     "k": 1.15,
+     "dir": 1
+    }
    }
   },
   {
@@ -9424,10 +11054,11 @@ window.FM_DATA = {
    "kind": "buff",
    "target": "allies",
    "stats": {
-    "atk": 1
+    "atk": 1,
+    "def": 1
    },
    "fx": "buff",
-   "desc": "味方全員のこうげきを1段階上げる。",
+   "desc": "味方全員のこうげきを1段階・ぼうぎょを1段階上げる。",
    "fxs": {
     "car": "up",
     "pre": "spin",
@@ -9451,7 +11082,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.05
+    "spin": 0.05,
+    "sg": {
+     "g": "swell",
+     "sh": "star",
+     "k": 1.22,
+     "dir": 1
+    }
    }
   },
   {
@@ -9459,12 +11096,17 @@ window.FM_DATA = {
    "name": "しゅぎょうタックル",
    "type": "fighting",
    "kind": "attack",
-   "power": 35,
+   "power": 15,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "hit",
-   "desc": "正面の相手に威力35の攻撃。",
+   "desc": "正面の相手に威力15の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "pillar",
     "pre": "none",
@@ -9487,7 +11129,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.2
+    "spin": -0.2,
+    "sg": {
+     "g": "rings",
+     "sh": "star",
+     "k": 1.1,
+     "dir": 1
+    }
    }
   },
   {
@@ -9504,7 +11152,8 @@ window.FM_DATA = {
     2,
     4
    ],
-   "desc": "正面の相手に威力15の攻撃。2〜4回連続で攻撃。",
+   "desc": "正面の相手に威力15の攻撃。クリティカルが出やすい。2〜4回連続で攻撃。",
+   "crit": true,
    "fxs": {
     "car": "spiral",
     "pre": "none",
@@ -9527,7 +11176,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.32
+    "spin": -0.32,
+    "sg": {
+     "g": "cross",
+     "sh": "star",
+     "k": 1.06,
+     "dir": -1
+    }
    }
   },
   {
@@ -9535,12 +11190,17 @@ window.FM_DATA = {
    "name": "ぶしどうキック",
    "type": "fighting",
    "kind": "attack",
-   "power": 40,
+   "power": 20,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "kick",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力20の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "kick",
     "pre": "glow",
@@ -9563,7 +11223,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.35
+    "spin": -0.35,
+    "sg": {
+     "g": "stormL",
+     "sh": "sparkle",
+     "k": 1.22,
+     "dir": -1
+    }
    }
   },
   {
@@ -9571,12 +11237,12 @@ window.FM_DATA = {
    "name": "げきとうスピン",
    "type": "fighting",
    "kind": "attack",
-   "power": 25,
+   "power": 15,
    "tier": 1,
    "target": "all",
    "missRisk": 0.0,
    "fx": "kick",
-   "desc": "相手全体に威力25の攻撃。",
+   "desc": "相手全体に威力15の攻撃。",
    "fxs": {
     "car": "kick",
     "pre": "charge",
@@ -9599,7 +11265,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.2
+    "spin": -0.2,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "circle",
+     "k": 0.93,
+     "dir": 1
+    }
    }
   },
   {
@@ -9607,12 +11279,12 @@ window.FM_DATA = {
    "name": "きあいスナイプ",
    "type": "fighting",
    "kind": "attack",
-   "power": 50,
+   "power": 60,
    "tier": 2,
    "target": "lowest",
    "missRisk": 0.1,
    "fx": "punch",
-   "desc": "一番HPが少ない相手に威力50の攻撃。",
+   "desc": "一番HPが少ない相手に威力60の攻撃。",
    "fxs": {
     "car": "fist",
     "pre": "none",
@@ -9635,7 +11307,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.01
+    "spin": 0.01,
+    "sg": {
+     "g": "rain",
+     "sh": "circle",
+     "k": 1.07,
+     "dir": 1
+    }
    }
   },
   {
@@ -9648,7 +11326,8 @@ window.FM_DATA = {
    "target": "all",
    "missRisk": 0.1,
    "fx": "kick",
-   "desc": "相手全体に威力45の攻撃。",
+   "desc": "相手全体に威力45の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "kick",
     "pre": "jump",
@@ -9671,7 +11350,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.2
+    "spin": 0.2,
+    "sg": {
+     "g": "spikes",
+     "sh": "square",
+     "k": 1.11,
+     "dir": -1
+    }
    }
   },
   {
@@ -9679,12 +11364,17 @@ window.FM_DATA = {
    "name": "ばくれつファング",
    "type": "fighting",
    "kind": "attack",
-   "power": 55,
+   "power": 70,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "bite",
-   "desc": "正面の相手に威力55の攻撃。",
+   "desc": "正面の相手に威力70の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "bite",
     "pre": "shake",
@@ -9707,7 +11397,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.16
+    "spin": 0.16,
+    "sg": {
+     "g": "wave",
+     "sh": "square",
+     "k": 1.04,
+     "dir": 1
+    }
    }
   },
   {
@@ -9715,13 +11411,13 @@ window.FM_DATA = {
    "name": "ちょうぜつドレイン",
    "type": "fighting",
    "kind": "attack",
-   "power": 50,
+   "power": 60,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "drain",
    "drain": 0.5,
-   "desc": "正面の相手に威力50の攻撃。与えたダメージの50%回復。",
+   "desc": "正面の相手に威力60の攻撃。与えたダメージの50%回復。",
    "fxs": {
     "car": "drain",
     "pre": "charge",
@@ -9744,7 +11440,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.33
+    "spin": 0.33,
+    "sg": {
+     "g": "swell",
+     "sh": "star",
+     "k": 0.88,
+     "dir": -1
+    }
    }
   },
   {
@@ -9758,7 +11460,12 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "fx": "slash",
    "crit": true,
-   "desc": "正面の相手に威力70の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力70の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "slashes",
     "pre": "none",
@@ -9782,7 +11489,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.16
+    "spin": 0.16,
+    "sg": {
+     "g": "breath",
+     "sh": "ring",
+     "k": 1.07,
+     "dir": 1
+    }
    }
   },
   {
@@ -9819,7 +11532,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.02
+    "spin": 0.02,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "square",
+     "k": 1.06,
+     "dir": -1
+    }
    }
   },
   {
@@ -9827,13 +11546,18 @@ window.FM_DATA = {
    "name": "ちょうぜつクロー",
    "type": "fighting",
    "kind": "attack",
-   "power": 65,
+   "power": 85,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
    "fx": "claw",
    "crit": true,
-   "desc": "正面の相手に威力65の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力85の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "slashes",
     "pre": "shake",
@@ -9857,7 +11581,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.18
+    "spin": -0.18,
+    "sg": {
+     "g": "crescents",
+     "sh": "star",
+     "k": 0.79,
+     "dir": -1
+    }
    }
   },
   {
@@ -9865,12 +11595,17 @@ window.FM_DATA = {
    "name": "きあいパンチ",
    "type": "fighting",
    "kind": "attack",
-   "power": 90,
+   "power": 100,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
    "fx": "punch",
-   "desc": "正面の相手に威力90の攻撃。",
+   "desc": "正面の相手に威力100の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "fist",
     "pre": "stretch",
@@ -9894,7 +11629,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.15
+    "spin": -0.15,
+    "sg": {
+     "g": "meteor",
+     "sh": "square",
+     "k": 0.92,
+     "dir": -1
+    }
    }
   },
   {
@@ -9932,7 +11673,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.04
+    "spin": -0.04,
+    "sg": {
+     "g": "nova",
+     "sh": "square",
+     "k": 0.87,
+     "dir": -1
+    }
    }
   },
   {
@@ -9970,7 +11717,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": 0.16
+    "spin": 0.16,
+    "sg": {
+     "g": "chain",
+     "sh": "square",
+     "k": 0.75,
+     "dir": -1
+    }
    }
   },
   {
@@ -10008,7 +11761,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": -0.2
+    "spin": -0.2,
+    "sg": {
+     "g": "bolts",
+     "sh": "square",
+     "k": 1.2,
+     "dir": -1
+    }
    }
   },
   {
@@ -10021,10 +11780,11 @@ window.FM_DATA = {
    "kind": "buff",
    "target": "allies",
    "stats": {
-    "def": 1
+    "atk": 1,
+    "spd": 1
    },
    "fx": "buff",
-   "desc": "味方全員のぼうぎょを1段階上げる。",
+   "desc": "味方全員のこうげきを1段階・すばやさを1段階上げる。",
    "fxs": {
     "car": "up",
     "pre": "none",
@@ -10047,7 +11807,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.18
+    "spin": -0.18,
+    "sg": {
+     "g": "halo",
+     "sh": "square",
+     "k": 0.96,
+     "dir": -1
+    }
    }
   },
   {
@@ -10059,9 +11825,9 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "kind": "heal",
    "target": "allies",
-   "pct": 0.25,
+   "pct": 0.4,
    "fx": "heal",
-   "desc": "味方全員のHPを25%回復する。",
+   "desc": "味方全員のHPを40%回復する。",
    "fxs": {
     "car": "up",
     "pre": "spin",
@@ -10085,7 +11851,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.4
+    "spin": -0.4,
+    "sg": {
+     "g": "fountain",
+     "sh": "star",
+     "k": 1.21,
+     "dir": 1
+    }
    }
   },
   {
@@ -10100,7 +11872,7 @@ window.FM_DATA = {
    "fx": "sludge",
    "status": "poison",
    "chance": 0.1,
-   "desc": "正面の相手に威力35の攻撃。10%でどくにする。",
+   "desc": "正面の相手に威力35の攻撃。10%でちゅうどくにする。",
    "fxs": {
     "car": "beam",
     "pre": "spin",
@@ -10123,7 +11895,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.27
+    "spin": -0.27,
+    "sg": {
+     "g": "nova",
+     "sh": "square",
+     "k": 1.17,
+     "dir": 1
+    }
    }
   },
   {
@@ -10139,7 +11917,7 @@ window.FM_DATA = {
    "fx": "dice",
    "status": "poison",
    "chance": 0.15,
-   "desc": "正面の相手に威力20＋出目×5の攻撃。15%でどくにする。",
+   "desc": "正面の相手に威力20＋出目×5の攻撃。15%でちゅうどくにする。",
    "fxs": {
     "car": "dice",
     "pre": "jump",
@@ -10162,7 +11940,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.0
+    "spin": -0.0,
+    "sg": {
+     "g": "stormL",
+     "sh": "sparkle",
+     "k": 1.25,
+     "dir": 1
+    }
    }
   },
   {
@@ -10177,7 +11961,7 @@ window.FM_DATA = {
    "fx": "punch",
    "status": "poison",
    "chance": 0.2,
-   "desc": "正面の相手に威力40の攻撃。20%でどくにする。",
+   "desc": "正面の相手に威力40の攻撃。20%でちゅうどくにする。",
    "fxs": {
     "car": "fist",
     "pre": "glow",
@@ -10200,7 +11984,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.33
+    "spin": 0.33,
+    "sg": {
+     "g": "bind",
+     "sh": "sparkle",
+     "k": 1.01,
+     "dir": 1
+    }
    }
   },
   {
@@ -10215,7 +12005,7 @@ window.FM_DATA = {
    "fx": "bite",
    "status": "poison",
    "chance": 0.2,
-   "desc": "正面の相手に威力35の攻撃。20%でどくにする。",
+   "desc": "正面の相手に威力35の攻撃。20%でちゅうどくにする。",
    "fxs": {
     "car": "bite",
     "pre": "spin",
@@ -10238,7 +12028,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.26
+    "spin": -0.26,
+    "sg": {
+     "g": "ram",
+     "sh": "drop",
+     "k": 1.09,
+     "dir": -1
+    }
    }
   },
   {
@@ -10246,7 +12042,7 @@ window.FM_DATA = {
    "name": "どくぬまアロー",
    "type": "poison",
    "kind": "attack",
-   "power": 25,
+   "power": 30,
    "tier": 2,
    "target": "random",
    "missRisk": 0.1,
@@ -10255,7 +12051,7 @@ window.FM_DATA = {
     2,
     3
    ],
-   "desc": "ランダムな相手に威力25の攻撃。2〜3回連続で攻撃。",
+   "desc": "ランダムな相手に威力30の攻撃。2〜3回連続で攻撃。",
    "fxs": {
     "car": "proj",
     "pre": "glow",
@@ -10278,7 +12074,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.34
+    "spin": -0.34,
+    "sg": {
+     "g": "chain",
+     "sh": "circle",
+     "k": 0.84,
+     "dir": -1
+    }
    }
   },
   {
@@ -10286,13 +12088,13 @@ window.FM_DATA = {
    "name": "ぬまちクラッシュ",
    "type": "poison",
    "kind": "attack",
-   "power": 60,
+   "power": 70,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "blast",
    "statusBoost": true,
-   "desc": "正面の相手に威力60の攻撃。相手が状態異常だと威力2倍。",
+   "desc": "正面の相手に威力70の攻撃。相手が状態異常だと威力2倍。",
    "fxs": {
     "car": "pillar",
     "pre": "none",
@@ -10315,7 +12117,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.27
+    "spin": 0.27,
+    "sg": {
+     "g": "bolts",
+     "sh": "drop",
+     "k": 0.89,
+     "dir": 1
+    }
    }
   },
   {
@@ -10323,12 +12131,13 @@ window.FM_DATA = {
    "name": "どくどくウェーブ",
    "type": "poison",
    "kind": "attack",
-   "power": 45,
+   "power": 50,
    "tier": 2,
    "target": "all",
    "missRisk": 0.1,
    "fx": "poison",
-   "desc": "相手全体に威力45の攻撃。",
+   "desc": "相手全体に威力50の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "rain",
     "pre": "glow",
@@ -10351,7 +12160,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.12
+    "spin": 0.12,
+    "sg": {
+     "g": "cross",
+     "sh": "wisp",
+     "k": 0.99,
+     "dir": 1
+    }
    }
   },
   {
@@ -10359,12 +12174,17 @@ window.FM_DATA = {
    "name": "むらさきキック",
    "type": "poison",
    "kind": "attack",
-   "power": 60,
+   "power": 75,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "kick",
-   "desc": "正面の相手に威力60の攻撃。",
+   "desc": "正面の相手に威力75の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "kick",
     "pre": "glow",
@@ -10387,7 +12207,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.25
+    "spin": 0.25,
+    "sg": {
+     "g": "rush",
+     "sh": "circle",
+     "k": 0.93,
+     "dir": 1
+    }
    }
   },
   {
@@ -10402,7 +12228,7 @@ window.FM_DATA = {
    "fx": "sludge",
    "status": "poison",
    "chance": 0.15,
-   "desc": "一番HPが少ない相手に威力80の攻撃。15%でどくにする。",
+   "desc": "一番HPが少ない相手に威力80の攻撃。15%でちゅうどくにする。",
    "fxs": {
     "car": "proj",
     "pre": "shake",
@@ -10426,7 +12252,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.27
+    "spin": 0.27,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "square",
+     "k": 1.07,
+     "dir": -1
+    }
    }
   },
   {
@@ -10434,7 +12266,7 @@ window.FM_DATA = {
    "name": "どくぬまラッシュ",
    "type": "poison",
    "kind": "attack",
-   "power": 30,
+   "power": 40,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
@@ -10443,7 +12275,7 @@ window.FM_DATA = {
     2,
     4
    ],
-   "desc": "正面の相手に威力30の攻撃。2〜4回連続で攻撃。",
+   "desc": "正面の相手に威力40の攻撃。2〜4回連続で攻撃。",
    "fxs": {
     "car": "volley",
     "pre": "charge",
@@ -10466,7 +12298,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.3
+    "spin": -0.3,
+    "sg": {
+     "g": "rings",
+     "sh": "circle",
+     "k": 0.94,
+     "dir": 1
+    }
    }
   },
   {
@@ -10481,7 +12319,7 @@ window.FM_DATA = {
    "fx": "blast",
    "status": "poison",
    "chance": 0.2,
-   "desc": "ランダムな相手に威力70の攻撃。20%でどくにする。",
+   "desc": "ランダムな相手に威力70の攻撃。20%でちゅうどくにする。",
    "fxs": {
     "car": "none",
     "pre": "glow",
@@ -10505,7 +12343,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.31
+    "spin": 0.31,
+    "sg": {
+     "g": "rain",
+     "sh": "star",
+     "k": 1.23,
+     "dir": -1
+    }
    }
   },
   {
@@ -10518,7 +12362,8 @@ window.FM_DATA = {
    "target": "all",
    "missRisk": 0.55,
    "fx": "poison",
-   "desc": "相手全体に威力80の攻撃。",
+   "desc": "相手全体に威力80の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "pillar",
     "pre": "glow",
@@ -10542,7 +12387,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": -0.15
+    "spin": -0.15,
+    "sg": {
+     "g": "cracks",
+     "sh": "bubble",
+     "k": 1.24,
+     "dir": -1
+    }
    }
   },
   {
@@ -10558,7 +12409,7 @@ window.FM_DATA = {
    "recoil": 0.33,
    "status": "poison",
    "chance": 0.2,
-   "desc": "正面の相手に威力110の攻撃。20%でどくにする。与えたダメージの33%を受ける。",
+   "desc": "正面の相手に威力110の攻撃。20%でちゅうどくにする。与えたダメージの33%を受ける。",
    "fxs": {
     "car": "pillar",
     "pre": "stretch",
@@ -10582,7 +12433,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.37
+    "spin": 0.37,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "bubble",
+     "k": 0.86,
+     "dir": 1
+    }
    }
   },
   {
@@ -10590,13 +12447,13 @@ window.FM_DATA = {
    "name": "しびれガススラッシュ",
    "type": "poison",
    "kind": "attack",
-   "power": 120,
+   "power": 130,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
    "fx": "slash",
    "crit": true,
-   "desc": "正面の相手に威力120の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力130の攻撃。クリティカルが出やすい。",
    "fxs": {
     "car": "slashes",
     "pre": "spin",
@@ -10620,7 +12477,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": -0.35
+    "spin": -0.35,
+    "sg": {
+     "g": "eyes",
+     "sh": "circle",
+     "k": 0.77,
+     "dir": -1
+    }
    }
   },
   {
@@ -10635,7 +12498,7 @@ window.FM_DATA = {
    "fx": "beam",
    "status": "poison",
    "chance": 0.2,
-   "desc": "正面の相手に威力105の攻撃。20%でどくにする。",
+   "desc": "正面の相手に威力105の攻撃。20%でちゅうどくにする。",
    "fxs": {
     "car": "beam",
     "pre": "glow",
@@ -10659,7 +12522,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": -0.17
+    "spin": -0.17,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "drop",
+     "k": 0.93,
+     "dir": -1
+    }
    }
   },
   {
@@ -10670,13 +12539,13 @@ window.FM_DATA = {
    "tier": 3,
    "missRisk": 0.3,
    "kind": "buff",
-   "target": "self",
+   "target": "allies",
    "stats": {
-    "atk": 1,
+    "def": 1,
     "spd": 1
    },
    "fx": "buff",
-   "desc": "自分のこうげきを1段階・すばやさを1段階上げる。",
+   "desc": "味方全員のぼうぎょを1段階・すばやさを1段階上げる。",
    "fxs": {
     "car": "up",
     "pre": "glow",
@@ -10700,7 +12569,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.24
+    "spin": 0.24,
+    "sg": {
+     "g": "fountain",
+     "sh": "sparkle",
+     "k": 0.87,
+     "dir": 1
+    }
    }
   },
   {
@@ -10713,7 +12588,8 @@ window.FM_DATA = {
    "kind": "cleanse",
    "target": "allies",
    "fx": "cleanse",
-   "desc": "味方全員の状態異常と能力ダウンを治す。",
+   "desc": "味方全員の状態異常と能力ダウンを治す。さらに自分のHPを15%回復する。",
+   "healPct": 0.15,
    "fxs": {
     "car": "up",
     "pre": "spin",
@@ -10736,7 +12612,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.34
+    "spin": -0.34,
+    "sg": {
+     "g": "storm",
+     "sh": "star",
+     "k": 1.21,
+     "dir": 1
+    }
    }
   },
   {
@@ -10749,7 +12631,12 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.0,
    "fx": "punch",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力40の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "fist",
     "pre": "none",
@@ -10772,7 +12659,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.32
+    "spin": 0.32,
+    "sg": {
+     "g": "crescents",
+     "sh": "rockchip",
+     "k": 1.3,
+     "dir": 1
+    }
    }
   },
   {
@@ -10780,12 +12673,17 @@ window.FM_DATA = {
    "name": "つちけむりショット",
    "type": "ground",
    "kind": "attack",
-   "power": 40,
+   "power": 45,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "mud",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力45の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "spiral",
     "pre": "charge",
@@ -10808,7 +12706,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.28
+    "spin": 0.28,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "sparkle",
+     "k": 0.98,
+     "dir": 1
+    }
    }
   },
   {
@@ -10825,7 +12729,8 @@ window.FM_DATA = {
     2,
     3
    ],
-   "desc": "ランダムな相手に威力15の攻撃。2〜3回連続で攻撃。",
+   "desc": "ランダムな相手に威力15の攻撃。クリティカルが出やすい。2〜3回連続で攻撃。",
+   "crit": true,
    "fxs": {
     "car": "proj",
     "pre": "glow",
@@ -10848,7 +12753,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.21
+    "spin": -0.21,
+    "sg": {
+     "g": "breath",
+     "sh": "sparkle",
+     "k": 0.97,
+     "dir": -1
+    }
    }
   },
   {
@@ -10885,7 +12796,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.37
+    "spin": -0.37,
+    "sg": {
+     "g": "storm",
+     "sh": "circle",
+     "k": 0.85,
+     "dir": -1
+    }
    }
   },
   {
@@ -10898,7 +12815,8 @@ window.FM_DATA = {
    "target": "all",
    "missRisk": 0.1,
    "fx": "quake",
-   "desc": "相手全体に威力35の攻撃。",
+   "desc": "相手全体に威力35の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "pillar",
     "pre": "stretch",
@@ -10921,7 +12839,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.39
+    "spin": -0.39,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "circle",
+     "k": 0.83,
+     "dir": 1
+    }
    }
   },
   {
@@ -10929,12 +12853,12 @@ window.FM_DATA = {
    "name": "ちそうボム",
    "type": "ground",
    "kind": "attack",
-   "power": 65,
+   "power": 60,
    "tier": 2,
    "target": "random",
    "missRisk": 0.1,
    "fx": "blast",
-   "desc": "ランダムな相手に威力65の攻撃。",
+   "desc": "ランダムな相手に威力60の攻撃。",
    "fxs": {
     "car": "pillar",
     "pre": "stretch",
@@ -10957,7 +12881,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.1
+    "spin": 0.1,
+    "sg": {
+     "g": "cracks",
+     "sh": "rockchip",
+     "k": 0.96,
+     "dir": -1
+    }
    }
   },
   {
@@ -10965,13 +12895,13 @@ window.FM_DATA = {
    "name": "ちそうクラッシュ",
    "type": "ground",
    "kind": "attack",
-   "power": 50,
+   "power": 45,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "blast",
    "statusBoost": true,
-   "desc": "正面の相手に威力50の攻撃。相手が状態異常だと威力2倍。",
+   "desc": "正面の相手に威力45の攻撃。相手が状態異常だと威力2倍。",
    "fxs": {
     "car": "pillar",
     "pre": "jump",
@@ -10994,7 +12924,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.39
+    "spin": 0.39,
+    "sg": {
+     "g": "wave",
+     "sh": "rockchip",
+     "k": 0.92,
+     "dir": 1
+    }
    }
   },
   {
@@ -11002,12 +12938,17 @@ window.FM_DATA = {
    "name": "こうやタックル",
    "type": "ground",
    "kind": "attack",
-   "power": 60,
+   "power": 80,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "hit",
-   "desc": "正面の相手に威力60の攻撃。",
+   "desc": "正面の相手に威力80の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "pillar",
     "pre": "stretch",
@@ -11030,7 +12971,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.19
+    "spin": 0.19,
+    "sg": {
+     "g": "meteor",
+     "sh": "rockchip",
+     "k": 1.04,
+     "dir": 1
+    }
    }
   },
   {
@@ -11038,7 +12985,7 @@ window.FM_DATA = {
    "name": "こうやラッシュ",
    "type": "ground",
    "kind": "attack",
-   "power": 30,
+   "power": 45,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
@@ -11047,7 +12994,7 @@ window.FM_DATA = {
     2,
     4
    ],
-   "desc": "正面の相手に威力30の攻撃。2〜4回連続で攻撃。",
+   "desc": "正面の相手に威力45の攻撃。2〜4回連続で攻撃。",
    "fxs": {
     "car": "spiral",
     "pre": "jump",
@@ -11070,7 +13017,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.35
+    "spin": 0.35,
+    "sg": {
+     "g": "rush",
+     "sh": "circle",
+     "k": 0.76,
+     "dir": -1
+    }
    }
   },
   {
@@ -11078,13 +13031,18 @@ window.FM_DATA = {
    "name": "がんばんクロー",
    "type": "ground",
    "kind": "attack",
-   "power": 75,
+   "power": 90,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
    "fx": "claw",
    "crit": true,
-   "desc": "正面の相手に威力75の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力90の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "slashes",
     "pre": "shake",
@@ -11108,7 +13066,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.06
+    "spin": -0.06,
+    "sg": {
+     "g": "swell",
+     "sh": "sparkle",
+     "k": 1.23,
+     "dir": -1
+    }
    }
   },
   {
@@ -11145,7 +13109,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.2
+    "spin": 0.2,
+    "sg": {
+     "g": "rain",
+     "sh": "rockchip",
+     "k": 1.18,
+     "dir": -1
+    }
    }
   },
   {
@@ -11153,12 +13123,17 @@ window.FM_DATA = {
    "name": "こうやファング",
    "type": "ground",
    "kind": "attack",
-   "power": 95,
+   "power": 105,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
    "fx": "bite",
-   "desc": "正面の相手に威力95の攻撃。",
+   "desc": "正面の相手に威力105の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "bite",
     "pre": "none",
@@ -11182,7 +13157,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": 0.07
+    "spin": 0.07,
+    "sg": {
+     "g": "bolts",
+     "sh": "star",
+     "k": 0.77,
+     "dir": 1
+    }
    }
   },
   {
@@ -11190,12 +13171,17 @@ window.FM_DATA = {
    "name": "だいちビーム",
    "type": "ground",
    "kind": "attack",
-   "power": 90,
+   "power": 110,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
    "fx": "beam",
-   "desc": "正面の相手に威力90の攻撃。",
+   "desc": "正面の相手に威力110の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "beam",
     "pre": "shake",
@@ -11219,7 +13205,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": 0.25
+    "spin": 0.25,
+    "sg": {
+     "g": "cross",
+     "sh": "square",
+     "k": 1.13,
+     "dir": 1
+    }
    }
   },
   {
@@ -11227,12 +13219,12 @@ window.FM_DATA = {
    "name": "がんばんウェーブ",
    "type": "ground",
    "kind": "attack",
-   "power": 100,
+   "power": 110,
    "tier": 5,
    "target": "all",
    "missRisk": 0.8,
    "fx": "quake",
-   "desc": "相手全体に威力100の攻撃。",
+   "desc": "相手全体に威力110の攻撃。",
    "fxs": {
     "car": "pillar",
     "pre": "glow",
@@ -11256,7 +13248,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": -0.39
+    "spin": -0.39,
+    "sg": {
+     "g": "nova",
+     "sh": "star",
+     "k": 1.29,
+     "dir": -1
+    }
    }
   },
   {
@@ -11264,12 +13262,12 @@ window.FM_DATA = {
    "name": "こうやストーム",
    "type": "ground",
    "kind": "attack",
-   "power": 100,
+   "power": 115,
    "tier": 5,
    "target": "all",
    "missRisk": 0.8,
    "fx": "quake",
-   "desc": "相手全体に威力100の攻撃。",
+   "desc": "相手全体に威力115の攻撃。",
    "fxs": {
     "car": "pillar",
     "pre": "stretch",
@@ -11293,7 +13291,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": 0.36
+    "spin": 0.36,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "square",
+     "k": 1.03,
+     "dir": 1
+    }
    }
   },
   {
@@ -11306,10 +13310,12 @@ window.FM_DATA = {
    "kind": "buff",
    "target": "allies",
    "stats": {
-    "atk": 1
+    "atk": 1,
+    "def": 1,
+    "spd": 1
    },
    "fx": "buff",
-   "desc": "味方全員のこうげきを1段階上げる。",
+   "desc": "味方全員のこうげきを1段階・ぼうぎょを1段階・すばやさを1段階上げる。",
    "fxs": {
     "car": "up",
     "pre": "spin",
@@ -11333,7 +13339,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": 0.18
+    "spin": 0.18,
+    "sg": {
+     "g": "halo",
+     "sh": "sparkle",
+     "k": 0.87,
+     "dir": -1
+    }
    }
   },
   {
@@ -11344,12 +13356,12 @@ window.FM_DATA = {
    "tier": 2,
    "missRisk": 0.1,
    "kind": "debuff",
-   "target": "all",
+   "target": "front",
    "stats": {
     "atk": -1
    },
    "fx": "debuff",
-   "desc": "相手全員のこうげきを1段階下げる。",
+   "desc": "正面の相手のこうげきを1段階下げる。",
    "fxs": {
     "car": "down",
     "pre": "none",
@@ -11372,7 +13384,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.25
+    "spin": -0.25,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "sparkle",
+     "k": 0.89,
+     "dir": 1
+    }
    }
   },
   {
@@ -11380,12 +13398,17 @@ window.FM_DATA = {
    "name": "かぜファング",
    "type": "flying",
    "kind": "attack",
-   "power": 40,
+   "power": 35,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "bite",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力35の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "bite",
     "pre": "charge",
@@ -11408,7 +13431,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.24
+    "spin": -0.24,
+    "sg": {
+     "g": "cracks",
+     "sh": "sparkle",
+     "k": 0.79,
+     "dir": 1
+    }
    }
   },
   {
@@ -11416,12 +13445,17 @@ window.FM_DATA = {
    "name": "はばたきショット",
    "type": "flying",
    "kind": "attack",
-   "power": 45,
+   "power": 50,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "wind",
-   "desc": "正面の相手に威力45の攻撃。",
+   "desc": "正面の相手に威力50の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "volley",
     "pre": "charge",
@@ -11444,7 +13478,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.4
+    "spin": 0.4,
+    "sg": {
+     "g": "chain",
+     "sh": "line",
+     "k": 1.09,
+     "dir": -1
+    }
    }
   },
   {
@@ -11452,12 +13492,12 @@ window.FM_DATA = {
    "name": "はばたきスピン",
    "type": "flying",
    "kind": "attack",
-   "power": 30,
+   "power": 10,
    "tier": 1,
    "target": "all",
    "missRisk": 0.0,
    "fx": "storm",
-   "desc": "相手全体に威力30の攻撃。",
+   "desc": "相手全体に威力10の攻撃。",
    "fxs": {
     "car": "orbit",
     "pre": "shake",
@@ -11480,7 +13520,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.14
+    "spin": -0.14,
+    "sg": {
+     "g": "rings",
+     "sh": "line",
+     "k": 0.76,
+     "dir": -1
+    }
    }
   },
   {
@@ -11488,7 +13534,7 @@ window.FM_DATA = {
    "name": "おおぞらアロー",
    "type": "flying",
    "kind": "attack",
-   "power": 15,
+   "power": 20,
    "tier": 1,
    "target": "random",
    "missRisk": 0.0,
@@ -11497,7 +13543,8 @@ window.FM_DATA = {
     2,
     3
    ],
-   "desc": "ランダムな相手に威力15の攻撃。2〜3回連続で攻撃。",
+   "desc": "ランダムな相手に威力20の攻撃。クリティカルが出やすい。2〜3回連続で攻撃。",
+   "crit": true,
    "fxs": {
     "car": "proj",
     "pre": "none",
@@ -11520,7 +13567,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.15
+    "spin": 0.15,
+    "sg": {
+     "g": "crescents",
+     "sh": "square",
+     "k": 1.07,
+     "dir": -1
+    }
    }
   },
   {
@@ -11528,12 +13581,17 @@ window.FM_DATA = {
    "name": "おおぞらキック",
    "type": "flying",
    "kind": "attack",
-   "power": 50,
+   "power": 55,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "kick",
-   "desc": "正面の相手に威力50の攻撃。",
+   "desc": "正面の相手に威力55の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "kick",
     "pre": "none",
@@ -11556,7 +13614,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.0
+    "spin": -0.0,
+    "sg": {
+     "g": "rush",
+     "sh": "star",
+     "k": 0.96,
+     "dir": 1
+    }
    }
   },
   {
@@ -11593,7 +13657,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.28
+    "spin": -0.28,
+    "sg": {
+     "g": "spikes",
+     "sh": "line",
+     "k": 0.78,
+     "dir": -1
+    }
    }
   },
   {
@@ -11601,13 +13671,18 @@ window.FM_DATA = {
    "name": "おおぞらスラッシュ",
    "type": "flying",
    "kind": "attack",
-   "power": 55,
+   "power": 40,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "slash",
    "crit": true,
-   "desc": "正面の相手に威力55の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力40の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "slashes",
     "pre": "stretch",
@@ -11630,7 +13705,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.01
+    "spin": -0.01,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "circle",
+     "k": 1.16,
+     "dir": 1
+    }
    }
   },
   {
@@ -11638,12 +13719,17 @@ window.FM_DATA = {
    "name": "はやてパンチ",
    "type": "flying",
    "kind": "attack",
-   "power": 50,
+   "power": 60,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "punch",
-   "desc": "正面の相手に威力50の攻撃。",
+   "desc": "正面の相手に威力60の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "fist",
     "pre": "shake",
@@ -11666,7 +13752,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.31
+    "spin": -0.31,
+    "sg": {
+     "g": "breath",
+     "sh": "arc",
+     "k": 0.85,
+     "dir": -1
+    }
    }
   },
   {
@@ -11683,7 +13775,8 @@ window.FM_DATA = {
     2,
     4
    ],
-   "desc": "正面の相手に威力25の攻撃。2〜4回連続で攻撃。",
+   "desc": "正面の相手に威力25の攻撃。クリティカルが出やすい。2〜4回連続で攻撃。",
+   "crit": true,
    "fxs": {
     "car": "beam",
     "pre": "jump",
@@ -11706,7 +13799,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.1
+    "spin": 0.1,
+    "sg": {
+     "g": "storm",
+     "sh": "arc",
+     "k": 0.83,
+     "dir": 1
+    }
    }
   },
   {
@@ -11714,13 +13813,13 @@ window.FM_DATA = {
    "name": "かぜドレイン",
    "type": "flying",
    "kind": "attack",
-   "power": 70,
+   "power": 65,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
    "fx": "drain",
    "drain": 0.5,
-   "desc": "正面の相手に威力70の攻撃。与えたダメージの50%回復。",
+   "desc": "正面の相手に威力65の攻撃。与えたダメージの50%回復。",
    "fxs": {
     "car": "drain",
     "pre": "glow",
@@ -11744,7 +13843,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.34
+    "spin": 0.34,
+    "sg": {
+     "g": "eyes",
+     "sh": "line",
+     "k": 1.02,
+     "dir": -1
+    }
    }
   },
   {
@@ -11752,13 +13857,13 @@ window.FM_DATA = {
    "name": "はやてクラッシュ",
    "type": "flying",
    "kind": "attack",
-   "power": 65,
+   "power": 75,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
    "fx": "blast",
    "statusBoost": true,
-   "desc": "正面の相手に威力65の攻撃。相手が状態異常だと威力2倍。",
+   "desc": "正面の相手に威力75の攻撃。相手が状態異常だと威力2倍。",
    "fxs": {
     "car": "pillar",
     "pre": "shake",
@@ -11782,7 +13887,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.26
+    "spin": -0.26,
+    "sg": {
+     "g": "ram",
+     "sh": "sparkle",
+     "k": 1.21,
+     "dir": -1
+    }
    }
   },
   {
@@ -11790,12 +13901,13 @@ window.FM_DATA = {
    "name": "つばさストーム",
    "type": "flying",
    "kind": "attack",
-   "power": 80,
+   "power": 85,
    "tier": 4,
    "target": "all",
    "missRisk": 0.55,
    "fx": "storm",
-   "desc": "相手全体に威力80の攻撃。",
+   "desc": "相手全体に威力85の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "orbit",
     "pre": "charge",
@@ -11819,7 +13931,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": -0.02
+    "spin": -0.02,
+    "sg": {
+     "g": "stormL",
+     "sh": "feather",
+     "k": 1.11,
+     "dir": 1
+    }
    }
   },
   {
@@ -11857,7 +13975,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": -0.39
+    "spin": -0.39,
+    "sg": {
+     "g": "nova",
+     "sh": "star",
+     "k": 1.11,
+     "dir": -1
+    }
    }
   },
   {
@@ -11894,7 +14018,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": 0.05
+    "spin": 0.05,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "circle",
+     "k": 1.21,
+     "dir": 1
+    }
    }
   },
   {
@@ -11934,7 +14064,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": -0.39
+    "spin": -0.39,
+    "sg": {
+     "g": "wave",
+     "sh": "square",
+     "k": 1.09,
+     "dir": 1
+    }
    }
   },
   {
@@ -11947,7 +14083,8 @@ window.FM_DATA = {
    "kind": "cleanse",
    "target": "allies",
    "fx": "cleanse",
-   "desc": "味方全員の状態異常と能力ダウンを治す。",
+   "desc": "味方全員の状態異常と能力ダウンを治す。さらに自分のHPを20%回復する。",
+   "healPct": 0.2,
    "fxs": {
     "car": "up",
     "pre": "spin",
@@ -11970,7 +14107,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.07
+    "spin": 0.07,
+    "sg": {
+     "g": "fountain",
+     "sh": "feather",
+     "k": 1.15,
+     "dir": -1
+    }
    }
   },
   {
@@ -11986,7 +14129,8 @@ window.FM_DATA = {
     "atk": 1
    },
    "fx": "buff",
-   "desc": "味方全員のこうげきを1段階上げる。",
+   "desc": "味方全員のこうげきを1段階上げる。さらに自分のHPを10%回復する。",
+   "healPct": 0.1,
    "fxs": {
     "car": "up",
     "pre": "none",
@@ -12010,7 +14154,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": 0.28
+    "spin": 0.28,
+    "sg": {
+     "g": "rain",
+     "sh": "line",
+     "k": 0.94,
+     "dir": 1
+    }
    }
   },
   {
@@ -12018,7 +14168,7 @@ window.FM_DATA = {
    "name": "しんぴアロー",
    "type": "psychic",
    "kind": "attack",
-   "power": 15,
+   "power": 10,
    "tier": 1,
    "target": "random",
    "missRisk": 0.0,
@@ -12027,7 +14177,8 @@ window.FM_DATA = {
     2,
     3
    ],
-   "desc": "ランダムな相手に威力15の攻撃。2〜3回連続で攻撃。",
+   "desc": "ランダムな相手に威力10の攻撃。クリティカルが出やすい。2〜3回連続で攻撃。",
+   "crit": true,
    "fxs": {
     "car": "beam",
     "pre": "spin",
@@ -12050,7 +14201,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.16
+    "spin": 0.16,
+    "sg": {
+     "g": "rain",
+     "sh": "star",
+     "k": 1.02,
+     "dir": 1
+    }
    }
   },
   {
@@ -12058,12 +14215,17 @@ window.FM_DATA = {
    "name": "ねんのファング",
    "type": "psychic",
    "kind": "attack",
-   "power": 40,
+   "power": 30,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "bite",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力30の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "bite",
     "pre": "glow",
@@ -12086,7 +14248,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.22
+    "spin": 0.22,
+    "sg": {
+     "g": "cross",
+     "sh": "star",
+     "k": 1.06,
+     "dir": 1
+    }
    }
   },
   {
@@ -12094,12 +14262,17 @@ window.FM_DATA = {
    "name": "ねんのタックル",
    "type": "psychic",
    "kind": "attack",
-   "power": 40,
+   "power": 25,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "hit",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力25の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "pillar",
     "pre": "none",
@@ -12122,7 +14295,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.06
+    "spin": -0.06,
+    "sg": {
+     "g": "rush",
+     "sh": "sparkle",
+     "k": 0.76,
+     "dir": 1
+    }
    }
   },
   {
@@ -12130,7 +14309,7 @@ window.FM_DATA = {
    "name": "きせきラッシュ",
    "type": "psychic",
    "kind": "attack",
-   "power": 15,
+   "power": 20,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
@@ -12139,7 +14318,8 @@ window.FM_DATA = {
     2,
     4
    ],
-   "desc": "正面の相手に威力15の攻撃。2〜4回連続で攻撃。",
+   "desc": "正面の相手に威力20の攻撃。クリティカルが出やすい。2〜4回連続で攻撃。",
+   "crit": true,
    "fxs": {
     "car": "volley",
     "pre": "spin",
@@ -12162,7 +14342,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.31
+    "spin": -0.31,
+    "sg": {
+     "g": "meteor",
+     "sh": "star",
+     "k": 0.76,
+     "dir": 1
+    }
    }
   },
   {
@@ -12177,7 +14363,7 @@ window.FM_DATA = {
    "fx": "psy",
    "status": "sleep",
    "chance": 0.2,
-   "desc": "相手全体に威力40の攻撃。20%でねむりにする。",
+   "desc": "相手全体に威力40の攻撃。20%ですいみんにする。",
    "fxs": {
     "car": "ripple",
     "pre": "charge",
@@ -12200,7 +14386,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.07
+    "spin": -0.07,
+    "sg": {
+     "g": "swell",
+     "sh": "sparkle",
+     "k": 1.0,
+     "dir": -1
+    }
    }
   },
   {
@@ -12208,13 +14400,18 @@ window.FM_DATA = {
    "name": "きせきクロー",
    "type": "psychic",
    "kind": "attack",
-   "power": 55,
+   "power": 35,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "claw",
    "crit": true,
-   "desc": "正面の相手に威力55の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力35の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "slashes",
     "pre": "glow",
@@ -12237,7 +14434,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.17
+    "spin": -0.17,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "star",
+     "k": 1.07,
+     "dir": 1
+    }
    }
   },
   {
@@ -12252,7 +14455,7 @@ window.FM_DATA = {
    "fx": "psy",
    "status": "sleep",
    "chance": 0.15,
-   "desc": "相手全体に威力40の攻撃。15%でねむりにする。",
+   "desc": "相手全体に威力40の攻撃。15%ですいみんにする。",
    "fxs": {
     "car": "converge",
     "pre": "spin",
@@ -12275,7 +14478,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.01
+    "spin": 0.01,
+    "sg": {
+     "g": "ram",
+     "sh": "star",
+     "k": 0.95,
+     "dir": -1
+    }
    }
   },
   {
@@ -12283,12 +14492,12 @@ window.FM_DATA = {
    "name": "しんぴスナイプ",
    "type": "psychic",
    "kind": "attack",
-   "power": 50,
+   "power": 40,
    "tier": 2,
    "target": "lowest",
    "missRisk": 0.1,
    "fx": "psy",
-   "desc": "一番HPが少ない相手に威力50の攻撃。",
+   "desc": "一番HPが少ない相手に威力40の攻撃。",
    "fxs": {
     "car": "ripple",
     "pre": "jump",
@@ -12311,7 +14520,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.29
+    "spin": 0.29,
+    "sg": {
+     "g": "eyes",
+     "sh": "square",
+     "k": 0.89,
+     "dir": 1
+    }
    }
   },
   {
@@ -12326,7 +14541,7 @@ window.FM_DATA = {
    "fx": "kick",
    "status": "sleep",
    "chance": 0.15,
-   "desc": "正面の相手に威力75の攻撃。15%でねむりにする。",
+   "desc": "正面の相手に威力75の攻撃。15%ですいみんにする。",
    "fxs": {
     "car": "kick",
     "pre": "none",
@@ -12350,7 +14565,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.22
+    "spin": 0.22,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "square",
+     "k": 1.12,
+     "dir": -1
+    }
    }
   },
   {
@@ -12364,7 +14585,8 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "fx": "psy",
    "fixedLevel": true,
-   "desc": "正面の相手に自分のレベルと同じダメージを与える攻撃。",
+   "desc": "正面の相手に自分のレベルと同じダメージを与える攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "beam",
     "pre": "none",
@@ -12388,7 +14610,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.32
+    "spin": 0.32,
+    "sg": {
+     "g": "cracks",
+     "sh": "circle",
+     "k": 1.11,
+     "dir": 1
+    }
    }
   },
   {
@@ -12426,7 +14654,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.17
+    "spin": 0.17,
+    "sg": {
+     "g": "wave",
+     "sh": "circle",
+     "k": 0.84,
+     "dir": -1
+    }
    }
   },
   {
@@ -12434,12 +14668,17 @@ window.FM_DATA = {
    "name": "つきよみパンチ",
    "type": "psychic",
    "kind": "attack",
-   "power": 90,
+   "power": 95,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
    "fx": "punch",
-   "desc": "正面の相手に威力90の攻撃。",
+   "desc": "正面の相手に威力95の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "fist",
     "pre": "none",
@@ -12463,7 +14702,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.27
+    "spin": -0.27,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "circle",
+     "k": 1.29,
+     "dir": 1
+    }
    }
   },
   {
@@ -12471,13 +14716,13 @@ window.FM_DATA = {
    "name": "テレパスダイス",
    "type": "psychic",
    "kind": "attack",
-   "power": 50,
+   "power": 55,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
    "diceScale": 11,
    "fx": "dice",
-   "desc": "正面の相手に威力50＋出目×11の攻撃。",
+   "desc": "正面の相手に威力55＋出目×11の攻撃。",
    "fxs": {
     "car": "dice",
     "pre": "charge",
@@ -12501,7 +14746,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.26
+    "spin": 0.26,
+    "sg": {
+     "g": "stormL",
+     "sh": "star",
+     "k": 0.99,
+     "dir": 1
+    }
    }
   },
   {
@@ -12519,7 +14770,7 @@ window.FM_DATA = {
    },
    "status": "sleep",
    "chance": 0.2,
-   "desc": "正面の相手に威力135の攻撃。20%でねむりにする。使うと自分のぼうぎょが1段階下がる。",
+   "desc": "正面の相手に威力135の攻撃。20%ですいみんにする。使うと自分のぼうぎょが1段階下がる。",
    "fxs": {
     "car": "pillar",
     "pre": "none",
@@ -12543,7 +14794,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": -0.09
+    "spin": -0.09,
+    "sg": {
+     "g": "column",
+     "sh": "circle",
+     "k": 0.79,
+     "dir": 1
+    }
    }
   },
   {
@@ -12558,7 +14815,7 @@ window.FM_DATA = {
    "fx": "blast",
    "status": "sleep",
    "chance": 0.1,
-   "desc": "ランダムな相手に威力135の攻撃。10%でねむりにする。",
+   "desc": "ランダムな相手に威力135の攻撃。10%ですいみんにする。",
    "fxs": {
     "car": "none",
     "pre": "none",
@@ -12582,7 +14839,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": -0.27
+    "spin": -0.27,
+    "sg": {
+     "g": "spikes",
+     "sh": "circle",
+     "k": 0.9,
+     "dir": 1
+    }
    }
   },
   {
@@ -12595,7 +14858,10 @@ window.FM_DATA = {
    "kind": "cleanse",
    "target": "allies",
    "fx": "cleanse",
-   "desc": "味方全員の状態異常と能力ダウンを治す。",
+   "desc": "味方全員の状態異常と能力ダウンを治す。さらに自分のすばやさを1段階上げる。",
+   "selfStats": {
+    "spd": 1
+   },
    "fxs": {
     "car": "up",
     "pre": "glow",
@@ -12618,7 +14884,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.01
+    "spin": 0.01,
+    "sg": {
+     "g": "fountain",
+     "sh": "sparkle",
+     "k": 1.11,
+     "dir": -1
+    }
    }
   },
   {
@@ -12630,9 +14902,9 @@ window.FM_DATA = {
    "missRisk": 0.1,
    "kind": "heal",
    "target": "lowestAlly",
-   "pct": 0.45,
+   "pct": 0.4,
    "fx": "heal",
-   "desc": "いちばんHPが少ない味方のHPを45%回復する。",
+   "desc": "いちばんHPが少ない味方のHPを40%回復する。",
    "fxs": {
     "car": "up",
     "pre": "glow",
@@ -12655,7 +14927,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.39
+    "spin": -0.39,
+    "sg": {
+     "g": "nova",
+     "sh": "sparkle",
+     "k": 0.97,
+     "dir": -1
+    }
    }
   },
   {
@@ -12692,7 +14970,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.05
+    "spin": -0.05,
+    "sg": {
+     "g": "ram",
+     "sh": "star",
+     "k": 1.14,
+     "dir": 1
+    }
    }
   },
   {
@@ -12707,7 +14991,7 @@ window.FM_DATA = {
    "fx": "bite",
    "status": "poison",
    "chance": 0.1,
-   "desc": "正面の相手に威力40の攻撃。10%でどくにする。",
+   "desc": "正面の相手に威力40の攻撃。10%でちゅうどくにする。",
    "fxs": {
     "car": "bite",
     "pre": "jump",
@@ -12730,7 +15014,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.29
+    "spin": -0.29,
+    "sg": {
+     "g": "chain",
+     "sh": "star",
+     "k": 0.96,
+     "dir": 1
+    }
    }
   },
   {
@@ -12738,12 +15028,17 @@ window.FM_DATA = {
    "name": "カブトキック",
    "type": "bug",
    "kind": "attack",
-   "power": 40,
+   "power": 20,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "kick",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力20の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "kick",
     "pre": "glow",
@@ -12766,7 +15061,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.36
+    "spin": 0.36,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "sparkle",
+     "k": 0.96,
+     "dir": 1
+    }
    }
   },
   {
@@ -12779,7 +15080,12 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.0,
    "fx": "hit",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力40の攻撃。20%でぼうぎょを下げる。",
+   "targetDebuff": {
+    "stat": "def",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "pillar",
     "pre": "stretch",
@@ -12802,7 +15108,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.12
+    "spin": 0.12,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "square",
+     "k": 1.0,
+     "dir": -1
+    }
    }
   },
   {
@@ -12810,7 +15122,7 @@ window.FM_DATA = {
    "name": "カブトラッシュ",
    "type": "bug",
    "kind": "attack",
-   "power": 20,
+   "power": 30,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
@@ -12819,7 +15131,8 @@ window.FM_DATA = {
     2,
     4
    ],
-   "desc": "正面の相手に威力20の攻撃。2〜4回連続で攻撃。",
+   "desc": "正面の相手に威力30の攻撃。クリティカルが出やすい。2〜4回連続で攻撃。",
+   "crit": true,
    "fxs": {
     "car": "spiral",
     "pre": "charge",
@@ -12842,7 +15155,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.36
+    "spin": -0.36,
+    "sg": {
+     "g": "rings",
+     "sh": "leaf",
+     "k": 0.76,
+     "dir": 1
+    }
    }
   },
   {
@@ -12850,12 +15169,17 @@ window.FM_DATA = {
    "name": "はりのパンチ",
    "type": "bug",
    "kind": "attack",
-   "power": 60,
+   "power": 65,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "punch",
-   "desc": "正面の相手に威力60の攻撃。",
+   "desc": "正面の相手に威力65の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "fist",
     "pre": "spin",
@@ -12878,7 +15202,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.27
+    "spin": -0.27,
+    "sg": {
+     "g": "eyes",
+     "sh": "square",
+     "k": 0.78,
+     "dir": 1
+    }
    }
   },
   {
@@ -12886,7 +15216,7 @@ window.FM_DATA = {
    "name": "カマキリアロー",
    "type": "bug",
    "kind": "attack",
-   "power": 20,
+   "power": 40,
    "tier": 2,
    "target": "random",
    "missRisk": 0.1,
@@ -12895,7 +15225,7 @@ window.FM_DATA = {
     2,
     3
    ],
-   "desc": "ランダムな相手に威力20の攻撃。2〜3回連続で攻撃。",
+   "desc": "ランダムな相手に威力40の攻撃。2〜3回連続で攻撃。",
    "fxs": {
     "car": "proj",
     "pre": "charge",
@@ -12918,7 +15248,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.32
+    "spin": -0.32,
+    "sg": {
+     "g": "bolts",
+     "sh": "circle",
+     "k": 1.19,
+     "dir": -1
+    }
    }
   },
   {
@@ -12932,7 +15268,12 @@ window.FM_DATA = {
    "missRisk": 0.1,
    "fx": "slash",
    "crit": true,
-   "desc": "正面の相手に威力55の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力55の攻撃。クリティカルが出やすい。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "slashes",
     "pre": "glow",
@@ -12955,7 +15296,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.13
+    "spin": -0.13,
+    "sg": {
+     "g": "storm",
+     "sh": "line",
+     "k": 1.02,
+     "dir": -1
+    }
    }
   },
   {
@@ -12970,7 +15317,7 @@ window.FM_DATA = {
    "fx": "sting",
    "status": "poison",
    "chance": 0.2,
-   "desc": "一番HPが少ない相手に威力75の攻撃。20%でどくにする。",
+   "desc": "一番HPが少ない相手に威力75の攻撃。20%でちゅうどくにする。",
    "fxs": {
     "car": "volley",
     "pre": "spin",
@@ -12994,7 +15341,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.16
+    "spin": 0.16,
+    "sg": {
+     "g": "cross",
+     "sh": "star",
+     "k": 0.96,
+     "dir": 1
+    }
    }
   },
   {
@@ -13008,7 +15361,12 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "fx": "sting",
    "fixedLevel": true,
-   "desc": "正面の相手に自分のレベルと同じダメージを与える攻撃。",
+   "desc": "正面の相手に自分のレベルと同じダメージを与える攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "beam",
     "pre": "shake",
@@ -13032,7 +15390,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.06
+    "spin": -0.06,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "sparkle",
+     "k": 0.86,
+     "dir": -1
+    }
    }
   },
   {
@@ -13047,7 +15411,7 @@ window.FM_DATA = {
    "fx": "blast",
    "status": "poison",
    "chance": 0.15,
-   "desc": "ランダムな相手に威力80の攻撃。15%でどくにする。",
+   "desc": "ランダムな相手に威力80の攻撃。15%でちゅうどくにする。",
    "fxs": {
     "car": "none",
     "pre": "none",
@@ -13071,7 +15435,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.21
+    "spin": 0.21,
+    "sg": {
+     "g": "stormL",
+     "sh": "line",
+     "k": 0.86,
+     "dir": -1
+    }
    }
   },
   {
@@ -13079,13 +15449,18 @@ window.FM_DATA = {
    "name": "はりのクロー",
    "type": "bug",
    "kind": "attack",
-   "power": 85,
+   "power": 95,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
    "fx": "claw",
    "crit": true,
-   "desc": "正面の相手に威力85の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力95の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "slashes",
     "pre": "none",
@@ -13109,7 +15484,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": 0.34
+    "spin": 0.34,
+    "sg": {
+     "g": "swell",
+     "sh": "circle",
+     "k": 1.2,
+     "dir": -1
+    }
    }
   },
   {
@@ -13125,7 +15506,7 @@ window.FM_DATA = {
    "recoil": 0.33,
    "status": "poison",
    "chance": 0.2,
-   "desc": "正面の相手に威力105の攻撃。20%でどくにする。与えたダメージの33%を受ける。",
+   "desc": "正面の相手に威力105の攻撃。20%でちゅうどくにする。与えたダメージの33%を受ける。",
    "fxs": {
     "car": "none",
     "pre": "charge",
@@ -13149,7 +15530,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.38
+    "spin": 0.38,
+    "sg": {
+     "g": "meteor",
+     "sh": "sparkle",
+     "k": 1.12,
+     "dir": -1
+    }
    }
   },
   {
@@ -13189,7 +15576,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.29
+    "spin": 0.29,
+    "sg": {
+     "g": "wave",
+     "sh": "square",
+     "k": 0.88,
+     "dir": 1
+    }
    }
   },
   {
@@ -13197,12 +15590,12 @@ window.FM_DATA = {
    "name": "ホタルストーム",
    "type": "bug",
    "kind": "attack",
-   "power": 100,
+   "power": 120,
    "tier": 5,
    "target": "all",
    "missRisk": 0.8,
    "fx": "swarm",
-   "desc": "相手全体に威力100の攻撃。",
+   "desc": "相手全体に威力120の攻撃。",
    "fxs": {
     "car": "converge",
     "pre": "glow",
@@ -13226,7 +15619,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": -0.22
+    "spin": -0.22,
+    "sg": {
+     "g": "breath",
+     "sh": "square",
+     "k": 0.83,
+     "dir": 1
+    }
    }
   },
   {
@@ -13239,10 +15638,11 @@ window.FM_DATA = {
    "kind": "buff",
    "target": "allies",
    "stats": {
-    "atk": 1
+    "def": 1
    },
    "fx": "buff",
-   "desc": "味方全員のこうげきを1段階上げる。",
+   "desc": "味方全員のぼうぎょを1段階上げる。さらに自分のHPを10%回復する。",
+   "healPct": 0.1,
    "fxs": {
     "car": "up",
     "pre": "glow",
@@ -13266,7 +15666,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.23
+    "spin": -0.23,
+    "sg": {
+     "g": "fountain",
+     "sh": "sparkle",
+     "k": 0.91,
+     "dir": -1
+    }
    }
   },
   {
@@ -13279,10 +15685,11 @@ window.FM_DATA = {
    "kind": "buff",
    "target": "allies",
    "stats": {
-    "def": 1
+    "spd": 1
    },
    "fx": "buff",
-   "desc": "味方全員のぼうぎょを1段階上げる。",
+   "desc": "味方全員のすばやさを1段階上げる。さらに自分のHPを10%回復する。",
+   "healPct": 0.1,
    "fxs": {
     "car": "up",
     "pre": "none",
@@ -13305,7 +15712,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.28
+    "spin": -0.28,
+    "sg": {
+     "g": "halo",
+     "sh": "circle",
+     "k": 1.01,
+     "dir": 1
+    }
    }
   },
   {
@@ -13318,7 +15731,12 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.0,
    "fx": "kick",
-   "desc": "正面の相手に威力45の攻撃。",
+   "desc": "正面の相手に威力45の攻撃。20%でぼうぎょを下げる。",
+   "targetDebuff": {
+    "stat": "def",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "kick",
     "pre": "glow",
@@ -13341,7 +15759,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.38
+    "spin": -0.38,
+    "sg": {
+     "g": "storm",
+     "sh": "shard",
+     "k": 1.28,
+     "dir": 1
+    }
    }
   },
   {
@@ -13349,12 +15773,17 @@ window.FM_DATA = {
    "name": "がけショット",
    "type": "rock",
    "kind": "attack",
-   "power": 35,
+   "power": 15,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "rock",
-   "desc": "正面の相手に威力35の攻撃。",
+   "desc": "正面の相手に威力15の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "proj",
     "pre": "stretch",
@@ -13377,7 +15806,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.26
+    "spin": -0.26,
+    "sg": {
+     "g": "breath",
+     "sh": "star",
+     "k": 1.27,
+     "dir": -1
+    }
    }
   },
   {
@@ -13385,12 +15820,17 @@ window.FM_DATA = {
    "name": "かせきタックル",
    "type": "rock",
    "kind": "attack",
-   "power": 35,
+   "power": 15,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "hit",
-   "desc": "正面の相手に威力35の攻撃。",
+   "desc": "正面の相手に威力15の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "proj",
     "pre": "glow",
@@ -13413,7 +15853,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.37
+    "spin": 0.37,
+    "sg": {
+     "g": "bind",
+     "sh": "star",
+     "k": 1.11,
+     "dir": 1
+    }
    }
   },
   {
@@ -13421,7 +15867,7 @@ window.FM_DATA = {
    "name": "いんせきアロー",
    "type": "rock",
    "kind": "attack",
-   "power": 20,
+   "power": 25,
    "tier": 1,
    "target": "random",
    "missRisk": 0.0,
@@ -13430,7 +15876,8 @@ window.FM_DATA = {
     2,
     3
    ],
-   "desc": "ランダムな相手に威力20の攻撃。2〜3回連続で攻撃。",
+   "desc": "ランダムな相手に威力25の攻撃。クリティカルが出やすい。2〜3回連続で攻撃。",
+   "crit": true,
    "fxs": {
     "car": "spiral",
     "pre": "jump",
@@ -13453,7 +15900,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.08
+    "spin": 0.08,
+    "sg": {
+     "g": "rain",
+     "sh": "shard",
+     "k": 0.82,
+     "dir": -1
+    }
    }
   },
   {
@@ -13461,13 +15914,13 @@ window.FM_DATA = {
    "name": "いしだたみクラッシュ",
    "type": "rock",
    "kind": "attack",
-   "power": 60,
+   "power": 80,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "blast",
    "statusBoost": true,
-   "desc": "正面の相手に威力60の攻撃。相手が状態異常だと威力2倍。",
+   "desc": "正面の相手に威力80の攻撃。相手が状態異常だと威力2倍。",
    "fxs": {
     "car": "proj",
     "pre": "jump",
@@ -13490,7 +15943,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.16
+    "spin": -0.16,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "star",
+     "k": 1.14,
+     "dir": -1
+    }
    }
   },
   {
@@ -13498,13 +15957,13 @@ window.FM_DATA = {
    "name": "いしのドレイン",
    "type": "rock",
    "kind": "attack",
-   "power": 55,
+   "power": 40,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "drain",
    "drain": 0.5,
-   "desc": "正面の相手に威力55の攻撃。与えたダメージの50%回復。",
+   "desc": "正面の相手に威力40の攻撃。与えたダメージの50%回復。",
    "fxs": {
     "car": "drain",
     "pre": "charge",
@@ -13527,7 +15986,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.19
+    "spin": 0.19,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "sparkle",
+     "k": 1.06,
+     "dir": 1
+    }
    }
   },
   {
@@ -13535,13 +16000,18 @@ window.FM_DATA = {
    "name": "がんせきスラッシュ",
    "type": "rock",
    "kind": "attack",
-   "power": 50,
+   "power": 30,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "slash",
    "crit": true,
-   "desc": "正面の相手に威力50の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力30の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "slashes",
     "pre": "jump",
@@ -13564,7 +16034,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.29
+    "spin": 0.29,
+    "sg": {
+     "g": "crescents",
+     "sh": "square",
+     "k": 1.04,
+     "dir": -1
+    }
    }
   },
   {
@@ -13572,13 +16048,18 @@ window.FM_DATA = {
    "name": "いしのクロー",
    "type": "rock",
    "kind": "attack",
-   "power": 55,
+   "power": 60,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "claw",
    "crit": true,
-   "desc": "正面の相手に威力55の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力60の攻撃。クリティカルが出やすい。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "slashes",
     "pre": "spin",
@@ -13601,7 +16082,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.31
+    "spin": -0.31,
+    "sg": {
+     "g": "column",
+     "sh": "shard",
+     "k": 1.11,
+     "dir": -1
+    }
    }
   },
   {
@@ -13639,7 +16126,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.38
+    "spin": -0.38,
+    "sg": {
+     "g": "ram",
+     "sh": "star",
+     "k": 0.91,
+     "dir": 1
+    }
    }
   },
   {
@@ -13647,12 +16140,12 @@ window.FM_DATA = {
    "name": "おおいわボム",
    "type": "rock",
    "kind": "attack",
-   "power": 70,
+   "power": 75,
    "tier": 3,
    "target": "random",
    "missRisk": 0.3,
    "fx": "blast",
-   "desc": "ランダムな相手に威力70の攻撃。",
+   "desc": "ランダムな相手に威力75の攻撃。",
    "fxs": {
     "car": "none",
     "pre": "charge",
@@ -13676,7 +16169,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.07
+    "spin": -0.07,
+    "sg": {
+     "g": "swell",
+     "sh": "circle",
+     "k": 0.78,
+     "dir": -1
+    }
    }
   },
   {
@@ -13690,7 +16189,12 @@ window.FM_DATA = {
    "missRisk": 0.3,
    "fx": "rock",
    "fixedLevel": true,
-   "desc": "正面の相手に自分のレベルと同じダメージを与える攻撃。",
+   "desc": "正面の相手に自分のレベルと同じダメージを与える攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "proj",
     "pre": "none",
@@ -13714,7 +16218,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.38
+    "spin": 0.38,
+    "sg": {
+     "g": "meteor",
+     "sh": "sparkle",
+     "k": 0.81,
+     "dir": 1
+    }
    }
   },
   {
@@ -13722,12 +16232,17 @@ window.FM_DATA = {
    "name": "いしころファング",
    "type": "rock",
    "kind": "attack",
-   "power": 95,
+   "power": 115,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
    "fx": "bite",
-   "desc": "正面の相手に威力95の攻撃。",
+   "desc": "正面の相手に威力115の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "bite",
     "pre": "stretch",
@@ -13751,7 +16266,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.4
+    "spin": 0.4,
+    "sg": {
+     "g": "chain",
+     "sh": "rockchip",
+     "k": 1.2,
+     "dir": 1
+    }
    }
   },
   {
@@ -13759,12 +16280,13 @@ window.FM_DATA = {
    "name": "いしのウェーブ",
    "type": "rock",
    "kind": "attack",
-   "power": 70,
+   "power": 75,
    "tier": 4,
    "target": "all",
    "missRisk": 0.55,
    "fx": "rockfall",
-   "desc": "相手全体に威力70の攻撃。",
+   "desc": "相手全体に威力75の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "rain",
     "pre": "none",
@@ -13788,7 +16310,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.21
+    "spin": 0.21,
+    "sg": {
+     "g": "rings",
+     "sh": "rockchip",
+     "k": 1.18,
+     "dir": 1
+    }
    }
   },
   {
@@ -13796,13 +16324,13 @@ window.FM_DATA = {
    "name": "いしのインパクト",
    "type": "rock",
    "kind": "attack",
-   "power": 150,
+   "power": 155,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
    "fx": "blast",
    "recoil": 0.33,
-   "desc": "正面の相手に威力150の攻撃。与えたダメージの33%を受ける。",
+   "desc": "正面の相手に威力155の攻撃。与えたダメージの33%を受ける。",
    "fxs": {
     "car": "pillar",
     "pre": "glow",
@@ -13826,7 +16354,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": -0.34
+    "spin": -0.34,
+    "sg": {
+     "g": "cracks",
+     "sh": "circle",
+     "k": 1.08,
+     "dir": -1
+    }
    }
   },
   {
@@ -13834,7 +16368,7 @@ window.FM_DATA = {
    "name": "いしのブレイク",
    "type": "rock",
    "kind": "attack",
-   "power": 120,
+   "power": 115,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
@@ -13842,7 +16376,7 @@ window.FM_DATA = {
    "selfStats": {
     "def": -1
    },
-   "desc": "正面の相手に威力120の攻撃。使うと自分のぼうぎょが1段階下がる。",
+   "desc": "正面の相手に威力115の攻撃。使うと自分のぼうぎょが1段階下がる。",
    "fxs": {
     "car": "pillar",
     "pre": "shake",
@@ -13866,7 +16400,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.22
+    "spin": 0.22,
+    "sg": {
+     "g": "stormL",
+     "sh": "star",
+     "k": 1.15,
+     "dir": -1
+    }
    }
   },
   {
@@ -13877,12 +16417,12 @@ window.FM_DATA = {
    "tier": 2,
    "missRisk": 0.1,
    "kind": "debuff",
-   "target": "all",
+   "target": "front",
    "stats": {
     "def": -1
    },
    "fx": "debuff",
-   "desc": "相手全員のぼうぎょを1段階下げる。",
+   "desc": "正面の相手のぼうぎょを1段階下げる。",
    "fxs": {
     "car": "down",
     "pre": "spin",
@@ -13905,7 +16445,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": 0.2
+    "spin": 0.2,
+    "sg": {
+     "g": "halo",
+     "sh": "circle",
+     "k": 0.87,
+     "dir": 1
+    }
    }
   },
   {
@@ -13918,11 +16464,11 @@ window.FM_DATA = {
    "kind": "buff",
    "target": "self",
    "stats": {
-    "atk": 1,
-    "spd": 1
+    "atk": 1
    },
    "fx": "buff",
-   "desc": "自分のこうげきを1段階・すばやさを1段階上げる。",
+   "desc": "自分のこうげきを1段階上げる。さらに自分のHPを10%回復する。",
+   "healPct": 0.1,
    "fxs": {
     "car": "up",
     "pre": "glow",
@@ -13946,7 +16492,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.14
+    "spin": -0.14,
+    "sg": {
+     "g": "bind",
+     "sh": "square",
+     "k": 1.16,
+     "dir": 1
+    }
    }
   },
   {
@@ -13954,13 +16506,13 @@ window.FM_DATA = {
    "name": "まぼろしダイス",
    "type": "ghost",
    "kind": "attack",
-   "power": 20,
+   "power": 25,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "diceScale": 4,
    "fx": "dice",
-   "desc": "正面の相手に威力20＋出目×4の攻撃。",
+   "desc": "正面の相手に威力25＋出目×4の攻撃。",
    "fxs": {
     "car": "dice",
     "pre": "glow",
@@ -13983,7 +16535,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.35
+    "spin": 0.35,
+    "sg": {
+     "g": "rush",
+     "sh": "crescent",
+     "k": 1.27,
+     "dir": 1
+    }
    }
   },
   {
@@ -13991,12 +16549,17 @@ window.FM_DATA = {
    "name": "まぼろしタックル",
    "type": "ghost",
    "kind": "attack",
-   "power": 40,
+   "power": 35,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "hit",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力35の攻撃。20%でぼうぎょを下げる。",
+   "targetDebuff": {
+    "stat": "def",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "none",
     "pre": "none",
@@ -14019,7 +16582,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.28
+    "spin": -0.28,
+    "sg": {
+     "g": "rings",
+     "sh": "wisp",
+     "k": 1.15,
+     "dir": 1
+    }
    }
   },
   {
@@ -14027,12 +16596,17 @@ window.FM_DATA = {
    "name": "ひとだまキック",
    "type": "ghost",
    "kind": "attack",
-   "power": 45,
+   "power": 50,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "kick",
-   "desc": "正面の相手に威力45の攻撃。",
+   "desc": "正面の相手に威力50の攻撃。20%でぼうぎょを下げる。",
+   "targetDebuff": {
+    "stat": "def",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "kick",
     "pre": "none",
@@ -14055,7 +16629,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.29
+    "spin": 0.29,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "square",
+     "k": 0.89,
+     "dir": 1
+    }
    }
   },
   {
@@ -14068,7 +16648,8 @@ window.FM_DATA = {
    "target": "all",
    "missRisk": 0.0,
    "fx": "shadow",
-   "desc": "相手全体に威力25の攻撃。",
+   "desc": "相手全体に威力25の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "orbit",
     "pre": "jump",
@@ -14091,7 +16672,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.22
+    "spin": 0.22,
+    "sg": {
+     "g": "bind",
+     "sh": "circle",
+     "k": 1.28,
+     "dir": 1
+    }
    }
   },
   {
@@ -14107,7 +16694,7 @@ window.FM_DATA = {
    "crit": true,
    "status": "burn",
    "chance": 0.1,
-   "desc": "正面の相手に威力55の攻撃。10%でやけどにする。急所に当たりやすい。",
+   "desc": "正面の相手に威力55の攻撃。10%でねっしょうにする。クリティカルが出やすい。",
    "fxs": {
     "car": "slashes",
     "pre": "spin",
@@ -14130,7 +16717,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.04
+    "spin": 0.04,
+    "sg": {
+     "g": "spikes",
+     "sh": "sparkle",
+     "k": 0.83,
+     "dir": 1
+    }
    }
   },
   {
@@ -14146,7 +16739,7 @@ window.FM_DATA = {
    "drain": 0.5,
    "status": "burn",
    "chance": 0.1,
-   "desc": "正面の相手に威力55の攻撃。10%でやけどにする。与えたダメージの50%回復。",
+   "desc": "正面の相手に威力55の攻撃。10%でねっしょうにする。与えたダメージの50%回復。",
    "fxs": {
     "car": "drain",
     "pre": "glow",
@@ -14169,7 +16762,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.19
+    "spin": -0.19,
+    "sg": {
+     "g": "ram",
+     "sh": "wisp",
+     "k": 1.19,
+     "dir": -1
+    }
    }
   },
   {
@@ -14177,7 +16776,7 @@ window.FM_DATA = {
    "name": "よみアロー",
    "type": "ghost",
    "kind": "attack",
-   "power": 25,
+   "power": 45,
    "tier": 2,
    "target": "random",
    "missRisk": 0.1,
@@ -14186,7 +16785,7 @@ window.FM_DATA = {
     2,
     3
    ],
-   "desc": "ランダムな相手に威力25の攻撃。2〜3回連続で攻撃。",
+   "desc": "ランダムな相手に威力45の攻撃。2〜3回連続で攻撃。",
    "fxs": {
     "car": "orbit",
     "pre": "none",
@@ -14209,7 +16808,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.22
+    "spin": -0.22,
+    "sg": {
+     "g": "column",
+     "sh": "sparkle",
+     "k": 1.27,
+     "dir": 1
+    }
    }
   },
   {
@@ -14224,7 +16829,7 @@ window.FM_DATA = {
    "fx": "shadow",
    "status": "burn",
    "chance": 0.15,
-   "desc": "相手全体に威力40の攻撃。15%でやけどにする。",
+   "desc": "相手全体に威力40の攻撃。15%でねっしょうにする。",
    "fxs": {
     "car": "orbit",
     "pre": "none",
@@ -14247,7 +16852,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.04
+    "spin": 0.04,
+    "sg": {
+     "g": "stormL",
+     "sh": "crescent",
+     "k": 1.16,
+     "dir": 1
+    }
    }
   },
   {
@@ -14255,7 +16866,7 @@ window.FM_DATA = {
    "name": "ひとだまラッシュ",
    "type": "ghost",
    "kind": "attack",
-   "power": 30,
+   "power": 50,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
@@ -14264,7 +16875,7 @@ window.FM_DATA = {
     2,
     4
    ],
-   "desc": "正面の相手に威力30の攻撃。2〜4回連続で攻撃。",
+   "desc": "正面の相手に威力50の攻撃。2〜4回連続で攻撃。",
    "fxs": {
     "car": "beam",
     "pre": "none",
@@ -14287,7 +16898,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.05
+    "spin": 0.05,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "star",
+     "k": 1.04,
+     "dir": 1
+    }
    }
   },
   {
@@ -14295,12 +16912,17 @@ window.FM_DATA = {
    "name": "たましいショット",
    "type": "ghost",
    "kind": "attack",
-   "power": 80,
+   "power": 85,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
    "fx": "shadow",
-   "desc": "正面の相手に威力80の攻撃。",
+   "desc": "正面の相手に威力85の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "converge",
     "pre": "glow",
@@ -14324,7 +16946,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.15
+    "spin": -0.15,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "square",
+     "k": 1.25,
+     "dir": -1
+    }
    }
   },
   {
@@ -14340,7 +16968,7 @@ window.FM_DATA = {
    "statusBoost": true,
    "status": "burn",
    "chance": 0.2,
-   "desc": "正面の相手に威力80の攻撃。20%でやけどにする。相手が状態異常だと威力2倍。",
+   "desc": "正面の相手に威力80の攻撃。20%でねっしょうにする。相手が状態異常だと威力2倍。",
    "fxs": {
     "car": "pillar",
     "pre": "charge",
@@ -14364,7 +16992,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.05
+    "spin": -0.05,
+    "sg": {
+     "g": "crescents",
+     "sh": "sparkle",
+     "k": 1.26,
+     "dir": -1
+    }
    }
   },
   {
@@ -14379,7 +17013,7 @@ window.FM_DATA = {
    "fx": "punch",
    "status": "burn",
    "chance": 0.1,
-   "desc": "正面の相手に威力85の攻撃。10%でやけどにする。",
+   "desc": "正面の相手に威力85の攻撃。10%でねっしょうにする。",
    "fxs": {
     "car": "fist",
     "pre": "stretch",
@@ -14403,7 +17037,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.07
+    "spin": -0.07,
+    "sg": {
+     "g": "rain",
+     "sh": "sparkle",
+     "k": 0.89,
+     "dir": -1
+    }
    }
   },
   {
@@ -14419,7 +17059,7 @@ window.FM_DATA = {
    "crit": true,
    "status": "burn",
    "chance": 0.1,
-   "desc": "正面の相手に威力90の攻撃。10%でやけどにする。急所に当たりやすい。",
+   "desc": "正面の相手に威力90の攻撃。10%でねっしょうにする。クリティカルが出やすい。",
    "fxs": {
     "car": "slashes",
     "pre": "shake",
@@ -14443,7 +17083,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.26
+    "spin": 0.26,
+    "sg": {
+     "g": "storm",
+     "sh": "crescent",
+     "k": 1.06,
+     "dir": -1
+    }
    }
   },
   {
@@ -14461,7 +17107,7 @@ window.FM_DATA = {
    },
    "status": "burn",
    "chance": 0.1,
-   "desc": "正面の相手に威力135の攻撃。10%でやけどにする。使うと自分のぼうぎょが1段階下がる。",
+   "desc": "正面の相手に威力135の攻撃。10%でねっしょうにする。使うと自分のぼうぎょが1段階下がる。",
    "fxs": {
     "car": "pillar",
     "pre": "stretch",
@@ -14485,7 +17131,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": -0.2
+    "spin": -0.2,
+    "sg": {
+     "g": "bolts",
+     "sh": "square",
+     "k": 0.94,
+     "dir": 1
+    }
    }
   },
   {
@@ -14500,7 +17152,7 @@ window.FM_DATA = {
    "fx": "beam",
    "status": "burn",
    "chance": 0.15,
-   "desc": "正面の相手に威力105の攻撃。15%でやけどにする。",
+   "desc": "正面の相手に威力105の攻撃。15%でねっしょうにする。",
    "fxs": {
     "car": "beam",
     "pre": "charge",
@@ -14524,7 +17176,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": -0.11
+    "spin": -0.11,
+    "sg": {
+     "g": "wave",
+     "sh": "star",
+     "k": 1.14,
+     "dir": -1
+    }
    }
   },
   {
@@ -14537,7 +17195,10 @@ window.FM_DATA = {
    "kind": "cleanse",
    "target": "allies",
    "fx": "cleanse",
-   "desc": "味方全員の状態異常と能力ダウンを治す。",
+   "desc": "味方全員の状態異常と能力ダウンを治す。さらに自分のぼうぎょを1段階上げる。",
+   "selfStats": {
+    "def": 1
+   },
    "fxs": {
     "car": "up",
     "pre": "spin",
@@ -14560,7 +17221,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.29
+    "spin": 0.29,
+    "sg": {
+     "g": "halo",
+     "sh": "square",
+     "k": 1.11,
+     "dir": -1
+    }
    }
   },
   {
@@ -14572,9 +17239,9 @@ window.FM_DATA = {
    "missRisk": 0.1,
    "kind": "heal",
    "target": "lowestAlly",
-   "pct": 0.45,
+   "pct": 0.55,
    "fx": "heal",
-   "desc": "いちばんHPが少ない味方のHPを45%回復する。",
+   "desc": "いちばんHPが少ない味方のHPを55%回復する。",
    "fxs": {
     "car": "up",
     "pre": "spin",
@@ -14597,7 +17264,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.18
+    "spin": -0.18,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "wisp",
+     "k": 1.0,
+     "dir": 1
+    }
    }
   },
   {
@@ -14605,7 +17278,7 @@ window.FM_DATA = {
    "name": "こりゅうラッシュ",
    "type": "dragon",
    "kind": "attack",
-   "power": 15,
+   "power": 10,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
@@ -14614,7 +17287,8 @@ window.FM_DATA = {
     2,
     4
    ],
-   "desc": "正面の相手に威力15の攻撃。2〜4回連続で攻撃。",
+   "desc": "正面の相手に威力10の攻撃。クリティカルが出やすい。2〜4回連続で攻撃。",
+   "crit": true,
    "fxs": {
     "car": "volley",
     "pre": "glow",
@@ -14637,7 +17311,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.05
+    "spin": 0.05,
+    "sg": {
+     "g": "storm",
+     "sh": "flame",
+     "k": 1.07,
+     "dir": -1
+    }
    }
   },
   {
@@ -14645,12 +17325,13 @@ window.FM_DATA = {
    "name": "りゅうこつスピン",
    "type": "dragon",
    "kind": "attack",
-   "power": 25,
+   "power": 30,
    "tier": 1,
    "target": "all",
    "missRisk": 0.0,
    "fx": "dragon",
-   "desc": "相手全体に威力25の攻撃。",
+   "desc": "相手全体に威力30の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "beam",
     "pre": "charge",
@@ -14673,7 +17354,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.06
+    "spin": -0.06,
+    "sg": {
+     "g": "meteor",
+     "sh": "scale",
+     "k": 0.98,
+     "dir": -1
+    }
    }
   },
   {
@@ -14681,12 +17368,17 @@ window.FM_DATA = {
    "name": "りゅうせいパンチ",
    "type": "dragon",
    "kind": "attack",
-   "power": 45,
+   "power": 55,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "punch",
-   "desc": "正面の相手に威力45の攻撃。",
+   "desc": "正面の相手に威力55の攻撃。20%でぼうぎょを下げる。",
+   "targetDebuff": {
+    "stat": "def",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "fist",
     "pre": "none",
@@ -14709,7 +17401,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.33
+    "spin": 0.33,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "crystal",
+     "k": 0.79,
+     "dir": -1
+    }
    }
   },
   {
@@ -14717,7 +17415,7 @@ window.FM_DATA = {
    "name": "りゅうおうアロー",
    "type": "dragon",
    "kind": "attack",
-   "power": 20,
+   "power": 30,
    "tier": 1,
    "target": "random",
    "missRisk": 0.0,
@@ -14726,7 +17424,8 @@ window.FM_DATA = {
     2,
     3
    ],
-   "desc": "ランダムな相手に威力20の攻撃。2〜3回連続で攻撃。",
+   "desc": "ランダムな相手に威力30の攻撃。クリティカルが出やすい。2〜3回連続で攻撃。",
+   "crit": true,
    "fxs": {
     "car": "spiral",
     "pre": "none",
@@ -14749,7 +17448,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.36
+    "spin": 0.36,
+    "sg": {
+     "g": "bolts",
+     "sh": "crystal",
+     "k": 0.95,
+     "dir": 1
+    }
    }
   },
   {
@@ -14757,13 +17462,18 @@ window.FM_DATA = {
    "name": "りゅうこつクロー",
    "type": "dragon",
    "kind": "attack",
-   "power": 60,
+   "power": 65,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "claw",
    "crit": true,
-   "desc": "正面の相手に威力60の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力65の攻撃。クリティカルが出やすい。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "slashes",
     "pre": "charge",
@@ -14786,7 +17496,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.02
+    "spin": 0.02,
+    "sg": {
+     "g": "cross",
+     "sh": "square",
+     "k": 1.0,
+     "dir": -1
+    }
    }
   },
   {
@@ -14800,7 +17516,12 @@ window.FM_DATA = {
    "missRisk": 0.1,
    "fx": "slash",
    "crit": true,
-   "desc": "正面の相手に威力50の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力50の攻撃。クリティカルが出やすい。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "slashes",
     "pre": "glow",
@@ -14823,7 +17544,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.22
+    "spin": -0.22,
+    "sg": {
+     "g": "eyes",
+     "sh": "scale",
+     "k": 0.97,
+     "dir": -1
+    }
    }
   },
   {
@@ -14836,7 +17563,8 @@ window.FM_DATA = {
    "target": "lowest",
    "missRisk": 0.1,
    "fx": "dragon",
-   "desc": "一番HPが少ない相手に威力60の攻撃。",
+   "desc": "一番HPが少ない相手に威力60の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "beam",
     "pre": "charge",
@@ -14859,7 +17587,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.13
+    "spin": -0.13,
+    "sg": {
+     "g": "ram",
+     "sh": "circle",
+     "k": 0.96,
+     "dir": 1
+    }
    }
   },
   {
@@ -14867,12 +17601,12 @@ window.FM_DATA = {
    "name": "ひりゅうボム",
    "type": "dragon",
    "kind": "attack",
-   "power": 60,
+   "power": 55,
    "tier": 2,
    "target": "random",
    "missRisk": 0.1,
    "fx": "blast",
-   "desc": "ランダムな相手に威力60の攻撃。",
+   "desc": "ランダムな相手に威力55の攻撃。",
    "fxs": {
     "car": "none",
     "pre": "none",
@@ -14895,7 +17629,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.32
+    "spin": 0.32,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "square",
+     "k": 1.11,
+     "dir": 1
+    }
    }
   },
   {
@@ -14908,7 +17648,12 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.3,
    "fx": "hit",
-   "desc": "正面の相手に威力70の攻撃。",
+   "desc": "正面の相手に威力70の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "proj",
     "pre": "shake",
@@ -14932,7 +17677,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.16
+    "spin": -0.16,
+    "sg": {
+     "g": "breath",
+     "sh": "star",
+     "k": 1.17,
+     "dir": 1
+    }
    }
   },
   {
@@ -14940,12 +17691,17 @@ window.FM_DATA = {
    "name": "りゅうのビーム",
    "type": "dragon",
    "kind": "attack",
-   "power": 65,
+   "power": 75,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
    "fx": "beam",
-   "desc": "正面の相手に威力65の攻撃。",
+   "desc": "正面の相手に威力75の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "beam",
     "pre": "none",
@@ -14969,7 +17725,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.3
+    "spin": -0.3,
+    "sg": {
+     "g": "spikes",
+     "sh": "star",
+     "k": 1.16,
+     "dir": 1
+    }
    }
   },
   {
@@ -14977,13 +17739,13 @@ window.FM_DATA = {
    "name": "りゅうこつドレイン",
    "type": "dragon",
    "kind": "attack",
-   "power": 60,
+   "power": 80,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
    "fx": "drain",
    "drain": 0.5,
-   "desc": "正面の相手に威力60の攻撃。与えたダメージの50%回復。",
+   "desc": "正面の相手に威力80の攻撃。与えたダメージの50%回復。",
    "fxs": {
     "car": "drain",
     "pre": "shake",
@@ -15007,7 +17769,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.37
+    "spin": 0.37,
+    "sg": {
+     "g": "bind",
+     "sh": "circle",
+     "k": 1.04,
+     "dir": 1
+    }
    }
   },
   {
@@ -15015,12 +17783,17 @@ window.FM_DATA = {
    "name": "ひりゅうファング",
    "type": "dragon",
    "kind": "attack",
-   "power": 95,
+   "power": 100,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
    "fx": "bite",
-   "desc": "正面の相手に威力95の攻撃。",
+   "desc": "正面の相手に威力100の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "bite",
     "pre": "shake",
@@ -15044,7 +17817,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.09
+    "spin": -0.09,
+    "sg": {
+     "g": "nova",
+     "sh": "square",
+     "k": 0.99,
+     "dir": -1
+    }
    }
   },
   {
@@ -15052,13 +17831,13 @@ window.FM_DATA = {
    "name": "りゅうじんダイス",
    "type": "dragon",
    "kind": "attack",
-   "power": 50,
+   "power": 45,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
    "diceScale": 11,
    "fx": "dice",
-   "desc": "正面の相手に威力50＋出目×11の攻撃。",
+   "desc": "正面の相手に威力45＋出目×11の攻撃。",
    "fxs": {
     "car": "dice",
     "pre": "none",
@@ -15082,7 +17861,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.24
+    "spin": 0.24,
+    "sg": {
+     "g": "crescents",
+     "sh": "square",
+     "k": 0.8,
+     "dir": 1
+    }
    }
   },
   {
@@ -15122,7 +17907,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.2
+    "spin": 0.2,
+    "sg": {
+     "g": "wave",
+     "sh": "flame",
+     "k": 0.98,
+     "dir": -1
+    }
    }
   },
   {
@@ -15160,7 +17951,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.11
+    "spin": 0.11,
+    "sg": {
+     "g": "swell",
+     "sh": "circle",
+     "k": 0.92,
+     "dir": 1
+    }
    }
   },
   {
@@ -15173,10 +17970,12 @@ window.FM_DATA = {
    "kind": "buff",
    "target": "allies",
    "stats": {
+    "atk": 1,
     "def": 1
    },
    "fx": "buff",
-   "desc": "味方全員のぼうぎょを1段階上げる。",
+   "desc": "味方全員のこうげきを1段階・ぼうぎょを1段階上げる。さらに自分のHPを10%回復する。",
+   "healPct": 0.1,
    "fxs": {
     "car": "up",
     "pre": "none",
@@ -15199,7 +17998,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.26
+    "spin": -0.26,
+    "sg": {
+     "g": "halo",
+     "sh": "crystal",
+     "k": 1.14,
+     "dir": -1
+    }
    }
   },
   {
@@ -15211,9 +18016,9 @@ window.FM_DATA = {
    "missRisk": 0.1,
    "kind": "heal",
    "target": "lowestAlly",
-   "pct": 0.45,
+   "pct": 0.35,
    "fx": "heal",
-   "desc": "いちばんHPが少ない味方のHPを45%回復する。",
+   "desc": "いちばんHPが少ない味方のHPを35%回復する。",
    "fxs": {
     "car": "up",
     "pre": "none",
@@ -15236,7 +18041,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.27
+    "spin": 0.27,
+    "sg": {
+     "g": "fountain",
+     "sh": "star",
+     "k": 1.06,
+     "dir": -1
+    }
    }
   },
   {
@@ -15244,12 +18055,17 @@ window.FM_DATA = {
    "name": "しっこくパンチ",
    "type": "dark",
    "kind": "attack",
-   "power": 45,
+   "power": 60,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "punch",
-   "desc": "正面の相手に威力45の攻撃。",
+   "desc": "正面の相手に威力60の攻撃。20%でぼうぎょを下げる。",
+   "targetDebuff": {
+    "stat": "def",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "fist",
     "pre": "jump",
@@ -15272,7 +18088,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.2
+    "spin": 0.2,
+    "sg": {
+     "g": "bolts",
+     "sh": "star",
+     "k": 1.28,
+     "dir": 1
+    }
    }
   },
   {
@@ -15280,12 +18102,13 @@ window.FM_DATA = {
    "name": "しっこくスピン",
    "type": "dark",
    "kind": "attack",
-   "power": 30,
+   "power": 20,
    "tier": 1,
    "target": "all",
    "missRisk": 0.0,
    "fx": "dark",
-   "desc": "相手全体に威力30の攻撃。",
+   "desc": "相手全体に威力20の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "slashes",
     "pre": "none",
@@ -15308,7 +18131,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.32
+    "spin": 0.32,
+    "sg": {
+     "g": "chain",
+     "sh": "shard",
+     "k": 0.77,
+     "dir": 1
+    }
    }
   },
   {
@@ -15316,7 +18145,7 @@ window.FM_DATA = {
    "name": "しっこくラッシュ",
    "type": "dark",
    "kind": "attack",
-   "power": 15,
+   "power": 35,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
@@ -15325,7 +18154,8 @@ window.FM_DATA = {
     2,
     4
    ],
-   "desc": "正面の相手に威力15の攻撃。2〜4回連続で攻撃。",
+   "desc": "正面の相手に威力35の攻撃。クリティカルが出やすい。2〜4回連続で攻撃。",
+   "crit": true,
    "fxs": {
     "car": "beam",
     "pre": "glow",
@@ -15348,7 +18178,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.32
+    "spin": 0.32,
+    "sg": {
+     "g": "breath",
+     "sh": "crescent",
+     "k": 0.8,
+     "dir": 1
+    }
    }
   },
   {
@@ -15356,12 +18192,17 @@ window.FM_DATA = {
    "name": "あんこくタックル",
    "type": "dark",
    "kind": "attack",
-   "power": 40,
+   "power": 30,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "hit",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力30の攻撃。20%でぼうぎょを下げる。",
+   "targetDebuff": {
+    "stat": "def",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "pillar",
     "pre": "glow",
@@ -15384,7 +18225,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.22
+    "spin": -0.22,
+    "sg": {
+     "g": "crescents",
+     "sh": "sparkle",
+     "k": 0.99,
+     "dir": 1
+    }
    }
   },
   {
@@ -15392,12 +18239,13 @@ window.FM_DATA = {
    "name": "わるのウェーブ",
    "type": "dark",
    "kind": "attack",
-   "power": 50,
+   "power": 55,
    "tier": 2,
    "target": "all",
    "missRisk": 0.1,
    "fx": "dark",
-   "desc": "相手全体に威力50の攻撃。",
+   "desc": "相手全体に威力55の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "slashes",
     "pre": "glow",
@@ -15420,7 +18268,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.4
+    "spin": 0.4,
+    "sg": {
+     "g": "rain",
+     "sh": "square",
+     "k": 1.1,
+     "dir": -1
+    }
    }
   },
   {
@@ -15428,13 +18282,18 @@ window.FM_DATA = {
    "name": "くらがりスラッシュ",
    "type": "dark",
    "kind": "attack",
-   "power": 60,
+   "power": 70,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "slash",
    "crit": true,
-   "desc": "正面の相手に威力60の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力70の攻撃。クリティカルが出やすい。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "slashes",
     "pre": "stretch",
@@ -15457,7 +18316,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.2
+    "spin": 0.2,
+    "sg": {
+     "g": "storm",
+     "sh": "circle",
+     "k": 1.03,
+     "dir": -1
+    }
    }
   },
   {
@@ -15465,12 +18330,17 @@ window.FM_DATA = {
    "name": "ずるがしショット",
    "type": "dark",
    "kind": "attack",
-   "power": 50,
+   "power": 65,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "dark",
-   "desc": "正面の相手に威力50の攻撃。",
+   "desc": "正面の相手に威力65の攻撃。20%でぼうぎょを下げる。",
+   "targetDebuff": {
+    "stat": "def",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "slashes",
     "pre": "spin",
@@ -15493,7 +18363,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.05
+    "spin": -0.05,
+    "sg": {
+     "g": "ram",
+     "sh": "crescent",
+     "k": 1.29,
+     "dir": 1
+    }
    }
   },
   {
@@ -15501,13 +18377,13 @@ window.FM_DATA = {
    "name": "ずるがしクラッシュ",
    "type": "dark",
    "kind": "attack",
-   "power": 55,
+   "power": 40,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "blast",
    "statusBoost": true,
-   "desc": "正面の相手に威力55の攻撃。相手が状態異常だと威力2倍。",
+   "desc": "正面の相手に威力40の攻撃。相手が状態異常だと威力2倍。",
    "fxs": {
     "car": "proj",
     "pre": "none",
@@ -15530,7 +18406,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.34
+    "spin": 0.34,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "line",
+     "k": 1.29,
+     "dir": -1
+    }
    }
   },
   {
@@ -15538,13 +18420,18 @@ window.FM_DATA = {
    "name": "まがつクロー",
    "type": "dark",
    "kind": "attack",
-   "power": 70,
+   "power": 75,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
    "fx": "claw",
    "crit": true,
-   "desc": "正面の相手に威力70の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力75の攻撃。クリティカルが出やすい。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "slashes",
     "pre": "charge",
@@ -15568,7 +18455,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 0,
-    "spin": -0.2
+    "spin": -0.2,
+    "sg": {
+     "g": "rings",
+     "sh": "shard",
+     "k": 0.81,
+     "dir": 1
+    }
    }
   },
   {
@@ -15606,7 +18499,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.07
+    "spin": -0.07,
+    "sg": {
+     "g": "eyes",
+     "sh": "crescent",
+     "k": 0.76,
+     "dir": 1
+    }
    }
   },
   {
@@ -15614,12 +18513,12 @@ window.FM_DATA = {
    "name": "よやみスナイプ",
    "type": "dark",
    "kind": "attack",
-   "power": 75,
+   "power": 85,
    "tier": 3,
    "target": "lowest",
    "missRisk": 0.3,
    "fx": "dark",
-   "desc": "一番HPが少ない相手に威力75の攻撃。",
+   "desc": "一番HPが少ない相手に威力85の攻撃。",
    "fxs": {
     "car": "slashes",
     "pre": "glow",
@@ -15643,7 +18542,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.19
+    "spin": 0.19,
+    "sg": {
+     "g": "wave",
+     "sh": "crescent",
+     "k": 1.16,
+     "dir": 1
+    }
    }
   },
   {
@@ -15681,7 +18586,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.13
+    "spin": 0.13,
+    "sg": {
+     "g": "meteor",
+     "sh": "sparkle",
+     "k": 0.82,
+     "dir": 1
+    }
    }
   },
   {
@@ -15689,12 +18600,12 @@ window.FM_DATA = {
    "name": "ならくボム",
    "type": "dark",
    "kind": "attack",
-   "power": 95,
+   "power": 100,
    "tier": 4,
    "target": "random",
    "missRisk": 0.55,
    "fx": "blast",
-   "desc": "ランダムな相手に威力95の攻撃。",
+   "desc": "ランダムな相手に威力100の攻撃。",
    "fxs": {
     "car": "proj",
     "pre": "spin",
@@ -15718,7 +18629,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": 0.12
+    "spin": 0.12,
+    "sg": {
+     "g": "stormL",
+     "sh": "crescent",
+     "k": 0.9,
+     "dir": 1
+    }
    }
   },
   {
@@ -15726,12 +18643,12 @@ window.FM_DATA = {
    "name": "やみビーム",
    "type": "dark",
    "kind": "attack",
-   "power": 125,
+   "power": 145,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
    "fx": "beam",
-   "desc": "正面の相手に威力125の攻撃。",
+   "desc": "正面の相手に威力145の攻撃。",
    "fxs": {
     "car": "spiral",
     "pre": "shake",
@@ -15755,7 +18672,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": 0.34
+    "spin": 0.34,
+    "sg": {
+     "g": "cracks",
+     "sh": "crescent",
+     "k": 1.24,
+     "dir": -1
+    }
    }
   },
   {
@@ -15768,7 +18691,8 @@ window.FM_DATA = {
    "target": "all",
    "missRisk": 0.8,
    "fx": "dark",
-   "desc": "相手全体に威力100の攻撃。",
+   "desc": "相手全体に威力100の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "slashes",
     "pre": "shake",
@@ -15792,7 +18716,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": -0.08
+    "spin": -0.08,
+    "sg": {
+     "g": "cross",
+     "sh": "sparkle",
+     "k": 1.06,
+     "dir": 1
+    }
    }
   },
   {
@@ -15805,10 +18735,12 @@ window.FM_DATA = {
    "kind": "buff",
    "target": "allies",
    "stats": {
-    "atk": 1
+    "atk": 1,
+    "spd": 1
    },
    "fx": "buff",
-   "desc": "味方全員のこうげきを1段階上げる。",
+   "desc": "味方全員のこうげきを1段階・すばやさを1段階上げる。さらに自分のHPを10%回復する。",
+   "healPct": 0.1,
    "fxs": {
     "car": "up",
     "pre": "glow",
@@ -15832,7 +18764,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.11
+    "spin": -0.11,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "square",
+     "k": 0.77,
+     "dir": 1
+    }
    }
   },
   {
@@ -15845,10 +18783,12 @@ window.FM_DATA = {
    "kind": "buff",
    "target": "allies",
    "stats": {
-    "def": 1
+    "def": 1,
+    "spd": 1
    },
    "fx": "buff",
-   "desc": "味方全員のぼうぎょを1段階上げる。",
+   "desc": "味方全員のぼうぎょを1段階・すばやさを1段階上げる。さらに自分のHPを10%回復する。",
+   "healPct": 0.1,
    "fxs": {
     "car": "up",
     "pre": "spin",
@@ -15871,7 +18811,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.16
+    "spin": -0.16,
+    "sg": {
+     "g": "fountain",
+     "sh": "star",
+     "k": 1.28,
+     "dir": 1
+    }
    }
   },
   {
@@ -15888,7 +18834,12 @@ window.FM_DATA = {
     2,
     4
    ],
-   "desc": "正面の相手に威力15の攻撃。2〜4回連続で攻撃。",
+   "desc": "正面の相手に威力15の攻撃。20%ですばやさを下げる。2〜4回連続で攻撃。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "beam",
     "pre": "stretch",
@@ -15911,7 +18862,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.35
+    "spin": 0.35,
+    "sg": {
+     "g": "meteor",
+     "sh": "square",
+     "k": 1.16,
+     "dir": -1
+    }
    }
   },
   {
@@ -15919,12 +18876,17 @@ window.FM_DATA = {
    "name": "てっこうパンチ",
    "type": "steel",
    "kind": "attack",
-   "power": 40,
+   "power": 25,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "punch",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力25の攻撃。20%でぼうぎょを下げる。",
+   "targetDebuff": {
+    "stat": "def",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "fist",
     "pre": "glow",
@@ -15947,7 +18909,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.25
+    "spin": -0.25,
+    "sg": {
+     "g": "crescents",
+     "sh": "circle",
+     "k": 1.15,
+     "dir": -1
+    }
    }
   },
   {
@@ -15955,7 +18923,7 @@ window.FM_DATA = {
    "name": "てつのアロー",
    "type": "steel",
    "kind": "attack",
-   "power": 20,
+   "power": 35,
    "tier": 1,
    "target": "random",
    "missRisk": 0.0,
@@ -15964,7 +18932,8 @@ window.FM_DATA = {
     2,
     3
    ],
-   "desc": "ランダムな相手に威力20の攻撃。2〜3回連続で攻撃。",
+   "desc": "ランダムな相手に威力35の攻撃。クリティカルが出やすい。2〜3回連続で攻撃。",
+   "crit": true,
    "fxs": {
     "car": "volley",
     "pre": "spin",
@@ -15987,7 +18956,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.21
+    "spin": 0.21,
+    "sg": {
+     "g": "cross",
+     "sh": "star",
+     "k": 0.95,
+     "dir": -1
+    }
    }
   },
   {
@@ -15995,12 +18970,17 @@ window.FM_DATA = {
    "name": "ぎんのキック",
    "type": "steel",
    "kind": "attack",
-   "power": 40,
+   "power": 20,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "kick",
-   "desc": "正面の相手に威力40の攻撃。",
+   "desc": "正面の相手に威力20の攻撃。20%でぼうぎょを下げる。",
+   "targetDebuff": {
+    "stat": "def",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "kick",
     "pre": "jump",
@@ -16023,7 +19003,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.2
+    "spin": 0.2,
+    "sg": {
+     "g": "bolts",
+     "sh": "square",
+     "k": 1.22,
+     "dir": -1
+    }
    }
   },
   {
@@ -16036,7 +19022,12 @@ window.FM_DATA = {
    "target": "all",
    "missRisk": 0.1,
    "fx": "metal",
-   "desc": "相手全体に威力40の攻撃。",
+   "desc": "相手全体に威力40の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "rain",
     "pre": "none",
@@ -16059,7 +19050,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.06
+    "spin": -0.06,
+    "sg": {
+     "g": "rings",
+     "sh": "gear",
+     "k": 1.2,
+     "dir": -1
+    }
    }
   },
   {
@@ -16067,13 +19064,13 @@ window.FM_DATA = {
    "name": "てっこうカウンター",
    "type": "steel",
    "kind": "attack",
-   "power": 60,
+   "power": 50,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "punch",
    "lowHpBoost": true,
-   "desc": "正面の相手に威力60の攻撃。自分のHPが1/3以下だと威力2倍。",
+   "desc": "正面の相手に威力50の攻撃。自分のHPが1/3以下だと威力2倍。",
    "fxs": {
     "car": "fist",
     "pre": "charge",
@@ -16096,7 +19093,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.18
+    "spin": 0.18,
+    "sg": {
+     "g": "rain",
+     "sh": "square",
+     "k": 0.95,
+     "dir": 1
+    }
    }
   },
   {
@@ -16104,12 +19107,17 @@ window.FM_DATA = {
    "name": "ミスリルタックル",
    "type": "steel",
    "kind": "attack",
-   "power": 60,
+   "power": 80,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "hit",
-   "desc": "正面の相手に威力60の攻撃。",
+   "desc": "正面の相手に威力80の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "proj",
     "pre": "shake",
@@ -16132,7 +19140,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.02
+    "spin": 0.02,
+    "sg": {
+     "g": "breath",
+     "sh": "gear",
+     "k": 1.1,
+     "dir": 1
+    }
    }
   },
   {
@@ -16140,13 +19154,13 @@ window.FM_DATA = {
    "name": "はがねダイス",
    "type": "steel",
    "kind": "attack",
-   "power": 35,
+   "power": 40,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "diceScale": 7,
    "fx": "dice",
-   "desc": "正面の相手に威力35＋出目×7の攻撃。",
+   "desc": "正面の相手に威力40＋出目×7の攻撃。",
    "fxs": {
     "car": "dice",
     "pre": "spin",
@@ -16169,7 +19183,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.28
+    "spin": -0.28,
+    "sg": {
+     "g": "spiralOut",
+     "sh": "circle",
+     "k": 0.85,
+     "dir": -1
+    }
    }
   },
   {
@@ -16177,13 +19197,13 @@ window.FM_DATA = {
    "name": "てつのクラッシュ",
    "type": "steel",
    "kind": "attack",
-   "power": 70,
+   "power": 85,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
    "fx": "blast",
    "statusBoost": true,
-   "desc": "正面の相手に威力70の攻撃。相手が状態異常だと威力2倍。",
+   "desc": "正面の相手に威力85の攻撃。相手が状態異常だと威力2倍。",
    "fxs": {
     "car": "pillar",
     "pre": "shake",
@@ -16207,7 +19227,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.05
+    "spin": -0.05,
+    "sg": {
+     "g": "cracks",
+     "sh": "star",
+     "k": 1.2,
+     "dir": -1
+    }
    }
   },
   {
@@ -16215,13 +19241,13 @@ window.FM_DATA = {
    "name": "てつのドレイン",
    "type": "steel",
    "kind": "attack",
-   "power": 65,
+   "power": 85,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
    "fx": "drain",
    "drain": 0.5,
-   "desc": "正面の相手に威力65の攻撃。与えたダメージの50%回復。",
+   "desc": "正面の相手に威力85の攻撃。与えたダメージの50%回復。",
    "fxs": {
     "car": "drain",
     "pre": "none",
@@ -16245,7 +19271,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.07
+    "spin": -0.07,
+    "sg": {
+     "g": "nova",
+     "sh": "square",
+     "k": 0.84,
+     "dir": -1
+    }
    }
   },
   {
@@ -16253,12 +19285,17 @@ window.FM_DATA = {
    "name": "てつのショット",
    "type": "steel",
    "kind": "attack",
-   "power": 75,
+   "power": 85,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
    "fx": "metal",
-   "desc": "正面の相手に威力75の攻撃。",
+   "desc": "正面の相手に威力85の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "beam",
     "pre": "glow",
@@ -16282,7 +19319,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.25
+    "spin": 0.25,
+    "sg": {
+     "g": "bind",
+     "sh": "sparkle",
+     "k": 1.11,
+     "dir": -1
+    }
    }
   },
   {
@@ -16290,12 +19333,17 @@ window.FM_DATA = {
    "name": "てつのビーム",
    "type": "steel",
    "kind": "attack",
-   "power": 90,
+   "power": 105,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
    "fx": "beam",
-   "desc": "正面の相手に威力90の攻撃。",
+   "desc": "正面の相手に威力105の攻撃。30%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "beam",
     "pre": "none",
@@ -16319,7 +19367,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": -0.22
+    "spin": -0.22,
+    "sg": {
+     "g": "ram",
+     "sh": "gear",
+     "k": 1.06,
+     "dir": 1
+    }
    }
   },
   {
@@ -16327,13 +19381,13 @@ window.FM_DATA = {
    "name": "てっこうインパクト",
    "type": "steel",
    "kind": "attack",
-   "power": 110,
+   "power": 120,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
    "fx": "blast",
    "recoil": 0.33,
-   "desc": "正面の相手に威力110の攻撃。与えたダメージの33%を受ける。",
+   "desc": "正面の相手に威力120の攻撃。与えたダメージの33%を受ける。",
    "fxs": {
     "car": "proj",
     "pre": "none",
@@ -16357,7 +19411,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 1,
-    "spin": -0.19
+    "spin": -0.19,
+    "sg": {
+     "g": "chain",
+     "sh": "circle",
+     "k": 0.91,
+     "dir": 1
+    }
    }
   },
   {
@@ -16365,7 +19425,7 @@ window.FM_DATA = {
    "name": "ミスリルブレイク",
    "type": "steel",
    "kind": "attack",
-   "power": 135,
+   "power": 130,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
@@ -16373,7 +19433,7 @@ window.FM_DATA = {
    "selfStats": {
     "def": -1
    },
-   "desc": "正面の相手に威力135の攻撃。使うと自分のぼうぎょが1段階下がる。",
+   "desc": "正面の相手に威力130の攻撃。使うと自分のぼうぎょが1段階下がる。",
    "fxs": {
     "car": "none",
     "pre": "none",
@@ -16397,7 +19457,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": 0.23
+    "spin": 0.23,
+    "sg": {
+     "g": "swell",
+     "sh": "square",
+     "k": 1.1,
+     "dir": -1
+    }
    }
   },
   {
@@ -16405,12 +19471,12 @@ window.FM_DATA = {
    "name": "くろがねボム",
    "type": "steel",
    "kind": "attack",
-   "power": 135,
+   "power": 140,
    "tier": 5,
    "target": "random",
    "missRisk": 0.8,
    "fx": "blast",
-   "desc": "ランダムな相手に威力135の攻撃。",
+   "desc": "ランダムな相手に威力140の攻撃。",
    "fxs": {
     "car": "none",
     "pre": "stretch",
@@ -16434,7 +19500,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": false,
     "big": 2,
-    "spin": 0.07
+    "spin": 0.07,
+    "sg": {
+     "g": "storm",
+     "sh": "circle",
+     "k": 1.1,
+     "dir": -1
+    }
    }
   },
   {
@@ -16445,12 +19517,12 @@ window.FM_DATA = {
    "tier": 2,
    "missRisk": 0.1,
    "kind": "debuff",
-   "target": "all",
+   "target": "front",
    "stats": {
-    "def": -1
+    "spd": -1
    },
    "fx": "debuff",
-   "desc": "相手全員のぼうぎょを1段階下げる。",
+   "desc": "正面の相手のすばやさを1段階下げる。",
    "fxs": {
     "car": "down",
     "pre": "none",
@@ -16473,7 +19545,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": 0.21
+    "spin": 0.21,
+    "sg": {
+     "g": "fountain",
+     "sh": "sparkle",
+     "k": 0.93,
+     "dir": -1
+    }
    }
   },
   {
@@ -16486,10 +19564,13 @@ window.FM_DATA = {
    "kind": "buff",
    "target": "allies",
    "stats": {
-    "def": 1
+    "atk": 1,
+    "def": 1,
+    "spd": 1
    },
    "fx": "buff",
-   "desc": "味方全員のぼうぎょを1段階上げる。",
+   "desc": "味方全員のこうげきを1段階・ぼうぎょを1段階・すばやさを1段階上げる。さらに自分のHPを10%回復する。",
+   "healPct": 0.1,
    "fxs": {
     "car": "up",
     "pre": "none",
@@ -16512,7 +19593,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": false,
     "big": 0,
-    "spin": -0.22
+    "spin": -0.22,
+    "sg": {
+     "g": "halo",
+     "sh": "square",
+     "k": 0.75,
+     "dir": -1
+    }
    }
   },
   {
@@ -16529,7 +19616,12 @@ window.FM_DATA = {
     2,
     4
    ],
-   "desc": "正面の相手に威力10の攻撃。2〜4回連続で攻撃。",
+   "desc": "正面の相手に威力10の攻撃。20%ですばやさを下げる。2〜4回連続で攻撃。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "proj",
     "pre": "none",
@@ -16552,7 +19644,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.21
+    "spin": 0.21,
+    "sg": {
+     "g": "nova",
+     "sh": "star",
+     "k": 1.08,
+     "dir": 1
+    }
    }
   },
   {
@@ -16560,12 +19658,17 @@ window.FM_DATA = {
    "name": "にじいろタックル",
    "type": "fairy",
    "kind": "attack",
-   "power": 35,
+   "power": 15,
    "tier": 1,
    "target": "front",
    "missRisk": 0.0,
    "fx": "hit",
-   "desc": "正面の相手に威力35の攻撃。",
+   "desc": "正面の相手に威力15の攻撃。20%でぼうぎょを下げる。",
+   "targetDebuff": {
+    "stat": "def",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "none",
     "pre": "none",
@@ -16588,7 +19691,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.38
+    "spin": -0.38,
+    "sg": {
+     "g": "ram",
+     "sh": "circle",
+     "k": 0.94,
+     "dir": -1
+    }
    }
   },
   {
@@ -16601,7 +19710,12 @@ window.FM_DATA = {
    "target": "front",
    "missRisk": 0.0,
    "fx": "kick",
-   "desc": "正面の相手に威力35の攻撃。",
+   "desc": "正面の相手に威力35の攻撃。30%でぼうぎょを下げる。",
+   "targetDebuff": {
+    "stat": "def",
+    "n": -1,
+    "chance": 0.3
+   },
    "fxs": {
     "car": "kick",
     "pre": "stretch",
@@ -16624,7 +19738,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.17
+    "spin": 0.17,
+    "sg": {
+     "g": "eyes",
+     "sh": "square",
+     "k": 1.04,
+     "dir": -1
+    }
    }
   },
   {
@@ -16632,7 +19752,7 @@ window.FM_DATA = {
    "name": "ハートアロー",
    "type": "fairy",
    "kind": "attack",
-   "power": 20,
+   "power": 40,
    "tier": 1,
    "target": "random",
    "missRisk": 0.0,
@@ -16641,7 +19761,8 @@ window.FM_DATA = {
     2,
     3
    ],
-   "desc": "ランダムな相手に威力20の攻撃。2〜3回連続で攻撃。",
+   "desc": "ランダムな相手に威力40の攻撃。クリティカルが出やすい。2〜3回連続で攻撃。",
+   "crit": true,
    "fxs": {
     "car": "orbit",
     "pre": "shake",
@@ -16664,7 +19785,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.17
+    "spin": 0.17,
+    "sg": {
+     "g": "rain",
+     "sh": "circle",
+     "k": 1.13,
+     "dir": 1
+    }
    }
   },
   {
@@ -16672,12 +19799,13 @@ window.FM_DATA = {
    "name": "ミルキースピン",
    "type": "fairy",
    "kind": "attack",
-   "power": 35,
+   "power": 15,
    "tier": 2,
    "target": "all",
    "missRisk": 0.1,
    "fx": "sparkle",
-   "desc": "相手全体に威力35の攻撃。",
+   "desc": "相手全体に威力15の攻撃。クリティカルが出やすい。",
+   "crit": true,
    "fxs": {
     "car": "twinkle",
     "pre": "charge",
@@ -16700,7 +19828,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": -0.28
+    "spin": -0.28,
+    "sg": {
+     "g": "rings",
+     "sh": "circle",
+     "k": 0.93,
+     "dir": 1
+    }
    }
   },
   {
@@ -16708,12 +19842,17 @@ window.FM_DATA = {
    "name": "こびとウェーブ",
    "type": "fairy",
    "kind": "attack",
-   "power": 40,
+   "power": 45,
    "tier": 2,
    "target": "all",
    "missRisk": 0.1,
    "fx": "sparkle",
-   "desc": "相手全体に威力40の攻撃。",
+   "desc": "相手全体に威力45の攻撃。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "rain",
     "pre": "glow",
@@ -16736,7 +19875,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.3
+    "spin": 0.3,
+    "sg": {
+     "g": "bind",
+     "sh": "circle",
+     "k": 0.85,
+     "dir": -1
+    }
    }
   },
   {
@@ -16744,12 +19889,12 @@ window.FM_DATA = {
    "name": "ミルキースナイプ",
    "type": "fairy",
    "kind": "attack",
-   "power": 55,
+   "power": 35,
    "tier": 2,
    "target": "lowest",
    "missRisk": 0.1,
    "fx": "sparkle",
-   "desc": "一番HPが少ない相手に威力55の攻撃。",
+   "desc": "一番HPが少ない相手に威力35の攻撃。",
    "fxs": {
     "car": "orbit",
     "pre": "none",
@@ -16772,7 +19917,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.15
+    "spin": 0.15,
+    "sg": {
+     "g": "vortexIn",
+     "sh": "circle",
+     "k": 1.09,
+     "dir": -1
+    }
    }
   },
   {
@@ -16780,13 +19931,13 @@ window.FM_DATA = {
    "name": "にじいろドレイン",
    "type": "fairy",
    "kind": "attack",
-   "power": 50,
+   "power": 35,
    "tier": 2,
    "target": "front",
    "missRisk": 0.1,
    "fx": "drain",
    "drain": 0.5,
-   "desc": "正面の相手に威力50の攻撃。与えたダメージの50%回復。",
+   "desc": "正面の相手に威力35の攻撃。与えたダメージの50%回復。",
    "fxs": {
     "car": "drain",
     "pre": "charge",
@@ -16809,7 +19960,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.27
+    "spin": 0.27,
+    "sg": {
+     "g": "bolts",
+     "sh": "sparkle",
+     "k": 0.95,
+     "dir": 1
+    }
    }
   },
   {
@@ -16847,7 +20004,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.29
+    "spin": -0.29,
+    "sg": {
+     "g": "cracks",
+     "sh": "square",
+     "k": 1.19,
+     "dir": 1
+    }
    }
   },
   {
@@ -16855,12 +20018,12 @@ window.FM_DATA = {
    "name": "ようせいボム",
    "type": "fairy",
    "kind": "attack",
-   "power": 80,
+   "power": 85,
    "tier": 3,
    "target": "random",
    "missRisk": 0.3,
    "fx": "blast",
-   "desc": "ランダムな相手に威力80の攻撃。",
+   "desc": "ランダムな相手に威力85の攻撃。",
    "fxs": {
     "car": "proj",
     "pre": "jump",
@@ -16884,7 +20047,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.21
+    "spin": -0.21,
+    "sg": {
+     "g": "crescents",
+     "sh": "star",
+     "k": 0.83,
+     "dir": 1
+    }
    }
   },
   {
@@ -16892,13 +20061,13 @@ window.FM_DATA = {
    "name": "ようせいクラッシュ",
    "type": "fairy",
    "kind": "attack",
-   "power": 70,
+   "power": 90,
    "tier": 3,
    "target": "front",
    "missRisk": 0.3,
    "fx": "blast",
    "statusBoost": true,
-   "desc": "正面の相手に威力70の攻撃。相手が状態異常だと威力2倍。",
+   "desc": "正面の相手に威力90の攻撃。相手が状態異常だと威力2倍。",
    "fxs": {
     "car": "pillar",
     "pre": "glow",
@@ -16922,7 +20091,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": -0.26
+    "spin": -0.26,
+    "sg": {
+     "g": "wave",
+     "sh": "square",
+     "k": 1.09,
+     "dir": 1
+    }
    }
   },
   {
@@ -16930,13 +20105,18 @@ window.FM_DATA = {
    "name": "ようせいスラッシュ",
    "type": "fairy",
    "kind": "attack",
-   "power": 85,
+   "power": 100,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
    "fx": "slash",
    "crit": true,
-   "desc": "正面の相手に威力85の攻撃。急所に当たりやすい。",
+   "desc": "正面の相手に威力100の攻撃。クリティカルが出やすい。20%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.2
+   },
    "fxs": {
     "car": "slashes",
     "pre": "none",
@@ -16960,7 +20140,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": -0.26
+    "spin": -0.26,
+    "sg": {
+     "g": "swell",
+     "sh": "heart",
+     "k": 1.24,
+     "dir": -1
+    }
    }
   },
   {
@@ -16968,12 +20154,17 @@ window.FM_DATA = {
    "name": "こびとファング",
    "type": "fairy",
    "kind": "attack",
-   "power": 85,
+   "power": 90,
    "tier": 4,
    "target": "front",
    "missRisk": 0.55,
    "fx": "bite",
-   "desc": "正面の相手に威力85の攻撃。",
+   "desc": "正面の相手に威力90の攻撃。10%ですばやさを下げる。",
+   "targetDebuff": {
+    "stat": "spd",
+    "n": -1,
+    "chance": 0.1
+   },
    "fxs": {
     "car": "bite",
     "pre": "charge",
@@ -16997,7 +20188,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 1,
-    "spin": 0.14
+    "spin": 0.14,
+    "sg": {
+     "g": "spikes",
+     "sh": "square",
+     "k": 1.11,
+     "dir": 1
+    }
    }
   },
   {
@@ -17005,7 +20202,7 @@ window.FM_DATA = {
    "name": "ほしぞらブレイク",
    "type": "fairy",
    "kind": "attack",
-   "power": 130,
+   "power": 150,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
@@ -17013,7 +20210,7 @@ window.FM_DATA = {
    "selfStats": {
     "def": -1
    },
-   "desc": "正面の相手に威力130の攻撃。使うと自分のぼうぎょが1段階下がる。",
+   "desc": "正面の相手に威力150の攻撃。使うと自分のぼうぎょが1段階下がる。",
    "fxs": {
     "car": "proj",
     "pre": "none",
@@ -17037,7 +20234,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": -0.2
+    "spin": -0.2,
+    "sg": {
+     "g": "vortexOut",
+     "sh": "heart",
+     "k": 1.02,
+     "dir": 1
+    }
    }
   },
   {
@@ -17045,13 +20248,13 @@ window.FM_DATA = {
    "name": "にじいろインパクト",
    "type": "fairy",
    "kind": "attack",
-   "power": 140,
+   "power": 130,
    "tier": 5,
    "target": "front",
    "missRisk": 0.8,
    "fx": "blast",
    "recoil": 0.33,
-   "desc": "正面の相手に威力140の攻撃。与えたダメージの33%を受ける。",
+   "desc": "正面の相手に威力130の攻撃。与えたダメージの33%を受ける。",
    "fxs": {
     "car": "pillar",
     "pre": "stretch",
@@ -17075,7 +20278,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 2,
-    "spin": -0.2
+    "spin": -0.2,
+    "sg": {
+     "g": "chain",
+     "sh": "star",
+     "k": 1.28,
+     "dir": -1
+    }
    }
   },
   {
@@ -17087,9 +20296,9 @@ window.FM_DATA = {
    "missRisk": 0.1,
    "kind": "heal",
    "target": "lowestAlly",
-   "pct": 0.45,
+   "pct": 0.6,
    "fx": "heal",
-   "desc": "いちばんHPが少ない味方のHPを45%回復する。",
+   "desc": "いちばんHPが少ない味方のHPを60%回復する。",
    "fxs": {
     "car": "up",
     "pre": "glow",
@@ -17112,7 +20321,13 @@ window.FM_DATA = {
     "fl": 0,
     "glow": true,
     "big": 0,
-    "spin": 0.08
+    "spin": 0.08,
+    "sg": {
+     "g": "halo",
+     "sh": "heart",
+     "k": 0.83,
+     "dir": 1
+    }
    }
   },
   {
@@ -17123,10 +20338,10 @@ window.FM_DATA = {
    "tier": 3,
    "missRisk": 0.3,
    "kind": "heal",
-   "target": "allies",
+   "target": "self",
    "pct": 0.25,
    "fx": "heal",
-   "desc": "味方全員のHPを25%回復する。",
+   "desc": "自分のHPを25%回復する。",
    "fxs": {
     "car": "up",
     "pre": "glow",
@@ -17150,7 +20365,13 @@ window.FM_DATA = {
     "fl": 1,
     "glow": true,
     "big": 0,
-    "spin": 0.24
+    "spin": 0.24,
+    "sg": {
+     "g": "fountain",
+     "sh": "circle",
+     "k": 1.15,
+     "dir": -1
+    }
    }
   }
  ],
@@ -17915,7 +21136,7 @@ window.FM_DATA = {
     "poison_x06",
     "poison_x01"
    ],
-   "desc": "いにしえの遺跡に すむ。でんせつに うたわれる りゅうの すえ。",
+   "desc": "いにしえの遺跡に すむ。しんわに うたわれる りゅうの すえ。",
    "sprite": {
     "seed": 290460627,
     "plan": "quad",
@@ -19872,7 +23093,7 @@ window.FM_DATA = {
     "psychic_x08",
     "psychic_x11"
    ],
-   "desc": "しんぴの湖に すむ。でんせつに うたわれる りゅうの すえ。",
+   "desc": "しんぴの湖に すむ。しんわに うたわれる りゅうの すえ。",
    "sprite": {
     "seed": 114603402,
     "plan": "serpent",
@@ -20861,7 +24082,7 @@ window.FM_DATA = {
     "bug_x04",
     "bug_x09"
    ],
-   "desc": "しんぴの湖に すむ。でんせつに うたわれる りゅうの すえ。",
+   "desc": "しんぴの湖に すむ。しんわに うたわれる りゅうの すえ。",
    "sprite": {
     "seed": 1898332211,
     "plan": "quad",
@@ -24764,7 +27985,7 @@ window.FM_DATA = {
     "rock_x02",
     "rock_x05"
    ],
-   "desc": "しんぴの湖に すむ。でんせつに うたわれる りゅうの すえ。",
+   "desc": "しんぴの湖に すむ。しんわに うたわれる りゅうの すえ。",
    "sprite": {
     "seed": 1654215321,
     "plan": "quad",
@@ -24841,7 +28062,7 @@ window.FM_DATA = {
     "electric_x08",
     "electric_x05"
    ],
-   "desc": "いにしえの遺跡に すむ。でんせつに うたわれる りゅうの すえ。",
+   "desc": "いにしえの遺跡に すむ。しんわに うたわれる りゅうの すえ。",
    "sprite": {
     "seed": 1654215321,
     "plan": "quad",
@@ -31370,7 +34591,7 @@ window.FM_DATA = {
     "water_x09",
     "water_x16"
    ],
-   "desc": "ひろい草原の上空に すむ。はねの おとが ここちよい。でんせつに うたわれる りゅうの すえ。",
+   "desc": "ひろい草原の上空に すむ。はねの おとが ここちよい。しんわに うたわれる りゅうの すえ。",
    "sprite": {
     "seed": 559313454,
     "plan": "bird",
@@ -31455,7 +34676,7 @@ window.FM_DATA = {
     "dark_x07",
     "dark_x16"
    ],
-   "desc": "たかい空に すむ。たかい ところから えものを さがす。でんせつに うたわれる りゅうの すえ。",
+   "desc": "たかい空に すむ。たかい ところから えものを さがす。しんわに うたわれる りゅうの すえ。",
    "sprite": {
     "seed": 559313454,
     "plan": "bird",
@@ -32036,7 +35257,7 @@ window.FM_DATA = {
     "ground_x13",
     "ground_x09"
    ],
-   "desc": "がけに すむ。ぶつかると いしの かけらが とびちる。でんせつに うたわれる りゅうの すえ。",
+   "desc": "がけに すむ。ぶつかると いしの かけらが とびちる。しんわに うたわれる りゅうの すえ。",
    "sprite": {
     "seed": 1356115868,
     "plan": "biped",
@@ -34931,7 +38152,7 @@ window.FM_DATA = {
     "grass_x01",
     "grass_x02"
    ],
-   "desc": "いにしえの遺跡に すむ。でんせつに うたわれる りゅうの すえ。ほおぶくろに でんきを ためる。",
+   "desc": "いにしえの遺跡に すむ。しんわに うたわれる りゅうの すえ。ほおぶくろに でんきを ためる。",
    "sprite": {
     "seed": 803922484,
     "plan": "biped",
@@ -35801,7 +39022,7 @@ window.FM_DATA = {
     "bug_x05",
     "bug_x13"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。たいおんは 400ど いじょう。",
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。たいおんは 400ど いじょう。",
    "sprite": {
     "seed": 2128467257,
     "plan": "blob",
@@ -35871,7 +39092,7 @@ window.FM_DATA = {
     "bug_x07",
     "bug_x08"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。うしろに たっていても きづかない。",
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。うしろに たっていても きづかない。",
    "sprite": {
     "seed": 2146471731,
     "plan": "floaty",
@@ -35944,7 +39165,7 @@ window.FM_DATA = {
     "poison_x16",
     "poison_x09"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。ひとばんで みずうみを ひとまわり およぐ。",
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。ひとばんで みずうみを ひとまわり およぐ。",
    "sprite": {
     "seed": 1143261558,
     "plan": "blob",
@@ -36015,7 +39236,7 @@ window.FM_DATA = {
     "ghost_x11",
     "ghost_x04"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。すなを まきあげて てきを まどわす。",
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。すなを まきあげて てきを まどわす。",
    "sprite": {
     "seed": 85788102,
     "plan": "biped",
@@ -36084,7 +39305,7 @@ window.FM_DATA = {
     "grass_x17",
     "grass_x13"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。でんぱで なかまと はなしを する。",
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。でんぱで なかまと はなしを する。",
    "sprite": {
     "seed": 1698483960,
     "plan": "blob",
@@ -36155,7 +39376,7 @@ window.FM_DATA = {
     "dark_x06",
     "dark_x02"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。からだの けっしょうは とけない。",
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。からだの けっしょうは とけない。",
    "sprite": {
     "seed": 84185918,
     "plan": "quad",
@@ -36226,7 +39447,7 @@ window.FM_DATA = {
     "rock_x11",
     "rock_x17"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。つきのない よるに かりを する。",
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。つきのない よるに かりを する。",
    "sprite": {
     "seed": 1439092862,
     "plan": "quad",
@@ -36296,7 +39517,7 @@ window.FM_DATA = {
     "psychic_x11",
     "psychic_x13"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。くもを つきやぶって とぶ。",
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。くもを つきやぶって とぶ。",
    "sprite": {
     "seed": 1595634159,
     "plan": "quad",
@@ -36365,7 +39586,7 @@ window.FM_DATA = {
     "ice_x08",
     "ice_x13"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。いわを たべて おおきくなる。",
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。いわを たべて おおきくなる。",
    "sprite": {
     "seed": 1209124063,
     "plan": "biped",
@@ -36436,7 +39657,7 @@ window.FM_DATA = {
     "flying_x16",
     "flying_x17"
    ],
-   "desc": "いにしえより かたりつがれる でんせつの ファイモン。すこし さきの みらいが みえる。",
+   "desc": "いにしえより かたりつがれる しんわの ファイモン。すこし さきの みらいが みえる。",
    "sprite": {
     "seed": 2002357192,
     "plan": "biped",
@@ -36455,7 +39676,7 @@ window.FM_DATA = {
    "name": "ホカクダイス",
    "cat": "dice",
    "price": 200,
-   "desc": "野生のファイモンを捕まえるダイス。",
+   "desc": "のらのファイモンを捕まえるダイス。",
    "shop": true,
    "rarity": 1,
    "effect": {
@@ -36503,7 +39724,7 @@ window.FM_DATA = {
    "name": "ネイチャーダイス",
    "cat": "dice",
    "price": 500,
-   "desc": "くさ・むし・ひこうタイプが とても捕まえやすい。",
+   "desc": "しんりょく・こんちゅう・てんくうぞくせいが とても捕まえやすい。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -36521,7 +39742,7 @@ window.FM_DATA = {
    "name": "マリンダイス",
    "cat": "dice",
    "price": 500,
-   "desc": "みず・こおりタイプが とても捕まえやすい。",
+   "desc": "すいりゅう・ひょうせつぞくせいが とても捕まえやすい。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -36538,7 +39759,7 @@ window.FM_DATA = {
    "name": "ナイトダイス",
    "cat": "dice",
    "price": 500,
-   "desc": "ゴースト・あく・エスパーが とても捕まえやすい。",
+   "desc": "れいかい・やみ・ちょうのうが とても捕まえやすい。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -36556,7 +39777,7 @@ window.FM_DATA = {
    "name": "ストーンダイス",
    "cat": "dice",
    "price": 500,
-   "desc": "いわ・じめん・はがねが とても捕まえやすい。",
+   "desc": "がんせき・だいち・こうてつが とても捕まえやすい。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -36574,7 +39795,7 @@ window.FM_DATA = {
    "name": "ヒートダイス",
    "cat": "dice",
    "price": 500,
-   "desc": "ほのお・でんき・かくとうが とても捕まえやすい。",
+   "desc": "かえん・いかずち・ぶとうが とても捕まえやすい。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -36592,7 +39813,7 @@ window.FM_DATA = {
    "name": "ミラクルダイス",
    "cat": "dice",
    "price": 500,
-   "desc": "ノーマル・フェアリー・ドラゴン・どくが とても捕まえやすい。",
+   "desc": "ふつう・ようせい・りゅう・どくそが とても捕まえやすい。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -36725,7 +39946,7 @@ window.FM_DATA = {
    "name": "きつけのハーブ",
    "cat": "heal",
    "price": 700,
-   "desc": "ひんしのファイモンをHP50%で復活させる。",
+   "desc": "ダウンのファイモンをHP50%で復活させる。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -36737,7 +39958,7 @@ window.FM_DATA = {
    "name": "いのちのハーブ",
    "cat": "heal",
    "price": 2000,
-   "desc": "ひんしのファイモンをHP全快で復活させる。",
+   "desc": "ダウンのファイモンをHP全快で復活させる。",
    "shop": false,
    "rarity": 4,
    "effect": {
@@ -36749,7 +39970,7 @@ window.FM_DATA = {
    "name": "げどくソウ",
    "cat": "status",
    "price": 100,
-   "desc": "どく状態を治す。",
+   "desc": "ちゅうどく状態を治す。",
    "shop": true,
    "rarity": 1,
    "effect": {
@@ -36763,7 +39984,7 @@ window.FM_DATA = {
    "name": "ひやしジェル",
    "cat": "status",
    "price": 100,
-   "desc": "やけど状態を治す。",
+   "desc": "ねっしょう状態を治す。",
    "shop": true,
    "rarity": 1,
    "effect": {
@@ -36777,7 +39998,7 @@ window.FM_DATA = {
    "name": "しびれとりオイル",
    "cat": "status",
    "price": 100,
-   "desc": "まひ状態を治す。",
+   "desc": "しびれ状態を治す。",
    "shop": true,
    "rarity": 1,
    "effect": {
@@ -36943,7 +40164,7 @@ window.FM_DATA = {
   },
   {
    "id": "dope_hp",
-   "name": "タフネスのみ",
+   "name": "タフネスエキス",
    "cat": "special",
    "price": 2500,
    "desc": "ファイモン1体の たいりょくが ずっと 4 あがる",
@@ -36957,7 +40178,7 @@ window.FM_DATA = {
   },
   {
    "id": "dope_atk",
-   "name": "パワーのみ",
+   "name": "パワーエキス",
    "cat": "special",
    "price": 2500,
    "desc": "ファイモン1体の こうげきが ずっと 2 あがる",
@@ -36971,7 +40192,7 @@ window.FM_DATA = {
   },
   {
    "id": "dope_def",
-   "name": "ガードのみ",
+   "name": "ガードエキス",
    "cat": "special",
    "price": 2500,
    "desc": "ファイモン1体の ぼうぎょが ずっと 2 あがる",
@@ -36985,7 +40206,7 @@ window.FM_DATA = {
   },
   {
    "id": "dope_spd",
-   "name": "スピードのみ",
+   "name": "スピードエキス",
    "cat": "special",
    "price": 2500,
    "desc": "ファイモン1体の すばやさが ずっと 2 あがる",
@@ -36999,7 +40220,7 @@ window.FM_DATA = {
   },
   {
    "id": "dope_all",
-   "name": "きせきのみ",
+   "name": "きせきのエキス",
    "cat": "special",
    "price": 9000,
    "desc": "ファイモン1体の すべての のうりょくが ずっと あがる",
@@ -37016,10 +40237,10 @@ window.FM_DATA = {
   },
   {
    "id": "tm",
-   "name": "わざのひでんしょ",
+   "name": "アーツのまきもの",
    "cat": "special",
    "price": 700,
-   "desc": "ファイモン1体が新しいわざを覚えるチャンス。",
+   "desc": "ファイモン1体が新しいアーツを覚えるチャンス。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37031,7 +40252,7 @@ window.FM_DATA = {
    "name": "ミスけしゴム",
    "cat": "special",
    "price": 900,
-   "desc": "わざスロットの「ミス」を1つ消して新しいわざにする。",
+   "desc": "アーツスロットの「ミス」を1つ消して新しいアーツにする。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37147,7 +40368,7 @@ window.FM_DATA = {
    "name": "ミスよけのおまもり",
    "cat": "held",
    "price": 1000,
-   "desc": "「ミス」が出たとき50%で別のわざを出す。",
+   "desc": "「ミス」が出たとき50%で別のアーツを出す。",
    "shop": true,
    "rarity": 3,
    "effect": {
@@ -37156,10 +40377,10 @@ window.FM_DATA = {
   },
   {
    "id": "h_crit",
-   "name": "きゅうしょレンズ",
+   "name": "ねらいレンズ",
    "cat": "held",
    "price": 700,
-   "desc": "急所に当たりやすくなる。",
+   "desc": "クリティカルが出やすくなる。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37171,7 +40392,7 @@ window.FM_DATA = {
    "name": "あばれりゅうのウロコ",
    "cat": "held",
    "price": 1400,
-   "desc": "持たせると わざの威力が1.2倍。ただし反動で毎ターン1/16ダメージ。",
+   "desc": "持たせると アーツの威力が1.2倍。ただし反動で毎ターン1/16ダメージ。",
    "shop": true,
    "rarity": 4,
    "effect": {
@@ -37184,7 +40405,7 @@ window.FM_DATA = {
    "name": "ふつうのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると ノーマルタイプのわざの威力が1.25倍。",
+   "desc": "持たせると ふつうぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37196,10 +40417,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_fire",
-   "name": "ほのおのしずく",
+   "name": "かえんのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると ほのおタイプのわざの威力が1.25倍。",
+   "desc": "持たせると かえんぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37211,10 +40432,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_water",
-   "name": "みずのしずく",
+   "name": "すいりゅうのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると みずタイプのわざの威力が1.25倍。",
+   "desc": "持たせると すいりゅうぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37226,10 +40447,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_grass",
-   "name": "くさのしずく",
+   "name": "しんりょくのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると くさタイプのわざの威力が1.25倍。",
+   "desc": "持たせると しんりょくぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37241,10 +40462,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_electric",
-   "name": "でんきのしずく",
+   "name": "いかずちのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると でんきタイプのわざの威力が1.25倍。",
+   "desc": "持たせると いかずちぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37256,10 +40477,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_ice",
-   "name": "こおりのしずく",
+   "name": "ひょうせつのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると こおりタイプのわざの威力が1.25倍。",
+   "desc": "持たせると ひょうせつぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37271,10 +40492,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_fighting",
-   "name": "かくとうのしずく",
+   "name": "ぶとうのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると かくとうタイプのわざの威力が1.25倍。",
+   "desc": "持たせると ぶとうぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37286,10 +40507,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_poison",
-   "name": "どくのしずく",
+   "name": "どくそのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると どくタイプのわざの威力が1.25倍。",
+   "desc": "持たせると どくそぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37301,10 +40522,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_ground",
-   "name": "じめんのしずく",
+   "name": "だいちのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると じめんタイプのわざの威力が1.25倍。",
+   "desc": "持たせると だいちぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37316,10 +40537,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_flying",
-   "name": "ひこうのしずく",
+   "name": "てんくうのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると ひこうタイプのわざの威力が1.25倍。",
+   "desc": "持たせると てんくうぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37331,10 +40552,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_psychic",
-   "name": "エスパーのしずく",
+   "name": "ちょうのうのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると エスパータイプのわざの威力が1.25倍。",
+   "desc": "持たせると ちょうのうぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37346,10 +40567,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_bug",
-   "name": "むしのしずく",
+   "name": "こんちゅうのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると むしタイプのわざの威力が1.25倍。",
+   "desc": "持たせると こんちゅうぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37361,10 +40582,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_rock",
-   "name": "いわのしずく",
+   "name": "がんせきのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると いわタイプのわざの威力が1.25倍。",
+   "desc": "持たせると がんせきぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37376,10 +40597,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_ghost",
-   "name": "ゴーストのしずく",
+   "name": "れいかいのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると ゴーストタイプのわざの威力が1.25倍。",
+   "desc": "持たせると れいかいぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37391,10 +40612,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_dragon",
-   "name": "ドラゴンのしずく",
+   "name": "りゅうのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると ドラゴンタイプのわざの威力が1.25倍。",
+   "desc": "持たせると りゅうぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37406,10 +40627,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_dark",
-   "name": "あくのしずく",
+   "name": "やみのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると あくタイプのわざの威力が1.25倍。",
+   "desc": "持たせると やみぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37421,10 +40642,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_steel",
-   "name": "はがねのしずく",
+   "name": "こうてつのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると はがねタイプのわざの威力が1.25倍。",
+   "desc": "持たせると こうてつぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37436,10 +40657,10 @@ window.FM_DATA = {
   },
   {
    "id": "gem_fairy",
-   "name": "フェアリーのしずく",
+   "name": "ようせいのしずく",
    "cat": "held",
    "price": 500,
-   "desc": "持たせると フェアリータイプのわざの威力が1.25倍。",
+   "desc": "持たせると ようせいぞくせいのアーツの威力が1.25倍。",
    "shop": true,
    "rarity": 2,
    "effect": {
@@ -37458,7 +40679,7 @@ window.FM_DATA = {
    "gender": "m",
    "ability": {
     "name": "まんべんなく",
-    "desc": "ノーマルタイプのわざの威力1.2倍。ショップの値段が20%やすくなる。",
+    "desc": "ふつうぞくせいのアーツの威力1.2倍。ショップの値段が20%やすくなる。",
     "effects": [
      {
       "k": "typePower",
@@ -37492,7 +40713,7 @@ window.FM_DATA = {
    "gender": "m",
    "ability": {
     "name": "ねっけつ",
-    "desc": "ほのおタイプのわざの威力1.2倍。戦闘開始時、味方のこうげきが1段階上がる。",
+    "desc": "かえんぞくせいのアーツの威力1.2倍。戦闘開始時、味方のこうげきが1段階上がる。",
     "effects": [
      {
       "k": "typePower",
@@ -37526,8 +40747,8 @@ window.FM_DATA = {
    "type": "water",
    "gender": "f",
    "ability": {
-    "name": "うるおいボディ",
-    "desc": "みずタイプのわざの威力1.2倍。戦闘のあと味方のHPが15%回復する。",
+    "name": "みずみずしさ",
+    "desc": "すいりゅうぞくせいのアーツの威力1.2倍。戦闘のあと味方のHPが15%回復する。",
     "effects": [
      {
       "k": "typePower",
@@ -37560,8 +40781,8 @@ window.FM_DATA = {
    "type": "grass",
    "gender": "f",
    "ability": {
-    "name": "こうごうせい",
-    "desc": "くさタイプのわざの威力1.2倍。毎ターン終了時、味方のHPが5%回復する。",
+    "name": "ひなたぼっこ",
+    "desc": "しんりょくぞくせいのアーツの威力1.2倍。毎ターン終了時、味方のHPが5%回復する。",
     "effects": [
      {
       "k": "typePower",
@@ -37594,8 +40815,8 @@ window.FM_DATA = {
    "type": "electric",
    "gender": "m",
    "ability": {
-    "name": "じんそく",
-    "desc": "でんきタイプのわざの威力1.2倍。戦闘開始時、味方のすばやさが1段階上がる。",
+    "name": "すばしこさ",
+    "desc": "いかずちぞくせいのアーツの威力1.2倍。戦闘開始時、味方のすばやさが1段階上がる。",
     "effects": [
      {
       "k": "typePower",
@@ -37630,7 +40851,7 @@ window.FM_DATA = {
    "gender": "f",
    "ability": {
     "name": "こごえるいき",
-    "desc": "こおりタイプのわざの威力1.2倍。戦闘開始時、相手のすばやさが1段階下がる。",
+    "desc": "ひょうせつぞくせいのアーツの威力1.2倍。戦闘開始時、相手のすばやさが1段階下がる。",
     "effects": [
      {
       "k": "typePower",
@@ -37664,8 +40885,8 @@ window.FM_DATA = {
    "type": "fighting",
    "gender": "f",
    "ability": {
-    "name": "かんせい",
-    "desc": "かくとうタイプのわざの威力1.2倍。味方のわざが急所に当たりやすい。",
+    "name": "めききのけん",
+    "desc": "ぶとうぞくせいのアーツの威力1.2倍。味方のアーツがクリティカルが出やすい。",
     "effects": [
      {
       "k": "typePower",
@@ -37698,8 +40919,8 @@ window.FM_DATA = {
    "type": "poison",
    "gender": "f",
    "ability": {
-    "name": "どくのて",
-    "desc": "どくタイプのわざの威力1.2倍。味方の攻撃が12%で相手をどくにする。",
+    "name": "どくばりのゆび",
+    "desc": "どくそぞくせいのアーツの威力1.2倍。味方の攻撃が12%で相手をちゅうどくにする。",
     "effects": [
      {
       "k": "typePower",
@@ -37734,7 +40955,7 @@ window.FM_DATA = {
    "gender": "m",
    "ability": {
     "name": "だいちのまもり",
-    "desc": "じめんタイプのわざの威力1.2倍。戦闘開始時、味方のぼうぎょが1段階上がる。",
+    "desc": "だいちぞくせいのアーツの威力1.2倍。戦闘開始時、味方のぼうぎょが1段階上がる。",
     "effects": [
      {
       "k": "typePower",
@@ -37769,7 +40990,7 @@ window.FM_DATA = {
    "gender": "m",
    "ability": {
     "name": "かざよみ",
-    "desc": "ひこうタイプのわざの威力1.2倍。1回の戦闘で1度、サイコロを振り直せる。",
+    "desc": "てんくうぞくせいのアーツの威力1.2倍。1回の戦闘で1度、サイコロを振り直せる。",
     "effects": [
      {
       "k": "typePower",
@@ -37803,7 +41024,7 @@ window.FM_DATA = {
    "gender": "f",
    "ability": {
     "name": "よちむ",
-    "desc": "エスパータイプのわざの威力1.2倍。1回の戦闘で1度、サイコロの目を自由に選べる。",
+    "desc": "ちょうのうぞくせいのアーツの威力1.2倍。1回の戦闘で1度、サイコロの目を自由に選べる。",
     "effects": [
      {
       "k": "typePower",
@@ -37837,7 +41058,7 @@ window.FM_DATA = {
    "gender": "f",
    "ability": {
     "name": "むしとりめいじん",
-    "desc": "むしタイプのわざの威力1.2倍。ファイモンを捕まえやすい(1.35倍)。",
+    "desc": "こんちゅうぞくせいのアーツの威力1.2倍。ファイモンを捕まえやすい(1.35倍)。",
     "effects": [
      {
       "k": "typePower",
@@ -37870,8 +41091,8 @@ window.FM_DATA = {
    "type": "rock",
    "gender": "m",
    "ability": {
-    "name": "がんじょう",
-    "desc": "いわタイプのわざの威力1.2倍。味方の受けるダメージが12%へる。",
+    "name": "いわはだ",
+    "desc": "がんせきぞくせいのアーツの威力1.2倍。味方の受けるダメージが12%へる。",
     "effects": [
      {
       "k": "typePower",
@@ -37904,8 +41125,8 @@ window.FM_DATA = {
    "type": "ghost",
    "gender": "m",
    "ability": {
-    "name": "ふしぎなちから",
-    "desc": "ゴーストタイプのわざの威力1.2倍。味方が倒れるダメージを受けても30%でHP1で耐える。",
+    "name": "しぶといたましい",
+    "desc": "れいかいぞくせいのアーツの威力1.2倍。味方が倒れるダメージを受けても30%でHP1で耐える。",
     "effects": [
      {
       "k": "typePower",
@@ -37939,7 +41160,7 @@ window.FM_DATA = {
    "gender": "m",
    "ability": {
     "name": "りゅうのちすじ",
-    "desc": "ドラゴンタイプのわざの威力1.2倍。もらえる経験値が1.2倍。",
+    "desc": "りゅうぞくせいのアーツの威力1.2倍。もらえる経験値が1.2倍。",
     "effects": [
      {
       "k": "typePower",
@@ -37973,7 +41194,7 @@ window.FM_DATA = {
    "gender": "m",
    "ability": {
     "name": "ぬけめなさ",
-    "desc": "あくタイプのわざの威力1.2倍。もらえるお金が1.35倍。",
+    "desc": "やみぞくせいのアーツの威力1.2倍。もらえるお金が1.35倍。",
     "effects": [
      {
       "k": "typePower",
@@ -38006,8 +41227,8 @@ window.FM_DATA = {
    "type": "steel",
    "gender": "m",
    "ability": {
-    "name": "てっぺき",
-    "desc": "はがねタイプのわざの威力1.2倍。味方は どく・やけど にならない。",
+    "name": "てつのかべ",
+    "desc": "こうてつぞくせいのアーツの威力1.2倍。味方は ちゅうどく・ねっしょう にならない。",
     "effects": [
      {
       "k": "typePower",
@@ -38044,7 +41265,7 @@ window.FM_DATA = {
    "gender": "f",
    "ability": {
     "name": "いやしのこころ",
-    "desc": "フェアリータイプのわざの威力1.2倍。回復アイテムの効果が1.5倍。",
+    "desc": "ようせいぞくせいのアーツの威力1.2倍。回復アイテムの効果が1.5倍。",
     "effects": [
      {
       "k": "typePower",
@@ -38076,12 +41297,12 @@ window.FM_DATA = {
   {
    "id": "gym_normal",
    "name": "ツネオ",
-   "title": "ノーマルジムリーダー",
+   "title": "ふつうアリーナマスター",
    "type": "normal",
    "gender": "m",
    "ability": {
     "name": "ぜんりょく",
-    "desc": "ノーマルわざの威力1.15倍。味方のわざの威力が1.1倍。",
+    "desc": "ふつうアーツの威力1.15倍。味方のアーツの威力が1.1倍。",
     "effects": [
      {
       "k": "typePower",
@@ -38118,12 +41339,12 @@ window.FM_DATA = {
   {
    "id": "gym_fire",
    "name": "カグラ",
-   "title": "ほのおジムリーダー",
+   "title": "かえんアリーナマスター",
    "type": "fire",
    "gender": "f",
    "ability": {
     "name": "もえあがる",
-    "desc": "ほのおわざの威力1.15倍。戦闘開始時、こうげき+1。",
+    "desc": "かえんアーツの威力1.15倍。戦闘開始時、こうげき+1。",
     "effects": [
      {
       "k": "typePower",
@@ -38161,12 +41382,12 @@ window.FM_DATA = {
   {
    "id": "gym_water",
    "name": "カイト",
-   "title": "みずジムリーダー",
+   "title": "すいりゅうアリーナマスター",
    "type": "water",
    "gender": "m",
    "ability": {
     "name": "みずのころも",
-    "desc": "みずわざの威力1.15倍。毎ターンHPが4%回復。",
+    "desc": "すいりゅうアーツの威力1.15倍。毎ターンHPが4%回復。",
     "effects": [
      {
       "k": "typePower",
@@ -38203,12 +41424,12 @@ window.FM_DATA = {
   {
    "id": "gym_grass",
    "name": "モリエ",
-   "title": "くさジムリーダー",
+   "title": "しんりょくアリーナマスター",
    "type": "grass",
    "gender": "f",
    "ability": {
-    "name": "しんりょく",
-    "desc": "くさわざの威力1.15倍。毎ターンHPが5%回復。",
+    "name": "もりのめぐみ",
+    "desc": "しんりょくアーツの威力1.15倍。毎ターンHPが5%回復。",
     "effects": [
      {
       "k": "typePower",
@@ -38245,12 +41466,12 @@ window.FM_DATA = {
   {
    "id": "gym_electric",
    "name": "ビリコ",
-   "title": "でんきジムリーダー",
+   "title": "いかずちアリーナマスター",
    "type": "electric",
    "gender": "f",
    "ability": {
-    "name": "でんこうせっか",
-    "desc": "でんきわざの威力1.15倍。つねに先攻をとる。",
+    "name": "いなずまのあし",
+    "desc": "いかずちアーツの威力1.15倍。つねに先攻をとる。",
     "effects": [
      {
       "k": "typePower",
@@ -38286,12 +41507,12 @@ window.FM_DATA = {
   {
    "id": "gym_ice",
    "name": "ヒョウガ",
-   "title": "こおりジムリーダー",
+   "title": "ひょうせつアリーナマスター",
    "type": "ice",
    "gender": "m",
    "ability": {
     "name": "ひょうけつ",
-    "desc": "こおりわざの威力1.15倍。相手のすばやさ-1で開始。",
+    "desc": "ひょうせつアーツの威力1.15倍。相手のすばやさ-1で開始。",
     "effects": [
      {
       "k": "typePower",
@@ -38329,12 +41550,12 @@ window.FM_DATA = {
   {
    "id": "gym_fighting",
    "name": "タケミ",
-   "title": "かくとうジムリーダー",
+   "title": "ぶとうアリーナマスター",
    "type": "fighting",
    "gender": "f",
    "ability": {
-    "name": "かんせい",
-    "desc": "かくとうわざの威力1.15倍。急所に当たりやすい。",
+    "name": "めききのけん",
+    "desc": "ぶとうアーツの威力1.15倍。クリティカルが出やすい。",
     "effects": [
      {
       "k": "typePower",
@@ -38371,12 +41592,12 @@ window.FM_DATA = {
   {
    "id": "gym_poison",
    "name": "シドウ",
-   "title": "どくジムリーダー",
+   "title": "どくそアリーナマスター",
    "type": "poison",
    "gender": "m",
    "ability": {
-    "name": "どくのて",
-    "desc": "どくわざの威力1.15倍。攻撃が15%で相手をどくにする。",
+    "name": "どくばりのゆび",
+    "desc": "どくそアーツの威力1.15倍。攻撃が15%で相手をちゅうどくにする。",
     "effects": [
      {
       "k": "typePower",
@@ -38414,12 +41635,12 @@ window.FM_DATA = {
   {
    "id": "gym_ground",
    "name": "サバナ",
-   "title": "じめんジムリーダー",
+   "title": "だいちアリーナマスター",
    "type": "ground",
    "gender": "f",
    "ability": {
     "name": "だいちのまもり",
-    "desc": "じめんわざの威力1.15倍。ぼうぎょ+1で開始。",
+    "desc": "だいちアーツの威力1.15倍。ぼうぎょ+1で開始。",
     "effects": [
      {
       "k": "typePower",
@@ -38457,12 +41678,12 @@ window.FM_DATA = {
   {
    "id": "gym_flying",
    "name": "ツバサ",
-   "title": "ひこうジムリーダー",
+   "title": "てんくうアリーナマスター",
    "type": "flying",
    "gender": "m",
    "ability": {
-    "name": "おいかぜ",
-    "desc": "ひこうわざの威力1.15倍。すばやさ+1で開始。",
+    "name": "せなかのかぜ",
+    "desc": "てんくうアーツの威力1.15倍。すばやさ+1で開始。",
     "effects": [
      {
       "k": "typePower",
@@ -38500,12 +41721,12 @@ window.FM_DATA = {
   {
    "id": "gym_psychic",
    "name": "サヨ",
-   "title": "エスパージムリーダー",
+   "title": "ちょうのうアリーナマスター",
    "type": "psychic",
    "gender": "f",
    "ability": {
-    "name": "プレッシャー",
-    "desc": "エスパーわざの威力1.15倍。相手のこうげき-1で開始。",
+    "name": "いあつかん",
+    "desc": "ちょうのうアーツの威力1.15倍。相手のこうげき-1で開始。",
     "effects": [
      {
       "k": "typePower",
@@ -38543,12 +41764,12 @@ window.FM_DATA = {
   {
    "id": "gym_bug",
    "name": "ハチロウ",
-   "title": "むしジムリーダー",
+   "title": "こんちゅうアリーナマスター",
    "type": "bug",
    "gender": "m",
    "ability": {
     "name": "むれのちから",
-    "desc": "むしわざの威力1.15倍。「ミス」が出ても50%で別のわざを出す。",
+    "desc": "こんちゅうアーツの威力1.15倍。「ミス」が出ても50%で別のアーツを出す。",
     "effects": [
      {
       "k": "typePower",
@@ -38585,12 +41806,12 @@ window.FM_DATA = {
   {
    "id": "gym_rock",
    "name": "イワオ",
-   "title": "いわジムリーダー",
+   "title": "がんせきアリーナマスター",
    "type": "rock",
    "gender": "m",
    "ability": {
-    "name": "がんじょう",
-    "desc": "いわわざの威力1.15倍。受けるダメージが15%へる。",
+    "name": "いわはだ",
+    "desc": "がんせきアーツの威力1.15倍。受けるダメージが15%へる。",
     "effects": [
      {
       "k": "typePower",
@@ -38627,12 +41848,12 @@ window.FM_DATA = {
   {
    "id": "gym_ghost",
    "name": "ユウレン",
-   "title": "ゴーストジムリーダー",
+   "title": "れいかいアリーナマスター",
    "type": "ghost",
    "gender": "m",
    "ability": {
-    "name": "ふしぎなちから",
-    "desc": "ゴーストわざの威力1.15倍。倒れるダメージを30%でHP1で耐える。",
+    "name": "しぶといたましい",
+    "desc": "れいかいアーツの威力1.15倍。倒れるダメージを30%でHP1で耐える。",
     "effects": [
      {
       "k": "typePower",
@@ -38669,12 +41890,12 @@ window.FM_DATA = {
   {
    "id": "gym_dragon",
    "name": "リンカ",
-   "title": "ドラゴンジムリーダー",
+   "title": "りゅうアリーナマスター",
    "type": "dragon",
    "gender": "f",
    "ability": {
     "name": "りゅうのいげん",
-    "desc": "ドラゴンわざの威力1.15倍。わざの威力が1.1倍。",
+    "desc": "りゅうアーツの威力1.15倍。アーツの威力が1.1倍。",
     "effects": [
      {
       "k": "typePower",
@@ -38711,12 +41932,12 @@ window.FM_DATA = {
   {
    "id": "gym_dark",
    "name": "ジャッカル",
-   "title": "あくジムリーダー",
+   "title": "やみアリーナマスター",
    "type": "dark",
    "gender": "m",
    "ability": {
-    "name": "ふいうちのこころえ",
-    "desc": "あくわざの威力1.15倍。急所に当たりやすい。",
+    "name": "ぬきあしのこころえ",
+    "desc": "やみアーツの威力1.15倍。クリティカルが出やすい。",
     "effects": [
      {
       "k": "typePower",
@@ -38753,12 +41974,12 @@ window.FM_DATA = {
   {
    "id": "gym_steel",
    "name": "カナエ",
-   "title": "はがねジムリーダー",
+   "title": "こうてつアリーナマスター",
    "type": "steel",
    "gender": "f",
    "ability": {
-    "name": "はがねのからだ",
-    "desc": "はがねわざの威力1.15倍。状態異常にならず、受けるダメージ10%減。",
+    "name": "こうてつのからだ",
+    "desc": "こうてつアーツの威力1.15倍。状態異常にならず、受けるダメージ10%減。",
     "effects": [
      {
       "k": "typePower",
@@ -38805,12 +42026,12 @@ window.FM_DATA = {
   {
    "id": "gym_fairy",
    "name": "ミルキー",
-   "title": "フェアリージムリーダー",
+   "title": "ようせいアリーナマスター",
    "type": "fairy",
    "gender": "f",
    "ability": {
-    "name": "メロメロオーラ",
-    "desc": "フェアリーわざの威力1.15倍。相手のこうげき-1で開始。",
+    "name": "うっとりオーラ",
+    "desc": "ようせいアーツの威力1.15倍。相手のこうげき-1で開始。",
     "effects": [
      {
       "k": "typePower",
@@ -38850,12 +42071,12 @@ window.FM_DATA = {
   {
    "id": "elite_normal",
    "name": "ゲンスイ",
-   "title": "してんのう（ノーマル）",
+   "title": "よつぼし（ふつう）",
    "type": "normal",
    "gender": "m",
    "ability": {
     "name": "ぜんりょく",
-    "desc": "ノーマルわざの威力1.2倍。味方のわざの威力が1.1倍。「ミス」が出ても30%で別のわざ。",
+    "desc": "ふつうアーツの威力1.2倍。味方のアーツの威力が1.1倍。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -38877,7 +42098,7 @@ window.FM_DATA = {
     "m063",
     "m036"
    ],
-   "intro": "ようこそ してんのうの まへ。ノーマルタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。ふつうぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 92014494,
@@ -38896,12 +42117,12 @@ window.FM_DATA = {
   {
    "id": "elite_fire",
    "name": "エンジュ",
-   "title": "してんのう（ほのお）",
+   "title": "よつぼし（かえん）",
    "type": "fire",
    "gender": "f",
    "ability": {
     "name": "もえあがる",
-    "desc": "ほのおわざの威力1.2倍。戦闘開始時、こうげき+1。「ミス」が出ても30%で別のわざ。",
+    "desc": "かえんアーツの威力1.2倍。戦闘開始時、こうげき+1。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -38924,7 +42145,7 @@ window.FM_DATA = {
     "m265",
     "m280"
    ],
-   "intro": "ようこそ してんのうの まへ。ほのおタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。かえんぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 1791559186,
@@ -38943,12 +42164,12 @@ window.FM_DATA = {
   {
    "id": "elite_water",
    "name": "カイエン",
-   "title": "してんのう（みず）",
+   "title": "よつぼし（すいりゅう）",
    "type": "water",
    "gender": "m",
    "ability": {
     "name": "みずのころも",
-    "desc": "みずわざの威力1.2倍。毎ターンHPが4%回復。「ミス」が出ても30%で別のわざ。",
+    "desc": "すいりゅうアーツの威力1.2倍。毎ターンHPが4%回復。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -38970,7 +42191,7 @@ window.FM_DATA = {
     "m092",
     "m074"
    ],
-   "intro": "ようこそ してんのうの まへ。みずタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。すいりゅうぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 1108447689,
@@ -38989,12 +42210,12 @@ window.FM_DATA = {
   {
    "id": "elite_grass",
    "name": "コノハ",
-   "title": "してんのう（くさ）",
+   "title": "よつぼし（しんりょく）",
    "type": "grass",
    "gender": "f",
    "ability": {
-    "name": "しんりょく",
-    "desc": "くさわざの威力1.2倍。毎ターンHPが5%回復。「ミス」が出ても30%で別のわざ。",
+    "name": "もりのめぐみ",
+    "desc": "しんりょくアーツの威力1.2倍。毎ターンHPが5%回復。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39016,7 +42237,7 @@ window.FM_DATA = {
     "m017",
     "m268"
    ],
-   "intro": "ようこそ してんのうの まへ。くさタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。しんりょくぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 866162685,
@@ -39035,12 +42256,12 @@ window.FM_DATA = {
   {
    "id": "elite_electric",
    "name": "ボルタ",
-   "title": "してんのう（でんき）",
+   "title": "よつぼし（いかずち）",
    "type": "electric",
    "gender": "f",
    "ability": {
-    "name": "でんこうせっか",
-    "desc": "でんきわざの威力1.2倍。つねに先攻をとる。「ミス」が出ても30%で別のわざ。",
+    "name": "いなずまのあし",
+    "desc": "いかずちアーツの威力1.2倍。つねに先攻をとる。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39061,7 +42282,7 @@ window.FM_DATA = {
     "m217",
     "m058"
    ],
-   "intro": "ようこそ してんのうの まへ。でんきタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。いかずちぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 1016321651,
@@ -39080,12 +42301,12 @@ window.FM_DATA = {
   {
    "id": "elite_ice",
    "name": "ヒョウマ",
-   "title": "してんのう（こおり）",
+   "title": "よつぼし（ひょうせつ）",
    "type": "ice",
    "gender": "m",
    "ability": {
     "name": "ひょうけつ",
-    "desc": "こおりわざの威力1.2倍。相手のすばやさ-1で開始。「ミス」が出ても30%で別のわざ。",
+    "desc": "ひょうせつアーツの威力1.2倍。相手のすばやさ-1で開始。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39108,7 +42329,7 @@ window.FM_DATA = {
     "m196",
     "m220"
    ],
-   "intro": "ようこそ してんのうの まへ。こおりタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。ひょうせつぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 2024337444,
@@ -39127,12 +42348,12 @@ window.FM_DATA = {
   {
    "id": "elite_fighting",
    "name": "ゴウカ",
-   "title": "してんのう（かくとう）",
+   "title": "よつぼし（ぶとう）",
    "type": "fighting",
    "gender": "f",
    "ability": {
-    "name": "かんせい",
-    "desc": "かくとうわざの威力1.2倍。急所に当たりやすい。「ミス」が出ても30%で別のわざ。",
+    "name": "めききのけん",
+    "desc": "ぶとうアーツの威力1.2倍。クリティカルが出やすい。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39154,7 +42375,7 @@ window.FM_DATA = {
     "m168",
     "m051"
    ],
-   "intro": "ようこそ してんのうの まへ。かくとうタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。ぶとうぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 1544992212,
@@ -39173,12 +42394,12 @@ window.FM_DATA = {
   {
    "id": "elite_poison",
    "name": "ベノム",
-   "title": "してんのう（どく）",
+   "title": "よつぼし（どくそ）",
    "type": "poison",
    "gender": "m",
    "ability": {
-    "name": "どくのて",
-    "desc": "どくわざの威力1.2倍。攻撃が15%で相手をどくにする。「ミス」が出ても30%で別のわざ。",
+    "name": "どくばりのゆび",
+    "desc": "どくそアーツの威力1.2倍。攻撃が15%で相手をちゅうどくにする。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39201,7 +42422,7 @@ window.FM_DATA = {
     "m097",
     "m247"
    ],
-   "intro": "ようこそ してんのうの まへ。どくタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。どくそぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 710776496,
@@ -39220,12 +42441,12 @@ window.FM_DATA = {
   {
    "id": "elite_ground",
    "name": "ドルカ",
-   "title": "してんのう（じめん）",
+   "title": "よつぼし（だいち）",
    "type": "ground",
    "gender": "f",
    "ability": {
     "name": "だいちのまもり",
-    "desc": "じめんわざの威力1.2倍。ぼうぎょ+1で開始。「ミス」が出ても30%で別のわざ。",
+    "desc": "だいちアーツの威力1.2倍。ぼうぎょ+1で開始。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39248,7 +42469,7 @@ window.FM_DATA = {
     "m182",
     "m014"
    ],
-   "intro": "ようこそ してんのうの まへ。じめんタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。だいちぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 342069987,
@@ -39267,12 +42488,12 @@ window.FM_DATA = {
   {
    "id": "elite_flying",
    "name": "ハヤテ",
-   "title": "してんのう（ひこう）",
+   "title": "よつぼし（てんくう）",
    "type": "flying",
    "gender": "m",
    "ability": {
-    "name": "おいかぜ",
-    "desc": "ひこうわざの威力1.2倍。すばやさ+1で開始。「ミス」が出ても30%で別のわざ。",
+    "name": "せなかのかぜ",
+    "desc": "てんくうアーツの威力1.2倍。すばやさ+1で開始。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39295,7 +42516,7 @@ window.FM_DATA = {
     "m223",
     "m069"
    ],
-   "intro": "ようこそ してんのうの まへ。ひこうタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。てんくうぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 242404566,
@@ -39314,12 +42535,12 @@ window.FM_DATA = {
   {
    "id": "elite_psychic",
    "name": "カゲロウ",
-   "title": "してんのう（エスパー）",
+   "title": "よつぼし（ちょうのう）",
    "type": "psychic",
    "gender": "f",
    "ability": {
-    "name": "プレッシャー",
-    "desc": "エスパーわざの威力1.2倍。相手のこうげき-1で開始。「ミス」が出ても30%で別のわざ。",
+    "name": "いあつかん",
+    "desc": "ちょうのうアーツの威力1.2倍。相手のこうげき-1で開始。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39342,7 +42563,7 @@ window.FM_DATA = {
     "m265",
     "m064"
    ],
-   "intro": "ようこそ してんのうの まへ。エスパータイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。ちょうのうぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 749603367,
@@ -39361,12 +42582,12 @@ window.FM_DATA = {
   {
    "id": "elite_bug",
    "name": "カブト",
-   "title": "してんのう（むし）",
+   "title": "よつぼし（こんちゅう）",
    "type": "bug",
    "gender": "m",
    "ability": {
     "name": "むれのちから",
-    "desc": "むしわざの威力1.2倍。「ミス」が出ても50%で別のわざを出す。「ミス」が出ても30%で別のわざ。",
+    "desc": "こんちゅうアーツの威力1.2倍。「ミス」が出ても50%で別のアーツを出す。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39388,7 +42609,7 @@ window.FM_DATA = {
     "m170",
     "m259"
    ],
-   "intro": "ようこそ してんのうの まへ。むしタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。こんちゅうぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 161221299,
@@ -39407,12 +42628,12 @@ window.FM_DATA = {
   {
    "id": "elite_rock",
    "name": "ゲンブ",
-   "title": "してんのう（いわ）",
+   "title": "よつぼし（がんせき）",
    "type": "rock",
    "gender": "m",
    "ability": {
-    "name": "がんじょう",
-    "desc": "いわわざの威力1.2倍。受けるダメージが15%へる。「ミス」が出ても30%で別のわざ。",
+    "name": "いわはだ",
+    "desc": "がんせきアーツの威力1.2倍。受けるダメージが15%へる。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39434,7 +42655,7 @@ window.FM_DATA = {
     "m098",
     "m271"
    ],
-   "intro": "ようこそ してんのうの まへ。いわタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。がんせきぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 7329876,
@@ -39453,12 +42674,12 @@ window.FM_DATA = {
   {
    "id": "elite_ghost",
    "name": "ヨミジ",
-   "title": "してんのう（ゴースト）",
+   "title": "よつぼし（れいかい）",
    "type": "ghost",
    "gender": "m",
    "ability": {
-    "name": "ふしぎなちから",
-    "desc": "ゴーストわざの威力1.2倍。倒れるダメージを30%でHP1で耐える。「ミス」が出ても30%で別のわざ。",
+    "name": "しぶといたましい",
+    "desc": "れいかいアーツの威力1.2倍。倒れるダメージを30%でHP1で耐える。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39480,7 +42701,7 @@ window.FM_DATA = {
     "m031",
     "m287"
    ],
-   "intro": "ようこそ してんのうの まへ。ゴーストタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。れいかいぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 965025317,
@@ -39499,12 +42720,12 @@ window.FM_DATA = {
   {
    "id": "elite_dragon",
    "name": "リュウカ",
-   "title": "してんのう（ドラゴン）",
+   "title": "よつぼし（りゅう）",
    "type": "dragon",
    "gender": "f",
    "ability": {
     "name": "りゅうのいげん",
-    "desc": "ドラゴンわざの威力1.2倍。わざの威力が1.1倍。「ミス」が出ても30%で別のわざ。",
+    "desc": "りゅうアーツの威力1.2倍。アーツの威力が1.1倍。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39526,7 +42747,7 @@ window.FM_DATA = {
     "m014",
     "m174"
    ],
-   "intro": "ようこそ してんのうの まへ。ドラゴンタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。りゅうぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 176341512,
@@ -39545,12 +42766,12 @@ window.FM_DATA = {
   {
    "id": "elite_dark",
    "name": "ヤイバ",
-   "title": "してんのう（あく）",
+   "title": "よつぼし（やみ）",
    "type": "dark",
    "gender": "m",
    "ability": {
-    "name": "ふいうちのこころえ",
-    "desc": "あくわざの威力1.2倍。急所に当たりやすい。「ミス」が出ても30%で別のわざ。",
+    "name": "ぬきあしのこころえ",
+    "desc": "やみアーツの威力1.2倍。クリティカルが出やすい。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39572,7 +42793,7 @@ window.FM_DATA = {
     "m198",
     "m031"
    ],
-   "intro": "ようこそ してんのうの まへ。あくタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。やみぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 1587201338,
@@ -39591,12 +42812,12 @@ window.FM_DATA = {
   {
    "id": "elite_steel",
    "name": "クロミ",
-   "title": "してんのう（はがね）",
+   "title": "よつぼし（こうてつ）",
    "type": "steel",
    "gender": "f",
    "ability": {
-    "name": "はがねのからだ",
-    "desc": "はがねわざの威力1.2倍。状態異常にならず、受けるダメージ10%減。「ミス」が出ても30%で別のわざ。",
+    "name": "こうてつのからだ",
+    "desc": "こうてつアーツの威力1.2倍。状態異常にならず、受けるダメージ10%減。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39628,7 +42849,7 @@ window.FM_DATA = {
     "m034",
     "m186"
    ],
-   "intro": "ようこそ してんのうの まへ。はがねタイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。こうてつぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 1918588536,
@@ -39647,12 +42868,12 @@ window.FM_DATA = {
   {
    "id": "elite_fairy",
    "name": "ティアラ",
-   "title": "してんのう（フェアリー）",
+   "title": "よつぼし（ようせい）",
    "type": "fairy",
    "gender": "f",
    "ability": {
-    "name": "メロメロオーラ",
-    "desc": "フェアリーわざの威力1.2倍。相手のこうげき-1で開始。「ミス」が出ても30%で別のわざ。",
+    "name": "うっとりオーラ",
+    "desc": "ようせいアーツの威力1.2倍。相手のこうげき-1で開始。「ミス」が出ても30%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39675,7 +42896,7 @@ window.FM_DATA = {
     "m289",
     "m256"
    ],
-   "intro": "ようこそ してんのうの まへ。フェアリータイプの しんずいを みせてあげよう。",
+   "intro": "ようこそ よつぼしの まへ。ようせいぞくせいの しんずいを みせてあげよう。",
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 1586377213,
@@ -39696,12 +42917,12 @@ window.FM_DATA = {
   {
    "id": "champ_normal",
    "name": "アルト",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "normal",
    "gender": "m",
    "ability": {
     "name": "ぜんりょく",
-    "desc": "ノーマルわざの威力1.25倍。味方のわざの威力が1.1倍。「ミス」が出ても50%で別のわざ。",
+    "desc": "ふつうアーツの威力1.25倍。味方のアーツの威力が1.1倍。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39724,8 +42945,8 @@ window.FM_DATA = {
     "m065",
     "m178"
    ],
-   "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
-   "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
+   "intro": "よく ここまで きたね。ぼくが この ちほうの おうじゃだ。さいこうの バトルを しよう！",
+   "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 1630478510,
     "image": "img/people/champ_normal_face.webp?v=4",
@@ -39743,12 +42964,12 @@ window.FM_DATA = {
   {
    "id": "champ_fire",
    "name": "グレンダ",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "fire",
    "gender": "f",
    "ability": {
     "name": "もえあがる",
-    "desc": "ほのおわざの威力1.25倍。戦闘開始時、こうげき+1。「ミス」が出ても50%で別のわざ。",
+    "desc": "かえんアーツの威力1.25倍。戦闘開始時、こうげき+1。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39772,8 +42993,8 @@ window.FM_DATA = {
     "m290",
     "m054"
    ],
-   "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
-   "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
+   "intro": "よく ここまで きたわね。わたしが この ちほうの おうじゃ。さいこうの バトルを しましょう！",
+   "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 1289935821,
     "image": "img/people/champ_fire_face.webp?v=4",
@@ -39791,12 +43012,12 @@ window.FM_DATA = {
   {
    "id": "champ_water",
    "name": "カイリ",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "water",
    "gender": "m",
    "ability": {
     "name": "みずのころも",
-    "desc": "みずわざの威力1.25倍。毎ターンHPが4%回復。「ミス」が出ても50%で別のわざ。",
+    "desc": "すいりゅうアーツの威力1.25倍。毎ターンHPが4%回復。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39819,8 +43040,8 @@ window.FM_DATA = {
     "m071",
     "m202"
    ],
-   "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
-   "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
+   "intro": "よく ここまで きたね。ぼくが この ちほうの おうじゃだ。さいこうの バトルを しよう！",
+   "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 1783359548,
     "image": "img/people/champ_water_face.webp?v=4",
@@ -39838,12 +43059,12 @@ window.FM_DATA = {
   {
    "id": "champ_grass",
    "name": "シルヴァ",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "grass",
    "gender": "f",
    "ability": {
-    "name": "しんりょく",
-    "desc": "くさわざの威力1.25倍。毎ターンHPが5%回復。「ミス」が出ても50%で別のわざ。",
+    "name": "もりのめぐみ",
+    "desc": "しんりょくアーツの威力1.25倍。毎ターンHPが5%回復。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39866,8 +43087,8 @@ window.FM_DATA = {
     "m241",
     "m217"
    ],
-   "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
-   "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
+   "intro": "よく ここまで きたわね。わたしが この ちほうの おうじゃ。さいこうの バトルを しましょう！",
+   "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 956080041,
     "image": "img/people/champ_grass_face.webp?v=4",
@@ -39885,12 +43106,12 @@ window.FM_DATA = {
   {
    "id": "champ_electric",
    "name": "ジンナ",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "electric",
    "gender": "f",
    "ability": {
-    "name": "でんこうせっか",
-    "desc": "でんきわざの威力1.25倍。つねに先攻をとる。「ミス」が出ても50%で別のわざ。",
+    "name": "いなずまのあし",
+    "desc": "いかずちアーツの威力1.25倍。つねに先攻をとる。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39912,8 +43133,8 @@ window.FM_DATA = {
     "m030",
     "m094"
    ],
-   "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
-   "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
+   "intro": "よく ここまで きたわね。わたしが この ちほうの おうじゃ。さいこうの バトルを しましょう！",
+   "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 321405363,
     "image": "img/people/champ_electric_face.webp?v=4",
@@ -39930,13 +43151,13 @@ window.FM_DATA = {
   },
   {
    "id": "champ_ice",
-   "name": "フリード",
-   "title": "チャンピオン",
+   "name": "フロスト",
+   "title": "おうじゃ",
    "type": "ice",
    "gender": "m",
    "ability": {
     "name": "ひょうけつ",
-    "desc": "こおりわざの威力1.25倍。相手のすばやさ-1で開始。「ミス」が出ても50%で別のわざ。",
+    "desc": "ひょうせつアーツの威力1.25倍。相手のすばやさ-1で開始。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -39960,8 +43181,8 @@ window.FM_DATA = {
     "m095",
     "m250"
    ],
-   "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
-   "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
+   "intro": "よく ここまで きたね。ぼくが この ちほうの おうじゃだ。さいこうの バトルを しよう！",
+   "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 518219445,
     "image": "img/people/champ_ice_face.webp?v=4",
@@ -39979,12 +43200,12 @@ window.FM_DATA = {
   {
    "id": "champ_fighting",
    "name": "キクエ",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "fighting",
    "gender": "f",
    "ability": {
-    "name": "かんせい",
-    "desc": "かくとうわざの威力1.25倍。急所に当たりやすい。「ミス」が出ても50%で別のわざ。",
+    "name": "めききのけん",
+    "desc": "ぶとうアーツの威力1.25倍。クリティカルが出やすい。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -40007,8 +43228,8 @@ window.FM_DATA = {
     "m008",
     "m044"
    ],
-   "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
-   "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
+   "intro": "よく ここまで きたわね。わたしが この ちほうの おうじゃ。さいこうの バトルを しましょう！",
+   "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 474413813,
     "image": "img/people/champ_fighting_face.webp?v=4",
@@ -40026,12 +43247,12 @@ window.FM_DATA = {
   {
    "id": "champ_poison",
    "name": "ベルモ",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "poison",
    "gender": "m",
    "ability": {
-    "name": "どくのて",
-    "desc": "どくわざの威力1.25倍。攻撃が15%で相手をどくにする。「ミス」が出ても50%で別のわざ。",
+    "name": "どくばりのゆび",
+    "desc": "どくそアーツの威力1.25倍。攻撃が15%で相手をちゅうどくにする。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -40055,8 +43276,8 @@ window.FM_DATA = {
     "m007",
     "m290"
    ],
-   "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
-   "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
+   "intro": "よく ここまで きたね。ぼくが この ちほうの おうじゃだ。さいこうの バトルを しよう！",
+   "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 1549396935,
     "image": "img/people/champ_poison_face.webp?v=4",
@@ -40074,12 +43295,12 @@ window.FM_DATA = {
   {
    "id": "champ_ground",
    "name": "サハラ",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "ground",
    "gender": "f",
    "ability": {
     "name": "だいちのまもり",
-    "desc": "じめんわざの威力1.25倍。ぼうぎょ+1で開始。「ミス」が出ても50%で別のわざ。",
+    "desc": "だいちアーツの威力1.25倍。ぼうぎょ+1で開始。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -40103,8 +43324,8 @@ window.FM_DATA = {
     "m070",
     "m034"
    ],
-   "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
-   "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
+   "intro": "よく ここまで きたわね。わたしが この ちほうの おうじゃ。さいこうの バトルを しましょう！",
+   "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 40922266,
     "image": "img/people/champ_ground_face.webp?v=4",
@@ -40122,12 +43343,12 @@ window.FM_DATA = {
   {
    "id": "champ_flying",
    "name": "アマギ",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "flying",
    "gender": "m",
    "ability": {
-    "name": "おいかぜ",
-    "desc": "ひこうわざの威力1.25倍。すばやさ+1で開始。「ミス」が出ても50%で別のわざ。",
+    "name": "せなかのかぜ",
+    "desc": "てんくうアーツの威力1.25倍。すばやさ+1で開始。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -40151,8 +43372,8 @@ window.FM_DATA = {
     "m045",
     "m011"
    ],
-   "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
-   "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
+   "intro": "よく ここまで きたね。ぼくが この ちほうの おうじゃだ。さいこうの バトルを しよう！",
+   "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 970693918,
     "image": "img/people/champ_flying_face.webp?v=4",
@@ -40170,12 +43391,12 @@ window.FM_DATA = {
   {
    "id": "champ_psychic",
    "name": "シオリ",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "psychic",
    "gender": "f",
    "ability": {
-    "name": "プレッシャー",
-    "desc": "エスパーわざの威力1.25倍。相手のこうげき-1で開始。「ミス」が出ても50%で別のわざ。",
+    "name": "いあつかん",
+    "desc": "ちょうのうアーツの威力1.25倍。相手のこうげき-1で開始。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -40199,8 +43420,8 @@ window.FM_DATA = {
     "m030",
     "m188"
    ],
-   "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
-   "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
+   "intro": "よく ここまで きたわね。わたしが この ちほうの おうじゃ。さいこうの バトルを しましょう！",
+   "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 287773484,
     "image": "img/people/champ_psychic_face.webp?v=4",
@@ -40218,12 +43439,12 @@ window.FM_DATA = {
   {
    "id": "champ_bug",
    "name": "ジョウ",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "bug",
    "gender": "m",
    "ability": {
     "name": "むれのちから",
-    "desc": "むしわざの威力1.25倍。「ミス」が出ても50%で別のわざを出す。「ミス」が出ても50%で別のわざ。",
+    "desc": "こんちゅうアーツの威力1.25倍。「ミス」が出ても50%で別のアーツを出す。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -40246,8 +43467,8 @@ window.FM_DATA = {
     "m274",
     "m196"
    ],
-   "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
-   "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
+   "intro": "よく ここまで きたね。ぼくが この ちほうの おうじゃだ。さいこうの バトルを しよう！",
+   "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 2027567714,
     "image": "img/people/champ_bug_face.webp?v=4",
@@ -40265,12 +43486,12 @@ window.FM_DATA = {
   {
    "id": "champ_rock",
    "name": "ゴウセキ",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "rock",
    "gender": "m",
    "ability": {
-    "name": "がんじょう",
-    "desc": "いわわざの威力1.25倍。受けるダメージが15%へる。「ミス」が出ても50%で別のわざ。",
+    "name": "いわはだ",
+    "desc": "がんせきアーツの威力1.25倍。受けるダメージが15%へる。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -40293,8 +43514,8 @@ window.FM_DATA = {
     "m020",
     "m271"
    ],
-   "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
-   "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
+   "intro": "よく ここまで きたね。ぼくが この ちほうの おうじゃだ。さいこうの バトルを しよう！",
+   "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 613873177,
     "image": "img/people/champ_rock_face.webp?v=4",
@@ -40312,12 +43533,12 @@ window.FM_DATA = {
   {
    "id": "champ_ghost",
    "name": "ミカゲ",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "ghost",
    "gender": "m",
    "ability": {
-    "name": "ふしぎなちから",
-    "desc": "ゴーストわざの威力1.25倍。倒れるダメージを30%でHP1で耐える。「ミス」が出ても50%で別のわざ。",
+    "name": "しぶといたましい",
+    "desc": "れいかいアーツの威力1.25倍。倒れるダメージを30%でHP1で耐える。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -40340,8 +43561,8 @@ window.FM_DATA = {
     "m022",
     "m091"
    ],
-   "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
-   "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
+   "intro": "よく ここまで きたね。ぼくが この ちほうの おうじゃだ。さいこうの バトルを しよう！",
+   "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 1707960497,
     "image": "img/people/champ_ghost_face.webp?v=4",
@@ -40359,12 +43580,12 @@ window.FM_DATA = {
   {
    "id": "champ_dragon",
    "name": "タツキ",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "dragon",
    "gender": "f",
    "ability": {
     "name": "りゅうのいげん",
-    "desc": "ドラゴンわざの威力1.25倍。わざの威力が1.1倍。「ミス」が出ても50%で別のわざ。",
+    "desc": "りゅうアーツの威力1.25倍。アーツの威力が1.1倍。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -40387,8 +43608,8 @@ window.FM_DATA = {
     "m262",
     "m196"
    ],
-   "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
-   "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
+   "intro": "よく ここまで きたわね。わたしが この ちほうの おうじゃ。さいこうの バトルを しましょう！",
+   "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 1028907305,
     "image": "img/people/champ_dragon_face.webp?v=4",
@@ -40406,12 +43627,12 @@ window.FM_DATA = {
   {
    "id": "champ_dark",
    "name": "ノクト",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "dark",
    "gender": "m",
    "ability": {
-    "name": "ふいうちのこころえ",
-    "desc": "あくわざの威力1.25倍。急所に当たりやすい。「ミス」が出ても50%で別のわざ。",
+    "name": "ぬきあしのこころえ",
+    "desc": "やみアーツの威力1.25倍。クリティカルが出やすい。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -40434,8 +43655,8 @@ window.FM_DATA = {
     "m027",
     "m045"
    ],
-   "intro": "よく ここまで きたね。ぼくが この ちほうの チャンピオンだ。さいこうの バトルを しよう！",
-   "lose": "きみこそが あたらしい チャンピオンだ…！ おめでとう！",
+   "intro": "よく ここまで きたね。ぼくが この ちほうの おうじゃだ。さいこうの バトルを しよう！",
+   "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 608164130,
     "image": "img/people/champ_dark_face.webp?v=4",
@@ -40453,12 +43674,12 @@ window.FM_DATA = {
   {
    "id": "champ_steel",
    "name": "セイラ",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "steel",
    "gender": "f",
    "ability": {
-    "name": "はがねのからだ",
-    "desc": "はがねわざの威力1.25倍。状態異常にならず、受けるダメージ10%減。「ミス」が出ても50%で別のわざ。",
+    "name": "こうてつのからだ",
+    "desc": "こうてつアーツの威力1.25倍。状態異常にならず、受けるダメージ10%減。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -40491,8 +43712,8 @@ window.FM_DATA = {
     "m211",
     "m063"
    ],
-   "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
-   "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
+   "intro": "よく ここまで きたわね。わたしが この ちほうの おうじゃ。さいこうの バトルを しましょう！",
+   "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 1955855796,
     "image": "img/people/champ_steel_face.webp?v=4",
@@ -40510,12 +43731,12 @@ window.FM_DATA = {
   {
    "id": "champ_fairy",
    "name": "アリア",
-   "title": "チャンピオン",
+   "title": "おうじゃ",
    "type": "fairy",
    "gender": "f",
    "ability": {
-    "name": "メロメロオーラ",
-    "desc": "フェアリーわざの威力1.25倍。相手のこうげき-1で開始。「ミス」が出ても50%で別のわざ。",
+    "name": "うっとりオーラ",
+    "desc": "ようせいアーツの威力1.25倍。相手のこうげき-1で開始。「ミス」が出ても50%で別のアーツ。",
     "effects": [
      {
       "k": "typePower",
@@ -40539,8 +43760,8 @@ window.FM_DATA = {
     "m072",
     "m071"
    ],
-   "intro": "よく ここまで きたわね。わたしが この ちほうの チャンピオン。さいこうの バトルを しましょう！",
-   "lose": "あなたこそが あたらしい チャンピオンよ…！ おめでとう！",
+   "intro": "よく ここまで きたわね。わたしが この ちほうの おうじゃ。さいこうの バトルを しましょう！",
+   "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 197170075,
     "image": "img/people/champ_fairy_face.webp?v=4",
@@ -40559,7 +43780,7 @@ window.FM_DATA = {
  "professor": {
   "id": "prof",
   "role": "prof",
-  "name": "ツクモはかせ",
+  "name": "ツクモせんせい",
   "gender": "f",
   "type": "psychic",
   "portrait": {
@@ -40591,8 +43812,8 @@ window.FM_DATA = {
     "type": "dark",
     "gender": "f",
     "ability": {
-     "name": "ふいうちのこころえ",
-     "desc": "あくわざの威力1.2倍。急所に当たりやすい。",
+     "name": "ぬきあしのこころえ",
+     "desc": "やみアーツの威力1.2倍。クリティカルが出やすい。",
      "effects": [
       {
        "k": "typePower",
@@ -40634,8 +43855,8 @@ window.FM_DATA = {
     "type": "poison",
     "gender": "m",
     "ability": {
-     "name": "どくのて",
-     "desc": "どくわざの威力1.2倍。攻撃が15%で相手をどくにする。",
+     "name": "どくばりのゆび",
+     "desc": "どくそアーツの威力1.2倍。攻撃が15%で相手をちゅうどくにする。",
      "effects": [
       {
        "k": "typePower",
@@ -40710,8 +43931,8 @@ window.FM_DATA = {
     "type": "dark",
     "gender": "m",
     "ability": {
-     "name": "ふいうちのこころえ",
-     "desc": "あくわざの威力1.2倍。急所に当たりやすい。「ミス」が出ても30%で別のわざ。",
+     "name": "ぬきあしのこころえ",
+     "desc": "やみアーツの威力1.2倍。クリティカルが出やすい。「ミス」が出ても30%で別のアーツ。",
      "effects": [
       {
        "k": "typePower",
@@ -40734,7 +43955,7 @@ window.FM_DATA = {
      "m259",
      "m184"
     ],
-    "intro": "わたしこそが ダスク団の ボス。でんせつの ファイモンの ちからで せかいを えいえんの よるで つつむのだ！",
+    "intro": "わたしこそが ダスク団の ボス。しんわの ファイモンの ちからで せかいを えいえんの よるで つつむのだ！",
     "lose": "ばかな… わたしの けいかくが… こんな こどもに…！",
     "portrait": {
      "seed": 1506319863,
@@ -40765,8 +43986,8 @@ window.FM_DATA = {
     "type": "electric",
     "gender": "m",
     "ability": {
-     "name": "でんこうせっか",
-     "desc": "でんきわざの威力1.2倍。つねに先攻をとる。",
+     "name": "いなずまのあし",
+     "desc": "いかずちアーツの威力1.2倍。つねに先攻をとる。",
      "effects": [
       {
        "k": "typePower",
@@ -40807,8 +44028,8 @@ window.FM_DATA = {
     "type": "steel",
     "gender": "f",
     "ability": {
-     "name": "はがねのからだ",
-     "desc": "はがねわざの威力1.2倍。状態異常にならず、受けるダメージ10%減。",
+     "name": "こうてつのからだ",
+     "desc": "こうてつアーツの威力1.2倍。状態異常にならず、受けるダメージ10%減。",
      "effects": [
       {
        "k": "typePower",
@@ -40892,8 +44113,8 @@ window.FM_DATA = {
     "type": "steel",
     "gender": "f",
     "ability": {
-     "name": "はがねのからだ",
-     "desc": "はがねわざの威力1.2倍。状態異常にならず、受けるダメージ10%減。「ミス」が出ても30%で別のわざ。",
+     "name": "こうてつのからだ",
+     "desc": "こうてつアーツの威力1.2倍。状態異常にならず、受けるダメージ10%減。「ミス」が出ても30%で別のアーツ。",
      "effects": [
       {
        "k": "typePower",
@@ -40926,7 +44147,7 @@ window.FM_DATA = {
      "m250",
      "m226"
     ],
-    "intro": "わたしこそが ギア・コンツェルンの ボス。でんせつの ファイモンの ちからで すべての ファイモンを きかいで しはいするのだ！",
+    "intro": "わたしこそが ギア・コンツェルンの ボス。しんわの ファイモンの ちからで すべての ファイモンを きかいで しはいするのだ！",
     "lose": "ばかな… わたしの けいかくが… こんな こどもに…！",
     "portrait": {
      "seed": 971241728,
@@ -40958,7 +44179,7 @@ window.FM_DATA = {
     "gender": "m",
     "ability": {
      "name": "だいちのまもり",
-     "desc": "じめんわざの威力1.2倍。ぼうぎょ+1で開始。",
+     "desc": "だいちアーツの威力1.2倍。ぼうぎょ+1で開始。",
      "effects": [
       {
        "k": "typePower",
@@ -41002,7 +44223,7 @@ window.FM_DATA = {
     "gender": "f",
     "ability": {
      "name": "もえあがる",
-     "desc": "ほのおわざの威力1.2倍。戦闘開始時、こうげき+1。",
+     "desc": "かえんアーツの威力1.2倍。戦闘開始時、こうげき+1。",
      "effects": [
       {
        "k": "typePower",
@@ -41078,7 +44299,7 @@ window.FM_DATA = {
     "gender": "m",
     "ability": {
      "name": "だいちのまもり",
-     "desc": "じめんわざの威力1.2倍。ぼうぎょ+1で開始。「ミス」が出ても30%で別のわざ。",
+     "desc": "だいちアーツの威力1.2倍。ぼうぎょ+1で開始。「ミス」が出ても30%で別のアーツ。",
      "effects": [
       {
        "k": "typePower",
@@ -41102,7 +44323,7 @@ window.FM_DATA = {
      "m055",
      "m290"
     ],
-    "intro": "わたしこそが ブレイズ教団の ボス。でんせつの ファイモンの ちからで だいちを ほのおで やきつくし つくりなおすのだ！",
+    "intro": "わたしこそが ブレイズ教団の ボス。しんわの ファイモンの ちからで だいちを ほのおで やきつくし つくりなおすのだ！",
     "lose": "ばかな… わたしの けいかくが… こんな こどもに…！",
     "portrait": {
      "seed": 651731546,
@@ -41134,8 +44355,8 @@ window.FM_DATA = {
     "type": "ghost",
     "gender": "f",
     "ability": {
-     "name": "ふしぎなちから",
-     "desc": "ゴーストわざの威力1.2倍。倒れるダメージを30%でHP1で耐える。",
+     "name": "しぶといたましい",
+     "desc": "れいかいアーツの威力1.2倍。倒れるダメージを30%でHP1で耐える。",
      "effects": [
       {
        "k": "typePower",
@@ -41178,7 +44399,7 @@ window.FM_DATA = {
     "gender": "m",
     "ability": {
      "name": "みずのころも",
-     "desc": "みずわざの威力1.2倍。毎ターンHPが4%回復。",
+     "desc": "すいりゅうアーツの威力1.2倍。毎ターンHPが4%回復。",
      "effects": [
       {
        "k": "typePower",
@@ -41253,7 +44474,7 @@ window.FM_DATA = {
     "gender": "f",
     "ability": {
      "name": "みずのころも",
-     "desc": "みずわざの威力1.2倍。毎ターンHPが4%回復。「ミス」が出ても30%で別のわざ。",
+     "desc": "すいりゅうアーツの威力1.2倍。毎ターンHPが4%回復。「ミス」が出ても30%で別のアーツ。",
      "effects": [
       {
        "k": "typePower",
@@ -41276,7 +44497,7 @@ window.FM_DATA = {
      "m010",
      "m265"
     ],
-    "intro": "わたしこそが アビス・シンジケートの ボス。でんせつの ファイモンの ちからで うみの そこに ねむる ちからで せかいを しずめるのだ！",
+    "intro": "わたしこそが アビス・シンジケートの ボス。しんわの ファイモンの ちからで うみの そこに ねむる ちからで せかいを しずめるのだ！",
     "lose": "ばかな… わたしの けいかくが… こんな こどもに…！",
     "portrait": {
      "seed": 1824513948,
@@ -41837,7 +45058,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_019",
-   "name": "きんいろのシゲル",
+   "name": "きんいろのシゲキ",
    "hero": "hero_poison",
    "party": [
     {
@@ -41897,7 +45118,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_021",
-   "name": "かぜのハヤト",
+   "name": "かぜのハヤオ",
    "hero": "hero_ground",
    "party": [
     {
@@ -42107,7 +45328,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_028",
-   "name": "さすらいのカスミ",
+   "name": "さすらいのカエデ",
    "hero": "hero_grass",
    "party": [
     {
@@ -42287,7 +45508,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_034",
-   "name": "てつのナギサ",
+   "name": "てつのナギ",
    "hero": "hero_psychic",
    "party": [
     {
@@ -42467,7 +45688,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_040",
-   "name": "はやてのシゲル",
+   "name": "はやてのシゲキ",
    "hero": "hero_flying",
    "party": [
     {
@@ -42497,7 +45718,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_041",
-   "name": "サイコロゲン",
+   "name": "サイコロゲンタ",
    "hero": "hero_ice",
    "party": [
     {
@@ -42677,7 +45898,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_047",
-   "name": "もりのハルカ",
+   "name": "もりのハルナ",
    "hero": "hero_ghost",
    "party": [
     {
@@ -43037,7 +46258,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_059",
-   "name": "みなとのサトシ",
+   "name": "みなとのサトル",
    "hero": "hero_ghost",
    "party": [
     {
@@ -43277,7 +46498,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_067",
-   "name": "きんいろのハルカ",
+   "name": "きんいろのハルナ",
    "hero": "hero_fairy",
    "party": [
     {
@@ -43487,7 +46708,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_074",
-   "name": "まよなかのマサキ",
+   "name": "まよなかのマサオ",
    "hero": "hero_flying",
    "party": [
     {
@@ -43607,7 +46828,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_078",
-   "name": "ゆめみるアオイ",
+   "name": "ゆめみるアオバ",
    "hero": "hero_flying",
    "party": [
     {
@@ -43787,7 +47008,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_084",
-   "name": "かぜのミツル",
+   "name": "かぜのミツオ",
    "hero": "hero_ground",
    "party": [
     {
@@ -43877,7 +47098,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_087",
-   "name": "こおりのシゲル",
+   "name": "こおりのシゲキ",
    "hero": "hero_fire",
    "party": [
     {
@@ -44027,7 +47248,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_092",
-   "name": "しずかなナギサ",
+   "name": "しずかなナギ",
    "hero": "hero_dark",
    "party": [
     {
@@ -44057,7 +47278,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_093",
-   "name": "きんいろのケンジ",
+   "name": "きんいろのケンタ",
    "hero": "hero_poison",
    "party": [
     {
@@ -44267,7 +47488,7 @@ window.FM_DATA = {
   },
   {
    "id": "seed_100",
-   "name": "あかつきのアカネ",
+   "name": "あかつきのアカリ",
    "hero": "hero_fighting",
    "party": [
     {
@@ -44369,7 +47590,7 @@ window.FM_DATA = {
   {
    "id": "gc_normal_04",
    "type": "normal",
-   "name": "ハヤト",
+   "name": "ハヤオ",
    "title": "島国風のドワーフ",
    "race": "ドワーフ",
    "theme": "島国風",
@@ -44415,7 +47636,7 @@ window.FM_DATA = {
   {
    "id": "gc_normal_06",
    "type": "normal",
-   "name": "ナギサ",
+   "name": "ナギ",
    "title": "北欧風の人間",
    "race": "人間",
    "theme": "北欧風",
@@ -44668,7 +47889,7 @@ window.FM_DATA = {
   {
    "id": "gc_fire_07",
    "type": "fire",
-   "name": "キョウ",
+   "name": "キョウヘイ",
    "title": "島国風の鳥獣人",
    "race": "鳥獣人",
    "theme": "島国風",
@@ -44783,7 +48004,7 @@ window.FM_DATA = {
   {
    "id": "gc_water_02",
    "type": "water",
-   "name": "カスミ",
+   "name": "カエデ",
    "title": "北欧風の猫獣人",
    "race": "猫獣人",
    "theme": "北欧風",
@@ -45335,7 +48556,7 @@ window.FM_DATA = {
   {
    "id": "gc_electric_06",
    "type": "electric",
-   "name": "ハルカ",
+   "name": "ハルナ",
    "title": "古代地中海風の人間",
    "race": "人間",
    "theme": "古代地中海風",
@@ -45496,7 +48717,7 @@ window.FM_DATA = {
   {
    "id": "gc_ice_03",
    "type": "ice",
-   "name": "アカネ",
+   "name": "アカリ",
    "title": "西洋冒険者のエルフ",
    "race": "エルフ",
    "theme": "西洋冒険者",
@@ -45542,7 +48763,7 @@ window.FM_DATA = {
   {
    "id": "gc_ice_05",
    "type": "ice",
-   "name": "ワタル",
+   "name": "ワタリ",
    "title": "韓国風の竜人",
    "race": "竜人",
    "theme": "韓国風",
@@ -45703,7 +48924,7 @@ window.FM_DATA = {
   {
    "id": "gc_fighting_02",
    "type": "fighting",
-   "name": "シゲル",
+   "name": "シゲキ",
    "title": "島国風の狐獣人",
    "race": "狐獣人",
    "theme": "島国風",
@@ -45726,7 +48947,7 @@ window.FM_DATA = {
   {
    "id": "gc_fighting_03",
    "type": "fighting",
-   "name": "ミツル",
+   "name": "ミツオ",
    "title": "砂漠の民族衣装のエルフ",
    "race": "エルフ",
    "theme": "砂漠の民族衣装",
@@ -45772,7 +48993,7 @@ window.FM_DATA = {
   {
    "id": "gc_fighting_05",
    "type": "fighting",
-   "name": "ケンジ",
+   "name": "ケンタ",
    "title": "古代地中海風の竜人",
    "race": "竜人",
    "theme": "古代地中海風",
@@ -45933,7 +49154,7 @@ window.FM_DATA = {
   {
    "id": "gc_poison_02",
    "type": "poison",
-   "name": "マサキ",
+   "name": "マサオ",
    "title": "和風の狼獣人",
    "race": "狼獣人",
    "theme": "和風",
@@ -46025,7 +49246,7 @@ window.FM_DATA = {
   {
    "id": "gc_poison_06",
    "type": "poison",
-   "name": "ゲン",
+   "name": "ゲンタ",
    "title": "砂漠の民族衣装の人間",
    "race": "人間",
    "theme": "砂漠の民族衣装",
@@ -46209,7 +49430,7 @@ window.FM_DATA = {
   {
    "id": "gc_ground_04",
    "type": "ground",
-   "name": "アオイ",
+   "name": "アオバ",
    "title": "韓国風のドワーフ",
    "race": "ドワーフ",
    "theme": "韓国風",
@@ -46278,7 +49499,7 @@ window.FM_DATA = {
   {
    "id": "gc_ground_07",
    "type": "ground",
-   "name": "イツキ",
+   "name": "イッセイ",
    "title": "近未来の鳥獣人",
    "race": "鳥獣人",
    "theme": "近未来",
@@ -46508,7 +49729,7 @@ window.FM_DATA = {
   {
    "id": "gc_flying_07",
    "type": "flying",
-   "name": "ユウキ",
+   "name": "ユウゴ",
    "title": "韓国風の鳥獣人",
    "race": "鳥獣人",
    "theme": "韓国風",
@@ -46876,7 +50097,7 @@ window.FM_DATA = {
   {
    "id": "gc_bug_03",
    "type": "bug",
-   "name": "ナギサ",
+   "name": "ナギ",
    "title": "韓国風のエルフ",
    "race": "エルフ",
    "theme": "韓国風",
@@ -46922,7 +50143,7 @@ window.FM_DATA = {
   {
    "id": "gc_bug_05",
    "type": "bug",
-   "name": "アオイ",
+   "name": "アオバ",
    "title": "中華風の竜人",
    "race": "竜人",
    "theme": "中華風",
@@ -47106,7 +50327,7 @@ window.FM_DATA = {
   {
    "id": "gc_rock_03",
    "type": "rock",
-   "name": "ヒカリ",
+   "name": "ヒマリ",
    "title": "古代地中海風のエルフ",
    "race": "エルフ",
    "theme": "古代地中海風",
@@ -47313,7 +50534,7 @@ window.FM_DATA = {
   {
    "id": "gc_ghost_02",
    "type": "ghost",
-   "name": "キョウ",
+   "name": "キョウヘイ",
    "title": "近未来の狼獣人",
    "race": "狼獣人",
    "theme": "近未来",
@@ -47359,7 +50580,7 @@ window.FM_DATA = {
   {
    "id": "gc_ghost_04",
    "type": "ghost",
-   "name": "シゲル",
+   "name": "シゲキ",
    "title": "砂漠の民族衣装のドワーフ",
    "race": "ドワーフ",
    "theme": "砂漠の民族衣装",
@@ -47520,7 +50741,7 @@ window.FM_DATA = {
   {
    "id": "gc_dragon_01",
    "type": "dragon",
-   "name": "ゲン",
+   "name": "ゲンタ",
    "title": "南アジア風の人間",
    "race": "人間",
    "theme": "南アジア風",
@@ -47543,7 +50764,7 @@ window.FM_DATA = {
   {
    "id": "gc_dragon_02",
    "type": "dragon",
-   "name": "ミツル",
+   "name": "ミツオ",
    "title": "韓国風の猫獣人",
    "race": "猫獣人",
    "theme": "韓国風",
@@ -47612,7 +50833,7 @@ window.FM_DATA = {
   {
    "id": "gc_dragon_05",
    "type": "dragon",
-   "name": "ユウキ",
+   "name": "ユウゴ",
    "title": "近未来の竜人",
    "race": "竜人",
    "theme": "近未来",
@@ -47681,7 +50902,7 @@ window.FM_DATA = {
   {
    "id": "gc_dragon_08",
    "type": "dragon",
-   "name": "ワタル",
+   "name": "ワタリ",
    "title": "北欧風の兎獣人",
    "race": "兎獣人",
    "theme": "北欧風",
@@ -47750,7 +50971,7 @@ window.FM_DATA = {
   {
    "id": "gc_dark_01",
    "type": "dark",
-   "name": "アオイ",
+   "name": "アオバ",
    "title": "北欧風の人間",
    "race": "人間",
    "theme": "北欧風",
@@ -48394,7 +51615,7 @@ window.FM_DATA = {
   {
    "id": "gc_fairy_09",
    "type": "fairy",
-   "name": "ユウキ",
+   "name": "ユウゴ",
    "title": "西洋冒険者の蜥蜴人",
    "race": "蜥蜴人",
    "theme": "西洋冒険者",
@@ -49549,29 +52770,29 @@ window.FM_DATA = {
  "trainerNames": {
   "m": [
    "タロウ",
-   "ケンジ",
+   "ケンタ",
    "ショウ",
    "ヒロ",
    "マサト",
    "リク",
    "カイ",
    "ユウト",
-   "ハヤト",
+   "ハヤオ",
    "ジロウ",
    "ダイスケ",
    "コウジ",
    "トオル",
-   "ゲン",
+   "ゲンタ",
    "シュン",
    "アキラ",
-   "イツキ",
+   "イッセイ",
    "エイタ",
    "カズマ",
-   "キョウ",
+   "キョウヘイ",
    "ケイ",
    "ゴロウ",
-   "サトシ",
-   "シンジ",
+   "サトル",
+   "シンヤ",
    "スバル",
    "セイヤ",
    "タクミ",
@@ -49585,14 +52806,14 @@ window.FM_DATA = {
    "フミヤ",
    "ヘイタ",
    "マコト",
-   "ミツル",
+   "ミツオ",
    "ムサシ",
    "ヤマト",
-   "ユウキ",
+   "ユウゴ",
    "ヨシオ",
    "リョウ",
    "レン",
-   "ワタル",
+   "ワタリ",
    "アラタ",
    "ガクト",
    "ソウタ",
@@ -49602,10 +52823,10 @@ window.FM_DATA = {
    "ライト",
    "ルイ",
    "コタロウ",
-   "シゲル",
+   "シゲキ",
    "タイガ",
    "ノブ",
-   "マサキ",
+   "マサオ",
    "ユズル",
    "ジン"
   ],
@@ -49620,12 +52841,12 @@ window.FM_DATA = {
    "エミ",
    "ハナ",
    "モモ",
-   "アオイ",
-   "ヒカリ",
+   "アオバ",
+   "ヒマリ",
    "ノゾミ",
    "マユ",
    "チカ",
-   "アカネ",
+   "アカリ",
    "イズミ",
    "ウタ",
    "エリ",
@@ -49644,7 +52865,7 @@ window.FM_DATA = {
    "ナツミ",
    "ニナ",
    "ネネ",
-   "ハルカ",
+   "ハルナ",
    "ヒナ",
    "フウカ",
    "ホノカ",
@@ -49659,9 +52880,9 @@ window.FM_DATA = {
    "レイナ",
    "ワカバ",
    "アスカ",
-   "カスミ",
+   "カエデ",
    "サヤカ",
-   "ナギサ",
+   "ナギ",
    "ミドリ",
    "ユウナ",
    "コハク",
@@ -49674,7 +52895,7 @@ window.FM_DATA = {
  },
  "trainerLines": {
   "intro": [
-   "めと めが あったら バトルの あいず！",
+   "みつけた！ さあ サイコロバトルだ！",
    "ぼくの ファイモンは つよいよ！",
    "サイコロの かみさま、たのむ！",
    "いちど しょうぶ してみたかったんだ！",
@@ -49756,7 +52977,7 @@ window.FM_DATA = {
   {
    "id": 3,
    "name": "アマツ古代遺跡",
-   "sub": "ねむれる でんせつ",
+   "sub": "ねむれる しんわ",
    "theme": "ruins",
    "rows": 14,
    "wildTypes": [
@@ -49833,37 +53054,37 @@ window.FM_DATA = {
   }
  ],
  "story": {
-  "professor": "ツクモはかせ",
+  "professor": "ツクモせんせい",
   "intro": [
-   "やあ、よく きたね！ わたしは ツクモ。ファイトモンスターの けんきゅうを している はかせだ。",
+   "やあ、よく きたね！ わたしは ツクモ。ファイトモンスターの けんきゅうを している せんせいだ。",
    "この ロクメン地方には ファイトモンスター… りゃくして ファイモン と よばれる いきものが すんでいる。",
-   "ファイモンたちは サイコロの めに あわせて わざを くりだす ふしぎな いきものなんだ。",
-   "きみは {hero}くん だね。きょうから きみも ファイモントレーナーだ！",
+   "ファイモンたちは サイコロの めに あわせて アーツを くりだす ふしぎな いきものなんだ。",
+   "きみは {hero}くん だね。きょうから きみも ファイモンテイマーだ！",
    "さあ、さいしょの パートナーを えらんでくれ！"
   ],
   "afterStarter": [
    "{starter}を えらんだんだね！ いい コンビに なりそうだ！",
-   "この さきの ミドリノ街道を ぬけた まちには ジムリーダーが いる。",
+   "この さきの ミドリノ街道を ぬけた まちには アリーナマスターが いる。",
    "たびの とちゅうで ファイモンを つかまえるなら ホカクダイスを つかうといい。すこし わけてあげよう！",
    "それと、てもちは 3たいまで。なかまを ふやしたら はいちを くふうするんだよ。",
    "では いってらっしゃい！ きみの ぼうけんが いま はじまる！"
   ],
   "stage": {
    "1": [
-    "はじまりの森を ぬけて ジムの ある まちを めざそう！"
+    "はじまりの森を ぬけて アリーナの ある まちを めざそう！"
    ],
    "2": [
     "ネオンシティに ついた。なにやら まちが さわがしい…",
     "うわさでは {org}という あやしい だんたいが うごいているらしい。"
    ],
    "3": [
-    "{org}は アマツ古代遺跡で でんせつの ファイモンを めざめさせようと している！",
+    "{org}は アマツ古代遺跡で しんわの ファイモンを めざめさせようと している！",
     "いそいで あとを おいかけよう！"
    ],
    "4": [
-    "でんせつの さわぎは おさまった。",
-    "のこるは ファイモンリーグ… くらやみ洞窟の さきに ある 天空の聖殿だ！",
-    "してんのうと チャンピオンが まっている！"
+    "しんわの さわぎは おさまった。",
+    "のこるは ファイモンせんしゅけん… くらやみ洞窟の さきに ある 天空の聖殿だ！",
+    "よつぼしと おうじゃが まっている！"
    ]
   },
   "legendIntro": [
@@ -49875,15 +53096,15 @@ window.FM_DATA = {
    "いせきに へいわが もどった。"
   ],
   "legendCaught": [
-   "{legend}が なかまに なった！ でんせつの ちからが きみと ともに ある！"
+   "{legend}が なかまに なった！ しんわの ちからが きみと ともに ある！"
   ],
   "ending": [
-   "おめでとう！ {hero}は ロクメン地方の あたらしい チャンピオンに なった！",
-   "ともに たたかった ファイモンたちの なまえは でんどういりとして ずかんに きろくされる。",
+   "おめでとう！ {hero}は ロクメン地方の あたらしい おうじゃに なった！",
+   "ともに たたかった ファイモンたちの なまえは えいゆうにんていとして ノートに きろくされる。",
    "…でも ぼうけんは まだ おわらない。サイコロを ふれば、また あたらしい たびが はじまる！"
   ],
   "gameover": [
-   "めのまえが まっしろに なった…"
+   "てもちが ぜんめつして ぼうけんは ここで おわった…"
   ]
  },
  "balance": {
@@ -49902,7 +53123,7 @@ window.FM_DATA = {
   "missCountTrainer": 2,
   "missCountBoss": 1,
   "legendHpMult": 3.0,
-  "postBattleRegen": 0.15,
+  "postBattleRegen": 0,
   "damageDiv": 42,
   "shinyRate": 0.0078125,
   "shinyStatMult": 1.12,

@@ -1,7 +1,7 @@
 'use strict';
 // ===== 各画面 =====
 const Screens = {
-  // ---------- 人物（主人公・トレーナー）の能力 ----------
+  // ---------- 人物（主人公・テイマー）の能力 ----------
   personInfo(p, opt = {}) {
     if (!p) return;
     const ab = p.ability || { name: 'なし', desc: '', effects: [] };
@@ -9,7 +9,7 @@ const Screens = {
     const body = h('div', { class: 'pinfo' },
       h('div', { class: 'pihead' }, h('img', { class: 'pportrait', src: purl }),
         h('div', null, h('small', null, p.title || (opt.hero ? 'しゅじんこう' : '')), h('h3', null, p.name), p.type ? UI.typeBadge(p.type) : null)),
-      h('div', { class: 'piabil' }, h('div', { class: 'pin' }, '★ とくせい「', ab.name, '」'), h('p', null, ab.desc),
+      h('div', { class: 'piabil' }, h('div', { class: 'pin' }, '★ スキル「', ab.name, '」'), h('p', null, ab.desc),
         h('ul', null, (ab.effects || []).map(e => h('li', null, Eng.effText(e))))),
       opt.team && opt.team.length ? h('div', { class: 'piteam' }, h('b', null, 'てもち'), h('div', { class: 'pimons' }, opt.team.map(m => h('div', { class: 'pimon' + (m.hp <= 0 ? ' down' : '') },
         UI.monImg(m, 56), h('small', null, `${DB.mon(m.sp).name} Lv${m.lv}`), h('div', null, DB.mon(m.sp).types.map(t => UI.typeBadge(t, true))))))) : null,
@@ -44,7 +44,7 @@ const Screens = {
       h('div', { class: 'tmenu' },
         h('button', { class: 'btn primary big', onclick: () => Game.newRun() }, 'はじめから'),
         h('button', { class: 'btn big', disabled: !has, onclick: () => Game.continueRun() }, 'つづきから'),
-        h('button', { class: 'btn', onclick: () => Screens.dex() }, `ずかん  ${regCount}/${DB.data.monsters.length}`),
+        h('button', { class: 'btn', onclick: () => Screens.dex() }, `ノート  ${regCount}/${DB.data.monsters.length}`),
         h('button', { class: 'btn', onclick: () => Screens.ranking() }, '無限の塔 ランキング'),
         h('button', { class: 'btn gachabtn', onclick: () => Gacha.screen() }, 'ガチャ'),
         h('button', { class: 'btn', onclick: () => Screens.chars() }, 'キャラせってい'),
@@ -56,7 +56,7 @@ const Screens = {
     UI.setScreen(el, 'scr-title');
   },
 
-  // ---------- キャラせってい（タイプごとに 主人公の見た目を えらぶ） ----------
+  // ---------- キャラせってい（ぞくせいごとに 主人公の見た目を えらぶ） ----------
   chars() {
     const owned = Skins.owned(), eq = Skins.equipped();
     const all = DB.data.gachaChars || [];
@@ -68,7 +68,7 @@ const Screens = {
     }));
     const el = h('div', { class: 'chscr' }, h('div', { class: 'dextop' }, h('button', { class: 'btn sm cancel', onclick: () => Screens.title() }, '◀ もどる'), h('h2', null, 'キャラせってい'),
       h('button', { class: 'btn sm gachabtn', onclick: () => Gacha.screen() }, 'ガチャへ')),
-      h('p', { class: 'ch-help' }, 'タイプごとに しゅじんこうの みためを えらべる（ガチャで でた キャラが つかえる）'), grid);
+      h('p', { class: 'ch-help' }, 'ぞくせいごとに しゅじんこうの みためを えらべる（ガチャで でた キャラが つかえる）'), grid);
     UI.setScreen(el, 'scr-chars', 'fade');
     function pick(t, hero) {
       const base = (DB.heroBase || {})[hero.id] || hero;
@@ -83,7 +83,7 @@ const Screens = {
       list.appendChild(opt(null, base.name, 'もとの みため'));
       const order = { UR: 0, SSR: 1, SR: 2, R: 3, N: 4 };
       all.filter(c => c.type === t.id).sort((a, b) => order[a.rarity] - order[b.rarity]).forEach(c => list.appendChild(opt(c, c.name, c.title, c.rarity)));
-      const m = UI.modal(list, { title: `${t.name}タイプの しゅじんこう`, closable: true, cls: 'wide' });
+      const m = UI.modal(list, { title: `${t.name}ぞくせいの しゅじんこう`, closable: true, cls: 'wide' });
     }
   },
 
@@ -96,7 +96,7 @@ const Screens = {
     const me = Online.me(), best = Online.myBest();
     el.querySelector('.rk-load').remove();
     if (best) { const rk = await Online.rankOf(best.rate); el.appendChild(h('div', { class: 'rk-me' }, `あなた（${me.name || 'なし'}）：レート ${best.rate} ・ ${best.floor}かい とっぱ ・ ${rk}位`)); }
-    else el.appendChild(h('div', { class: 'rk-me' }, 'でんどういり すると 無限の塔に ちょうせん できます'));
+    else el.appendChild(h('div', { class: 'rk-me' }, 'えいゆうにんてい すると 無限の塔に ちょうせん できます'));
     el.appendChild(h('div', { class: 'rk-list' }, list.map((e, i) => {
       const hero = e.hero ? Skins.heroFor(e.hero) : null;
       return h('div', { class: 'rk-row' + (e.pid === me.pid ? ' me' : '') + (i < 3 ? ' top' + (i + 1) : '') },
@@ -105,20 +105,20 @@ const Screens = {
         h('div', { class: 'rk-team' }, (e.party || []).filter(m => DB.mon(m.sp)).map(m => UI.monImg(m, 36))),
         h('b', { class: 'rk-rate' }, e.rate));
     })));
-    el.appendChild(h('div', { class: 'tw-off' }, online ? 'みんなの ランキング' : 'オフライン：この端末の きろく＋ 100くみの トレーナー'));
+    el.appendChild(h('div', { class: 'tw-off' }, online ? 'みんなの ランキング' : 'オフライン：この端末の きろく＋ 100くみの テイマー'));
   },
 
   // ---------- あそびかた ----------
   help() {
     const sec = (t, ...p) => h('section', null, h('h3', null, t), ...p.map(x => h('p', null, x)));
     const body = h('div', { class: 'help' },
-      sec('ぼうけんの ながれ', '博士から もらった パートナーと いっしょに 4つの ステージを すすみます ステージは あみだくじの ような ロードマップに なっていて すすむ マスを じぶんで えらべます ステージの さいごには ボスが まっています'),
-      sec('バトル', 'てもちの ファイモン（さいだい3体）が ぜんいん 場に でます サイコロを ふって でた目の わざを 3体 いっせいに くりだします 相手も サイコロを ふります すばやさの 合計が 高い がわが 先攻です', 'こうげきは 基本的に 正面の 相手へ 正面が いなければ ななめの 相手を ねらいます'),
-      sec('わざスロット', '各ファイモンは 1〜6 の わざスロットを もっています 「ミス」の 目が でると なにも しません レベルアップで あたらしい わざを おぼえられますが 強い わざほど「+ミス」も いっしょに おぼえる ことが あります'),
-      sec('つかまえる', '野生の ファイモンは ホカクダイスで つかまえられます HPが 少ないほど 状態異常のときほど つかまえやすく なります てもちが 4体に なったら 1体 にがします'),
-      sec('マス', '🌿野生 / 👤トレーナー / 🛍ショップ / ✚ファイモンセンター（回復・はいち変更） / ？イベント / 宝箱'),
+      sec('ぼうけんの ながれ', '先生から もらった パートナーと いっしょに 4つの ステージを すすみます ステージは あみだくじの ような ロードマップに なっていて すすむ マスを じぶんで えらべます ステージの さいごには ボスが まっています'),
+      sec('バトル', 'てもちの ファイモン（さいだい3体）が ぜんいん 場に でます サイコロを ふって でた目の アーツを 3体 いっせいに くりだします 相手も サイコロを ふります すばやさの 合計が 高い がわが 先攻です', 'こうげきは 基本的に 正面の 相手へ 正面が いなければ ななめの 相手を ねらいます'),
+      sec('アーツスロット', '各ファイモンは 1〜6 の アーツスロットを もっています 「ミス」の 目が でると なにも しません レベルアップで あたらしい アーツを おぼえられますが 強い アーツほど「+ミス」も いっしょに おぼえる ことが あります'),
+      sec('つかまえる', 'のらの ファイモンは ホカクダイスで つかまえられます HPが 少ないほど 状態異常のときほど つかまえやすく なります てもちが 4体に なったら 1体 にがします'),
+      sec('マス', '🌿のら / 👤テイマー / 🛍ショップ / ✚ファイモンケアハウス（回復・はいち変更） / ？イベント / 宝箱'),
       sec('しんか', 'きまった レベルに なると 進化できます 進化は キャンセルも できます 進化すると つよく なりますが レベルアップに 必要な 経験値が ふえます'),
-      sec('ずかん', 'ゲームを クリアすると その時の てもちが ずかんに とうろくされます'));
+      sec('ノート', 'ゲームを クリアすると その時の てもちが ノートに とうろくされます'));
     UI.modal(body, { title: 'あそびかた', closable: true, cls: 'wide' });
   },
 
@@ -151,7 +151,7 @@ const Screens = {
       row('バトル速度', seg('battleSpeed', [[1, '×1'], [1.5, '×1.5'], [2, '×2'], [3, '×3']])),
       row('メッセージ自動送り', tog('autoText')),
       row('ダメージ表示', tog('damageNum')),
-      row('わざエフェクト', tog('fx')),
+      row('アーツエフェクト', tog('fx')),
       h('h4', null, '表示・アクセシビリティ'),
       row('画面のゆれ', tog('shake')),
       row('フラッシュ演出', tog('flash')),
@@ -159,14 +159,14 @@ const Screens = {
       row('フルスクリーン', h('button', { class: 'btn sm', onclick: () => { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => { }); } }, '切りかえ')),
       h('h4', null, 'データ'),
       h('div', { class: 'sdata' },
-        h('button', { class: 'btn sm', onclick: async () => { if (await UI.confirm('ずかん・記録を すべて けしますか？')) { localStorage.removeItem('fm_dex'); UI.toast('ずかんを リセットしました'); } } }, 'ずかんリセット'),
+        h('button', { class: 'btn sm', onclick: async () => { if (await UI.confirm('ノート・記録を すべて けしますか？')) { localStorage.removeItem('fm_dex'); UI.toast('ノートを リセットしました'); } } }, 'ノートリセット'),
         !inGame ? h('button', { class: 'btn sm', onclick: async () => { if (await UI.confirm('中断データを けしますか？')) { Save.clearRun(); UI.toast('中断データを けしました'); } } }, '中断データ削除') : null,
         h('button', { class: 'btn sm', onclick: () => { Settings.v = Object.assign({}, Settings.def); Settings.save(); Sound.applyVolume(); m.close(); Screens.settings(inGame); } }, '設定を初期化')));
     const m = UI.modal(body, { title: 'せってい', closable: true, cls: 'wide' });
     m.onclose = () => { if (!inGame && UI.screen.className === 'scr-title') Screens.title(); };
   },
 
-  // ---------- 図鑑 ----------
+  // ---------- ノート ----------
   dex() {
     const dex = Save.dex();
     const list = DB.data.monsters.slice().sort((a, b) => a.no - b.no);
@@ -196,20 +196,20 @@ const Screens = {
       const bar = (k, v) => h('div', { class: 'statrow' }, h('span', null, Eng.STAT_JP[k]), h('div', { class: 'sbar' }, h('i', { style: { width: Math.min(100, v / 1.6) + '%' } })), h('b', null, v));
       const chain = DB.evoChain(m.id);
       detail.append(
-        h('div', { class: 'dexhead' }, UI.monImg(m.id, 160), (dex.shiny || {})[m.id] ? h('div', { class: 'dexshiny' }, UI.monImg(m.id, 80, '', false, { shiny: true }), h('small', null, '★いろちがい')) : null),
-        h('h3', null, `No.${String(m.no).padStart(3, '0')} ${m.name}`, m.legendary ? h('span', { class: 'legtag' }, 'でんせつ') : null),
+        h('div', { class: 'dexhead' }, UI.monImg(m.id, 160), (dex.shiny || {})[m.id] ? h('div', { class: 'dexshiny' }, UI.monImg(m.id, 80, '', false, { shiny: true }), h('small', null, '★レアカラー')) : null),
+        h('h3', null, `No.${String(m.no).padStart(3, '0')} ${m.name}`, m.legendary ? h('span', { class: 'legtag' }, 'しんわ') : null),
         h('div', { class: 'dtypes' }, m.types.map(t => UI.typeBadge(t)), h('span', { class: 'rar' }, 'レア度 ', UI.stars(m.rarity))),
         h('p', { class: 'ddesc' }, m.desc),
         h('div', { class: 'stats' }, ['hp', 'atk', 'def', 'spd'].map(k => bar(k, b[k]))),
         chain.length > 1 ? h('div', { class: 'evochain' }, chain.map((id, i) => [i ? h('span', { class: 'arr' }, `→Lv${DB.mon(chain[i - 1]).evo.level}`) : null, h('div', { class: 'evo' }, UI.monImg(id, 48, dex.reg[id] ? '' : 'sil'), h('small', null, dex.reg[id] ? DB.mon(id).name : '？？？'))])) : '',
-        h('div', { class: 'dlearn' }, h('b', null, 'おぼえる わざ: '), m.learnset.slice(0, 40).map(id => { const mv = DB.move(id); return h('span', { class: 'lchip', style: { borderColor: DB.type(mv.type).color } }, mv.name); })));
+        h('div', { class: 'dlearn' }, h('b', null, 'おぼえる アーツ: '), m.learnset.slice(0, 40).map(id => { const mv = DB.move(id); return h('span', { class: 'lchip', style: { borderColor: DB.type(mv.type).color } }, mv.name); })));
     };
-    const tabs = h('div', { class: 'seg' }, [['all', 'すべて'], ['reg', 'とうろくずみ'], ['leg', 'でんせつ']].map(([k, l]) => h('button', {
+    const tabs = h('div', { class: 'seg' }, [['all', 'すべて'], ['reg', 'とうろくずみ'], ['leg', 'しんわ']].map(([k, l]) => h('button', {
       class: 'segb' + (k === filter ? ' on' : ''), onclick: e => { filter = k; $$('.segb', tabs).forEach(b => b.classList.remove('on')); e.currentTarget.classList.add('on'); draw(); },
     }, l)));
-    const hof = h('button', { class: 'btn sm', onclick: () => Screens.hof() }, 'でんどういり');
+    const hof = h('button', { class: 'btn sm', onclick: () => Screens.hof() }, 'えいゆうにんてい');
     const el = h('div', { class: 'dexscr' },
-      h('div', { class: 'dextop' }, h('button', { class: 'btn sm cancel', onclick: () => Screens.title() }, '◀ もどる'), h('h2', null, 'ファイモンずかん'),
+      h('div', { class: 'dextop' }, h('button', { class: 'btn sm cancel', onclick: () => Screens.title() }, '◀ もどる'), h('h2', null, 'ファイモンノート'),
         h('span', { class: 'dcount' }, `とうろく ${Object.keys(dex.reg).length} / ${list.length}`), tabs, hof),
       h('div', { class: 'dexbody' }, grid, detail));
     UI.setScreen(el, 'scr-dex');
@@ -218,13 +218,13 @@ const Screens = {
   hof() {
     const dex = Save.dex();
     const body = h('div', { class: 'hof' });
-    if (!dex.hof.length) body.appendChild(h('p', { class: 'muted' }, 'まだ でんどういりの きろくは ない'));
+    if (!dex.hof.length) body.appendChild(h('p', { class: 'muted' }, 'まだ えいゆうにんていの きろくは ない'));
     dex.hof.slice().reverse().forEach((r, i) => {
       const hero = DB.heroMap[r.hero];
       body.appendChild(h('div', { class: 'hofrow' }, h('b', null, `#${dex.hof.length - i}`), h('span', null, r.date), hero ? h('img', { src: Sprites.portraitURL(hero), class: 'hofp' }) : null,
         r.party.map(p => DB.mon(p.sp) ? h('div', { class: 'hofm' }, UI.monImg(p, 48), h('small', null, `${DB.mon(p.sp).name} Lv${p.lv}`)) : null)));
     });
-    UI.modal(body, { title: 'でんどういり', closable: true, cls: 'wide' });
+    UI.modal(body, { title: 'えいゆうにんてい', closable: true, cls: 'wide' });
   },
 
   // ---------- 主人公選択 ----------
@@ -234,7 +234,7 @@ const Screens = {
         h('img', { class: 'hp', src: Sprites.trainerURL(hr) }),
         h('div', { class: 'hname' }, hr.name), UI.typeBadge(hr.type),
         h('div', { class: 'habil' }, h('b', null, '★ ', hr.ability.name), h('p', null, hr.ability.desc))));
-      const el = h('div', { class: 'pickscr' }, h('h2', null, 'あなたは だれ？'), h('p', { class: 'muted' }, '18人の なかから ランダムに えらばれた 3人 それぞれ タイプに あった とくせいを もっている'), h('div', { class: 'herorow' }, cards));
+      const el = h('div', { class: 'pickscr' }, h('h2', null, 'あなたは だれ？'), h('p', { class: 'muted' }, '18人の なかから ランダムに えらばれた 3人 それぞれ ぞくせいに あった スキルを もっている'), h('div', { class: 'herorow' }, cards));
       UI.setScreen(el, 'scr-pick');
     });
   },
@@ -264,9 +264,9 @@ const Screens = {
     box.append(
       h('div', { class: 'mdleft' },
         UI.monImg(mon, 144),
-        h('h3', null, sp.name, mon.shiny ? h('span', { class: 'shinymark', title: 'いろちがい：のうりょくが すこし たかく ほんらい おぼえない わざも おぼえる' }, '★') : null, h('small', null, ' Lv', mon.lv)),
-        mon.shiny ? h('div', { class: 'shinynote' }, '★ いろちがい：のうりょく UP・ほかの タイプの わざも おぼえる') : null,
-        h('div', null, sp.types.map(t => UI.typeBadge(t)), mon.status ? UI.statusBadge(mon.status) : null, mon.fileus ? h('span', { class: 'fbadge big', title: 'ファイルス感染中：経験値1.2倍' }, 'ファイルス') : null),
+        h('h3', null, sp.name, mon.shiny ? h('span', { class: 'shinymark', title: 'レアカラー：のうりょくが すこし たかく ほんらい おぼえない アーツも おぼえる' }, '★') : null, h('small', null, ' Lv', mon.lv)),
+        mon.shiny ? h('div', { class: 'shinynote' }, '★ レアカラー：のうりょく UP・ほかの ぞくせいの アーツも おぼえる') : null,
+        h('div', null, sp.types.map(t => UI.typeBadge(t)), mon.status ? UI.statusBadge(mon.status) : null, mon.fileus ? h('span', { class: 'fbadge big', title: 'ハッスルきん感染中：経験値1.2倍' }, 'ハッスルきん') : null),
         UI.hpBar(mon.hp, st.hp, true), h('div', { class: 'hpnum' }, `HP ${mon.hp} / ${st.hp}`),
         h('div', { class: 'expbar' }, h('span', null, 'EXP'), h('div', { class: 'track' }, h('i', { style: { width: (mon.exp / need * 100) + '%' } })), h('small', null, `${mon.exp}/${need}`)),
         h('table', { class: 'sttable' }, ['hp', 'atk', 'def', 'spd'].map(k => h('tr', null, h('td', null, Eng.STAT_JP[k]), h('td', null, st[k], (mon.bonus || {})[k] ? h('small', { class: 'dope' }, ` (+${mon.bonus[k]})`) : null)))),
@@ -275,7 +275,7 @@ const Screens = {
             held ? h('button', { class: 'btn sm', onclick: () => { Game.giveItem(mon.held); mon.held = null; opt.onChange && opt.onChange(); } }, 'はずす') : null,
             h('button', { class: 'btn sm', onclick: async () => { await Screens.giveHeld(mon); opt.onChange && opt.onChange(); } }, 'もたせる')) : null),
         sp.evo && DB.mon(sp.evo.to) ? h('small', { class: 'muted' }, `Lv${sp.evo.level}で しんか`) : null),
-      h('div', { class: 'mdright' }, h('div', { class: 'mvhead' }, 'わざスロット（サイコロの目）'), mon.moves.map((id, i) => UI.moveCard(id, i + 1))));
+      h('div', { class: 'mdright' }, h('div', { class: 'mvhead' }, 'アーツスロット（サイコロの目）'), h('div', { class: 'mcards' }, mon.moves.map((id, i) => UI.moveCard(id, i + 1)))));
     return box;
   },
   async giveHeld(mon) {
@@ -381,7 +381,7 @@ const Screens = {
       const body = h('div', { class: 'shopscr' });
       const draw = () => {
         body.innerHTML = '';
-        body.append(h('div', { class: 'shophead' }, h('div', { class: 'clerk' }, 'いらっしゃいませ！'), h('div', { class: 'money' }, `所持金 ¥${run.money}`), disc ? h('small', null, `とくせいで ${Math.round(disc * 100)}%OFF`) : null));
+        body.append(h('div', { class: 'shophead' }, h('div', { class: 'clerk' }, 'いらっしゃいませ！'), h('div', { class: 'money' }, `所持金 ¥${run.money}`), disc ? h('small', null, `スキルで ${Math.round(disc * 100)}%OFF`) : null));
         const list = h('div', { class: 'shoplist' });
         offers.forEach(id => {
           const it = DB.item(id); const p = price(it);
@@ -398,19 +398,19 @@ const Screens = {
     });
   },
 
-  // ---------- ファイモンセンター ----------
+  // ---------- ファイモンケアハウス ----------
   center() {
     return new Promise(resolve => {
       const run = Game.run;
       Sound.playBgm('center');
       let healed = false;
       const body = h('div', { class: 'centerscr' });
-      const m = UI.modal(body, { title: 'ファイモンセンター', cls: 'wide' });
+      const m = UI.modal(body, { title: 'ファイモンケアハウス', cls: 'wide' });
       m.onclose = () => resolve();
       const draw = () => {
         body.innerHTML = '';
-        body.append(h('div', { class: 'nurse' }, h('div', { class: 'nurseicon' }, '✚'), h('p', null, healed ? 'おまちどうさま！ あなたの ファイモンは げんきに なりましたよ！' : 'ファイモンセンターへ ようこそ！ ファイモンを かいふく しますか？')),
-          h('div', { class: 'cparty' }, run.party.slice().sort((a, b) => a.slot - b.slot).map(p => h('div', { class: 'cmon' + (p.hp <= 0 ? ' fainted' : '') }, UI.monImg(p, 64), h('small', null, DB.mon(p.sp).name), UI.hpBar(p.hp, Eng.maxHp(p)), p.fileus ? h('span', { class: 'fbadge' }, 'ファイルス') : null))),
+        body.append(h('div', { class: 'nurse' }, h('div', { class: 'nurseicon' }, '✚'), h('p', null, healed ? 'おまちどうさま！ あなたの ファイモンは げんきに なりましたよ！' : 'ファイモンケアハウスへ ようこそ！ ファイモンを かいふく しますか？')),
+          h('div', { class: 'cparty' }, run.party.slice().sort((a, b) => a.slot - b.slot).map(p => h('div', { class: 'cmon' + (p.hp <= 0 ? ' fainted' : '') }, UI.monImg(p, 64), h('small', null, DB.mon(p.sp).name), UI.hpBar(p.hp, Eng.maxHp(p)), p.fileus ? h('span', { class: 'fbadge' }, 'ハッスルきん') : null))),
           h('div', { class: 'cbtns' },
             h('button', {
               class: 'btn primary', disabled: healed, onclick: async () => {
@@ -421,7 +421,7 @@ const Screens = {
                 const cand = run.party.filter(p => !p.fileus);
                 if (cand.length && Math.random() < (DB.bal.fileusRate || .04)) {
                   const p = U.pick(cand); p.fileus = true;
-                  await UI.dialog([`…あら？ ${DB.mon(p.sp).name}が ファイルスに かんせん しているみたい！`, 'ファイルスは わるい ものじゃ ないの けいけんちが 1.2ばい もらえるように なるのよ！'], { name: 'センターの おねえさん' });
+                  await UI.dialog([`…あら？ ${DB.mon(p.sp).name}が ハッスルきんに かんせん しているみたい！`, 'ハッスルきんは わるい ものじゃ ないの けいけんちが 1.2ばい もらえるように なるのよ！'], { name: 'ケアハウスの おねえさん' });
                   draw();
                 }
               },

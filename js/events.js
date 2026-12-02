@@ -63,7 +63,7 @@ const Events = {
       return true;
     } },
     { id: 'stone', w: 8, async run() {
-      const v = await Events.scene('わざの せきひ', 'いにしえの わざが きざまれた せきひだ ファイモンが きょうみ しんしんに みている', [{ label: 'ファイモンに みせる', value: 1 }, { label: 'たちさる', value: 0, cls: 'cancel' }]);
+      const v = await Events.scene('アーツの せきひ', 'いにしえの アーツが きざまれた せきひだ ファイモンが きょうみ しんしんに みている', [{ label: 'ファイモンに みせる', value: 1 }, { label: 'たちさる', value: 0, cls: 'cancel' }]);
       if (!v) return true;
       const p = await Events.pickMon('だれに みせる？');
       if (!p) return true;
@@ -99,12 +99,12 @@ const Events = {
     } },
     { id: 'fileus', w: 5, async run() {
       const run = Game.run; const cost = 400 * run.stage;
-      const v = await Events.scene('ファイルスの けんきゅうしゃ', `「ファイルスは けいけんちを 1.2ばいに する ふしぎな ウイルスなのです ¥${cost}で ワクチン… いえ かんせん させて あげましょう！」`, [{ label: `おねがいする（¥${cost}）`, value: 1, disabled: run.money < cost || !run.party.some(p => !p.fileus) }, { label: 'ことわる', value: 0, cls: 'cancel' }]);
+      const v = await Events.scene('ハッスルきんの けんきゅうしゃ', `「ハッスルきんは けいけんちを 1.2ばいに する ふしぎな ウイルスなのです ¥${cost}で ワクチン… いえ かんせん させて あげましょう！」`, [{ label: `おねがいする（¥${cost}）`, value: 1, disabled: run.money < cost || !run.party.some(p => !p.fileus) }, { label: 'ことわる', value: 0, cls: 'cancel' }]);
       if (!v) return true;
       const p = await Events.pickMon('だれに？', p => !p.fileus);
       if (!p) return true;
       run.money -= cost; p.fileus = true; Sound.se('levelup');
-      await Game.say([`${DB.mon(p.sp).name}は ファイルスに かんせんした！ けいけんちが 1.2ばいに なる！`]);
+      await Game.say([`${DB.mon(p.sp).name}は ハッスルきんに かんせんした！ けいけんちが 1.2ばいに なる！`]);
       return true;
     } },
     { id: 'missgod', w: 7, async run() {

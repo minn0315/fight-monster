@@ -4,7 +4,7 @@ const Battle = (() => {
   let S = null; // 現在のバトル状態
 
   const alive = b => b && b.hp > 0 && !b.gone;
-  const nameOf = b => (b.side === 1 && S.kind === 'wild' ? 'やせいの ' : b.side === 1 && S.trainer ? 'あいての ' : '') + DB.mon(b.mon.sp).name;
+  const nameOf = b => (b.side === 1 && S.kind === 'wild' ? 'のらの ' : b.side === 1 && S.trainer ? 'あいての ' : '') + DB.mon(b.mon.sp).name;
   const field = side => S.slots[side].filter(Boolean);
   const sideEff = side => side === 0 ? S.pEff : S.eEff;
   const heldEff = b => { const it = b.mon.held && DB.item(b.mon.held); return it ? it.effect : {}; };
@@ -23,7 +23,7 @@ const Battle = (() => {
   function slotEl(b) {
     const sp = DB.mon(b.mon.sp);
     const plate = h('div', { class: 'plate' },
-      h('div', { class: 'pname' }, h('span', { class: 'nm' }, sp.name, b.mon.shiny ? h('span', { class: 'shinymark', title: 'いろちがい' }, '★') : null), h('span', { class: 'lv' }, 'Lv' + b.mon.lv)),
+      h('div', { class: 'pname' }, h('span', { class: 'nm' }, sp.name, b.mon.shiny ? h('span', { class: 'shinymark', title: 'レアカラー' }, '★') : null), h('span', { class: 'lv' }, 'Lv' + b.mon.lv)),
       h('div', { class: 'ptypes' }, sp.types.map(t => UI.typeBadge(t, true)), h('span', { class: 'pst' }), b.mon.fileus ? h('span', { class: 'fbadge' }, 'FV') : null),
       UI.hpBar(b.hp, b.maxHp),
       b.side === 0 ? h('div', { class: 'hpnum' }, `${Math.ceil(b.hp)}/${b.maxHp}`) : null,
@@ -232,15 +232,15 @@ const Battle = (() => {
     t.hp = Math.max(0, t.hp - d); syncHp(t);
     Sound.se(eff > 1 ? 'super' : eff < 1 ? 'weak' : 'hit');
     anim(t.img, t.side === 0 ? 'knock-down' : 'knock-up', 420);
-    if (eff > 1) UI.banner('こうかばつぐん！', 'super'); else if (eff < 1) UI.banner('いまひとつ…', 'weak');
-    if (crit) UI.banner('きゅうしょ！', 'crit');
+    if (eff > 1) UI.banner('よくきいた！', 'super'); else if (eff < 1) UI.banner('いまいち…', 'weak');
+    if (crit) UI.banner('クリティカル！', 'crit');
     await UI.bsleep(eff > 1 || crit ? 90 : 45);
     if (eff > 1 || crit) UI.shake(S.root);
     popup(t, String(d), (eff > 1 ? 'super' : eff < 1 ? 'weak' : '') + (crit ? ' crit' : ''));
     refresh(t);
     await UI.bsleep(ctx.quick ? 120 : 300);
-    if (crit) await msg('きゅうしょに あたった！', 450);
-    if (eff > 1) await msg('こうかは ばつぐんだ！', 500); else if (eff < 1) await msg('こうかは いまひとつの ようだ…', 500);
+    if (crit) await msg('クリティカルヒット！', 450);
+    if (eff > 1) await msg('よく きいている！', 500); else if (eff < 1) await msg('あまり きいていない…', 500);
     while (S.pendingMsgs.length) await msg(S.pendingMsgs.shift(), 500);
     return d;
   }
@@ -340,10 +340,15 @@ const Battle = (() => {
     } else if (mv.kind === 'inflict') {
       const ts = mv.target === 'all' ? field(foeSide).filter(alive) : pickTargets(b, 'front', foeSide);
       anim(b.img, 'pulse', 300);
-      await FX.play('status', b.img, ts.map(t => t.img), { color: Eng.STATUS_COL[mv.status] || fxColor, spec: mv.fxs, moveName: mv.name, side: b.side });
+      await FX.play('status', b.img, ts.map(t => t.img), { color: Eng.STATUS_COL[mv.status] || fxColor, spec: mv.fxs, moveName: mv.name, side: b.side, type: mv.type, kind: mv.kind, tier: mv.tier });
       let any = false;
       for (const t of ts) any = (await tryStatus(t, mv.status, mv.chance || 1)) || any;
       if (!any) await msg('しかし うまく きまらなかった！', 450);
+    }
+    // へんかアーツの追加効果
+    if (mv.kind !== 'attack' && alive(b)) {
+      if (mv.healPct && b.hp < b.maxHp) { await heal(b, Math.max(1, Math.floor(b.maxHp * mv.healPct))); await msg(`${nameOf(b)}の たいりょくが すこし かいふくした！`, 400); }
+      if (mv.selfStats) await changeStage(b, mv.selfStats);
     }
   }
 
@@ -516,7 +521,7 @@ const Battle = (() => {
     return true;
   }
 
-  // ---------- 色違いのきらきら演出（わざエフェクトOFFでも表示） ----------
+  // ---------- レアカラーのきらきら演出（アーツエフェクトOFFでも表示） ----------
   function shinyFx(b) {
     const wrap = b.img && b.img.parentElement; if (!wrap) return;
     const fx = h('div', { class: 'shinyfx' });
@@ -531,7 +536,7 @@ const Battle = (() => {
     setTimeout(() => fx.remove(), 1700);
   }
 
-  // ---------- 相手トレーナーの道具 ----------
+  // ---------- 相手テイマーの道具 ----------
   function renderEBag() {
     if (!S.eBagEl) return;
     const n = Object.values(S.eBag).reduce((a, b) => a + b, 0);
@@ -647,8 +652,7 @@ const Battle = (() => {
 
   async function tryRun() {
     S.runTries = (S.runTries || 0) + 1;
-    const a = speedSum(0), b = Math.max(1, speedSum(1));
-    const ch = U.clamp(.45 + (a - b) / b * .5 + S.runTries * .12, .3, .97);
+    const ch = Math.min(1, S.runTries / 5); // 1回目 1/5、2回目 2/5 … 5回目で かならず にげられる
     if (Math.random() < ch) { await msg('うまく にげきれた！', 600); return true; }
     await msg('にげられない！', 600);
     return false;
@@ -679,7 +683,7 @@ const Battle = (() => {
     onField.forEach((mon, i) => { const b = mkBattler(mon, 1, layout[i], S.hpMult); if (cfg.actions) b.actions = cfg.actions; S.slots[1][b.slot] = b; });
     for (const b of field(0)) applyStartStages(b, 0);
     for (const b of field(1)) applyStartStages(b, 1);
-    // 図鑑 seen
+    // ノート seen
     const dex = Save.dex(); dex.shiny = dex.shiny || {}; cfg.enemies.forEach(m => { dex.seen[m.sp] = 1; if (m.shiny) dex.shiny[m.sp] = 1; }); Save.saveDex(dex);
 
     // DOM
@@ -730,8 +734,8 @@ const Battle = (() => {
       field(1).forEach((b, i) => setTimeout(() => show(b, cfg.kind === 'legend' ? 'legend-in' : 'wild-in'), i * 160));
       if (cfg.kind === 'legend') { UI.flash('#fff'); UI.shake(fieldEl); }
       await UI.bsleep(900);
-      if (cfg.kind === 'wild') await msg(`あっ！ やせいの ${names(1)}が とびだしてきた！`, 900);
-      if (field(1).some(b => b.mon.shiny)) await msg('…！？ きらきら ひかっている！ いろちがいだ！', 900);
+      if (cfg.kind === 'wild') await msg(`あっ！ のらの ${names(1)}が とびだしてきた！`, 900);
+      if (field(1).some(b => b.mon.shiny)) await msg('…！？ きらきら ひかっている！ レアカラーだ！', 900);
       else await msg(`${names(1)}が たちはだかる！`, 1000);
     } else {
       await msg(`${S.trainer.title}の ${S.trainer.name}が しょうぶを しかけてきた！`, 900);
@@ -742,7 +746,7 @@ const Battle = (() => {
       trImg.classList.add('leave');
       await msg(`${S.trainer.name}は ${names(1)}を くりだした！`, 750);
     }
-    await msg(`ゆけっ！ ${field(0).filter(alive).map(b => DB.mon(b.mon.sp).name).join('！ ')}！`, 300);
+    await msg(`いってこい！ ${field(0).filter(alive).map(b => DB.mon(b.mon.sp).name).join('！ ')}！`, 300);
     heroImg.classList.add('toss');
     for (const b of field(0)) { FX.toss(heroImg, b.img); await UI.bsleep(150); }
     await UI.bsleep(320);
@@ -751,8 +755,8 @@ const Battle = (() => {
     await UI.bsleep(600);
     root.classList.remove('intro');
     layer.remove();
-    if (S.pEff.some(e => e.k === 'startStage' || e.k === 'enemyStartStage')) await msg(`${hero.name}の とくせい「${hero.ability.name}」が はつどう！`, 600);
-    if (S.eEff.some(e => e.k === 'startStage' || e.k === 'enemyStartStage')) await msg(`${S.trainer.name}の とくせい「${S.trainer.ability.name}」が はつどう！`, 600);
+    if (S.pEff.some(e => e.k === 'startStage' || e.k === 'enemyStartStage')) await msg(`${hero.name}の スキル「${hero.ability.name}」が はつどう！`, 600);
+    if (S.eEff.some(e => e.k === 'startStage' || e.k === 'enemyStartStage')) await msg(`${S.trainer.name}の スキル「${S.trainer.ability.name}」が はつどう！`, 600);
     [...field(0), ...field(1)].forEach(refresh);
 
     // 戦闘の状態を保存（ターンの区切りごと）
@@ -790,7 +794,14 @@ const Battle = (() => {
       if (v === 'catch') {
         const r = await tryCatch();
         if (r === null) continue;
-        if (checkEnd() === 'win') { result = 'win'; break; }
+        if (r) {
+          const rest = field(1).filter(alive).concat(S.bench || []);
+          if (rest.length) {
+            field(1).filter(alive).forEach(b => { b.el.classList.add('gone'); });
+            await msg('のこりの ファイモンは にげていった！', 800);
+          }
+          result = 'caught'; break;
+        }
         skipPlayer = true;
       }
       if (!skipPlayer) pRoll = await playerRoll();
@@ -807,11 +818,12 @@ const Battle = (() => {
     }
     hideTip();
     // 後処理
-    for (const b of field(0)) { syncHp(b); if (b.mon.status === 'sleep' || b.mon.status === 'freeze') b.mon.status = null; b.mon.sleepT = 0; }
-    if (result === 'win') {
+    for (const b of field(0)) syncHp(b); // 戦闘後は HP・状態異常とも そのまま（能力の変化だけ もとにもどる）
+    if (result === 'win' || result === 'caught') {
       Sound.playBgm('victory');
-      if (S.kind === 'wild') await msg('やせいの ファイモンとの しょうぶに かった！', 900);
-      else if (S.kind === 'legend') await msg('でんせつの ファイモンを しずめた！', 900);
+      if (result === 'caught') { /* つかまえて おわり */ } else
+      if (S.kind === 'wild') await msg('のらの ファイモンとの しょうぶに かった！', 900);
+      else if (S.kind === 'legend') await msg('しんわの ファイモンを しずめた！', 900);
       else await msg(`${S.trainer.name}との しょうぶに かった！`, 900);
     } else if (result === 'lose') {
       await msg('てもちの ファイモンが ぜんめつした…', 1200);
