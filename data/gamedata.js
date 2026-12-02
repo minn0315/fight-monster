@@ -70854,6 +70854,11 @@ window.FM_DATA = {
   "missCountBoss": 1,
   "legendHpMult": 3.0,
   "postBattleRegen": 0,
+  "expShare": [
+   1.3,
+   1.9,
+   2.4
+  ],
   "damageDiv": 42,
   "shinyRate": 0.0078125,
   "shinyStatMult": 1.12,

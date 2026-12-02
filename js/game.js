@@ -357,11 +357,17 @@ const Game = {
     // 経験値
     const base = (DB.bal.expMult || 1) * Eng.sumEff(he, 'expMult', 'mult', 1);
     const lines = [];
-    const gains = run.party.map(p => {
-      let g = 0;
+    // パーティ全体の取り分（1体だけ 1.3倍 ／ 2体 合計1.9倍 ／ 3体 合計2.4倍）を レベルの比で分ける（レベルが高いほど 多め）
+    const party = run.party;
+    const n = party.length;
+    const T = (DB.bal.expShare || [1.3, 1.9, 2.4])[Math.min(n, 3) - 1] || 1;
+    const raw = party.map(p => defeated.reduce((s, d) => s + Eng.expGain(d, p, cfg.kind, base), 0));
+    const pool = raw.reduce((a, b) => a + b, 0) / Math.max(1, n) * T;
+    const wsum = party.reduce((s, p) => s + p.lv, 0) || 1;
+    const gains = party.map(p => {
       const held = p.held && DB.item(p.held);
-      const m = base * (held && held.effect.expMult || 1) * (p.fileus ? (DB.bal.fileusExp || 1.2) : 1);
-      defeated.forEach(d => g += Eng.expGain(d, p, cfg.kind, m));
+      const m = (held && held.effect.expMult || 1) * (p.fileus ? (DB.bal.fileusExp || 1.2) : 1);
+      let g = Math.max(1, Math.floor(pool * p.lv / wsum * m));
       if (p.hp <= 0) g = Math.floor(g / 2);
       return { p, g };
     });
