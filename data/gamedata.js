@@ -66807,7 +66807,7 @@ window.FM_DATA = {
   {
    "id": "gc_ice_04",
    "type": "ice",
-   "name": "リン",
+   "name": "ツバキ",
    "title": "南アジア風のドワーフ",
    "race": "ドワーフ",
    "theme": "南アジア風",
@@ -68164,7 +68164,7 @@ window.FM_DATA = {
   {
    "id": "gc_bug_03",
    "type": "bug",
-   "name": "ナギ",
+   "name": "スミレ",
    "title": "韓国風のエルフ",
    "race": "エルフ",
    "theme": "韓国風",
@@ -68187,7 +68187,7 @@ window.FM_DATA = {
   {
    "id": "gc_bug_04",
    "type": "bug",
-   "name": "ノブ",
+   "name": "アオト",
    "title": "和風のドワーフ",
    "race": "ドワーフ",
    "theme": "和風",
@@ -68210,7 +68210,7 @@ window.FM_DATA = {
   {
    "id": "gc_bug_05",
    "type": "bug",
-   "name": "アオバ",
+   "name": "ヒマワリ",
    "title": "中華風の竜人",
    "race": "竜人",
    "theme": "中華風",
@@ -68256,7 +68256,7 @@ window.FM_DATA = {
   {
    "id": "gc_bug_07",
    "type": "bug",
-   "name": "ノブ",
+   "name": "ハルキ",
    "title": "島国風の鳥獣人",
    "race": "鳥獣人",
    "theme": "島国風",
@@ -68279,7 +68279,7 @@ window.FM_DATA = {
   {
    "id": "gc_bug_08",
    "type": "bug",
-   "name": "シュン",
+   "name": "ソウマ",
    "title": "砂漠の民族衣装の鹿獣人",
    "race": "鹿獣人",
    "theme": "砂漠の民族衣装",
@@ -68302,7 +68302,7 @@ window.FM_DATA = {
   {
    "id": "gc_bug_09",
    "type": "bug",
-   "name": "ユウナ",
+   "name": "アカネ",
    "title": "北欧風の蜥蜴人",
    "race": "蜥蜴人",
    "theme": "北欧風",
@@ -68325,7 +68325,7 @@ window.FM_DATA = {
   {
    "id": "gc_bug_10",
    "type": "bug",
-   "name": "テツ",
+   "name": "イブキ",
    "title": "古代地中海風の両生人",
    "race": "両生人",
    "theme": "古代地中海風",
@@ -68417,7 +68417,7 @@ window.FM_DATA = {
   {
    "id": "gc_rock_04",
    "type": "rock",
-   "name": "マコト",
+   "name": "レオ",
    "title": "西洋冒険者のドワーフ",
    "race": "ドワーフ",
    "theme": "西洋冒険者",
@@ -68463,7 +68463,7 @@ window.FM_DATA = {
   {
    "id": "gc_rock_06",
    "type": "rock",
-   "name": "ツムギ",
+   "name": "ミズキ",
    "title": "韓国風の人間",
    "race": "人間",
    "theme": "韓国風",
@@ -68486,7 +68486,7 @@ window.FM_DATA = {
   {
    "id": "gc_rock_07",
    "type": "rock",
-   "name": "レン",
+   "name": "ルカ",
    "title": "和風の鳥獣人",
    "race": "鳥獣人",
    "theme": "和風",
@@ -68509,7 +68509,7 @@ window.FM_DATA = {
   {
    "id": "gc_rock_08",
    "type": "rock",
-   "name": "カイ",
+   "name": "カナタ",
    "title": "中華風の兎獣人",
    "race": "兎獣人",
    "theme": "中華風",
@@ -68532,7 +68532,7 @@ window.FM_DATA = {
   {
    "id": "gc_rock_09",
    "type": "rock",
-   "name": "ユウナ",
+   "name": "ルリ",
    "title": "近未来の鬼人",
    "race": "鬼人",
    "theme": "近未来",
@@ -68555,7 +68555,7 @@ window.FM_DATA = {
   {
    "id": "gc_rock_10",
    "type": "rock",
-   "name": "シズカ",
+   "name": "ヒスイ",
    "title": "島国風の人間",
    "race": "人間",
    "theme": "島国風",
@@ -68578,7 +68578,7 @@ window.FM_DATA = {
   {
    "id": "gc_ghost_01",
    "type": "ghost",
-   "name": "フミヤ",
+   "name": "ユウマ",
    "title": "中華風の人間",
    "race": "人間",
    "theme": "中華風",
@@ -68601,7 +68601,7 @@ window.FM_DATA = {
   {
    "id": "gc_ghost_02",
    "type": "ghost",
-   "name": "キョウヘイ",
+   "name": "リョウガ",
    "title": "近未来の狼獣人",
    "race": "狼獣人",
    "theme": "近未来",
@@ -68624,7 +68624,7 @@ window.FM_DATA = {
   {
    "id": "gc_ghost_03",
    "type": "ghost",
-   "name": "タマキ",
+   "name": "コトネ",
    "title": "島国風のエルフ",
    "race": "エルフ",
    "theme": "島国風",
@@ -68647,7 +68647,7 @@ window.FM_DATA = {
   {
    "id": "gc_ghost_04",
    "type": "ghost",
-   "name": "シゲキ",
+   "name": "イオリ",
    "title": "砂漠の民族衣装のドワーフ",
    "race": "ドワーフ",
    "theme": "砂漠の民族衣装",
@@ -68670,7 +68670,7 @@ window.FM_DATA = {
   {
    "id": "gc_ghost_05",
    "type": "ghost",
-   "name": "マコト",
+   "name": "シグレ",
    "title": "北欧風の竜人",
    "race": "竜人",
    "theme": "北欧風",
@@ -68693,7 +68693,7 @@ window.FM_DATA = {
   {
    "id": "gc_ghost_06",
    "type": "ghost",
-   "name": "リサ",
+   "name": "アヤメ",
    "title": "古代地中海風の人間",
    "race": "人間",
    "theme": "古代地中海風",
@@ -68716,7 +68716,7 @@ window.FM_DATA = {
   {
    "id": "gc_ghost_07",
    "type": "ghost",
-   "name": "ヒナ",
+   "name": "カスミ",
    "title": "西洋冒険者の鳥獣人",
    "race": "鳥獣人",
    "theme": "西洋冒険者",
@@ -68739,7 +68739,7 @@ window.FM_DATA = {
   {
    "id": "gc_ghost_08",
    "type": "ghost",
-   "name": "ユズル",
+   "name": "トウマ",
    "title": "南アジア風の鹿獣人",
    "race": "鹿獣人",
    "theme": "南アジア風",
@@ -68762,7 +68762,7 @@ window.FM_DATA = {
   {
    "id": "gc_ghost_09",
    "type": "ghost",
-   "name": "ココロ",
+   "name": "シノ",
    "title": "韓国風のオーク",
    "race": "オーク",
    "theme": "韓国風",
@@ -68785,7 +68785,7 @@ window.FM_DATA = {
   {
    "id": "gc_ghost_10",
    "type": "ghost",
-   "name": "ソノコ",
+   "name": "ミユ",
    "title": "和風の両生人",
    "race": "両生人",
    "theme": "和風",
@@ -68808,7 +68808,7 @@ window.FM_DATA = {
   {
    "id": "gc_dragon_01",
    "type": "dragon",
-   "name": "ゲンタ",
+   "name": "セナト",
    "title": "南アジア風の人間",
    "race": "人間",
    "theme": "南アジア風",
@@ -68831,7 +68831,7 @@ window.FM_DATA = {
   {
    "id": "gc_dragon_02",
    "type": "dragon",
-   "name": "ミツオ",
+   "name": "アサヒ",
    "title": "韓国風の猫獣人",
    "race": "猫獣人",
    "theme": "韓国風",
@@ -68854,7 +68854,7 @@ window.FM_DATA = {
   {
    "id": "gc_dragon_03",
    "type": "dragon",
-   "name": "シオリ",
+   "name": "リコ",
    "title": "和風のエルフ",
    "race": "エルフ",
    "theme": "和風",
@@ -68877,7 +68877,7 @@ window.FM_DATA = {
   {
    "id": "gc_dragon_04",
    "type": "dragon",
-   "name": "イズミ",
+   "name": "ナナミ",
    "title": "中華風のドワーフ",
    "race": "ドワーフ",
    "theme": "中華風",
@@ -68900,7 +68900,7 @@ window.FM_DATA = {
   {
    "id": "gc_dragon_05",
    "type": "dragon",
-   "name": "ユウゴ",
+   "name": "ヒビキ",
    "title": "近未来の竜人",
    "race": "竜人",
    "theme": "近未来",
@@ -68923,7 +68923,7 @@ window.FM_DATA = {
   {
    "id": "gc_dragon_06",
    "type": "dragon",
-   "name": "ナツミ",
+   "name": "ユナ",
    "title": "島国風の人間",
    "race": "人間",
    "theme": "島国風",
@@ -68946,7 +68946,7 @@ window.FM_DATA = {
   {
    "id": "gc_dragon_07",
    "type": "dragon",
-   "name": "ユキ",
+   "name": "メイサ",
    "title": "砂漠の民族衣装の鳥獣人",
    "race": "鳥獣人",
    "theme": "砂漠の民族衣装",
@@ -68969,7 +68969,7 @@ window.FM_DATA = {
   {
    "id": "gc_dragon_08",
    "type": "dragon",
-   "name": "ワタリ",
+   "name": "コテツ",
    "title": "北欧風の兎獣人",
    "race": "兎獣人",
    "theme": "北欧風",
@@ -68992,7 +68992,7 @@ window.FM_DATA = {
   {
    "id": "gc_dragon_09",
    "type": "dragon",
-   "name": "ユズル",
+   "name": "ライ",
    "title": "古代地中海風の蜥蜴人",
    "race": "蜥蜴人",
    "theme": "古代地中海風",
@@ -69015,7 +69015,7 @@ window.FM_DATA = {
   {
    "id": "gc_dragon_10",
    "type": "dragon",
-   "name": "チカ",
+   "name": "ホタル",
    "title": "西洋冒険者の人間",
    "race": "人間",
    "theme": "西洋冒険者",
@@ -69038,7 +69038,7 @@ window.FM_DATA = {
   {
    "id": "gc_dark_01",
    "type": "dark",
-   "name": "アオバ",
+   "name": "サクヤ",
    "title": "北欧風の人間",
    "race": "人間",
    "theme": "北欧風",
@@ -69061,7 +69061,7 @@ window.FM_DATA = {
   {
    "id": "gc_dark_02",
    "type": "dark",
-   "name": "ノブ",
+   "name": "ミナギ",
    "title": "古代地中海風の狐獣人",
    "race": "狐獣人",
    "theme": "古代地中海風",
@@ -69084,7 +69084,7 @@ window.FM_DATA = {
   {
    "id": "gc_dark_03",
    "type": "dark",
-   "name": "サキ",
+   "name": "ヒヨリ",
    "title": "西洋冒険者のエルフ",
    "race": "エルフ",
    "theme": "西洋冒険者",
@@ -69107,7 +69107,7 @@ window.FM_DATA = {
   {
    "id": "gc_dark_04",
    "type": "dark",
-   "name": "ノゾミ",
+   "name": "ミサキ",
    "title": "南アジア風のドワーフ",
    "race": "ドワーフ",
    "theme": "南アジア風",
@@ -69130,7 +69130,7 @@ window.FM_DATA = {
   {
    "id": "gc_dark_05",
    "type": "dark",
-   "name": "ユウト",
+   "name": "キリト",
    "title": "韓国風の竜人",
    "race": "竜人",
    "theme": "韓国風",
@@ -69153,7 +69153,7 @@ window.FM_DATA = {
   {
    "id": "gc_dark_06",
    "type": "dark",
-   "name": "コウジ",
+   "name": "ゼン",
    "title": "和風の人間",
    "race": "人間",
    "theme": "和風",
@@ -69176,7 +69176,7 @@ window.FM_DATA = {
   {
    "id": "gc_dark_07",
    "type": "dark",
-   "name": "ミオ",
+   "name": "アンズ",
    "title": "中華風の鳥獣人",
    "race": "鳥獣人",
    "theme": "中華風",
@@ -69199,7 +69199,7 @@ window.FM_DATA = {
   {
    "id": "gc_dark_08",
    "type": "dark",
-   "name": "ソウタ",
+   "name": "ヨウタ",
    "title": "近未来の鹿獣人",
    "race": "鹿獣人",
    "theme": "近未来",
@@ -69222,7 +69222,7 @@ window.FM_DATA = {
   {
    "id": "gc_dark_09",
    "type": "dark",
-   "name": "タクミ",
+   "name": "ハクト",
    "title": "島国風の鬼人",
    "race": "鬼人",
    "theme": "島国風",
@@ -69245,7 +69245,7 @@ window.FM_DATA = {
   {
    "id": "gc_dark_10",
    "type": "dark",
-   "name": "テツ",
+   "name": "ソラ",
    "title": "砂漠の民族衣装の両生人",
    "race": "両生人",
    "theme": "砂漠の民族衣装",
@@ -69268,7 +69268,7 @@ window.FM_DATA = {
   {
    "id": "gc_steel_01",
    "type": "steel",
-   "name": "アスカ",
+   "name": "モモカ",
    "title": "近未来の人間",
    "race": "人間",
    "theme": "近未来",
@@ -69291,7 +69291,7 @@ window.FM_DATA = {
   {
    "id": "gc_steel_02",
    "type": "steel",
-   "name": "リョウ",
+   "name": "ユキト",
    "title": "島国風の狼獣人",
    "race": "狼獣人",
    "theme": "島国風",
@@ -69314,7 +69314,7 @@ window.FM_DATA = {
   {
    "id": "gc_steel_03",
    "type": "steel",
-   "name": "カズマ",
+   "name": "アユム",
    "title": "砂漠の民族衣装のエルフ",
    "race": "エルフ",
    "theme": "砂漠の民族衣装",
@@ -69337,7 +69337,7 @@ window.FM_DATA = {
   {
    "id": "gc_steel_04",
    "type": "steel",
-   "name": "トワ",
+   "name": "レイカ",
    "title": "北欧風のドワーフ",
    "race": "ドワーフ",
    "theme": "北欧風",
@@ -69360,7 +69360,7 @@ window.FM_DATA = {
   {
    "id": "gc_steel_05",
    "type": "steel",
-   "name": "ソウタ",
+   "name": "ショウゴ",
    "title": "古代地中海風の竜人",
    "race": "竜人",
    "theme": "古代地中海風",
@@ -69383,7 +69383,7 @@ window.FM_DATA = {
   {
    "id": "gc_steel_06",
    "type": "steel",
-   "name": "ヒナタ",
+   "name": "ケイタ",
    "title": "西洋冒険者の人間",
    "race": "人間",
    "theme": "西洋冒険者",
@@ -69406,7 +69406,7 @@ window.FM_DATA = {
   {
    "id": "gc_steel_07",
    "type": "steel",
-   "name": "マリ",
+   "name": "ユカリ",
    "title": "南アジア風の鳥獣人",
    "race": "鳥獣人",
    "theme": "南アジア風",
@@ -69429,7 +69429,7 @@ window.FM_DATA = {
   {
    "id": "gc_steel_08",
    "type": "steel",
-   "name": "サキ",
+   "name": "チトセ",
    "title": "韓国風の兎獣人",
    "race": "兎獣人",
    "theme": "韓国風",
@@ -69452,7 +69452,7 @@ window.FM_DATA = {
   {
    "id": "gc_steel_09",
    "type": "steel",
-   "name": "ショウ",
+   "name": "リュウセイ",
    "title": "和風のオーク",
    "race": "オーク",
    "theme": "和風",
@@ -69475,7 +69475,7 @@ window.FM_DATA = {
   {
    "id": "gc_steel_10",
    "type": "steel",
-   "name": "マリ",
+   "name": "ミレイ",
    "title": "中華風の人間",
    "race": "人間",
    "theme": "中華風",
@@ -69498,7 +69498,7 @@ window.FM_DATA = {
   {
    "id": "gc_fairy_01",
    "type": "fairy",
-   "name": "ココロ",
+   "name": "イチカ",
    "title": "韓国風の人間",
    "race": "人間",
    "theme": "韓国風",
@@ -69521,7 +69521,7 @@ window.FM_DATA = {
   {
    "id": "gc_fairy_02",
    "type": "fairy",
-   "name": "カズマ",
+   "name": "ハルト",
    "title": "和風の猫獣人",
    "race": "猫獣人",
    "theme": "和風",
@@ -69544,7 +69544,7 @@ window.FM_DATA = {
   {
    "id": "gc_fairy_03",
    "type": "fairy",
-   "name": "アラタ",
+   "name": "ミハル",
    "title": "中華風のエルフ",
    "race": "エルフ",
    "theme": "中華風",
@@ -69567,7 +69567,7 @@ window.FM_DATA = {
   {
    "id": "gc_fairy_04",
    "type": "fairy",
-   "name": "タマキ",
+   "name": "カノン",
    "title": "近未来のドワーフ",
    "race": "ドワーフ",
    "theme": "近未来",
@@ -69590,7 +69590,7 @@ window.FM_DATA = {
   {
    "id": "gc_fairy_05",
    "type": "fairy",
-   "name": "サキ",
+   "name": "ノア",
    "title": "島国風の竜人",
    "race": "竜人",
    "theme": "島国風",
@@ -69613,7 +69613,7 @@ window.FM_DATA = {
   {
    "id": "gc_fairy_06",
    "type": "fairy",
-   "name": "マサト",
+   "name": "ナルミ",
    "title": "砂漠の民族衣装の人間",
    "race": "人間",
    "theme": "砂漠の民族衣装",
@@ -69636,7 +69636,7 @@ window.FM_DATA = {
   {
    "id": "gc_fairy_07",
    "type": "fairy",
-   "name": "ヤヨイ",
+   "name": "ウララ",
    "title": "北欧風の鳥獣人",
    "race": "鳥獣人",
    "theme": "北欧風",
@@ -69659,7 +69659,7 @@ window.FM_DATA = {
   {
    "id": "gc_fairy_08",
    "type": "fairy",
-   "name": "ハナ",
+   "name": "シズネ",
    "title": "古代地中海風の鹿獣人",
    "race": "鹿獣人",
    "theme": "古代地中海風",
@@ -69682,7 +69682,7 @@ window.FM_DATA = {
   {
    "id": "gc_fairy_09",
    "type": "fairy",
-   "name": "ユウゴ",
+   "name": "コウタ",
    "title": "西洋冒険者の蜥蜴人",
    "race": "蜥蜴人",
    "theme": "西洋冒険者",
@@ -69705,7 +69705,7 @@ window.FM_DATA = {
   {
    "id": "gc_fairy_10",
    "type": "fairy",
-   "name": "リョウ",
+   "name": "トキヤ",
    "title": "南アジア風の両生人",
    "race": "両生人",
    "theme": "南アジア風",

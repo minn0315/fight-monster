@@ -11,8 +11,8 @@ const Sound = (() => {
   function init() {
     if (ctx) { if (ctx.state !== 'running' && !document.hidden) ctx.resume().catch(() => { }); if (cur && cur.el && cur.el.paused && !document.hidden) cur.el.play().catch(() => { }); return; }
     const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
-    // iPhone：マナーモード（消音スイッチ）でも BGM が鳴るよう「再生」用セッションにする（Safari 16.4+）
-    try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) { }
+    // iPhone：'ambient' にすると マナーモード中は 本体スピーカーから鳴らさず、イヤホン・ヘッドホン接続中は鳴る（iOS 標準の消音スイッチの動き）
+    try { if (navigator.audioSession) navigator.audioSession.type = 'ambient'; } catch (e) { }
     // latencyHint 'playback'：バッファを大きくして 処理落ちによる プツプツ音（バッファ不足）を ふせぐ
     try { ctx = new AC({ latencyHint: 'playback' }); } catch (e) { ctx = new AC(); }
     if (ctx.state !== 'running') ctx.resume().catch(() => { });
