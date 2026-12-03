@@ -89,6 +89,22 @@ const Battle = (() => {
     stg.forEach(([k, v]) => st.appendChild(h('span', { class: 'stg ' + (v > 0 ? 'up' : 'dn') }, { atk: 'A', def: 'B', spd: 'S' }[k] + (v > 0 ? '+' : '') + v)));
     b.el.classList.toggle('fainted', b.hp <= 0);
   }
+  // 復活：たおれた ときの アニメ（灰色・とうめい）を 確実に 消して 描きなおす
+  // （ブラウザに よっては クラスを はずしても アニメの さいごの すがたが のこることがある）
+  function revived(b) {
+    b.fainting = false;
+    b.el.classList.remove('fainting', 'fainted');
+    for (const el of [b.img, b.plate]) {
+      if (!el) continue;
+      try { (el.getAnimations ? el.getAnimations() : []).forEach(a => a.cancel()); } catch (e) { }
+      el.style.animation = 'none'; el.style.filter = ''; el.style.opacity = '';
+      void el.offsetWidth;
+      el.style.animation = '';
+    }
+    b.el.classList.remove('revive'); void b.el.offsetWidth; b.el.classList.add('revive');
+    setTimeout(() => b.el && b.el.classList.remove('revive'), 900);
+    refresh(b);
+  }
   function highlightRoll(side, n) {
     field(side).forEach(b => {
       const strip = b.plate.querySelector('.mstrip');
@@ -533,7 +549,7 @@ const Battle = (() => {
       if (!tid) return false;
       const tb = e.all ? null : field(0).find(b => b.slot === tid - 1);
       if (e.all) { for (const b of field(0).filter(alive)) await heal(b, Math.floor(b.maxHp * e.pct * hm)); }
-      else if (e.revive) { tb.hp = Math.max(1, Math.floor(tb.maxHp * Math.min(1, e.revive * hm))); syncHp(tb); tb.el.classList.remove('fainting'); refresh(tb); popup(tb, 'ふっかつ', 'heal'); }
+      else if (e.revive) { tb.hp = Math.max(1, Math.floor(tb.maxHp * Math.min(1, e.revive * hm))); syncHp(tb); revived(tb); popup(tb, 'ふっかつ', 'heal'); }
       else if (e.pct) await heal(tb, Math.floor(tb.maxHp * e.pct * hm));
       if (tb && e.cure && e.cure.includes(tb.mon.status)) { tb.mon.status = null; refresh(tb); }
       if (tb && e.clearDebuff) { for (const k in tb.stages) if (tb.stages[k] < 0) tb.stages[k] = 0; refresh(tb); }
