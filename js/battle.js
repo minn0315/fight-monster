@@ -375,6 +375,36 @@ const Battle = (() => {
       Sound.se('heal'); await fxPlay(ts);
       for (const t of ts) { if (t.mon.status) t.mon.status = null; t.mon.sleepT = 0; for (const k in t.stages) if (t.stages[k] < 0) t.stages[k] = 0; refresh(t); }
       await msg('みかたの じょうたいが きれいに なった！', 450);
+    } else if (mv.kind === 'revive') {
+      // 条件つきで たおれた みかたを 復活させる
+      const fallen = b.side === 0 ? field(0).filter(x => x.hp <= 0) : S.slots[1].filter(x => x && x.gone && x.hp <= 0);
+      const others = field(b.side).filter(x => x !== b && alive(x));
+      let why = fallen.length ? '' : 'たおれた みかたが いない';
+      if (!why && mv.cond === 'give' && b.hp < b.maxHp / 2) why = 'HPが はんぶん いじょう ないと つかえない';
+      if (!why && mv.cond === 'turn' && S.turn < 5) why = 'ターン5に なるまで ちからが たまらない';
+      if (!why && mv.cond === 'last' && others.length) why = 'まだ たたかえる なかまが いる';
+      if (why) { popup(b, 'しっぱい', 'miss'); await anim(b.img, 'wobble', 400); await msg(`しかし うまく いかなかった…（${why}）`, 650); return; }
+      anim(b.img, 'pulse', 350);
+      if (mv.cond === 'give') {
+        const c = Math.max(1, Math.floor(b.maxHp / 4));
+        b.hp = Math.max(1, b.hp - c); syncHp(b); refresh(b); popup(b, String(c), 'weak');
+        await msg(`${nameOf(b)}は じぶんの いのちを わけあたえた！`, 450);
+      }
+      const targets = mv.reviveAll ? fallen : [fallen.slice().sort((x, y) => y.mon.lv - x.mon.lv)[0]];
+      Sound.se('heal'); await fxPlay(targets);
+      for (const t of targets) {
+        if (t.side === 1) { t.gone = false; t.el.classList.remove('gone'); const i = S.defeated.indexOf(t.mon); if (i >= 0) S.defeated.splice(i, 1); }
+        t.hp = Math.max(1, Math.floor(t.maxHp * Math.min(1, mv.revPct || .3))); syncHp(t);
+        t.stages = { atk: 0, def: 0, spd: 0 };
+        if (mv.cure) { t.mon.status = null; t.mon.sleepT = 0; }
+        if (t.side === 0) delete t.mon.ftn;
+        revived(t); popup(t, 'ふっかつ', 'heal'); Sound.se('levelup');
+        await msg(`${nameOf(t)}が ふっかつ した！`, 550);
+      }
+      if (mv.cond === 'sacrifice') {
+        await msg(`${nameOf(b)}は ちからを つかいはたした…`, 450);
+        b.hp = 0; syncHp(b); refresh(b); await faint(b);
+      }
     } else if (mv.kind === 'inflict') {
       const ts = mv.target === 'all' ? field(foeSide).filter(alive) : pickTargets(b, 'front', foeSide);
       anim(b.img, 'pulse', 300);

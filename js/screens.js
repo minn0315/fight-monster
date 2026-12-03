@@ -62,6 +62,7 @@ const Screens = {
       h('div', { class: 'tfoot' }, `クリア回数 ${dex.clears} ・ 挑戦回数 ${dex.runs}`, h('span', null, "Ver.1.1  © Fight Monster Project")));
     UI.setScreen(el, 'scr-title');
     Account.onTitle();
+    Game.checkVersion();
   },
 
   // ---------- キャラせってい（ぞくせいごとに 主人公の見た目を えらぶ） ----------

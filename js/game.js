@@ -34,6 +34,31 @@ const Game = {
   heroEff() { return Eng.effList(DB.heroMap[Game.run.hero]); },
   save() { if (Game.run) Save.saveRun(Game.run); },
 
+  // ---------- 新しいバージョンの けんしゅつ ----------
+  // タイトルを ひらいたとき、公開中の index.html の ファイルの ばんごう（?v=）と くらべて、
+  // ちがっていたら データを あずけてから よみこみなおす（古い ファイルの まま あそばないように）
+  verSig(list) { return list.filter(x => /\?v=/.test(x)).map(x => x.replace(/^\.\//, '')).sort().join('|'); },
+  async checkVersion() {
+    if (Game._verChecking || Date.now() - (Game._verAt || 0) < 20000 || !/^https?:$/.test(location.protocol)) return;
+    Game._verChecking = true; Game._verAt = Date.now();
+    try {
+      const cur = Game.verSig([...document.querySelectorAll('script[src],link[href]')].map(e => e.getAttribute('src') || e.getAttribute('href')));
+      const res = await fetch(location.pathname + '?vc=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) return;
+      const html = await res.text();
+      const live = Game.verSig([...html.matchAll(/(?:src|href)="([^"]+)"/g)].map(m => m[1]));
+      if (!live || !cur || live === cur) return;
+      if (sessionStorage.getItem('fm_reload_to') === live) return; // いちど よみこみなおしても かわらなければ くりかえさない
+      if (UI.screen.className !== 'scr-title' || document.querySelector('.mlayer')) return;
+      sessionStorage.setItem('fm_reload_to', live);
+      UI.toast('あたらしい バージョンが あります よみこみなおします…', 3000);
+      try { if (Account.logged() && Account.meta().dirty) await Promise.race([Account.push(), UI.sleep(2500)]); } catch (e) { }
+      await UI.sleep(900);
+      const u = new URL(location.href); u.searchParams.set('r', Date.now().toString(36));
+      location.replace(u.toString());
+    } catch (e) { } finally { Game._verChecking = false; }
+  },
+
   // ---------- 開始 ----------
   async newRun() {
     if (Save.hasRun() && !(await UI.confirm('中断データが あります けして はじめから あそびますか？'))) return;

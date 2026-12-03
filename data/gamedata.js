@@ -20373,6 +20373,279 @@ window.FM_DATA = {
      "dir": -1
     }
    }
+  },
+  {
+   "id": "rv_01",
+   "name": "ほしふるいのり",
+   "type": "fairy",
+   "kind": "revive",
+   "power": 0,
+   "tier": 3,
+   "target": "fallenAlly",
+   "missRisk": 0.3,
+   "cond": "none",
+   "revPct": 0.3,
+   "fx": "heal",
+   "desc": "たおれた味方1体をHP30%で復活させる。たおれた味方がいないと失敗する。",
+   "fxs": {
+    "car": "up",
+    "pre": "none",
+    "sh": "heart",
+    "ish": "heart",
+    "c": [
+     "#ffffff",
+     "#ffd6ec",
+     "#c9a8ff"
+    ],
+    "n": 2,
+    "sz": 12,
+    "path": "line",
+    "dur": 360,
+    "tr": true,
+    "imp": [
+     "petals",
+     "stars"
+    ],
+    "shk": 1,
+    "fl": 1,
+    "glow": true,
+    "big": 0,
+    "spin": 0.3,
+    "sg": {
+     "g": "vortexLift",
+     "sh": "star",
+     "k": 1.03,
+     "dir": 1
+    }
+   }
+  },
+  {
+   "id": "rv_02",
+   "name": "いやしのいずみ",
+   "type": "water",
+   "kind": "revive",
+   "power": 0,
+   "tier": 3,
+   "target": "fallenAlly",
+   "missRisk": 0.3,
+   "cond": "none",
+   "revPct": 0.25,
+   "fx": "heal",
+   "cure": true,
+   "desc": "たおれた味方1体をHP25%で復活させる。状態異常も治す。たおれた味方がいないと失敗する。",
+   "fxs": {
+    "car": "up",
+    "pre": "glow",
+    "sh": "bubble",
+    "ish": "bubble",
+    "c": [
+     "#8fd6ff",
+     "#2a4fb0",
+     "#d8f3ff"
+    ],
+    "n": 2,
+    "sz": 13,
+    "path": "arc",
+    "dur": 360,
+    "tr": true,
+    "imp": [
+     "stars",
+     "implode"
+    ],
+    "shk": 1,
+    "fl": 1,
+    "glow": false,
+    "big": 0,
+    "spin": 0.04,
+    "sg": {
+     "g": "halo",
+     "sh": "bubble",
+     "k": 1.19,
+     "dir": -1
+    }
+   }
+  },
+  {
+   "id": "rv_03",
+   "name": "いのちのおすそわけ",
+   "type": "normal",
+   "kind": "revive",
+   "power": 0,
+   "tier": 3,
+   "target": "fallenAlly",
+   "missRisk": 0.3,
+   "cond": "give",
+   "revPct": 0.4,
+   "fx": "heal",
+   "desc": "自分のHPが半分以上のとき、自分のHPを最大HPの1/4けずって、たおれた味方1体をHP40%で復活させる。条件をみたさないと失敗する。",
+   "fxs": {
+    "car": "up",
+    "pre": "glow",
+    "sh": "star",
+    "ish": "circle",
+    "c": [
+     "#e0d6c0",
+     "#c8b98a",
+     "#ffffff"
+    ],
+    "n": 4,
+    "sz": 12,
+    "path": "line",
+    "dur": 320,
+    "tr": true,
+    "imp": [
+     "sparks",
+     "stars"
+    ],
+    "shk": 1,
+    "fl": 1,
+    "glow": true,
+    "big": 0,
+    "spin": -0.32,
+    "sg": {
+     "g": "fountain",
+     "sh": "star",
+     "k": 0.93,
+     "dir": -1
+    }
+   }
+  },
+  {
+   "id": "rv_04",
+   "name": "ときのまきもどし",
+   "type": "psychic",
+   "kind": "revive",
+   "power": 0,
+   "tier": 4,
+   "target": "fallenAlly",
+   "missRisk": 0.55,
+   "cond": "turn",
+   "revPct": 0.6,
+   "fx": "heal",
+   "desc": "ターン5以降に、たおれた味方1体をHP60%で復活させる。条件をみたさないと失敗する。",
+   "fxs": {
+    "car": "up",
+    "pre": "spin",
+    "sh": "sparkle",
+    "ish": "circle",
+    "c": [
+     "#ff8ac8",
+     "#ffb3d6",
+     "#fff0f8"
+    ],
+    "n": 3,
+    "sz": 11,
+    "path": "wave",
+    "dur": 420,
+    "tr": false,
+    "imp": [
+     "explode",
+     "shatter"
+    ],
+    "shk": 2,
+    "fl": 1,
+    "glow": true,
+    "big": 1,
+    "spin": 0.28,
+    "sg": {
+     "g": "halo",
+     "sh": "circle",
+     "k": 1.18,
+     "dir": -1
+    }
+   }
+  },
+  {
+   "id": "rv_05",
+   "name": "たましいのバトン",
+   "type": "ghost",
+   "kind": "revive",
+   "power": 0,
+   "tier": 4,
+   "target": "fallenAlly",
+   "missRisk": 0.55,
+   "cond": "sacrifice",
+   "revPct": 1.0,
+   "fx": "heal",
+   "cure": true,
+   "desc": "自分がたおれるかわりに、たおれた味方1体をHP100%で復活させる。状態異常も治す。たおれた味方がいないと失敗する。",
+   "fxs": {
+    "car": "up",
+    "pre": "spin",
+    "sh": "crescent",
+    "ish": "wisp",
+    "c": [
+     "#9a7ad8",
+     "#d8c0ff",
+     "#3b2a5a"
+    ],
+    "n": 3,
+    "sz": 13,
+    "path": "wave",
+    "dur": 420,
+    "tr": true,
+    "imp": [
+     "stars",
+     "implode"
+    ],
+    "shk": 2,
+    "fl": 1,
+    "glow": true,
+    "big": 1,
+    "spin": -0.28,
+    "sg": {
+     "g": "column",
+     "sh": "wisp",
+     "k": 0.96,
+     "dir": 1
+    }
+   }
+  },
+  {
+   "id": "rv_06",
+   "name": "ふしちょうのほむら",
+   "type": "fire",
+   "kind": "revive",
+   "power": 0,
+   "tier": 5,
+   "target": "fallenAlly",
+   "missRisk": 0.8,
+   "cond": "last",
+   "revPct": 0.5,
+   "fx": "heal",
+   "reviveAll": true,
+   "desc": "自分のほかに たたかえる味方がいないとき、たおれた味方全員をHP50%で復活させる。条件をみたさないと失敗する。",
+   "fxs": {
+    "car": "up",
+    "pre": "none",
+    "sh": "star",
+    "ish": "flame",
+    "c": [
+     "#ffe15a",
+     "#fff2b0",
+     "#ff3b1f"
+    ],
+    "n": 3,
+    "sz": 11,
+    "path": "line",
+    "dur": 240,
+    "tr": true,
+    "imp": [
+     "burst",
+     "shatter"
+    ],
+    "shk": 2,
+    "fl": 1,
+    "glow": true,
+    "big": 2,
+    "spin": 0.36,
+    "sg": {
+     "g": "halo",
+     "sh": "flame",
+     "k": 1.22,
+     "dir": -1
+    }
+   }
   }
  ],
  "monsters": [
@@ -20477,7 +20750,8 @@ window.FM_DATA = {
     "water_x04",
     "water_x07",
     "fire_x11",
-    "fire_x03"
+    "fire_x03",
+    "rv_02"
    ],
    "desc": "いずみの底に すむ。みずを はじく つやつやの ひふ。",
    "sprite": {
@@ -21080,7 +21354,8 @@ window.FM_DATA = {
     "ghost_x03",
     "ghost_x07",
     "fire_x06",
-    "fire_x17"
+    "fire_x17",
+    "rv_05"
    ],
    "desc": "きりの深い森に すむ。ふしぎな わらいごえが きこえる。",
    "sprite": {
@@ -21349,7 +21624,8 @@ window.FM_DATA = {
     "normal_x01",
     "normal_x14",
     "fighting_x07",
-    "fighting_x16"
+    "fighting_x16",
+    "rv_03"
    ],
    "desc": "まちはずれに すむ。ひとなつっこく すぐに なつく。",
    "sprite": {
@@ -21458,7 +21734,8 @@ window.FM_DATA = {
     "water_x16",
     "water_x15",
     "ice_x10",
-    "ice_x04"
+    "ice_x04",
+    "rv_02"
    ],
    "desc": "うみべに すむ。ひとばんで みずうみを ひとまわり およぐ。",
    "sprite": {
@@ -21897,7 +22174,8 @@ window.FM_DATA = {
     "psychic_x10",
     "psychic_x04",
     "bug_x08",
-    "bug_x17"
+    "bug_x17",
+    "rv_04"
    ],
    "desc": "ふるい図書館に すむ。ねんりきで ものを うかせる。",
    "sprite": {
@@ -22061,7 +22339,8 @@ window.FM_DATA = {
     "ghost_x09",
     "ghost_x08",
     "dark_x10",
-    "dark_x02"
+    "dark_x02",
+    "rv_05"
    ],
    "desc": "ぼちに すむ。うしろに たっていても きづかない。",
    "sprite": {
@@ -22275,7 +22554,8 @@ window.FM_DATA = {
     "fairy_x08",
     "fairy_x14",
     "ice_x04",
-    "ice_x12"
+    "ice_x12",
+    "rv_01"
    ],
    "desc": "にじのふもとに すむ。あまい かおりで ひとを いやす。",
    "sprite": {
@@ -22440,7 +22720,8 @@ window.FM_DATA = {
     "water_x15",
     "water_x07",
     "fighting_x05",
-    "fighting_x09"
+    "fighting_x09",
+    "rv_02"
    ],
    "desc": "みずうみに すむ。くちから すいてきを とばして えものを とる。",
    "sprite": {
@@ -23252,7 +23533,8 @@ window.FM_DATA = {
     "fairy_x06",
     "fairy_x02",
     "water_x03",
-    "water_x07"
+    "water_x07",
+    "rv_01"
    ],
    "desc": "つきあかりの庭に すむ。ほしくずを まとって とぶ。",
    "sprite": {
@@ -23420,7 +23702,8 @@ window.FM_DATA = {
     "water_x12",
     "water_x13",
     "rock_x11",
-    "rock_x04"
+    "rock_x04",
+    "rv_02"
    ],
    "desc": "きよらかな川に すむ。みずを はじく つやつやの ひふ。",
    "sprite": {
@@ -24245,7 +24528,8 @@ window.FM_DATA = {
     "fairy_x07",
     "fairy_x04",
     "grass_x16",
-    "grass_x09"
+    "grass_x09",
+    "rv_01"
    ],
    "desc": "おはなばたけに すむ。ほしくずを まとって とぶ。",
    "sprite": {
@@ -24296,7 +24580,8 @@ window.FM_DATA = {
     "normal_x07",
     "normal_x10",
     "fire_x16",
-    "fire_x05"
+    "fire_x05",
+    "rv_03"
    ],
    "desc": "まちはずれに すむ。げんきな なきごえで なかまを よぶ。",
    "sprite": {
@@ -24348,7 +24633,8 @@ window.FM_DATA = {
     "fire_x17",
     "fire_x12",
     "fairy_x16",
-    "fairy_x09"
+    "fairy_x09",
+    "rv_06"
    ],
    "desc": "かざんのふもとに すむ。たいおんは 400ど いじょう。",
    "sprite": {
@@ -24945,7 +25231,8 @@ window.FM_DATA = {
     "water_x10",
     "water_x13",
     "ice_x13",
-    "ice_x05"
+    "ice_x05",
+    "rv_02"
    ],
    "desc": "こうやに すむ。じしんを よちできる という。くちから すいてきを とばして えものを とる。",
    "sprite": {
@@ -25105,7 +25392,8 @@ window.FM_DATA = {
     "normal_x04",
     "normal_x08",
     "flying_x11",
-    "flying_x03"
+    "flying_x03",
+    "rv_03"
    ],
    "desc": "まちはずれに すむ。まるい からだで ころがって いどうする。",
    "sprite": {
@@ -25165,6 +25453,7 @@ window.FM_DATA = {
     "normal_x08",
     "flying_x11",
     "flying_x03",
+    "rv_03",
     "normal_06",
     "rock_02",
     "rock_07",
@@ -25231,6 +25520,7 @@ window.FM_DATA = {
     "normal_x08",
     "flying_x11",
     "flying_x03",
+    "rv_03",
     "normal_06",
     "rock_02",
     "rock_07",
@@ -25455,7 +25745,8 @@ window.FM_DATA = {
     "steel_04",
     "fire_x15",
     "fairy_x13",
-    "fairy_x08"
+    "fairy_x08",
+    "rv_06"
    ],
    "desc": "かざんのふもとに すむ。しっぽの ほのおは きもちで いろが かわる。",
    "sprite": {
@@ -27181,7 +27472,8 @@ window.FM_DATA = {
     "psychic_x04",
     "psychic_x12",
     "flying_x13",
-    "flying_x17"
+    "flying_x17",
+    "rv_04"
    ],
    "desc": "ほしのみえる丘に すむ。ねんりきで ものを うかせる。",
    "sprite": {
@@ -27248,6 +27540,7 @@ window.FM_DATA = {
     "psychic_x12",
     "flying_x13",
     "flying_x17",
+    "rv_04",
     "psychic_06",
     "normal_09",
     "electric_07",
@@ -27856,7 +28149,8 @@ window.FM_DATA = {
     "ghost_x07",
     "ghost_x09",
     "fighting_x01",
-    "fighting_x06"
+    "fighting_x06",
+    "rv_05"
    ],
    "desc": "ぼちに すむ。うしろに たっていても きづかない。",
    "sprite": {
@@ -28504,7 +28798,8 @@ window.FM_DATA = {
     "fairy_x05",
     "fairy_x10",
     "dragon_x08",
-    "dragon_x11"
+    "dragon_x11",
+    "rv_01"
    ],
    "desc": "つきあかりの庭に すむ。みたものを しあわせに する。",
    "sprite": {
@@ -28563,6 +28858,7 @@ window.FM_DATA = {
     "fairy_x10",
     "dragon_x08",
     "dragon_x11",
+    "rv_01",
     "fairy_04",
     "normal_02",
     "normal_09",
@@ -28633,6 +28929,7 @@ window.FM_DATA = {
     "fairy_x10",
     "dragon_x08",
     "dragon_x11",
+    "rv_01",
     "fairy_04",
     "normal_02",
     "normal_09",
@@ -28838,7 +29135,8 @@ window.FM_DATA = {
     "water_x03",
     "water_x07",
     "fairy_x16",
-    "fairy_x02"
+    "fairy_x02",
+    "rv_02"
    ],
    "desc": "いずみの底に すむ。あめの ひは とても きげんが いい。",
    "sprite": {
@@ -28893,6 +29191,7 @@ window.FM_DATA = {
     "water_x07",
     "fairy_x16",
     "fairy_x02",
+    "rv_02",
     "water_04",
     "water_06",
     "normal_04",
@@ -30013,7 +30312,8 @@ window.FM_DATA = {
     "psychic_x03",
     "psychic_x14",
     "rock_x13",
-    "rock_x06"
+    "rock_x06",
+    "rv_04"
    ],
    "desc": "ゆめのなかに すむ。ひとの ゆめに はいりこむ。",
    "sprite": {
@@ -30725,7 +31025,8 @@ window.FM_DATA = {
     "fairy_x15",
     "fairy_x01",
     "water_x03",
-    "water_x04"
+    "water_x04",
+    "rv_01"
    ],
    "desc": "にじのふもとに すむ。みたものを しあわせに する。",
    "sprite": {
@@ -30778,7 +31079,8 @@ window.FM_DATA = {
     "normal_x07",
     "normal_x03",
     "psychic_x03",
-    "psychic_x10"
+    "psychic_x10",
+    "rv_03"
    ],
    "desc": "まちはずれに すむ。げんきな なきごえで なかまを よぶ。",
    "sprite": {
@@ -30829,6 +31131,7 @@ window.FM_DATA = {
     "normal_x03",
     "psychic_x03",
     "psychic_x10",
+    "rv_03",
     "normal_06",
     "normal_07",
     "psychic_02",
@@ -31824,7 +32127,8 @@ window.FM_DATA = {
     "fairy_x07",
     "fairy_x10",
     "dragon_x16",
-    "dragon_x03"
+    "dragon_x03",
+    "rv_01"
    ],
    "desc": "じゅえきのでる木に すむ。じゅえきを もとめて あつまる。みたものを しあわせに する。",
    "sprite": {
@@ -31896,6 +32200,7 @@ window.FM_DATA = {
     "fairy_x10",
     "dragon_x16",
     "dragon_x03",
+    "rv_01",
     "bug_05",
     "fairy_04",
     "normal_08",
@@ -31978,6 +32283,7 @@ window.FM_DATA = {
     "fairy_x10",
     "dragon_x16",
     "dragon_x03",
+    "rv_01",
     "bug_05",
     "fairy_04",
     "normal_08",
@@ -32652,7 +32958,8 @@ window.FM_DATA = {
     "flying_x08",
     "flying_x17",
     "poison_x05",
-    "poison_x10"
+    "poison_x10",
+    "rv_05"
    ],
    "desc": "よるの遺跡に すむ。さわろうとすると すりぬける。たかい ところから えものを さがす。",
    "sprite": {
@@ -32737,6 +33044,7 @@ window.FM_DATA = {
     "flying_x17",
     "poison_x05",
     "poison_x10",
+    "rv_05",
     "ghost_06",
     "flying_06",
     "normal_02",
@@ -34839,7 +35147,8 @@ window.FM_DATA = {
     "fairy_x08",
     "fairy_x10",
     "bug_x11",
-    "bug_x10"
+    "bug_x10",
+    "rv_01"
    ],
    "desc": "ふるい図書館に すむ。すこし さきの みらいが みえる。みたものを しあわせに する。",
    "sprite": {
@@ -34910,6 +35219,7 @@ window.FM_DATA = {
     "fairy_x10",
     "bug_x11",
     "bug_x10",
+    "rv_01",
     "psychic_05",
     "fairy_04",
     "normal_01",
@@ -34990,6 +35300,7 @@ window.FM_DATA = {
     "fairy_x10",
     "bug_x11",
     "bug_x10",
+    "rv_01",
     "psychic_05",
     "fairy_04",
     "normal_01",
@@ -35413,7 +35724,8 @@ window.FM_DATA = {
     "ghost_x09",
     "ghost_x13",
     "poison_x02",
-    "poison_x12"
+    "poison_x12",
+    "rv_05"
    ],
    "desc": "つきのない夜道に すむ。ずるがしこく わなを しかける。うしろに たっていても きづかない。",
    "sprite": {
@@ -35499,6 +35811,7 @@ window.FM_DATA = {
     "ghost_x13",
     "poison_x02",
     "poison_x12",
+    "rv_05",
     "dark_06",
     "ghost_06",
     "normal_04",
@@ -36015,7 +36328,8 @@ window.FM_DATA = {
     "fairy_x01",
     "grass_x03",
     "electric_x01",
-    "electric_x16"
+    "electric_x16",
+    "rv_01"
    ],
    "desc": "ようせいの泉に すむ。ほしくずを まとって とぶ。ねむると からだから あまい においが する。",
    "sprite": {
@@ -36082,7 +36396,8 @@ window.FM_DATA = {
     "fighting_x04",
     "fighting_x17",
     "fire_x05",
-    "fire_x10"
+    "fire_x10",
+    "rv_03"
    ],
    "desc": "ひろい野原に すむ。げんきな なきごえで なかまを よぶ。きんにくが じまん。",
    "sprite": {
@@ -36150,6 +36465,7 @@ window.FM_DATA = {
     "fighting_x17",
     "fire_x05",
     "fire_x10",
+    "rv_03",
     "normal_06",
     "fighting_05",
     "fighting_06",
@@ -36232,6 +36548,7 @@ window.FM_DATA = {
     "fighting_x17",
     "fire_x05",
     "fire_x10",
+    "rv_03",
     "normal_06",
     "fighting_05",
     "fighting_06",
@@ -37007,7 +37324,9 @@ window.FM_DATA = {
     "psychic_x04",
     "psychic_x08",
     "steel_x17",
-    "steel_x05"
+    "steel_x05",
+    "rv_04",
+    "rv_06"
    ],
    "desc": "さばくの奥に すむ。たいおんは 400ど いじょう。ひとの ゆめに はいりこむ。",
    "sprite": {
@@ -37074,7 +37393,8 @@ window.FM_DATA = {
     "fairy_x02",
     "fairy_x07",
     "ground_x02",
-    "ground_x17"
+    "ground_x17",
+    "rv_01"
    ],
    "desc": "すてられた倉庫に すむ。ひとの ものを こっそり もちさる。みたものを しあわせに する。",
    "sprite": {
@@ -37142,6 +37462,7 @@ window.FM_DATA = {
     "fairy_x07",
     "ground_x02",
     "ground_x17",
+    "rv_01",
     "dark_05",
     "fairy_04",
     "normal_06",
@@ -37223,6 +37544,7 @@ window.FM_DATA = {
     "fairy_x07",
     "ground_x02",
     "ground_x17",
+    "rv_01",
     "dark_05",
     "fairy_04",
     "normal_06",
@@ -37322,7 +37644,8 @@ window.FM_DATA = {
     "dragon_x16",
     "dragon_x04",
     "fairy_x01",
-    "fairy_x08"
+    "fairy_x08",
+    "rv_02"
    ],
    "desc": "きよらかな川に すむ。みずを はじく つやつやの ひふ。うろこは どんな やいばも とおさない。",
    "sprite": {
@@ -37390,6 +37713,7 @@ window.FM_DATA = {
     "dragon_x04",
     "fairy_x01",
     "fairy_x08",
+    "rv_02",
     "water_04",
     "dragon_04",
     "dragon_05",
@@ -37474,6 +37798,7 @@ window.FM_DATA = {
     "dragon_x04",
     "fairy_x01",
     "fairy_x08",
+    "rv_02",
     "water_04",
     "dragon_04",
     "dragon_05",
@@ -38319,7 +38644,9 @@ window.FM_DATA = {
     "psychic_x16",
     "psychic_x02",
     "dark_x17",
-    "dark_x08"
+    "dark_x08",
+    "rv_02",
+    "rv_04"
    ],
    "desc": "いずみの底に すむ。くちから すいてきを とばして えものを とる。すこし さきの みらいが みえる。",
    "sprite": {
@@ -38527,7 +38854,8 @@ window.FM_DATA = {
     "fairy_x08",
     "fairy_x11",
     "normal_x17",
-    "normal_x04"
+    "normal_x04",
+    "rv_01"
    ],
    "desc": "つめたい洞窟に すむ。あたたかい ばしょが にがて。つきの ひかりを あびて おどる。",
    "sprite": {
@@ -38740,7 +39068,8 @@ window.FM_DATA = {
     "psychic_x01",
     "psychic_x16",
     "fighting_x07",
-    "fighting_x08"
+    "fighting_x08",
+    "rv_05"
    ],
    "desc": "よるの遺跡に すむ。ふしぎな わらいごえが きこえる。ねんりきで ものを うかせる。",
    "sprite": {
@@ -38882,7 +39211,8 @@ window.FM_DATA = {
     "poison_x09",
     "poison_x01",
     "ice_x09",
-    "ice_x13"
+    "ice_x13",
+    "rv_01"
    ],
    "desc": "ようせいの泉に すむ。みたものを しあわせに する。からだの もようは もうどくの しるし。",
    "sprite": {
@@ -38951,7 +39281,8 @@ window.FM_DATA = {
     "steel_x17",
     "steel_x14",
     "ghost_x09",
-    "ghost_x13"
+    "ghost_x13",
+    "rv_06"
    ],
    "desc": "たき火のそばに すむ。ひばなを ちらして なわばりを しめす。さびないように ていれを かかさない。",
    "sprite": {
@@ -39020,7 +39351,8 @@ window.FM_DATA = {
     "flying_x15",
     "flying_x17",
     "bug_x05",
-    "bug_x13"
+    "bug_x13",
+    "rv_06"
    ],
    "desc": "いにしえより かたりつがれる しんわの ファイモン。たいおんは 400ど いじょう。",
    "sprite": {
@@ -39090,7 +39422,9 @@ window.FM_DATA = {
     "fairy_x06",
     "fairy_x16",
     "bug_x07",
-    "bug_x08"
+    "bug_x08",
+    "rv_01",
+    "rv_05"
    ],
    "desc": "いにしえより かたりつがれる しんわの ファイモン。うしろに たっていても きづかない。",
    "sprite": {
@@ -39163,7 +39497,8 @@ window.FM_DATA = {
     "dragon_x03",
     "dragon_x04",
     "poison_x16",
-    "poison_x09"
+    "poison_x09",
+    "rv_02"
    ],
    "desc": "いにしえより かたりつがれる しんわの ファイモン。ひとばんで みずうみを ひとまわり およぐ。",
    "sprite": {
@@ -39515,7 +39850,8 @@ window.FM_DATA = {
     "fairy_x03",
     "fairy_x12",
     "psychic_x11",
-    "psychic_x13"
+    "psychic_x13",
+    "rv_01"
    ],
    "desc": "いにしえより かたりつがれる しんわの ファイモン。くもを つきやぶって とぶ。",
    "sprite": {
@@ -39655,7 +39991,8 @@ window.FM_DATA = {
     "steel_x02",
     "steel_x10",
     "flying_x16",
-    "flying_x17"
+    "flying_x17",
+    "rv_04"
    ],
    "desc": "いにしえより かたりつがれる しんわの ファイモン。すこし さきの みらいが みえる。",
    "sprite": {
