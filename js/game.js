@@ -637,7 +637,7 @@ const Game = {
       const i = U.pick(idxs);
       const sp = DB.mon(p.sp);
       const pool = sp.learnset.filter(x => !p.moves.includes(x)).map(x => DB.move(x));
-      const mv = pool.length ? U.weighted(pool, x => Eng.learnWeight(x.tier, p.lv)) : DB.move(U.pick(sp.learnset));
+      const mv = pool.length ? U.weighted(pool, x => Eng.learnWeight(x.tier, p.lv, DB.mon(p.sp))) : DB.move(U.pick(sp.learnset));
       p.moves[i] = mv.id;
       Sound.se('levelup');
       await Game.say([`スロット${i + 1}の「ミス」が きえて ${sp.name}は ${mv.name}を おぼえた！`]);

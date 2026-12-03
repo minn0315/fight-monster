@@ -116,7 +116,7 @@ const Events = {
       if (Math.random() < .6) {
         const i = p.moves.indexOf('miss');
         const pool = sp.learnset.filter(x => !p.moves.includes(x)).map(x => DB.move(x));
-        const mv = pool.length ? U.weighted(pool, x => Eng.learnWeight(x.tier, p.lv)) : DB.move(U.pick(sp.learnset));
+        const mv = pool.length ? U.weighted(pool, x => Eng.learnWeight(x.tier, p.lv, DB.mon(p.sp))) : DB.move(U.pick(sp.learnset));
         p.moves[i] = mv.id; Sound.se('levelup');
         await Game.say([`せいこう！ スロット${i + 1}の ミスが きえ ${mv.name}に なった！`]);
       } else {

@@ -50,7 +50,12 @@ const Eng = {
   isExtraMove(mon, id) { return !!(mon.shiny && !DB.mon(mon.sp).learnset.includes(id)); },
   isStarterLine(id) { let c = id, g = 0; while (DB.prevo[c] && g++ < 5) c = DB.prevo[c]; return !!(DB.mon(c) || {}).starter; },
   rollShiny(bonus = 1) { return Math.random() < (DB.bal.shinyRate ?? 1 / 128) * bonus; },
-  learnWeight(tier, lv) { return (Eng.LEARN_W[tier] || 1) * (1 + lv * .025 * tier); },
+  // ガチャファイモンは レア度が 高いほど 強い（★の多い）アーツが 出やすい（最初から いる ファイモンは R と同じ）
+  GACHA_TIER: { N: -.08, R: 0, SR: .12, SSR: .25, UR: .4 },
+  learnWeight(tier, lv, sp) {
+    const k = sp && sp.gacha ? (Eng.GACHA_TIER[sp.gacha] || 0) : 0;
+    return (Eng.LEARN_W[tier] || 1) * (1 + lv * .025 * tier) * Math.max(.3, 1 + k * (tier - 1));
+  },
   genMoves(spId, lv, missCount, mon) {
     const sp = DB.mon(spId);
     const pool = mon ? Eng.learnPool(mon) : sp.learnset.map(id => DB.move(id)).filter(m => m && m.id !== 'miss');
@@ -60,7 +65,7 @@ const Eng = {
     for (let i = 0; i < n; i++) {
       if (!avail.length) avail = pool.slice();
       if (!avail.length) break;
-      const m = U.weighted(avail, x => Eng.learnWeight(x.tier, lv) * (sp.types.includes(x.type) ? 1.6 : 1) * (x.kind === 'attack' ? 1 : .3));
+      const m = U.weighted(avail, x => Eng.learnWeight(x.tier, lv, sp) * (sp.types.includes(x.type) ? 1.6 : 1) * (x.kind === 'attack' ? 1 : .3));
       chosen.push(m.id); avail = avail.filter(x => x !== m);
     }
     while (chosen.length < 6) chosen.push('miss');
@@ -100,7 +105,7 @@ const Eng = {
     let pool = all.filter(m => !mon.moves.includes(m.id));
     if (!pool.length) pool = all;
     if (!pool.length) return null;
-    const m = U.weighted(pool, x => Eng.learnWeight(x.tier, mon.lv) * (x.kind === 'attack' ? 1 : .5));
+    const m = U.weighted(pool, x => Eng.learnWeight(x.tier, mon.lv, DB.mon(mon.sp)) * (x.kind === 'attack' ? 1 : .5));
     const needMiss = Math.random() < (m.missRisk || 0);
     return { move: m.id, needMiss };
   },
