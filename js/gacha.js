@@ -17,8 +17,10 @@ const Coins = {
 // ===== ガチャチケット（宝箱・テイマー戦で ごくまれに手に入る。冒険が おわっても なくならない） =====
 // t1：ガチャ1回ぶん（10枚で10連も OK）／ t10：10連チケット
 const Tickets = {
-  get() { try { const v = JSON.parse(localStorage.getItem('fm_tickets')) || {}; return { t1: Math.max(0, v.t1 | 0), t10: Math.max(0, v.t10 | 0) }; } catch (e) { return { t1: 0, t10: 0 }; } },
-  set(v) { localStorage.setItem('fm_tickets', JSON.stringify({ t1: Math.max(0, v.t1 | 0), t10: Math.max(0, v.t10 | 0) })); },
+  get() { try { const v = JSON.parse(localStorage.getItem('fm_tickets')) || {}; return { t1: Math.max(0, v.t1 | 0), t10: Math.max(0, v.t10 | 0), frag: Math.max(0, v.frag | 0) }; } catch (e) { return { t1: 0, t10: 0, frag: 0 }; } },
+  set(v) { localStorage.setItem('fm_tickets', JSON.stringify({ t1: Math.max(0, v.t1 | 0), t10: Math.max(0, v.t10 | 0), frag: Math.max(0, v.frag | 0) })); },
+  // チケットのかけら（ガチャの かぶりで もらえる）。10こ たまると ガチャチケット1まいに かわる。返り値: かわった まいすう
+  addFrag(n) { const v = Tickets.get(); v.frag += n; const conv = Math.floor(v.frag / 10); v.t1 += conv; v.frag %= 10; Tickets.set(v); return conv; },
   add(k, n = 1) { const v = Tickets.get(); v[k] += n; Tickets.set(v); },
   use(k, n = 1) { const v = Tickets.get(); if (v[k] < n) return false; v[k] -= n; Tickets.set(v); return true; },
   // ドロップ判定（src: 'treasure' | 'trainer' | 'boss'）。手に入ったら 'gacha_t1' / 'gacha_t10' を返す
@@ -38,10 +40,10 @@ const GMons = {
   all() { return (DB.data.monsters || []).filter(m => m.gacha); },
   // 手に入れた ガチャファイモン（のら・しんわの でばんに つかう）
   wildPool() { const o = GMons.owned(); return GMons.all().filter(m => o[m.id]); },
-  // かぶりなら コインに かえる（返り値: もらったコイン数／0=NEW）
+  // かぶりなら チケットのかけら1こ（返り値: 1=かぶり／0=NEW。かけらは よびだしがわで まとめて たす）
   give(id) {
-    const o = GMons.owned(), m = DB.mon(id);
-    if (o[id]) { o[id]++; localStorage.setItem('fm_gmons', JSON.stringify(o)); return Coins.add(Skins.REFUND[m ? m.gacha : 'N'] || 50); }
+    const o = GMons.owned();
+    if (o[id]) { o[id]++; localStorage.setItem('fm_gmons', JSON.stringify(o)); return 1; }
     o[id] = 1; localStorage.setItem('fm_gmons', JSON.stringify(o)); return 0;
   },
 };
@@ -53,11 +55,10 @@ const Skins = {
   owned() { return Skins.load('fm_chars', {}); },
   equipped() { return Skins.load('fm_skins', {}); },
   char(id) { return (DB.data.gachaChars || []).find(c => c.id === id) || null; },
-  // ガチャで手に入れる。かぶりなら コインに かえる（返り値: かぶりで もらったコイン数／0=NEW）
+  // ガチャで手に入れる。かぶりなら チケットのかけら（返り値: 1=かぶり／0=NEW）
   give(id) {
     const o = Skins.owned();
-    const c = Skins.char(id);
-    if (o[id]) { o[id]++; localStorage.setItem('fm_chars', JSON.stringify(o)); return Coins.add(Skins.REFUND[c ? c.rarity : 'N'] || 50); }
+    if (o[id]) { o[id]++; localStorage.setItem('fm_chars', JSON.stringify(o)); return 1; }
     o[id] = 1; localStorage.setItem('fm_chars', JSON.stringify(o)); return 0;
   },
   equip(type, id) { const e = Skins.equipped(); if (id) e[type] = id; else delete e[type]; localStorage.setItem('fm_skins', JSON.stringify(e)); Skins.apply(); },
@@ -100,7 +101,7 @@ const Gacha = (() => {
   // 以前（景品が未実装だったころ）に引いた分を キャラに 交換する
   function migrate() {
     const l = log(); let n = 0;
-    l.forEach(x => { if (!x.c && !x.m) { const c = pickChar(x.r); if (c) { x.c = c.id; Skins.give(c.id); n++; } } });
+    let fr = 0; l.forEach(x => { if (!x.c && !x.m) { const c = pickChar(x.r); if (c) { x.c = c.id; fr += Skins.give(c.id); n++; } } }); if (fr) Tickets.addFrag(fr);
     if (n) { saveLog(l); UI.toast(`いままでの ガチャ ${n}かいぶんの キャラを うけとった！`, 3000); }
   }
   const roll = () => { let r = Math.random() * 100; for (const [k, w] of RATES) { if (r < w) return k; r -= w; } return 'N'; };
@@ -125,7 +126,7 @@ const Gacha = (() => {
     const counts = { N: 0, R: 0, SR: 0, SSR: 0, UR: 0 }; hist.forEach(x => counts[x.r] = (counts[x.r] || 0) + 1);
     const el = h('div', { class: 'gacha' },
       h('div', { class: 'gc-neon' }),
-      h('div', { class: 'dextop' }, h('button', { class: 'btn sm cancel', onclick: () => Screens.title() }, '◀ もどる'), h('h2', null, 'ダイス ガチャ'), h('div', { class: 'gc-wallet' }, 'コイン ', coinEl, h('span', { class: 'gc-tk' }, `🎫${Tickets.get().t1}　🎟10れん${Tickets.get().t10}`))),
+      h('div', { class: 'dextop' }, h('button', { class: 'btn sm cancel', onclick: () => Screens.title() }, '◀ もどる'), h('h2', null, 'ダイス ガチャ'), h('div', { class: 'gc-wallet' }, 'コイン ', coinEl, h('span', { class: 'gc-tk' }, `🎫${Tickets.get().t1}　🎟10れん${Tickets.get().t10}　🧩かけら${Tickets.get().frag}/10`))),
       h('div', { class: 'gc-machine' },
         h('div', { class: 'gc-top' }, h('span', null, 'FIGHT'), h('span', { class: 'gc-big' }, 'SLOT'), h('span', null, 'BONUS')),
         h('div', { class: 'gc-lamps' }, [...Array(14)].map((_, i) => h('i', { style: { animationDelay: (i * .08) + 's' } }))),
@@ -159,50 +160,127 @@ const Gacha = (() => {
       const res = [...Array(n)].map(roll);
       if (n === 10 && !res.some(r => RANK[r] >= 2)) res[9] = 'SR'; // 10連は SR以上 1つ確定
       const best = res.reduce((a, b) => RANK[b] > RANK[a] ? b : a, 'N');
-      const got = res.map(r => { const p = pickPrize(r); const refund = p.c ? Skins.give(p.c.id) : p.m ? GMons.give(p.m.id) : 0; return { r, c: p.c, m: p.m, refund }; });
+      const got = res.map(r => { const p = pickPrize(r); const dup = p.c ? Skins.give(p.c.id) : p.m ? GMons.give(p.m.id) : 0; return { r, c: p.c, m: p.m, dup }; });
+      const frags = got.reduce((s, g) => s + g.dup, 0);
+      const conv = frags ? Tickets.addFrag(frags) : 0;
       const l = log(); got.forEach(g => l.push(g.m ? { r: g.r, m: g.m.id, t: Date.now() } : { r: g.r, c: g.c && g.c.id, t: Date.now() })); saveLog(l);
-      await spin(best);
+      skip = false;
+      const sk = h('button', { class: 'btn sm gc-skip', onclick: () => { skip = true; sk.remove(); } }, 'スキップ ▶▶');
+      el.appendChild(sk);
+      try { await spin(best); } finally { sk.remove(); clearFx(); }
       await showResult(got, best);
+      if (frags) {
+        Sound.se('frag');
+        await UI.dialog([`かぶりが ${frags}こ あったので チケットのかけらが ${frags}こ ふえた！` + (conv ? ` かけらが 10こ たまって ガチャチケットが ${conv}まいに なった！` : `（いま ${Tickets.get().frag}/10）`)], { name: 'ガチャ' });
+        if (conv) Sound.se('itemget');
+      }
       busy = false;
       screen();
     }
 
-    // ---- スロット演出 ----
+    // ---------- パチスロ風の演出 ----------
+    // 期待度: 予告の色 青 < 緑 < 赤 < 金（SR以上確定）< 虹（UR確定）／キュイン音＝SR以上確定／暗転→確変突入＝SSR以上／フリーズ＝UR確定
+    let skip = false;
+    const W = ms => new Promise(r => setTimeout(r, skip ? Math.min(ms, 40) : ms));
+    let cur = 0, bgmChanged = false;
+    const P = arr => Math.random() < arr[cur];
+    function pickCut(rk) {
+      const tbl = [[['blue', 18], ['green', 4]], [['blue', 25], ['green', 15], ['red', 4]], [['green', 25], ['red', 35], ['gold', 18]], [['red', 35], ['gold', 40], ['rainbow', 4]], [['red', 15], ['gold', 30], ['rainbow', 45]]][rk];
+      let r = Math.random() * 100; for (const [c, w] of tbl) { if (r < w) return c; r -= w; } return null;
+    }
+    const CUT = { blue: ['チャンス？', 'cutin1'], green: ['チャンス！', 'cutin1'], red: ['げきアツ！！', 'cutin2'], gold: ['かくてい！！', 'cutin3'], rainbow: ['ちょう げきアツ', 'cutin3'] };
+    function cutin(color) {
+      const [txt, se] = CUT[color];
+      const b = h('div', { class: 'gc-cutin c-' + color }, h('div', { class: 'gc-cutin-in' }, h('span', { class: 'gc-cutin-dice' }, '🎲'), txt));
+      el.appendChild(b); Sound.se(se); setTimeout(() => b.remove(), skip ? 100 : 1400);
+    }
+    function swarm() {
+      const box = h('div', { class: 'gc-swarm' });
+      for (let i = 0; i < 26; i++) box.appendChild(h('i', { style: { top: (Math.random() * 90) + '%', animationDelay: (Math.random() * .6) + 's', fontSize: (24 + Math.random() * 30) + 'px' } }, U.pick(['🎲', '🎲', '⭐', '7'])));
+      el.appendChild(box); Sound.se('swarm'); setTimeout(() => box.remove(), 1800);
+    }
+    function clearFx() {
+      el.classList.remove('dark', 'kakuhen', 'freeze', 'go', 'urmode');
+      const m = el.querySelector('.gc-machine'); if (m) m.classList.remove('spinning', 'reach', 'spreach', 'kakutei', 'win', 'r2', 'r3', 'r4');
+      el.querySelectorAll('.gc-reel').forEach(r => r.classList.remove('lit', 'focus'));
+      if (bgmChanged) { Sound.playBgm('shop'); bgmChanged = false; }
+    }
     async function spin(best) {
       const m = el.querySelector('.gc-machine'), msg = el.querySelector('.gc-msg');
-      const rk = RANK[best];
+      const rk = RANK[best]; cur = rk;
       const f = faces(best);
-      const strips = [...el.querySelectorAll('.gc-strip')];
+      const strips = [...el.querySelectorAll('.gc-strip')], reels = [...el.querySelectorAll('.gc-reel')];
+      const freeze = rk === 4 && Math.random() < .3;
+      const kyuin = !freeze && P([0, 0, .12, .35, .55]);
+      const blackout = !freeze && P([.02, .03, .1, .45, .6]);
+      const doSwarm = P([.05, .12, .3, .5, .65]);
+      const cut = pickCut(rk);
+      const reach = f[0] === f[1];
+      const sp = reach && (rk >= 3 ? true : rk === 2 ? Math.random() < .6 : Math.random() < .2);
+      const startSpin = () => { strips.forEach(s => { s.style.transition = 'none'; s.style.transform = 'translateY(0)'; s.classList.add('spin'); }); };
+
+      // ---- フリーズ（UR確定のプレミア演出）----
+      if (freeze) {
+        Sound.stopBgm(.05); bgmChanged = true;
+        el.classList.add('freeze'); Sound.se('freeze'); msg.textContent = '';
+        await W(1800);
+        msg.textContent = '……'; await W(1200);
+        Sound.se('freeze'); el.classList.add('shake'); await W(400); el.classList.remove('shake');
+        el.classList.remove('freeze'); el.classList.add('urmode');
+        flashScreen('rainbow'); banner('PREMIUM', 'ur'); Sound.se('kyuin'); await W(600); Sound.se('kakuhen');
+        Sound.playBgm('kakuhen');
+        await W(1600);
+      }
+      // ---- レバーON ----
       Sound.se('lever');
       m.classList.add('spinning'); el.classList.add('go');
-      strips.forEach(s => { s.style.transition = 'none'; s.style.transform = 'translateY(0)'; s.classList.add('spin'); });
+      startSpin();
       msg.textContent = 'ぐるぐる…';
-      // 予告（レア度が高いほど出やすい）
-      await wait(700);
-      if (rk >= 2 && Math.random() < .5 + rk * .12) { chance(rk >= 3 ? 'げきアツ！' : 'チャンス！'); await wait(700); }
-      if (rk >= 3) { flashScreen(rk >= 4 ? 'rainbow' : '#ffd23f'); Sound.se('chance'); await wait(500); }
-      // 1・2本目を止める
-      for (let i = 0; i < 3; i++) {
-        if (i === 2 && f[0] === f[1]) {
-          // リーチ！
-          m.classList.add('reach'); msg.textContent = 'リーチ！'; banner('リーチ！', rk >= 3 ? 'hot' : '');
-          Sound.se('reach');
-          await wait(rk >= 3 ? 2200 : 1300);
-          if (rk >= 4) { msg.textContent = '！？'; flashScreen('rainbow'); el.classList.add('shake'); Sound.se('chance'); await wait(900); el.classList.remove('shake'); }
-        } else await wait(450 + i * 120);
-        stopReel(strips[i], f[i]); Sound.se('reelstop');
-        if (rk >= 3 && i < 2) el.querySelectorAll('.gc-reel')[i].classList.add('lit');
+      if (kyuin) { await W(180); Sound.se('kyuin'); m.classList.add('kakutei'); msg.textContent = '！'; }
+      await W(700);
+      // ---- 予告 ----
+      if (doSwarm) { swarm(); msg.textContent = 'ダイスが あつまってきた…！'; await W(1500); }
+      if (cut) { cutin(cut); msg.textContent = CUT[cut][0]; await W(1500); }
+      if (blackout) {
+        el.classList.add('dark'); Sound.se('blackout'); msg.textContent = '！？';
+        await W(1500);
+        if (rk >= 3) {
+          el.classList.remove('dark'); el.classList.add('kakuhen'); flashScreen(rk >= 4 ? 'rainbow' : '#ff3a3a');
+          banner('かくへん とつにゅう！！', 'kh'); Sound.se('kakuhen'); el.classList.add('shake'); await W(400); el.classList.remove('shake');
+          if (!bgmChanged) { Sound.playBgm('kakuhen'); bgmChanged = true; }
+          await W(1500);
+        } else { el.classList.remove('dark'); msg.textContent = '…ざんねん？'; await W(500); }
       }
-      await wait(500);
-      m.classList.remove('spinning', 'reach'); el.classList.remove('go');
-      // 当たり演出
-      if (rk >= 1) Sound.se(rk >= 3 ? 'bigwin' : 'coin');
+      // ---- リールを とめる ----
+      for (let i = 0; i < 3; i++) {
+        if (i === 2 && reach) {
+          m.classList.add('reach'); msg.textContent = 'リーチ！'; banner('リーチ！', rk >= 3 ? 'hot' : ''); Sound.se('tenpai');
+          await W(900);
+          if (sp) {
+            // SPリーチ：3本目に ズーム、こどう音
+            m.classList.add('spreach'); reels[2].classList.add('focus'); msg.textContent = rk >= 3 ? 'くる…！ くる…！！' : 'くるか…！？';
+            Sound.se('reach');
+            const beats = rk >= 3 ? 6 : 4;
+            for (let k = 0; k < beats; k++) { Sound.se('heartbeat'); await W(Math.max(260, 620 - k * 70)); }
+            if (rk >= 4 && !freeze) { msg.textContent = '！？'; flashScreen('rainbow'); el.classList.add('shake', 'urmode'); Sound.se('kyuin'); await W(900); el.classList.remove('shake'); }
+            else if (rk >= 3) { Sound.se('roll'); await W(1300); }
+          } else { Sound.se('reach'); await W(rk >= 2 ? 1300 : 900); }
+        } else await W(450 + i * 120);
+        stopReel(strips[i], f[i]); Sound.se('reelstop');
+        if (rk >= 3 && i < 2) reels[i].classList.add('lit');
+      }
+      await W(450);
+      m.classList.remove('spinning', 'reach', 'spreach'); el.classList.remove('go'); reels[2].classList.remove('focus');
+      // ---- あたり ----
+      if (rk >= 4) Sound.se('jackpot'); else if (rk >= 3) Sound.se('bigwin'); else if (rk >= 1) Sound.se('coin');
       if (rk >= 2) { m.classList.add('win', 'r' + rk); confetti(rk); }
-      if (rk >= 3) { banner(rk >= 4 ? 'ULTRA BONUS!!' : 'BIG BONUS!!', rk >= 4 ? 'ur' : 'big'); flashScreen(rk >= 4 ? 'rainbow' : '#ffd23f'); el.classList.add('shake'); await wait(400); el.classList.remove('shake'); }
+      if (rk >= 3) {
+        banner(rk >= 4 ? 'ULTRA BONUS!!' : 'BIG BONUS!!', rk >= 4 ? 'ur' : 'big'); flashScreen(rk >= 4 ? 'rainbow' : '#ffd23f');
+        el.classList.add('shake'); await W(400); el.classList.remove('shake');
+        if (rk >= 4) { await W(500); confetti(4); flashScreen('rainbow'); }
+      }
       msg.textContent = { 0: 'ざんねん… でも なにか でた！', 1: 'そろった！', 2: 'スーパー そろい！', 3: '７７７！ だいあたり！', 4: 'にじいろ ７７７！！！' }[rk];
-      await wait(rk >= 3 ? 1800 : rk >= 2 ? 1100 : 700);
-      m.classList.remove('win', 'r2', 'r3', 'r4');
-      el.querySelectorAll('.gc-reel').forEach(r => r.classList.remove('lit'));
+      await W(rk >= 3 ? 2000 : rk >= 2 ? 1100 : 700);
     }
     function stopReel(strip, sym) {
       const k = SYMS.indexOf(sym) + SYMS.length * 3; // 3周目のその記号で止める
@@ -210,32 +288,44 @@ const Gacha = (() => {
       strip.style.transition = 'transform .45s cubic-bezier(.2,1.4,.4,1)';
       strip.style.transform = `translateY(${-(k - 1) * 64}px)`;
     }
-    function banner(text, cls) { const b = h('div', { class: 'gc-banner ' + (cls || '') }, text); el.appendChild(b); setTimeout(() => b.remove(), 1800); }
-    function chance(text) { const b = h('div', { class: 'gc-chance' }, text); el.appendChild(b); Sound.se('chance'); setTimeout(() => b.remove(), 1200); }
-    function flashScreen(c) { const f = h('div', { class: 'gc-flash' + (c === 'rainbow' ? ' rb' : '') , style: c === 'rainbow' ? {} : { background: c } }); el.appendChild(f); setTimeout(() => f.remove(), 700); }
+    function banner(text, cls) { const b = h('div', { class: 'gc-banner ' + (cls || '') }, text); el.appendChild(b); setTimeout(() => b.remove(), skip ? 100 : 1800); }
+    function flashScreen(c) { const f = h('div', { class: 'gc-flash' + (c === 'rainbow' ? ' rb' : ''), style: c === 'rainbow' ? {} : { background: c } }); el.appendChild(f); setTimeout(() => f.remove(), 700); }
     function confetti(rk) {
       const box = h('div', { class: 'gc-conf' });
       for (let i = 0; i < (rk >= 3 ? 90 : 40); i++) box.appendChild(h('i', { style: { left: Math.random() * 100 + '%', animationDelay: Math.random() * .8 + 's', animationDuration: (1.2 + Math.random() * 1.4) + 's', background: rk >= 4 ? `hsl(${Math.random() * 360},90%,60%)` : U.pick(['#ffd23f', '#fff', '#ff6a8a', '#6fd6ff']) } }));
       el.appendChild(box); setTimeout(() => box.remove(), 3200);
     }
-    // ---- 結果 ----
-    function showResult(got, best) {
+    // ---------- 結果（めくり演出・昇格演出） ----------
+    function showResult(got) {
       const res = got.map(g => g.r);
       return new Promise(resolve => {
-        const grid = h('div', { class: 'gc-results' });
-        const body = h('div', { class: 'gc-resbody' }, grid, h('p', { class: 'gc-note' }, 'キャラは タイトルの「キャラせってい」で しゅじんこうの みためにできる　ファイモンは つぎの ぼうけんから のらで あらわれる（かぶりは コインに かわる）'));
+        const grid = h('div', { class: 'gc-results' + (res.length === 1 ? ' one' : '') });
+        const body = h('div', { class: 'gc-resbody' }, grid, h('p', { class: 'gc-note' }, 'キャラは「キャラせってい」で しゅじんこうの みためにできる　ファイモンは つぎの ぼうけんから のらで あらわれる（かぶりは チケットのかけらに なり、10こで ガチャチケット1まい）'));
         const m = UI.modal(body, { title: res.length === 10 ? '10れん けっか' : 'けっか', cls: 'wide' });
+        const lower = { SR: 'R', SSR: 'SR', UR: 'SSR' };
+        let t = 250;
         res.forEach((r, i) => {
           const g = got[i], c = g.c, mm = g.m;
-          const card = mm ? h('div', { class: 'gc-card gc-mon r-' + r },
+          // SR以上は たまに ひとつ下の色で 出てから 昇格する
+          const promo = !skip && RANK[r] >= 2 && Math.random() < (r === 'UR' ? .6 : .35);
+          const shown = promo ? lower[r] : r;
+          const tag = h('b', null, shown);
+          const dupEl = () => g.dup ? h('span', { class: 'gc-dup' }, 'かぶり → かけら+1') : h('span', { class: 'gc-new' }, 'NEW');
+          const card = mm ? h('div', { class: 'gc-card gc-mon r-' + shown },
             UI.monImg(mm.id, 72, 'gc-face'),
-            h('b', null, r), h('small', null, mm.name), h('span', { class: 'gc-type' }, mm.types.map(t => UI.typeBadge(t, true))),
-            g.refund ? h('span', { class: 'gc-dup' }, `かぶり +${g.refund}🪙`) : h('span', { class: 'gc-new' }, 'NEW')) : h('div', { class: 'gc-card r-' + r, onclick: () => c && Screens.personInfo(Object.assign({ title: c.title, ability: (DB.data.heroes.find(x => x.type === c.type) || {}).ability }, c), {}) },
-            c ? h('img', { class: 'gc-face', src: Sprites.portraitURL(c) }) : h('div', { class: 'gc-cap' }),
-            h('b', null, r), h('small', null, c ? c.name : '？？？'), c ? h('span', { class: 'gc-type' }, UI.typeBadge(c.type, true)) : null,
-            g.refund ? h('span', { class: 'gc-dup' }, `かぶり +${g.refund}🪙`) : h('span', { class: 'gc-new' }, 'NEW'));
+            tag, h('small', null, mm.name), h('span', { class: 'gc-type' }, mm.types.map(t => UI.typeBadge(t, true))), dupEl())
+            : h('div', { class: 'gc-card r-' + shown, onclick: () => c && Screens.personInfo(Object.assign({ title: c.title, ability: (DB.data.heroes.find(x => x.type === c.type) || {}).ability }, c), {}) },
+              c ? h('img', { class: 'gc-face', src: Sprites.portraitURL(c) }) : h('div', { class: 'gc-cap' }),
+              tag, h('small', null, c ? c.name : '？？？'), c ? h('span', { class: 'gc-type' }, UI.typeBadge(c.type, true)) : null, dupEl());
+          // めくる前の オーラ（SSR以上は 金・虹で もえる）
+          if (RANK[r] >= 3 && !promo) card.classList.add('aura-' + r);
           grid.appendChild(card);
-          setTimeout(() => { card.classList.add('open'); Sound.se(RANK[r] >= 3 ? 'fanfare' : RANK[r] >= 2 ? 'itemget' : 'pop'); }, 250 + i * (res.length === 10 ? 220 : 0));
+          const at = skip ? 30 + i * 30 : t;
+          setTimeout(() => {
+            card.classList.add('open'); Sound.se(RANK[shown] >= 3 ? 'fanfare' : RANK[shown] >= 2 ? 'itemget' : 'pop');
+            if (promo) setTimeout(() => { card.classList.remove('r-' + shown); card.classList.add('r-' + r, 'promo'); tag.textContent = r; Sound.se('upgrade'); if (r === 'UR') Sound.se('kyuin'); }, 650);
+          }, at);
+          t += (res.length === 10 ? 230 : 0) + (RANK[r] >= 3 ? 500 : 0) + (promo ? 750 : 0);
         });
         body.appendChild(h('button', { class: 'btn primary', onclick: () => m.close() }, 'OK'));
         m.onclose = resolve;

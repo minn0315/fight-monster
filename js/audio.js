@@ -11,7 +11,8 @@ const Sound = (() => {
   function init() {
     if (ctx) { if (ctx.state !== 'running' && !document.hidden) ctx.resume().catch(() => { }); return; }
     const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
-    ctx = new AC();
+    // latencyHint 'playback'：バッファを大きくして 処理落ちによる プツプツ音（バッファ不足）を ふせぐ
+    try { ctx = new AC({ latencyHint: 'playback' }); } catch (e) { ctx = new AC(); }
     if (ctx.state !== 'running') ctx.resume().catch(() => { });
     comp = ctx.createDynamicsCompressor(); comp.threshold.value = -12; comp.ratio.value = 3.5; comp.attack.value = .004; comp.release.value = .2;
     master = ctx.createGain(); bgmBus = ctx.createGain(); seBus = ctx.createGain();
@@ -19,7 +20,10 @@ const Sound = (() => {
     const conv = ctx.createConvolver(); conv.buffer = impulse(1.9, 2.6);
     revIn = ctx.createGain(); revOut = ctx.createGain(); revOut.gain.value = .5;
     revIn.connect(conv); conv.connect(revOut); revOut.connect(master);
-    bgmBus.connect(master); seBus.connect(master); master.connect(comp); comp.connect(ctx.destination);
+    bgmBus.connect(master); seBus.connect(master); master.connect(comp);
+    // 音が重なって 1 を こえたときの 音割れ（バリバリ）を やわらかく おさえる
+    const clip = ctx.createWaveShaper(); const cv = new Float32Array(2048); for (let i = 0; i < 2048; i++) { const x = i / 1023.5 - 1; cv[i] = Math.tanh(x * 1.2) / Math.tanh(1.2); } clip.curve = cv; clip.oversample = 'none';
+    const outG = ctx.createGain(); outG.gain.value = .92; comp.connect(outG); outG.connect(clip); clip.connect(ctx.destination);
     noiseBuf = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);
     const d = noiseBuf.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
     applyVolume();
@@ -134,6 +138,7 @@ const Sound = (() => {
     shop: { bpm: 118, root: 70, sc: MAJ, prog: [1, 4, 2, 5, 1, 4, 5, 1], b: [6, 2, 4, 5, 3, 6, 2, 5], style: 'town', lead: 'pluck', seed: 115 },
     victory: { bpm: 138, root: 67, sc: MAJ, prog: [1, 4, 5, 1, 1, 4, 5, 1], b: [6, 4, 5, 1, 2, 5, 4, 1], style: 'fanfare', lead: 'brass', seed: 126 },
     ending: { bpm: 104, root: 60, sc: MAJ, prog: [1, 5, 6, 3, 4, 1, 4, 5], b: [4, 5, 3, 6, 2, 5, 1, 1], style: 'anthem', lead: 'strings', seed: 137 },
+    kakuhen: { bpm: 186, root: 65, sc: MIX, prog: [1, 4, 5, 1, 6, 4, 5, 5], b: [4, 5, 6, 5, 4, 5, 1, 5], style: 'battle', lead: 'lead', seed: 161 },
     gameover: { bpm: 70, root: 57, sc: MIN, prog: [1, 6, 4, 5], b: [1, 6, 4, 5], style: 'gentle', lead: 'bell', seed: 148, once: true },
   };
   const RHY = {
@@ -210,8 +215,9 @@ const Sound = (() => {
     const leadVol = { brass: .11, lead: .07, strings: .08, bell: .12, epiano: .13, pluck: .1 }[song.lead] || .1;
     const sched = () => {
       // 裏に回っていた等で予定より大きく遅れたら、たまった音を一気に鳴らさず いまの位置まで飛ばす
-      if (t < ctx.currentTime - .05) { const miss = Math.ceil((ctx.currentTime - t) / sd); step += miss; t += miss * sd; }
-      while (t < ctx.currentTime + .2) {
+      // （先読み 0.5秒。画面の処理が 重くても 音が 間に合うように）
+      if (t < ctx.currentTime + .02) { const miss = Math.ceil((ctx.currentTime + .02 - t) / sd); step += miss; t += miss * sd; }
+      while (t < ctx.currentTime + .5) {
         if (song.once && step >= loopSteps / 2) { clearInterval(c.timer); return; }
         if (step < introSteps) { intro(song, bus, t, step, sd); step++; t += sd; continue; }
         const s = (step - introSteps) % loopSteps;
@@ -253,7 +259,7 @@ const Sound = (() => {
       }
     };
     const c = { key, bus };
-    c.timer = setInterval(sched, 25); sched();
+    c.timer = setInterval(sched, 60); sched();
     cur = c;
   }
   function intro(song, bus, t, step, sd) {
@@ -314,6 +320,21 @@ const Sound = (() => {
       for (let i = 0; i < 10; i++) INST.bell(seBus, t + .3 + i * .042, mtof(100 + [0, 4, 7, 12, 7][i % 5]), .3, .05 * (1 - i / 12));
       noiseHit(seBus, t + .28, .5, .05, 6000, 12000, .3);
     },
+    // ---- ガチャ（パチスロ風）演出 ----
+    kyuin: () => { const t = now(); const g = out(seBus, .12, t, .01, .75, .25, .35); const o1 = osc('sawtooth', 500, t, t + 1.1, g), o2 = osc('square', 1000, t, t + 1.1, g, 8); [o1, o2].forEach((o, i) => { o.frequency.setValueAtTime(500 * (i + 1), t); o.frequency.exponentialRampToValueAtTime(2600 * (i + 1), t + .55); o.frequency.setValueAtTime(2600 * (i + 1), t + .9); }); for (let i = 0; i < 8; i++) INST.bell(seBus, t + .5 + i * .05, mtof(96 + (i % 3) * 5), .3, .05); },
+    blackout: () => { const t = now(); const g = out(seBus, .55, t, .005, .9, .6, .5); const o = osc('sine', 90, t, t + 1.6, g); o.frequency.exponentialRampToValueAtTime(28, t + 1.2); noiseHit(seBus, t, 1.2, .35, 40, 900, .6); DRUM.tom(seBus, t, .7, 50); },
+    freeze: () => { const t = now(); noiseHit(seBus, t, .25, .7, 60, 3000, .4); const g = out(seBus, .6, t, .002, .25, .2, .3); const o = osc('square', 70, t, t + .5, g); o.frequency.exponentialRampToValueAtTime(30, t + .4); DRUM.kick(seBus, t, 1); },
+    heartbeat: () => { const t = now(); DRUM.kick(seBus, t, .55); DRUM.kick(seBus, t + .2, .4); },
+    swarm: () => { const t = now(); for (let i = 0; i < 22; i++) { const tt = t + i * .035; noiseHit(seBus, tt, .03, .22, 2000, 9000, 0); blip(700 + i * 45, .03, 'square', .025); } },
+    cutin1: () => { const t = now(); noiseHit(seBus, t, .3, .3, 1500, 9000, .2); INST.lead(seBus, t + .12, mtof(76), .2, .07); INST.lead(seBus, t + .3, mtof(79), .3, .07); },
+    cutin2: () => { const t = now(); noiseHit(seBus, t, .45, .45, 800, 9000, .3); [62, 69, 74].forEach(n => INST.brass(seBus, t + .15, mtof(n), .45, .09)); DRUM.crash(seBus, t + .15, .25); },
+    cutin3: () => { const t = now(); noiseHit(seBus, t, .5, .5, 500, 12000, .3); DRUM.kick(seBus, t + .12, .9); DRUM.crash(seBus, t + .12, .35); [[67, 0], [72, .1], [76, .2], [79, .3], [84, .4]].forEach(([n, d]) => INST.brass(seBus, t + .12 + d, mtof(n), .35, .1)); SE.kyuin(); },
+    roll: () => { const t = now(); for (let i = 0; i < 24; i++) DRUM.snare(seBus, t + i * .055, .08 + i * .012); DRUM.crash(seBus, t + 24 * .055, .3); },
+    tenpai: () => { const t = now(); const g = out(seBus, .07, t, .02, .5, .2, .3); const o = osc('square', 880, t, t + .8, g); o.frequency.setValueAtTime(880, t); o.frequency.setValueAtTime(1175, t + .12); o.frequency.setValueAtTime(1397, t + .24); o.frequency.setValueAtTime(1760, t + .36); },
+    kakuhen: () => { const t = now(); DRUM.crash(seBus, t, .4); [[72, 0], [79, .1], [84, .2], [88, .3], [91, .45]].forEach(([n, d]) => { INST.brass(seBus, t + d, mtof(n), .5, .1); INST.brass(seBus, t + d, mtof(n - 12), .5, .06); }); for (let i = 0; i < 12; i++) INST.bell(seBus, t + .6 + i * .05, mtof(91 + (i % 4) * 3), .2, .05); },
+    jackpot: () => { const t = now(); SE.bigwin(); for (let i = 0; i < 40; i++) INST.bell(seBus, t + .4 + i * .045, mtof(84 + ((i * 5) % 12)), .12, .045); DRUM.crash(seBus, t, .4); DRUM.crash(seBus, t + 1.2, .35); },
+    upgrade: () => { const t = now(); const g = out(seBus, .08, t, .01, .45, .2, .3); const o = osc('square', 400, t, t + .6, g); o.frequency.exponentialRampToValueAtTime(2400, t + .45); noiseHit(seBus, t + .4, .3, .3, 2000, 12000, .3); INST.bell(seBus, t + .45, mtof(96), .5, .1); },
+    frag: () => { const t = now(); INST.bell(seBus, t, mtof(91), .25, .07); INST.bell(seBus, t + .07, mtof(98), .3, .06); },
     itemget: () => jingle([[79, 1], [84, 1], [88, 1], [91, 3, 4]], 'brass', 320, .09),
   };
   function se(key) {

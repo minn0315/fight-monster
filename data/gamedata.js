@@ -20426,10 +20426,10 @@ window.FM_DATA = {
     "seed": 1938672330,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/001.webp?v=4",
-    "back": "img/mon/001_b.webp?v=4",
-    "shiny": "img/mon/001_s.webp?v=4",
-    "shinyBack": "img/mon/001_sb.webp?v=4"
+    "image": "img/mon/001.webp?v=5",
+    "back": "img/mon/001_b.webp?v=5",
+    "shiny": "img/mon/001_s.webp?v=5",
+    "shinyBack": "img/mon/001_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -20484,10 +20484,10 @@ window.FM_DATA = {
     "seed": 2056785069,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/002.webp?v=4",
-    "back": "img/mon/002_b.webp?v=4",
-    "shiny": "img/mon/002_s.webp?v=4",
-    "shinyBack": "img/mon/002_sb.webp?v=4"
+    "image": "img/mon/002.webp?v=5",
+    "back": "img/mon/002_b.webp?v=5",
+    "shiny": "img/mon/002_s.webp?v=5",
+    "shinyBack": "img/mon/002_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -20541,10 +20541,10 @@ window.FM_DATA = {
     "seed": 1335504871,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/003.webp?v=4",
-    "back": "img/mon/003_b.webp?v=4",
-    "shiny": "img/mon/003_s.webp?v=4",
-    "shinyBack": "img/mon/003_sb.webp?v=4"
+    "image": "img/mon/003.webp?v=5",
+    "back": "img/mon/003_b.webp?v=5",
+    "shiny": "img/mon/003_s.webp?v=5",
+    "shinyBack": "img/mon/003_sb.webp?v=5"
    },
    "expYield": 29
   },
@@ -20596,10 +20596,10 @@ window.FM_DATA = {
     "seed": 274170869,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/004.webp?v=4",
-    "back": "img/mon/004_b.webp?v=4",
-    "shiny": "img/mon/004_s.webp?v=4",
-    "shinyBack": "img/mon/004_sb.webp?v=4"
+    "image": "img/mon/004.webp?v=5",
+    "back": "img/mon/004_b.webp?v=5",
+    "shiny": "img/mon/004_s.webp?v=5",
+    "shinyBack": "img/mon/004_sb.webp?v=5"
    },
    "expYield": 31
   },
@@ -20652,10 +20652,10 @@ window.FM_DATA = {
     "seed": 525436909,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/005.webp?v=4",
-    "back": "img/mon/005_b.webp?v=4",
-    "shiny": "img/mon/005_s.webp?v=4",
-    "shinyBack": "img/mon/005_sb.webp?v=4"
+    "image": "img/mon/005.webp?v=5",
+    "back": "img/mon/005_b.webp?v=5",
+    "shiny": "img/mon/005_s.webp?v=5",
+    "shinyBack": "img/mon/005_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -20705,10 +20705,10 @@ window.FM_DATA = {
     "seed": 161222578,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/006.webp?v=4",
-    "back": "img/mon/006_b.webp?v=4",
-    "shiny": "img/mon/006_s.webp?v=4",
-    "shinyBack": "img/mon/006_sb.webp?v=4"
+    "image": "img/mon/006.webp?v=5",
+    "back": "img/mon/006_b.webp?v=5",
+    "shiny": "img/mon/006_s.webp?v=5",
+    "shinyBack": "img/mon/006_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -20759,10 +20759,10 @@ window.FM_DATA = {
     "seed": 1052779276,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/007.webp?v=4",
-    "back": "img/mon/007_b.webp?v=4",
-    "shiny": "img/mon/007_s.webp?v=4",
-    "shinyBack": "img/mon/007_sb.webp?v=4"
+    "image": "img/mon/007.webp?v=5",
+    "back": "img/mon/007_b.webp?v=5",
+    "shiny": "img/mon/007_s.webp?v=5",
+    "shinyBack": "img/mon/007_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -20811,10 +20811,10 @@ window.FM_DATA = {
     "seed": 759766571,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/008.webp?v=4",
-    "back": "img/mon/008_b.webp?v=4",
-    "shiny": "img/mon/008_s.webp?v=4",
-    "shinyBack": "img/mon/008_sb.webp?v=4"
+    "image": "img/mon/008.webp?v=5",
+    "back": "img/mon/008_b.webp?v=5",
+    "shiny": "img/mon/008_s.webp?v=5",
+    "shinyBack": "img/mon/008_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -20867,10 +20867,10 @@ window.FM_DATA = {
     "seed": 131965870,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/009.webp?v=4",
-    "back": "img/mon/009_b.webp?v=4",
-    "shiny": "img/mon/009_s.webp?v=4",
-    "shinyBack": "img/mon/009_sb.webp?v=4"
+    "image": "img/mon/009.webp?v=5",
+    "back": "img/mon/009_b.webp?v=5",
+    "shiny": "img/mon/009_s.webp?v=5",
+    "shinyBack": "img/mon/009_sb.webp?v=5"
    },
    "expYield": 26
   },
@@ -20922,10 +20922,10 @@ window.FM_DATA = {
     "seed": 1516939488,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/010.webp?v=4",
-    "back": "img/mon/010_b.webp?v=4",
-    "shiny": "img/mon/010_s.webp?v=4",
-    "shinyBack": "img/mon/010_sb.webp?v=4"
+    "image": "img/mon/010.webp?v=5",
+    "back": "img/mon/010_b.webp?v=5",
+    "shiny": "img/mon/010_s.webp?v=5",
+    "shinyBack": "img/mon/010_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -20978,10 +20978,10 @@ window.FM_DATA = {
     "seed": 2142707719,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/011.webp?v=4",
-    "back": "img/mon/011_b.webp?v=4",
-    "shiny": "img/mon/011_s.webp?v=4",
-    "shinyBack": "img/mon/011_sb.webp?v=4"
+    "image": "img/mon/011.webp?v=5",
+    "back": "img/mon/011_b.webp?v=5",
+    "shiny": "img/mon/011_s.webp?v=5",
+    "shinyBack": "img/mon/011_sb.webp?v=5"
    },
    "expYield": 29
   },
@@ -21033,10 +21033,10 @@ window.FM_DATA = {
     "seed": 764296002,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/012.webp?v=4",
-    "back": "img/mon/012_b.webp?v=4",
-    "shiny": "img/mon/012_s.webp?v=4",
-    "shinyBack": "img/mon/012_sb.webp?v=4"
+    "image": "img/mon/012.webp?v=5",
+    "back": "img/mon/012_b.webp?v=5",
+    "shiny": "img/mon/012_s.webp?v=5",
+    "shinyBack": "img/mon/012_sb.webp?v=5"
    },
    "expYield": 25
   },
@@ -21087,10 +21087,10 @@ window.FM_DATA = {
     "seed": 1294380988,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/013.webp?v=4",
-    "back": "img/mon/013_b.webp?v=4",
-    "shiny": "img/mon/013_s.webp?v=4",
-    "shinyBack": "img/mon/013_sb.webp?v=4"
+    "image": "img/mon/013.webp?v=5",
+    "back": "img/mon/013_b.webp?v=5",
+    "shiny": "img/mon/013_s.webp?v=5",
+    "shinyBack": "img/mon/013_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -21141,10 +21141,10 @@ window.FM_DATA = {
     "seed": 290460627,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/014.webp?v=4",
-    "back": "img/mon/014_b.webp?v=4",
-    "shiny": "img/mon/014_s.webp?v=4",
-    "shinyBack": "img/mon/014_sb.webp?v=4"
+    "image": "img/mon/014.webp?v=5",
+    "back": "img/mon/014_b.webp?v=5",
+    "shiny": "img/mon/014_s.webp?v=5",
+    "shinyBack": "img/mon/014_sb.webp?v=5"
    },
    "expYield": 29
   },
@@ -21196,10 +21196,10 @@ window.FM_DATA = {
     "seed": 573736973,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/015.webp?v=4",
-    "back": "img/mon/015_b.webp?v=4",
-    "shiny": "img/mon/015_s.webp?v=4",
-    "shinyBack": "img/mon/015_sb.webp?v=4"
+    "image": "img/mon/015.webp?v=5",
+    "back": "img/mon/015_b.webp?v=5",
+    "shiny": "img/mon/015_s.webp?v=5",
+    "shinyBack": "img/mon/015_sb.webp?v=5"
    },
    "expYield": 26
   },
@@ -21250,10 +21250,10 @@ window.FM_DATA = {
     "seed": 1639115842,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/016.webp?v=4",
-    "back": "img/mon/016_b.webp?v=4",
-    "shiny": "img/mon/016_s.webp?v=4",
-    "shinyBack": "img/mon/016_sb.webp?v=4"
+    "image": "img/mon/016.webp?v=5",
+    "back": "img/mon/016_b.webp?v=5",
+    "shiny": "img/mon/016_s.webp?v=5",
+    "shinyBack": "img/mon/016_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -21302,10 +21302,10 @@ window.FM_DATA = {
     "seed": 1077120181,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/017.webp?v=4",
-    "back": "img/mon/017_b.webp?v=4",
-    "shiny": "img/mon/017_s.webp?v=4",
-    "shinyBack": "img/mon/017_sb.webp?v=4"
+    "image": "img/mon/017.webp?v=5",
+    "back": "img/mon/017_b.webp?v=5",
+    "shiny": "img/mon/017_s.webp?v=5",
+    "shinyBack": "img/mon/017_sb.webp?v=5"
    },
    "expYield": 29
   },
@@ -21356,10 +21356,10 @@ window.FM_DATA = {
     "seed": 1081375137,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/018.webp?v=4",
-    "back": "img/mon/018_b.webp?v=4",
-    "shiny": "img/mon/018_s.webp?v=4",
-    "shinyBack": "img/mon/018_sb.webp?v=4"
+    "image": "img/mon/018.webp?v=5",
+    "back": "img/mon/018_b.webp?v=5",
+    "shiny": "img/mon/018_s.webp?v=5",
+    "shinyBack": "img/mon/018_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -21410,10 +21410,10 @@ window.FM_DATA = {
     "seed": 1470235995,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/019.webp?v=4",
-    "back": "img/mon/019_b.webp?v=4",
-    "shiny": "img/mon/019_s.webp?v=4",
-    "shinyBack": "img/mon/019_sb.webp?v=4"
+    "image": "img/mon/019.webp?v=5",
+    "back": "img/mon/019_b.webp?v=5",
+    "shiny": "img/mon/019_s.webp?v=5",
+    "shinyBack": "img/mon/019_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -21465,10 +21465,10 @@ window.FM_DATA = {
     "seed": 1012738068,
     "plan": "fish",
     "size": 2,
-    "image": "img/mon/020.webp?v=4",
-    "back": "img/mon/020_b.webp?v=4",
-    "shiny": "img/mon/020_s.webp?v=4",
-    "shinyBack": "img/mon/020_sb.webp?v=4"
+    "image": "img/mon/020.webp?v=5",
+    "back": "img/mon/020_b.webp?v=5",
+    "shiny": "img/mon/020_s.webp?v=5",
+    "shinyBack": "img/mon/020_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -21522,10 +21522,10 @@ window.FM_DATA = {
     "seed": 1779711998,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/021.webp?v=4",
-    "back": "img/mon/021_b.webp?v=4",
-    "shiny": "img/mon/021_s.webp?v=4",
-    "shinyBack": "img/mon/021_sb.webp?v=4"
+    "image": "img/mon/021.webp?v=5",
+    "back": "img/mon/021_b.webp?v=5",
+    "shiny": "img/mon/021_s.webp?v=5",
+    "shinyBack": "img/mon/021_sb.webp?v=5"
    },
    "expYield": 25
   },
@@ -21577,10 +21577,10 @@ window.FM_DATA = {
     "seed": 1840259319,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/022.webp?v=4",
-    "back": "img/mon/022_b.webp?v=4",
-    "shiny": "img/mon/022_s.webp?v=4",
-    "shinyBack": "img/mon/022_sb.webp?v=4"
+    "image": "img/mon/022.webp?v=5",
+    "back": "img/mon/022_b.webp?v=5",
+    "shiny": "img/mon/022_s.webp?v=5",
+    "shinyBack": "img/mon/022_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -21632,10 +21632,10 @@ window.FM_DATA = {
     "seed": 355238603,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/023.webp?v=4",
-    "back": "img/mon/023_b.webp?v=4",
-    "shiny": "img/mon/023_s.webp?v=4",
-    "shinyBack": "img/mon/023_sb.webp?v=4"
+    "image": "img/mon/023.webp?v=5",
+    "back": "img/mon/023_b.webp?v=5",
+    "shiny": "img/mon/023_s.webp?v=5",
+    "shinyBack": "img/mon/023_sb.webp?v=5"
    },
    "expYield": 25
   },
@@ -21687,10 +21687,10 @@ window.FM_DATA = {
     "seed": 1841640438,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/024.webp?v=4",
-    "back": "img/mon/024_b.webp?v=4",
-    "shiny": "img/mon/024_s.webp?v=4",
-    "shinyBack": "img/mon/024_sb.webp?v=4"
+    "image": "img/mon/024.webp?v=5",
+    "back": "img/mon/024_b.webp?v=5",
+    "shiny": "img/mon/024_s.webp?v=5",
+    "shinyBack": "img/mon/024_sb.webp?v=5"
    },
    "expYield": 31
   },
@@ -21741,10 +21741,10 @@ window.FM_DATA = {
     "seed": 1992028486,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/025.webp?v=4",
-    "back": "img/mon/025_b.webp?v=4",
-    "shiny": "img/mon/025_s.webp?v=4",
-    "shinyBack": "img/mon/025_sb.webp?v=4"
+    "image": "img/mon/025.webp?v=5",
+    "back": "img/mon/025_b.webp?v=5",
+    "shiny": "img/mon/025_s.webp?v=5",
+    "shinyBack": "img/mon/025_sb.webp?v=5"
    },
    "expYield": 26
   },
@@ -21796,10 +21796,10 @@ window.FM_DATA = {
     "seed": 260596013,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/026.webp?v=4",
-    "back": "img/mon/026_b.webp?v=4",
-    "shiny": "img/mon/026_s.webp?v=4",
-    "shinyBack": "img/mon/026_sb.webp?v=4"
+    "image": "img/mon/026.webp?v=5",
+    "back": "img/mon/026_b.webp?v=5",
+    "shiny": "img/mon/026_s.webp?v=5",
+    "shinyBack": "img/mon/026_sb.webp?v=5"
    },
    "expYield": 26
   },
@@ -21851,10 +21851,10 @@ window.FM_DATA = {
     "seed": 952375409,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/027.webp?v=4",
-    "back": "img/mon/027_b.webp?v=4",
-    "shiny": "img/mon/027_s.webp?v=4",
-    "shinyBack": "img/mon/027_sb.webp?v=4"
+    "image": "img/mon/027.webp?v=5",
+    "back": "img/mon/027_b.webp?v=5",
+    "shiny": "img/mon/027_s.webp?v=5",
+    "shinyBack": "img/mon/027_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -21904,10 +21904,10 @@ window.FM_DATA = {
     "seed": 1746460507,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/028.webp?v=4",
-    "back": "img/mon/028_b.webp?v=4",
-    "shiny": "img/mon/028_s.webp?v=4",
-    "shinyBack": "img/mon/028_sb.webp?v=4"
+    "image": "img/mon/028.webp?v=5",
+    "back": "img/mon/028_b.webp?v=5",
+    "shiny": "img/mon/028_s.webp?v=5",
+    "shinyBack": "img/mon/028_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -21961,10 +21961,10 @@ window.FM_DATA = {
     "seed": 167650307,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/029.webp?v=4",
-    "back": "img/mon/029_b.webp?v=4",
-    "shiny": "img/mon/029_s.webp?v=4",
-    "shinyBack": "img/mon/029_sb.webp?v=4"
+    "image": "img/mon/029.webp?v=5",
+    "back": "img/mon/029_b.webp?v=5",
+    "shiny": "img/mon/029_s.webp?v=5",
+    "shinyBack": "img/mon/029_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -22016,10 +22016,10 @@ window.FM_DATA = {
     "seed": 856453127,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/030.webp?v=4",
-    "back": "img/mon/030_b.webp?v=4",
-    "shiny": "img/mon/030_s.webp?v=4",
-    "shinyBack": "img/mon/030_sb.webp?v=4"
+    "image": "img/mon/030.webp?v=5",
+    "back": "img/mon/030_b.webp?v=5",
+    "shiny": "img/mon/030_s.webp?v=5",
+    "shinyBack": "img/mon/030_sb.webp?v=5"
    },
    "expYield": 31
   },
@@ -22068,10 +22068,10 @@ window.FM_DATA = {
     "seed": 1134455525,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/031.webp?v=4",
-    "back": "img/mon/031_b.webp?v=4",
-    "shiny": "img/mon/031_s.webp?v=4",
-    "shinyBack": "img/mon/031_sb.webp?v=4"
+    "image": "img/mon/031.webp?v=5",
+    "back": "img/mon/031_b.webp?v=5",
+    "shiny": "img/mon/031_s.webp?v=5",
+    "shinyBack": "img/mon/031_sb.webp?v=5"
    },
    "expYield": 24
   },
@@ -22120,10 +22120,10 @@ window.FM_DATA = {
     "seed": 2126484601,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/032.webp?v=4",
-    "back": "img/mon/032_b.webp?v=4",
-    "shiny": "img/mon/032_s.webp?v=4",
-    "shinyBack": "img/mon/032_sb.webp?v=4"
+    "image": "img/mon/032.webp?v=5",
+    "back": "img/mon/032_b.webp?v=5",
+    "shiny": "img/mon/032_s.webp?v=5",
+    "shinyBack": "img/mon/032_sb.webp?v=5"
    },
    "expYield": 31
   },
@@ -22175,10 +22175,10 @@ window.FM_DATA = {
     "seed": 658257163,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/033.webp?v=4",
-    "back": "img/mon/033_b.webp?v=4",
-    "shiny": "img/mon/033_s.webp?v=4",
-    "shinyBack": "img/mon/033_sb.webp?v=4"
+    "image": "img/mon/033.webp?v=5",
+    "back": "img/mon/033_b.webp?v=5",
+    "shiny": "img/mon/033_s.webp?v=5",
+    "shinyBack": "img/mon/033_sb.webp?v=5"
    },
    "expYield": 29
   },
@@ -22228,10 +22228,10 @@ window.FM_DATA = {
     "seed": 824443454,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/034.webp?v=4",
-    "back": "img/mon/034_b.webp?v=4",
-    "shiny": "img/mon/034_s.webp?v=4",
-    "shinyBack": "img/mon/034_sb.webp?v=4"
+    "image": "img/mon/034.webp?v=5",
+    "back": "img/mon/034_b.webp?v=5",
+    "shiny": "img/mon/034_s.webp?v=5",
+    "shinyBack": "img/mon/034_sb.webp?v=5"
    },
    "expYield": 29
   },
@@ -22282,10 +22282,10 @@ window.FM_DATA = {
     "seed": 2118826744,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/035.webp?v=4",
-    "back": "img/mon/035_b.webp?v=4",
-    "shiny": "img/mon/035_s.webp?v=4",
-    "shinyBack": "img/mon/035_sb.webp?v=4"
+    "image": "img/mon/035.webp?v=5",
+    "back": "img/mon/035_b.webp?v=5",
+    "shiny": "img/mon/035_s.webp?v=5",
+    "shinyBack": "img/mon/035_sb.webp?v=5"
    },
    "expYield": 25
   },
@@ -22336,10 +22336,10 @@ window.FM_DATA = {
     "seed": 1400473847,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/036.webp?v=4",
-    "back": "img/mon/036_b.webp?v=4",
-    "shiny": "img/mon/036_s.webp?v=4",
-    "shinyBack": "img/mon/036_sb.webp?v=4"
+    "image": "img/mon/036.webp?v=5",
+    "back": "img/mon/036_b.webp?v=5",
+    "shiny": "img/mon/036_s.webp?v=5",
+    "shinyBack": "img/mon/036_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -22391,10 +22391,10 @@ window.FM_DATA = {
     "seed": 748137885,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/037.webp?v=4",
-    "back": "img/mon/037_b.webp?v=4",
-    "shiny": "img/mon/037_s.webp?v=4",
-    "shinyBack": "img/mon/037_sb.webp?v=4"
+    "image": "img/mon/037.webp?v=5",
+    "back": "img/mon/037_b.webp?v=5",
+    "shiny": "img/mon/037_s.webp?v=5",
+    "shinyBack": "img/mon/037_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -22447,10 +22447,10 @@ window.FM_DATA = {
     "seed": 141581325,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/038.webp?v=4",
-    "back": "img/mon/038_b.webp?v=4",
-    "shiny": "img/mon/038_s.webp?v=4",
-    "shinyBack": "img/mon/038_sb.webp?v=4"
+    "image": "img/mon/038.webp?v=5",
+    "back": "img/mon/038_b.webp?v=5",
+    "shiny": "img/mon/038_s.webp?v=5",
+    "shinyBack": "img/mon/038_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -22503,10 +22503,10 @@ window.FM_DATA = {
     "seed": 1918219620,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/039.webp?v=4",
-    "back": "img/mon/039_b.webp?v=4",
-    "shiny": "img/mon/039_s.webp?v=4",
-    "shinyBack": "img/mon/039_sb.webp?v=4"
+    "image": "img/mon/039.webp?v=5",
+    "back": "img/mon/039_b.webp?v=5",
+    "shiny": "img/mon/039_s.webp?v=5",
+    "shinyBack": "img/mon/039_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -22554,10 +22554,10 @@ window.FM_DATA = {
     "seed": 609235149,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/040.webp?v=4",
-    "back": "img/mon/040_b.webp?v=4",
-    "shiny": "img/mon/040_s.webp?v=4",
-    "shinyBack": "img/mon/040_sb.webp?v=4"
+    "image": "img/mon/040.webp?v=5",
+    "back": "img/mon/040_b.webp?v=5",
+    "shiny": "img/mon/040_s.webp?v=5",
+    "shinyBack": "img/mon/040_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -22606,10 +22606,10 @@ window.FM_DATA = {
     "seed": 1289742834,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/041.webp?v=4",
-    "back": "img/mon/041_b.webp?v=4",
-    "shiny": "img/mon/041_s.webp?v=4",
-    "shinyBack": "img/mon/041_sb.webp?v=4"
+    "image": "img/mon/041.webp?v=5",
+    "back": "img/mon/041_b.webp?v=5",
+    "shiny": "img/mon/041_s.webp?v=5",
+    "shinyBack": "img/mon/041_sb.webp?v=5"
    },
    "expYield": 29
   },
@@ -22657,10 +22657,10 @@ window.FM_DATA = {
     "seed": 368012097,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/042.webp?v=4",
-    "back": "img/mon/042_b.webp?v=4",
-    "shiny": "img/mon/042_s.webp?v=4",
-    "shinyBack": "img/mon/042_sb.webp?v=4"
+    "image": "img/mon/042.webp?v=5",
+    "back": "img/mon/042_b.webp?v=5",
+    "shiny": "img/mon/042_s.webp?v=5",
+    "shinyBack": "img/mon/042_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -22712,10 +22712,10 @@ window.FM_DATA = {
     "seed": 223436324,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/043.webp?v=4",
-    "back": "img/mon/043_b.webp?v=4",
-    "shiny": "img/mon/043_s.webp?v=4",
-    "shinyBack": "img/mon/043_sb.webp?v=4"
+    "image": "img/mon/043.webp?v=5",
+    "back": "img/mon/043_b.webp?v=5",
+    "shiny": "img/mon/043_s.webp?v=5",
+    "shinyBack": "img/mon/043_sb.webp?v=5"
    },
    "expYield": 26
   },
@@ -22766,10 +22766,10 @@ window.FM_DATA = {
     "seed": 1361179959,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/044.webp?v=4",
-    "back": "img/mon/044_b.webp?v=4",
-    "shiny": "img/mon/044_s.webp?v=4",
-    "shinyBack": "img/mon/044_sb.webp?v=4"
+    "image": "img/mon/044.webp?v=5",
+    "back": "img/mon/044_b.webp?v=5",
+    "shiny": "img/mon/044_s.webp?v=5",
+    "shinyBack": "img/mon/044_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -22821,10 +22821,10 @@ window.FM_DATA = {
     "seed": 1399526742,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/045.webp?v=4",
-    "back": "img/mon/045_b.webp?v=4",
-    "shiny": "img/mon/045_s.webp?v=4",
-    "shinyBack": "img/mon/045_sb.webp?v=4"
+    "image": "img/mon/045.webp?v=5",
+    "back": "img/mon/045_b.webp?v=5",
+    "shiny": "img/mon/045_s.webp?v=5",
+    "shinyBack": "img/mon/045_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -22876,10 +22876,10 @@ window.FM_DATA = {
     "seed": 1943736192,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/046.webp?v=4",
-    "back": "img/mon/046_b.webp?v=4",
-    "shiny": "img/mon/046_s.webp?v=4",
-    "shinyBack": "img/mon/046_sb.webp?v=4"
+    "image": "img/mon/046.webp?v=5",
+    "back": "img/mon/046_b.webp?v=5",
+    "shiny": "img/mon/046_s.webp?v=5",
+    "shinyBack": "img/mon/046_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -22932,10 +22932,10 @@ window.FM_DATA = {
     "seed": 1731150247,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/047.webp?v=4",
-    "back": "img/mon/047_b.webp?v=4",
-    "shiny": "img/mon/047_s.webp?v=4",
-    "shinyBack": "img/mon/047_sb.webp?v=4"
+    "image": "img/mon/047.webp?v=5",
+    "back": "img/mon/047_b.webp?v=5",
+    "shiny": "img/mon/047_s.webp?v=5",
+    "shinyBack": "img/mon/047_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -22987,10 +22987,10 @@ window.FM_DATA = {
     "seed": 498029756,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/048.webp?v=4",
-    "back": "img/mon/048_b.webp?v=4",
-    "shiny": "img/mon/048_s.webp?v=4",
-    "shinyBack": "img/mon/048_sb.webp?v=4"
+    "image": "img/mon/048.webp?v=5",
+    "back": "img/mon/048_b.webp?v=5",
+    "shiny": "img/mon/048_s.webp?v=5",
+    "shinyBack": "img/mon/048_sb.webp?v=5"
    },
    "expYield": 31
   },
@@ -23043,10 +23043,10 @@ window.FM_DATA = {
     "seed": 930667744,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/049.webp?v=4",
-    "back": "img/mon/049_b.webp?v=4",
-    "shiny": "img/mon/049_s.webp?v=4",
-    "shinyBack": "img/mon/049_sb.webp?v=4"
+    "image": "img/mon/049.webp?v=5",
+    "back": "img/mon/049_b.webp?v=5",
+    "shiny": "img/mon/049_s.webp?v=5",
+    "shinyBack": "img/mon/049_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -23098,10 +23098,10 @@ window.FM_DATA = {
     "seed": 114603402,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/050.webp?v=4",
-    "back": "img/mon/050_b.webp?v=4",
-    "shiny": "img/mon/050_s.webp?v=4",
-    "shinyBack": "img/mon/050_sb.webp?v=4"
+    "image": "img/mon/050.webp?v=5",
+    "back": "img/mon/050_b.webp?v=5",
+    "shiny": "img/mon/050_s.webp?v=5",
+    "shinyBack": "img/mon/050_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -23153,10 +23153,10 @@ window.FM_DATA = {
     "seed": 1448420678,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/051.webp?v=4",
-    "back": "img/mon/051_b.webp?v=4",
-    "shiny": "img/mon/051_s.webp?v=4",
-    "shinyBack": "img/mon/051_sb.webp?v=4"
+    "image": "img/mon/051.webp?v=5",
+    "back": "img/mon/051_b.webp?v=5",
+    "shiny": "img/mon/051_s.webp?v=5",
+    "shinyBack": "img/mon/051_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -23205,10 +23205,10 @@ window.FM_DATA = {
     "seed": 844351981,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/052.webp?v=4",
-    "back": "img/mon/052_b.webp?v=4",
-    "shiny": "img/mon/052_s.webp?v=4",
-    "shinyBack": "img/mon/052_sb.webp?v=4"
+    "image": "img/mon/052.webp?v=5",
+    "back": "img/mon/052_b.webp?v=5",
+    "shiny": "img/mon/052_s.webp?v=5",
+    "shinyBack": "img/mon/052_sb.webp?v=5"
    },
    "expYield": 31
   },
@@ -23259,10 +23259,10 @@ window.FM_DATA = {
     "seed": 928042184,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/053.webp?v=4",
-    "back": "img/mon/053_b.webp?v=4",
-    "shiny": "img/mon/053_s.webp?v=4",
-    "shinyBack": "img/mon/053_sb.webp?v=4"
+    "image": "img/mon/053.webp?v=5",
+    "back": "img/mon/053_b.webp?v=5",
+    "shiny": "img/mon/053_s.webp?v=5",
+    "shinyBack": "img/mon/053_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -23313,10 +23313,10 @@ window.FM_DATA = {
     "seed": 696454969,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/054.webp?v=4",
-    "back": "img/mon/054_b.webp?v=4",
-    "shiny": "img/mon/054_s.webp?v=4",
-    "shinyBack": "img/mon/054_sb.webp?v=4"
+    "image": "img/mon/054.webp?v=5",
+    "back": "img/mon/054_b.webp?v=5",
+    "shiny": "img/mon/054_s.webp?v=5",
+    "shinyBack": "img/mon/054_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -23372,10 +23372,10 @@ window.FM_DATA = {
     "seed": 1319242755,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/055.webp?v=4",
-    "back": "img/mon/055_b.webp?v=4",
-    "shiny": "img/mon/055_s.webp?v=4",
-    "shinyBack": "img/mon/055_sb.webp?v=4"
+    "image": "img/mon/055.webp?v=5",
+    "back": "img/mon/055_b.webp?v=5",
+    "shiny": "img/mon/055_s.webp?v=5",
+    "shinyBack": "img/mon/055_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -23427,10 +23427,10 @@ window.FM_DATA = {
     "seed": 841882050,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/056.webp?v=4",
-    "back": "img/mon/056_b.webp?v=4",
-    "shiny": "img/mon/056_s.webp?v=4",
-    "shinyBack": "img/mon/056_sb.webp?v=4"
+    "image": "img/mon/056.webp?v=5",
+    "back": "img/mon/056_b.webp?v=5",
+    "shiny": "img/mon/056_s.webp?v=5",
+    "shinyBack": "img/mon/056_sb.webp?v=5"
    },
    "expYield": 26
   },
@@ -23482,10 +23482,10 @@ window.FM_DATA = {
     "seed": 910201224,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/057.webp?v=4",
-    "back": "img/mon/057_b.webp?v=4",
-    "shiny": "img/mon/057_s.webp?v=4",
-    "shinyBack": "img/mon/057_sb.webp?v=4"
+    "image": "img/mon/057.webp?v=5",
+    "back": "img/mon/057_b.webp?v=5",
+    "shiny": "img/mon/057_s.webp?v=5",
+    "shinyBack": "img/mon/057_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -23537,10 +23537,10 @@ window.FM_DATA = {
     "seed": 1891033476,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/058.webp?v=4",
-    "back": "img/mon/058_b.webp?v=4",
-    "shiny": "img/mon/058_s.webp?v=4",
-    "shinyBack": "img/mon/058_sb.webp?v=4"
+    "image": "img/mon/058.webp?v=5",
+    "back": "img/mon/058_b.webp?v=5",
+    "shiny": "img/mon/058_s.webp?v=5",
+    "shinyBack": "img/mon/058_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -23593,10 +23593,10 @@ window.FM_DATA = {
     "seed": 1543024160,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/059.webp?v=4",
-    "back": "img/mon/059_b.webp?v=4",
-    "shiny": "img/mon/059_s.webp?v=4",
-    "shinyBack": "img/mon/059_sb.webp?v=4"
+    "image": "img/mon/059.webp?v=5",
+    "back": "img/mon/059_b.webp?v=5",
+    "shiny": "img/mon/059_s.webp?v=5",
+    "shinyBack": "img/mon/059_sb.webp?v=5"
    },
    "expYield": 29
   },
@@ -23649,10 +23649,10 @@ window.FM_DATA = {
     "seed": 744429251,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/060.webp?v=4",
-    "back": "img/mon/060_b.webp?v=4",
-    "shiny": "img/mon/060_s.webp?v=4",
-    "shinyBack": "img/mon/060_sb.webp?v=4"
+    "image": "img/mon/060.webp?v=5",
+    "back": "img/mon/060_b.webp?v=5",
+    "shiny": "img/mon/060_s.webp?v=5",
+    "shinyBack": "img/mon/060_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -23704,10 +23704,10 @@ window.FM_DATA = {
     "seed": 1408045482,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/061.webp?v=4",
-    "back": "img/mon/061_b.webp?v=4",
-    "shiny": "img/mon/061_s.webp?v=4",
-    "shinyBack": "img/mon/061_sb.webp?v=4"
+    "image": "img/mon/061.webp?v=5",
+    "back": "img/mon/061_b.webp?v=5",
+    "shiny": "img/mon/061_s.webp?v=5",
+    "shinyBack": "img/mon/061_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -23759,10 +23759,10 @@ window.FM_DATA = {
     "seed": 114070002,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/062.webp?v=4",
-    "back": "img/mon/062_b.webp?v=4",
-    "shiny": "img/mon/062_s.webp?v=4",
-    "shinyBack": "img/mon/062_sb.webp?v=4"
+    "image": "img/mon/062.webp?v=5",
+    "back": "img/mon/062_b.webp?v=5",
+    "shiny": "img/mon/062_s.webp?v=5",
+    "shinyBack": "img/mon/062_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -23810,10 +23810,10 @@ window.FM_DATA = {
     "seed": 1542113430,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/063.webp?v=4",
-    "back": "img/mon/063_b.webp?v=4",
-    "shiny": "img/mon/063_s.webp?v=4",
-    "shinyBack": "img/mon/063_sb.webp?v=4"
+    "image": "img/mon/063.webp?v=5",
+    "back": "img/mon/063_b.webp?v=5",
+    "shiny": "img/mon/063_s.webp?v=5",
+    "shinyBack": "img/mon/063_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -23865,10 +23865,10 @@ window.FM_DATA = {
     "seed": 1706741818,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/064.webp?v=4",
-    "back": "img/mon/064_b.webp?v=4",
-    "shiny": "img/mon/064_s.webp?v=4",
-    "shinyBack": "img/mon/064_sb.webp?v=4"
+    "image": "img/mon/064.webp?v=5",
+    "back": "img/mon/064_b.webp?v=5",
+    "shiny": "img/mon/064_s.webp?v=5",
+    "shinyBack": "img/mon/064_sb.webp?v=5"
    },
    "expYield": 25
   },
@@ -23920,10 +23920,10 @@ window.FM_DATA = {
     "seed": 172750957,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/065.webp?v=4",
-    "back": "img/mon/065_b.webp?v=4",
-    "shiny": "img/mon/065_s.webp?v=4",
-    "shinyBack": "img/mon/065_sb.webp?v=4"
+    "image": "img/mon/065.webp?v=5",
+    "back": "img/mon/065_b.webp?v=5",
+    "shiny": "img/mon/065_s.webp?v=5",
+    "shinyBack": "img/mon/065_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -23973,10 +23973,10 @@ window.FM_DATA = {
     "seed": 1694646714,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/066.webp?v=4",
-    "back": "img/mon/066_b.webp?v=4",
-    "shiny": "img/mon/066_s.webp?v=4",
-    "shinyBack": "img/mon/066_sb.webp?v=4"
+    "image": "img/mon/066.webp?v=5",
+    "back": "img/mon/066_b.webp?v=5",
+    "shiny": "img/mon/066_s.webp?v=5",
+    "shinyBack": "img/mon/066_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -24031,10 +24031,10 @@ window.FM_DATA = {
     "seed": 805209369,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/067.webp?v=4",
-    "back": "img/mon/067_b.webp?v=4",
-    "shiny": "img/mon/067_s.webp?v=4",
-    "shinyBack": "img/mon/067_sb.webp?v=4"
+    "image": "img/mon/067.webp?v=5",
+    "back": "img/mon/067_b.webp?v=5",
+    "shiny": "img/mon/067_s.webp?v=5",
+    "shinyBack": "img/mon/067_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -24087,10 +24087,10 @@ window.FM_DATA = {
     "seed": 1898332211,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/068.webp?v=4",
-    "back": "img/mon/068_b.webp?v=4",
-    "shiny": "img/mon/068_s.webp?v=4",
-    "shinyBack": "img/mon/068_sb.webp?v=4"
+    "image": "img/mon/068.webp?v=5",
+    "back": "img/mon/068_b.webp?v=5",
+    "shiny": "img/mon/068_s.webp?v=5",
+    "shinyBack": "img/mon/068_sb.webp?v=5"
    },
    "expYield": 31
   },
@@ -24143,10 +24143,10 @@ window.FM_DATA = {
     "seed": 774674383,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/069.webp?v=4",
-    "back": "img/mon/069_b.webp?v=4",
-    "shiny": "img/mon/069_s.webp?v=4",
-    "shinyBack": "img/mon/069_sb.webp?v=4"
+    "image": "img/mon/069.webp?v=5",
+    "back": "img/mon/069_b.webp?v=5",
+    "shiny": "img/mon/069_s.webp?v=5",
+    "shinyBack": "img/mon/069_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -24195,10 +24195,10 @@ window.FM_DATA = {
     "seed": 1925287801,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/070.webp?v=4",
-    "back": "img/mon/070_b.webp?v=4",
-    "shiny": "img/mon/070_s.webp?v=4",
-    "shinyBack": "img/mon/070_sb.webp?v=4"
+    "image": "img/mon/070.webp?v=5",
+    "back": "img/mon/070_b.webp?v=5",
+    "shiny": "img/mon/070_s.webp?v=5",
+    "shinyBack": "img/mon/070_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -24252,10 +24252,10 @@ window.FM_DATA = {
     "seed": 603252904,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/071.webp?v=4",
-    "back": "img/mon/071_b.webp?v=4",
-    "shiny": "img/mon/071_s.webp?v=4",
-    "shinyBack": "img/mon/071_sb.webp?v=4"
+    "image": "img/mon/071.webp?v=5",
+    "back": "img/mon/071_b.webp?v=5",
+    "shiny": "img/mon/071_s.webp?v=5",
+    "shinyBack": "img/mon/071_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -24303,10 +24303,10 @@ window.FM_DATA = {
     "seed": 1919665661,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/072.webp?v=4",
-    "back": "img/mon/072_b.webp?v=4",
-    "shiny": "img/mon/072_s.webp?v=4",
-    "shinyBack": "img/mon/072_sb.webp?v=4"
+    "image": "img/mon/072.webp?v=5",
+    "back": "img/mon/072_b.webp?v=5",
+    "shiny": "img/mon/072_s.webp?v=5",
+    "shinyBack": "img/mon/072_sb.webp?v=5"
    },
    "expYield": 26
   },
@@ -24355,10 +24355,10 @@ window.FM_DATA = {
     "seed": 1393798183,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/073.webp?v=4",
-    "back": "img/mon/073_b.webp?v=4",
-    "shiny": "img/mon/073_s.webp?v=4",
-    "shinyBack": "img/mon/073_sb.webp?v=4"
+    "image": "img/mon/073.webp?v=5",
+    "back": "img/mon/073_b.webp?v=5",
+    "shiny": "img/mon/073_s.webp?v=5",
+    "shinyBack": "img/mon/073_sb.webp?v=5"
    },
    "expYield": 26
   },
@@ -24411,10 +24411,10 @@ window.FM_DATA = {
     "seed": 438517211,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/074.webp?v=4",
-    "back": "img/mon/074_b.webp?v=4",
-    "shiny": "img/mon/074_s.webp?v=4",
-    "shinyBack": "img/mon/074_sb.webp?v=4"
+    "image": "img/mon/074.webp?v=5",
+    "back": "img/mon/074_b.webp?v=5",
+    "shiny": "img/mon/074_s.webp?v=5",
+    "shinyBack": "img/mon/074_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -24466,10 +24466,10 @@ window.FM_DATA = {
     "seed": 1192842996,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/075.webp?v=4",
-    "back": "img/mon/075_b.webp?v=4",
-    "shiny": "img/mon/075_s.webp?v=4",
-    "shinyBack": "img/mon/075_sb.webp?v=4"
+    "image": "img/mon/075.webp?v=5",
+    "back": "img/mon/075_b.webp?v=5",
+    "shiny": "img/mon/075_s.webp?v=5",
+    "shinyBack": "img/mon/075_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -24535,10 +24535,10 @@ window.FM_DATA = {
     "seed": 1938989494,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/091.webp?v=4",
-    "back": "img/mon/091_b.webp?v=4",
-    "shiny": "img/mon/091_s.webp?v=4",
-    "shinyBack": "img/mon/091_sb.webp?v=4"
+    "image": "img/mon/091.webp?v=5",
+    "back": "img/mon/091_b.webp?v=5",
+    "shiny": "img/mon/091_s.webp?v=5",
+    "shinyBack": "img/mon/091_sb.webp?v=5"
    },
    "expYield": 31
   },
@@ -24591,10 +24591,10 @@ window.FM_DATA = {
     "seed": 1524037658,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/092.webp?v=4",
-    "back": "img/mon/092_b.webp?v=4",
-    "shiny": "img/mon/092_s.webp?v=4",
-    "shinyBack": "img/mon/092_sb.webp?v=4"
+    "image": "img/mon/092.webp?v=5",
+    "back": "img/mon/092_b.webp?v=5",
+    "shiny": "img/mon/092_s.webp?v=5",
+    "shinyBack": "img/mon/092_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -24659,10 +24659,10 @@ window.FM_DATA = {
     "seed": 95412605,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/093.webp?v=4",
-    "back": "img/mon/093_b.webp?v=4",
-    "shiny": "img/mon/093_s.webp?v=4",
-    "shinyBack": "img/mon/093_sb.webp?v=4"
+    "image": "img/mon/093.webp?v=5",
+    "back": "img/mon/093_b.webp?v=5",
+    "shiny": "img/mon/093_s.webp?v=5",
+    "shinyBack": "img/mon/093_sb.webp?v=5"
    },
    "expYield": 31
   },
@@ -24716,10 +24716,10 @@ window.FM_DATA = {
     "seed": 1967797356,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/094.webp?v=4",
-    "back": "img/mon/094_b.webp?v=4",
-    "shiny": "img/mon/094_s.webp?v=4",
-    "shinyBack": "img/mon/094_sb.webp?v=4"
+    "image": "img/mon/094.webp?v=5",
+    "back": "img/mon/094_b.webp?v=5",
+    "shiny": "img/mon/094_s.webp?v=5",
+    "shinyBack": "img/mon/094_sb.webp?v=5"
    },
    "expYield": 31
   },
@@ -24769,10 +24769,10 @@ window.FM_DATA = {
     "seed": 221977406,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/095.webp?v=4",
-    "back": "img/mon/095_b.webp?v=4",
-    "shiny": "img/mon/095_s.webp?v=4",
-    "shinyBack": "img/mon/095_sb.webp?v=4"
+    "image": "img/mon/095.webp?v=5",
+    "back": "img/mon/095_b.webp?v=5",
+    "shiny": "img/mon/095_s.webp?v=5",
+    "shinyBack": "img/mon/095_sb.webp?v=5"
    },
    "expYield": 31
   },
@@ -24824,10 +24824,10 @@ window.FM_DATA = {
     "seed": 212803584,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/096.webp?v=4",
-    "back": "img/mon/096_b.webp?v=4",
-    "shiny": "img/mon/096_s.webp?v=4",
-    "shinyBack": "img/mon/096_sb.webp?v=4"
+    "image": "img/mon/096.webp?v=5",
+    "back": "img/mon/096_b.webp?v=5",
+    "shiny": "img/mon/096_s.webp?v=5",
+    "shinyBack": "img/mon/096_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -24879,10 +24879,10 @@ window.FM_DATA = {
     "seed": 1801800477,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/097.webp?v=4",
-    "back": "img/mon/097_b.webp?v=4",
-    "shiny": "img/mon/097_s.webp?v=4",
-    "shinyBack": "img/mon/097_sb.webp?v=4"
+    "image": "img/mon/097.webp?v=5",
+    "back": "img/mon/097_b.webp?v=5",
+    "shiny": "img/mon/097_s.webp?v=5",
+    "shinyBack": "img/mon/097_sb.webp?v=5"
    },
    "expYield": 35
   },
@@ -24952,10 +24952,10 @@ window.FM_DATA = {
     "seed": 1257651243,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/098.webp?v=4",
-    "back": "img/mon/098_b.webp?v=4",
-    "shiny": "img/mon/098_s.webp?v=4",
-    "shinyBack": "img/mon/098_sb.webp?v=4"
+    "image": "img/mon/098.webp?v=5",
+    "back": "img/mon/098_b.webp?v=5",
+    "shiny": "img/mon/098_s.webp?v=5",
+    "shinyBack": "img/mon/098_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -25004,10 +25004,10 @@ window.FM_DATA = {
     "seed": 184883933,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/099.webp?v=4",
-    "back": "img/mon/099_b.webp?v=4",
-    "shiny": "img/mon/099_s.webp?v=4",
-    "shinyBack": "img/mon/099_sb.webp?v=4"
+    "image": "img/mon/099.webp?v=5",
+    "back": "img/mon/099_b.webp?v=5",
+    "shiny": "img/mon/099_s.webp?v=5",
+    "shinyBack": "img/mon/099_sb.webp?v=5"
    },
    "expYield": 35
   },
@@ -25054,10 +25054,10 @@ window.FM_DATA = {
     "seed": 289132806,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/100.webp?v=4",
-    "back": "img/mon/100_b.webp?v=4",
-    "shiny": "img/mon/100_s.webp?v=4",
-    "shinyBack": "img/mon/100_sb.webp?v=4"
+    "image": "img/mon/100.webp?v=5",
+    "back": "img/mon/100_b.webp?v=5",
+    "shiny": "img/mon/100_s.webp?v=5",
+    "shinyBack": "img/mon/100_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -25112,10 +25112,10 @@ window.FM_DATA = {
     "seed": 1699750001,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/101.webp?v=4",
-    "back": "img/mon/101_b.webp?v=4",
-    "shiny": "img/mon/101_s.webp?v=4",
-    "shinyBack": "img/mon/101_sb.webp?v=4"
+    "image": "img/mon/101.webp?v=5",
+    "back": "img/mon/101_b.webp?v=5",
+    "shiny": "img/mon/101_s.webp?v=5",
+    "shinyBack": "img/mon/101_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 22
@@ -25182,10 +25182,10 @@ window.FM_DATA = {
     "seed": 1699750001,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/102.webp?v=4",
-    "back": "img/mon/102_b.webp?v=4",
-    "shiny": "img/mon/102_s.webp?v=4",
-    "shinyBack": "img/mon/102_sb.webp?v=4"
+    "image": "img/mon/102.webp?v=5",
+    "back": "img/mon/102_b.webp?v=5",
+    "shiny": "img/mon/102_s.webp?v=5",
+    "shinyBack": "img/mon/102_sb.webp?v=5"
    },
    "expYield": 29
   },
@@ -25253,10 +25253,10 @@ window.FM_DATA = {
     "seed": 1699750001,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/103.webp?v=4",
-    "back": "img/mon/103_b.webp?v=4",
-    "shiny": "img/mon/103_s.webp?v=4",
-    "shinyBack": "img/mon/103_sb.webp?v=4"
+    "image": "img/mon/103.webp?v=5",
+    "back": "img/mon/103_b.webp?v=5",
+    "shiny": "img/mon/103_s.webp?v=5",
+    "shinyBack": "img/mon/103_sb.webp?v=5"
    },
    "expYield": 38
   },
@@ -25311,10 +25311,10 @@ window.FM_DATA = {
     "seed": 1594753200,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/104.webp?v=4",
-    "back": "img/mon/104_b.webp?v=4",
-    "shiny": "img/mon/104_s.webp?v=4",
-    "shinyBack": "img/mon/104_sb.webp?v=4"
+    "image": "img/mon/104.webp?v=5",
+    "back": "img/mon/104_b.webp?v=5",
+    "shiny": "img/mon/104_s.webp?v=5",
+    "shinyBack": "img/mon/104_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 21
@@ -25384,10 +25384,10 @@ window.FM_DATA = {
     "seed": 1594753200,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/105.webp?v=4",
-    "back": "img/mon/105_b.webp?v=4",
-    "shiny": "img/mon/105_s.webp?v=4",
-    "shinyBack": "img/mon/105_sb.webp?v=4"
+    "image": "img/mon/105.webp?v=5",
+    "back": "img/mon/105_b.webp?v=5",
+    "shiny": "img/mon/105_s.webp?v=5",
+    "shinyBack": "img/mon/105_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -25462,10 +25462,10 @@ window.FM_DATA = {
     "seed": 1594753200,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/106.webp?v=4",
-    "back": "img/mon/106_b.webp?v=4",
-    "shiny": "img/mon/106_s.webp?v=4",
-    "shinyBack": "img/mon/106_sb.webp?v=4"
+    "image": "img/mon/106.webp?v=5",
+    "back": "img/mon/106_b.webp?v=5",
+    "shiny": "img/mon/106_s.webp?v=5",
+    "shinyBack": "img/mon/106_sb.webp?v=5"
    },
    "expYield": 38
   },
@@ -25517,10 +25517,10 @@ window.FM_DATA = {
     "seed": 529311485,
     "plan": "fish",
     "size": 1,
-    "image": "img/mon/107.webp?v=4",
-    "back": "img/mon/107_b.webp?v=4",
-    "shiny": "img/mon/107_s.webp?v=4",
-    "shinyBack": "img/mon/107_sb.webp?v=4"
+    "image": "img/mon/107.webp?v=5",
+    "back": "img/mon/107_b.webp?v=5",
+    "shiny": "img/mon/107_s.webp?v=5",
+    "shinyBack": "img/mon/107_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 21
@@ -25587,10 +25587,10 @@ window.FM_DATA = {
     "seed": 529311485,
     "plan": "fish",
     "size": 2,
-    "image": "img/mon/108.webp?v=4",
-    "back": "img/mon/108_b.webp?v=4",
-    "shiny": "img/mon/108_s.webp?v=4",
-    "shinyBack": "img/mon/108_sb.webp?v=4"
+    "image": "img/mon/108.webp?v=5",
+    "back": "img/mon/108_b.webp?v=5",
+    "shiny": "img/mon/108_s.webp?v=5",
+    "shinyBack": "img/mon/108_sb.webp?v=5"
    },
    "expYield": 29
   },
@@ -25664,10 +25664,10 @@ window.FM_DATA = {
     "seed": 529311485,
     "plan": "fish",
     "size": 3,
-    "image": "img/mon/109.webp?v=4",
-    "back": "img/mon/109_b.webp?v=4",
-    "shiny": "img/mon/109_s.webp?v=4",
-    "shinyBack": "img/mon/109_sb.webp?v=4"
+    "image": "img/mon/109.webp?v=5",
+    "back": "img/mon/109_b.webp?v=5",
+    "shiny": "img/mon/109_s.webp?v=5",
+    "shinyBack": "img/mon/109_sb.webp?v=5"
    },
    "expYield": 37
   },
@@ -25721,10 +25721,10 @@ window.FM_DATA = {
     "seed": 1680756517,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/110.webp?v=4",
-    "back": "img/mon/110_b.webp?v=4",
-    "shiny": "img/mon/110_s.webp?v=4",
-    "shinyBack": "img/mon/110_sb.webp?v=4"
+    "image": "img/mon/110.webp?v=5",
+    "back": "img/mon/110_b.webp?v=5",
+    "shiny": "img/mon/110_s.webp?v=5",
+    "shinyBack": "img/mon/110_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 21
@@ -25791,10 +25791,10 @@ window.FM_DATA = {
     "seed": 1680756517,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/111.webp?v=4",
-    "back": "img/mon/111_b.webp?v=4",
-    "shiny": "img/mon/111_s.webp?v=4",
-    "shinyBack": "img/mon/111_sb.webp?v=4"
+    "image": "img/mon/111.webp?v=5",
+    "back": "img/mon/111_b.webp?v=5",
+    "shiny": "img/mon/111_s.webp?v=5",
+    "shinyBack": "img/mon/111_sb.webp?v=5"
    },
    "expYield": 29
   },
@@ -25867,10 +25867,10 @@ window.FM_DATA = {
     "seed": 1680756517,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/112.webp?v=4",
-    "back": "img/mon/112_b.webp?v=4",
-    "shiny": "img/mon/112_s.webp?v=4",
-    "shinyBack": "img/mon/112_sb.webp?v=4"
+    "image": "img/mon/112.webp?v=5",
+    "back": "img/mon/112_b.webp?v=5",
+    "shiny": "img/mon/112_s.webp?v=5",
+    "shinyBack": "img/mon/112_sb.webp?v=5"
    },
    "expYield": 38
   },
@@ -25923,10 +25923,10 @@ window.FM_DATA = {
     "seed": 648187537,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/113.webp?v=4",
-    "back": "img/mon/113_b.webp?v=4",
-    "shiny": "img/mon/113_s.webp?v=4",
-    "shinyBack": "img/mon/113_sb.webp?v=4"
+    "image": "img/mon/113.webp?v=5",
+    "back": "img/mon/113_b.webp?v=5",
+    "shiny": "img/mon/113_s.webp?v=5",
+    "shinyBack": "img/mon/113_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 21
@@ -25990,10 +25990,10 @@ window.FM_DATA = {
     "seed": 648187537,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/114.webp?v=4",
-    "back": "img/mon/114_b.webp?v=4",
-    "shiny": "img/mon/114_s.webp?v=4",
-    "shinyBack": "img/mon/114_sb.webp?v=4"
+    "image": "img/mon/114.webp?v=5",
+    "back": "img/mon/114_b.webp?v=5",
+    "shiny": "img/mon/114_s.webp?v=5",
+    "shinyBack": "img/mon/114_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -26065,10 +26065,10 @@ window.FM_DATA = {
     "seed": 648187537,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/115.webp?v=4",
-    "back": "img/mon/115_b.webp?v=4",
-    "shiny": "img/mon/115_s.webp?v=4",
-    "shinyBack": "img/mon/115_sb.webp?v=4"
+    "image": "img/mon/115.webp?v=5",
+    "back": "img/mon/115_b.webp?v=5",
+    "shiny": "img/mon/115_s.webp?v=5",
+    "shinyBack": "img/mon/115_sb.webp?v=5"
    },
    "expYield": 38
   },
@@ -26121,10 +26121,10 @@ window.FM_DATA = {
     "seed": 1561023253,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/116.webp?v=4",
-    "back": "img/mon/116_b.webp?v=4",
-    "shiny": "img/mon/116_s.webp?v=4",
-    "shinyBack": "img/mon/116_sb.webp?v=4"
+    "image": "img/mon/116.webp?v=5",
+    "back": "img/mon/116_b.webp?v=5",
+    "shiny": "img/mon/116_s.webp?v=5",
+    "shinyBack": "img/mon/116_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 21
@@ -26191,10 +26191,10 @@ window.FM_DATA = {
     "seed": 1561023253,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/117.webp?v=4",
-    "back": "img/mon/117_b.webp?v=4",
-    "shiny": "img/mon/117_s.webp?v=4",
-    "shinyBack": "img/mon/117_sb.webp?v=4"
+    "image": "img/mon/117.webp?v=5",
+    "back": "img/mon/117_b.webp?v=5",
+    "shiny": "img/mon/117_s.webp?v=5",
+    "shinyBack": "img/mon/117_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -26269,10 +26269,10 @@ window.FM_DATA = {
     "seed": 1561023253,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/118.webp?v=4",
-    "back": "img/mon/118_b.webp?v=4",
-    "shiny": "img/mon/118_s.webp?v=4",
-    "shinyBack": "img/mon/118_sb.webp?v=4"
+    "image": "img/mon/118.webp?v=5",
+    "back": "img/mon/118_b.webp?v=5",
+    "shiny": "img/mon/118_s.webp?v=5",
+    "shinyBack": "img/mon/118_sb.webp?v=5"
    },
    "expYield": 38
   },
@@ -26323,10 +26323,10 @@ window.FM_DATA = {
     "seed": 1684010268,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/119.webp?v=4",
-    "back": "img/mon/119_b.webp?v=4",
-    "shiny": "img/mon/119_s.webp?v=4",
-    "shinyBack": "img/mon/119_sb.webp?v=4"
+    "image": "img/mon/119.webp?v=5",
+    "back": "img/mon/119_b.webp?v=5",
+    "shiny": "img/mon/119_s.webp?v=5",
+    "shinyBack": "img/mon/119_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 22
@@ -26391,10 +26391,10 @@ window.FM_DATA = {
     "seed": 1684010268,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/120.webp?v=4",
-    "back": "img/mon/120_b.webp?v=4",
-    "shiny": "img/mon/120_s.webp?v=4",
-    "shinyBack": "img/mon/120_sb.webp?v=4"
+    "image": "img/mon/120.webp?v=5",
+    "back": "img/mon/120_b.webp?v=5",
+    "shiny": "img/mon/120_s.webp?v=5",
+    "shinyBack": "img/mon/120_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -26465,10 +26465,10 @@ window.FM_DATA = {
     "seed": 1684010268,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/121.webp?v=4",
-    "back": "img/mon/121_b.webp?v=4",
-    "shiny": "img/mon/121_s.webp?v=4",
-    "shinyBack": "img/mon/121_sb.webp?v=4"
+    "image": "img/mon/121.webp?v=5",
+    "back": "img/mon/121_b.webp?v=5",
+    "shiny": "img/mon/121_s.webp?v=5",
+    "shinyBack": "img/mon/121_sb.webp?v=5"
    },
    "expYield": 38
   },
@@ -26519,10 +26519,10 @@ window.FM_DATA = {
     "seed": 834114199,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/122.webp?v=4",
-    "back": "img/mon/122_b.webp?v=4",
-    "shiny": "img/mon/122_s.webp?v=4",
-    "shinyBack": "img/mon/122_sb.webp?v=4"
+    "image": "img/mon/122.webp?v=5",
+    "back": "img/mon/122_b.webp?v=5",
+    "shiny": "img/mon/122_s.webp?v=5",
+    "shinyBack": "img/mon/122_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 22
@@ -26585,10 +26585,10 @@ window.FM_DATA = {
     "seed": 834114199,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/123.webp?v=4",
-    "back": "img/mon/123_b.webp?v=4",
-    "shiny": "img/mon/123_s.webp?v=4",
-    "shinyBack": "img/mon/123_sb.webp?v=4"
+    "image": "img/mon/123.webp?v=5",
+    "back": "img/mon/123_b.webp?v=5",
+    "shiny": "img/mon/123_s.webp?v=5",
+    "shinyBack": "img/mon/123_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -26657,10 +26657,10 @@ window.FM_DATA = {
     "seed": 834114199,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/124.webp?v=4",
-    "back": "img/mon/124_b.webp?v=4",
-    "shiny": "img/mon/124_s.webp?v=4",
-    "shinyBack": "img/mon/124_sb.webp?v=4"
+    "image": "img/mon/124.webp?v=5",
+    "back": "img/mon/124_b.webp?v=5",
+    "shiny": "img/mon/124_s.webp?v=5",
+    "shinyBack": "img/mon/124_sb.webp?v=5"
    },
    "expYield": 40
   },
@@ -26712,10 +26712,10 @@ window.FM_DATA = {
     "seed": 129243391,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/125.webp?v=4",
-    "back": "img/mon/125_b.webp?v=4",
-    "shiny": "img/mon/125_s.webp?v=4",
-    "shinyBack": "img/mon/125_sb.webp?v=4"
+    "image": "img/mon/125.webp?v=5",
+    "back": "img/mon/125_b.webp?v=5",
+    "shiny": "img/mon/125_s.webp?v=5",
+    "shinyBack": "img/mon/125_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 22
@@ -26781,10 +26781,10 @@ window.FM_DATA = {
     "seed": 129243391,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/126.webp?v=4",
-    "back": "img/mon/126_b.webp?v=4",
-    "shiny": "img/mon/126_s.webp?v=4",
-    "shinyBack": "img/mon/126_sb.webp?v=4"
+    "image": "img/mon/126.webp?v=5",
+    "back": "img/mon/126_b.webp?v=5",
+    "shiny": "img/mon/126_s.webp?v=5",
+    "shinyBack": "img/mon/126_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -26861,10 +26861,10 @@ window.FM_DATA = {
     "seed": 129243391,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/127.webp?v=4",
-    "back": "img/mon/127_b.webp?v=4",
-    "shiny": "img/mon/127_s.webp?v=4",
-    "shinyBack": "img/mon/127_sb.webp?v=4"
+    "image": "img/mon/127.webp?v=5",
+    "back": "img/mon/127_b.webp?v=5",
+    "shiny": "img/mon/127_s.webp?v=5",
+    "shinyBack": "img/mon/127_sb.webp?v=5"
    },
    "expYield": 39
   },
@@ -26916,10 +26916,10 @@ window.FM_DATA = {
     "seed": 1714506379,
     "plan": "bird",
     "size": 1,
-    "image": "img/mon/128.webp?v=4",
-    "back": "img/mon/128_b.webp?v=4",
-    "shiny": "img/mon/128_s.webp?v=4",
-    "shinyBack": "img/mon/128_sb.webp?v=4"
+    "image": "img/mon/128.webp?v=5",
+    "back": "img/mon/128_b.webp?v=5",
+    "shiny": "img/mon/128_s.webp?v=5",
+    "shinyBack": "img/mon/128_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 21
@@ -26984,10 +26984,10 @@ window.FM_DATA = {
     "seed": 1714506379,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/129.webp?v=4",
-    "back": "img/mon/129_b.webp?v=4",
-    "shiny": "img/mon/129_s.webp?v=4",
-    "shinyBack": "img/mon/129_sb.webp?v=4"
+    "image": "img/mon/129.webp?v=5",
+    "back": "img/mon/129_b.webp?v=5",
+    "shiny": "img/mon/129_s.webp?v=5",
+    "shinyBack": "img/mon/129_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -27061,10 +27061,10 @@ window.FM_DATA = {
     "seed": 1714506379,
     "plan": "bird",
     "size": 3,
-    "image": "img/mon/130.webp?v=4",
-    "back": "img/mon/130_b.webp?v=4",
-    "shiny": "img/mon/130_s.webp?v=4",
-    "shinyBack": "img/mon/130_sb.webp?v=4"
+    "image": "img/mon/130.webp?v=5",
+    "back": "img/mon/130_b.webp?v=5",
+    "shiny": "img/mon/130_s.webp?v=5",
+    "shinyBack": "img/mon/130_sb.webp?v=5"
    },
    "expYield": 37
   },
@@ -27118,10 +27118,10 @@ window.FM_DATA = {
     "seed": 203173291,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/131.webp?v=4",
-    "back": "img/mon/131_b.webp?v=4",
-    "shiny": "img/mon/131_s.webp?v=4",
-    "shinyBack": "img/mon/131_sb.webp?v=4"
+    "image": "img/mon/131.webp?v=5",
+    "back": "img/mon/131_b.webp?v=5",
+    "shiny": "img/mon/131_s.webp?v=5",
+    "shinyBack": "img/mon/131_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 21
@@ -27188,10 +27188,10 @@ window.FM_DATA = {
     "seed": 203173291,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/132.webp?v=4",
-    "back": "img/mon/132_b.webp?v=4",
-    "shiny": "img/mon/132_s.webp?v=4",
-    "shinyBack": "img/mon/132_sb.webp?v=4"
+    "image": "img/mon/132.webp?v=5",
+    "back": "img/mon/132_b.webp?v=5",
+    "shiny": "img/mon/132_s.webp?v=5",
+    "shinyBack": "img/mon/132_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -27265,10 +27265,10 @@ window.FM_DATA = {
     "seed": 203173291,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/133.webp?v=4",
-    "back": "img/mon/133_b.webp?v=4",
-    "shiny": "img/mon/133_s.webp?v=4",
-    "shinyBack": "img/mon/133_sb.webp?v=4"
+    "image": "img/mon/133.webp?v=5",
+    "back": "img/mon/133_b.webp?v=5",
+    "shiny": "img/mon/133_s.webp?v=5",
+    "shinyBack": "img/mon/133_sb.webp?v=5"
    },
    "expYield": 38
   },
@@ -27321,10 +27321,10 @@ window.FM_DATA = {
     "seed": 1216323621,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/134.webp?v=4",
-    "back": "img/mon/134_b.webp?v=4",
-    "shiny": "img/mon/134_s.webp?v=4",
-    "shinyBack": "img/mon/134_sb.webp?v=4"
+    "image": "img/mon/134.webp?v=5",
+    "back": "img/mon/134_b.webp?v=5",
+    "shiny": "img/mon/134_s.webp?v=5",
+    "shinyBack": "img/mon/134_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 22
@@ -27390,10 +27390,10 @@ window.FM_DATA = {
     "seed": 1216323621,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/135.webp?v=4",
-    "back": "img/mon/135_b.webp?v=4",
-    "shiny": "img/mon/135_s.webp?v=4",
-    "shinyBack": "img/mon/135_sb.webp?v=4"
+    "image": "img/mon/135.webp?v=5",
+    "back": "img/mon/135_b.webp?v=5",
+    "shiny": "img/mon/135_s.webp?v=5",
+    "shinyBack": "img/mon/135_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -27464,10 +27464,10 @@ window.FM_DATA = {
     "seed": 1216323621,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/136.webp?v=4",
-    "back": "img/mon/136_b.webp?v=4",
-    "shiny": "img/mon/136_s.webp?v=4",
-    "shinyBack": "img/mon/136_sb.webp?v=4"
+    "image": "img/mon/136.webp?v=5",
+    "back": "img/mon/136_b.webp?v=5",
+    "shiny": "img/mon/136_s.webp?v=5",
+    "shinyBack": "img/mon/136_sb.webp?v=5"
    },
    "expYield": 39
   },
@@ -27519,10 +27519,10 @@ window.FM_DATA = {
     "seed": 1261012783,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/137.webp?v=4",
-    "back": "img/mon/137_b.webp?v=4",
-    "shiny": "img/mon/137_s.webp?v=4",
-    "shinyBack": "img/mon/137_sb.webp?v=4"
+    "image": "img/mon/137.webp?v=5",
+    "back": "img/mon/137_b.webp?v=5",
+    "shiny": "img/mon/137_s.webp?v=5",
+    "shinyBack": "img/mon/137_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 21
@@ -27585,10 +27585,10 @@ window.FM_DATA = {
     "seed": 1261012783,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/138.webp?v=4",
-    "back": "img/mon/138_b.webp?v=4",
-    "shiny": "img/mon/138_s.webp?v=4",
-    "shinyBack": "img/mon/138_sb.webp?v=4"
+    "image": "img/mon/138.webp?v=5",
+    "back": "img/mon/138_b.webp?v=5",
+    "shiny": "img/mon/138_s.webp?v=5",
+    "shinyBack": "img/mon/138_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -27659,10 +27659,10 @@ window.FM_DATA = {
     "seed": 1261012783,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/139.webp?v=4",
-    "back": "img/mon/139_b.webp?v=4",
-    "shiny": "img/mon/139_s.webp?v=4",
-    "shinyBack": "img/mon/139_sb.webp?v=4"
+    "image": "img/mon/139.webp?v=5",
+    "back": "img/mon/139_b.webp?v=5",
+    "shiny": "img/mon/139_s.webp?v=5",
+    "shinyBack": "img/mon/139_sb.webp?v=5"
    },
    "expYield": 37
   },
@@ -27713,10 +27713,10 @@ window.FM_DATA = {
     "seed": 905051946,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/140.webp?v=4",
-    "back": "img/mon/140_b.webp?v=4",
-    "shiny": "img/mon/140_s.webp?v=4",
-    "shinyBack": "img/mon/140_sb.webp?v=4"
+    "image": "img/mon/140.webp?v=5",
+    "back": "img/mon/140_b.webp?v=5",
+    "shiny": "img/mon/140_s.webp?v=5",
+    "shinyBack": "img/mon/140_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 20
@@ -27785,10 +27785,10 @@ window.FM_DATA = {
     "seed": 905051946,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/141.webp?v=4",
-    "back": "img/mon/141_b.webp?v=4",
-    "shiny": "img/mon/141_s.webp?v=4",
-    "shinyBack": "img/mon/141_sb.webp?v=4"
+    "image": "img/mon/141.webp?v=5",
+    "back": "img/mon/141_b.webp?v=5",
+    "shiny": "img/mon/141_s.webp?v=5",
+    "shinyBack": "img/mon/141_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -27863,10 +27863,10 @@ window.FM_DATA = {
     "seed": 905051946,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/142.webp?v=4",
-    "back": "img/mon/142_b.webp?v=4",
-    "shiny": "img/mon/142_s.webp?v=4",
-    "shinyBack": "img/mon/142_sb.webp?v=4"
+    "image": "img/mon/142.webp?v=5",
+    "back": "img/mon/142_b.webp?v=5",
+    "shiny": "img/mon/142_s.webp?v=5",
+    "shinyBack": "img/mon/142_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -27918,10 +27918,10 @@ window.FM_DATA = {
     "seed": 1654215321,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/143.webp?v=4",
-    "back": "img/mon/143_b.webp?v=4",
-    "shiny": "img/mon/143_s.webp?v=4",
-    "shinyBack": "img/mon/143_sb.webp?v=4"
+    "image": "img/mon/143.webp?v=5",
+    "back": "img/mon/143_b.webp?v=5",
+    "shiny": "img/mon/143_s.webp?v=5",
+    "shinyBack": "img/mon/143_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 22
@@ -27990,10 +27990,10 @@ window.FM_DATA = {
     "seed": 1654215321,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/144.webp?v=4",
-    "back": "img/mon/144_b.webp?v=4",
-    "shiny": "img/mon/144_s.webp?v=4",
-    "shinyBack": "img/mon/144_sb.webp?v=4"
+    "image": "img/mon/144.webp?v=5",
+    "back": "img/mon/144_b.webp?v=5",
+    "shiny": "img/mon/144_s.webp?v=5",
+    "shinyBack": "img/mon/144_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -28067,10 +28067,10 @@ window.FM_DATA = {
     "seed": 1654215321,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/145.webp?v=4",
-    "back": "img/mon/145_b.webp?v=4",
-    "shiny": "img/mon/145_s.webp?v=4",
-    "shinyBack": "img/mon/145_sb.webp?v=4"
+    "image": "img/mon/145.webp?v=5",
+    "back": "img/mon/145_b.webp?v=5",
+    "shiny": "img/mon/145_s.webp?v=5",
+    "shinyBack": "img/mon/145_sb.webp?v=5"
    },
    "expYield": 39
   },
@@ -28124,10 +28124,10 @@ window.FM_DATA = {
     "seed": 802879639,
     "plan": "bird",
     "size": 1,
-    "image": "img/mon/146.webp?v=4",
-    "back": "img/mon/146_b.webp?v=4",
-    "shiny": "img/mon/146_s.webp?v=4",
-    "shinyBack": "img/mon/146_sb.webp?v=4"
+    "image": "img/mon/146.webp?v=5",
+    "back": "img/mon/146_b.webp?v=5",
+    "shiny": "img/mon/146_s.webp?v=5",
+    "shinyBack": "img/mon/146_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 21
@@ -28191,10 +28191,10 @@ window.FM_DATA = {
     "seed": 802879639,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/147.webp?v=4",
-    "back": "img/mon/147_b.webp?v=4",
-    "shiny": "img/mon/147_s.webp?v=4",
-    "shinyBack": "img/mon/147_sb.webp?v=4"
+    "image": "img/mon/147.webp?v=5",
+    "back": "img/mon/147_b.webp?v=5",
+    "shiny": "img/mon/147_s.webp?v=5",
+    "shinyBack": "img/mon/147_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -28266,10 +28266,10 @@ window.FM_DATA = {
     "seed": 802879639,
     "plan": "bird",
     "size": 3,
-    "image": "img/mon/148.webp?v=4",
-    "back": "img/mon/148_b.webp?v=4",
-    "shiny": "img/mon/148_s.webp?v=4",
-    "shinyBack": "img/mon/148_sb.webp?v=4"
+    "image": "img/mon/148.webp?v=5",
+    "back": "img/mon/148_b.webp?v=5",
+    "shiny": "img/mon/148_s.webp?v=5",
+    "shinyBack": "img/mon/148_sb.webp?v=5"
    },
    "expYield": 38
   },
@@ -28319,10 +28319,10 @@ window.FM_DATA = {
     "seed": 1038278843,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/149.webp?v=4",
-    "back": "img/mon/149_b.webp?v=4",
-    "shiny": "img/mon/149_s.webp?v=4",
-    "shinyBack": "img/mon/149_sb.webp?v=4"
+    "image": "img/mon/149.webp?v=5",
+    "back": "img/mon/149_b.webp?v=5",
+    "shiny": "img/mon/149_s.webp?v=5",
+    "shinyBack": "img/mon/149_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 22
@@ -28384,10 +28384,10 @@ window.FM_DATA = {
     "seed": 1038278843,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/150.webp?v=4",
-    "back": "img/mon/150_b.webp?v=4",
-    "shiny": "img/mon/150_s.webp?v=4",
-    "shinyBack": "img/mon/150_sb.webp?v=4"
+    "image": "img/mon/150.webp?v=5",
+    "back": "img/mon/150_b.webp?v=5",
+    "shiny": "img/mon/150_s.webp?v=5",
+    "shinyBack": "img/mon/150_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -28454,10 +28454,10 @@ window.FM_DATA = {
     "seed": 1038278843,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/151.webp?v=4",
-    "back": "img/mon/151_b.webp?v=4",
-    "shiny": "img/mon/151_s.webp?v=4",
-    "shinyBack": "img/mon/151_sb.webp?v=4"
+    "image": "img/mon/151.webp?v=5",
+    "back": "img/mon/151_b.webp?v=5",
+    "shiny": "img/mon/151_s.webp?v=5",
+    "shinyBack": "img/mon/151_sb.webp?v=5"
    },
    "expYield": 38
   },
@@ -28511,10 +28511,10 @@ window.FM_DATA = {
     "seed": 529190369,
     "plan": "floaty",
     "size": 1,
-    "image": "img/mon/152.webp?v=4",
-    "back": "img/mon/152_b.webp?v=4",
-    "shiny": "img/mon/152_s.webp?v=4",
-    "shinyBack": "img/mon/152_sb.webp?v=4"
+    "image": "img/mon/152.webp?v=5",
+    "back": "img/mon/152_b.webp?v=5",
+    "shiny": "img/mon/152_s.webp?v=5",
+    "shinyBack": "img/mon/152_sb.webp?v=5"
    },
    "starter": true,
    "expYield": 21
@@ -28585,10 +28585,10 @@ window.FM_DATA = {
     "seed": 529190369,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/153.webp?v=4",
-    "back": "img/mon/153_b.webp?v=4",
-    "shiny": "img/mon/153_s.webp?v=4",
-    "shinyBack": "img/mon/153_sb.webp?v=4"
+    "image": "img/mon/153.webp?v=5",
+    "back": "img/mon/153_b.webp?v=5",
+    "shiny": "img/mon/153_s.webp?v=5",
+    "shinyBack": "img/mon/153_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -28663,10 +28663,10 @@ window.FM_DATA = {
     "seed": 529190369,
     "plan": "floaty",
     "size": 3,
-    "image": "img/mon/154.webp?v=4",
-    "back": "img/mon/154_b.webp?v=4",
-    "shiny": "img/mon/154_s.webp?v=4",
-    "shinyBack": "img/mon/154_sb.webp?v=4"
+    "image": "img/mon/154.webp?v=5",
+    "back": "img/mon/154_b.webp?v=5",
+    "shiny": "img/mon/154_s.webp?v=5",
+    "shinyBack": "img/mon/154_sb.webp?v=5"
    },
    "expYield": 37
   },
@@ -28721,10 +28721,10 @@ window.FM_DATA = {
     "seed": 294371540,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/155.webp?v=4",
-    "back": "img/mon/155_b.webp?v=4",
-    "shiny": "img/mon/155_s.webp?v=4",
-    "shinyBack": "img/mon/155_sb.webp?v=4"
+    "image": "img/mon/155.webp?v=5",
+    "back": "img/mon/155_b.webp?v=5",
+    "shiny": "img/mon/155_s.webp?v=5",
+    "shinyBack": "img/mon/155_sb.webp?v=5"
    },
    "expYield": 22
   },
@@ -28788,10 +28788,10 @@ window.FM_DATA = {
     "seed": 294371540,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/156.webp?v=4",
-    "back": "img/mon/156_b.webp?v=4",
-    "shiny": "img/mon/156_s.webp?v=4",
-    "shinyBack": "img/mon/156_sb.webp?v=4"
+    "image": "img/mon/156.webp?v=5",
+    "back": "img/mon/156_b.webp?v=5",
+    "shiny": "img/mon/156_s.webp?v=5",
+    "shinyBack": "img/mon/156_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -28845,10 +28845,10 @@ window.FM_DATA = {
     "seed": 1128645164,
     "plan": "fish",
     "size": 1,
-    "image": "img/mon/157.webp?v=4",
-    "back": "img/mon/157_b.webp?v=4",
-    "shiny": "img/mon/157_s.webp?v=4",
-    "shinyBack": "img/mon/157_sb.webp?v=4"
+    "image": "img/mon/157.webp?v=5",
+    "back": "img/mon/157_b.webp?v=5",
+    "shiny": "img/mon/157_s.webp?v=5",
+    "shinyBack": "img/mon/157_sb.webp?v=5"
    },
    "expYield": 22
   },
@@ -28913,10 +28913,10 @@ window.FM_DATA = {
     "seed": 1128645164,
     "plan": "fish",
     "size": 3,
-    "image": "img/mon/158.webp?v=4",
-    "back": "img/mon/158_b.webp?v=4",
-    "shiny": "img/mon/158_s.webp?v=4",
-    "shinyBack": "img/mon/158_sb.webp?v=4"
+    "image": "img/mon/158.webp?v=5",
+    "back": "img/mon/158_b.webp?v=5",
+    "shiny": "img/mon/158_s.webp?v=5",
+    "shinyBack": "img/mon/158_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -28966,10 +28966,10 @@ window.FM_DATA = {
     "seed": 661322817,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/159.webp?v=4",
-    "back": "img/mon/159_b.webp?v=4",
-    "shiny": "img/mon/159_s.webp?v=4",
-    "shinyBack": "img/mon/159_sb.webp?v=4"
+    "image": "img/mon/159.webp?v=5",
+    "back": "img/mon/159_b.webp?v=5",
+    "shiny": "img/mon/159_s.webp?v=5",
+    "shinyBack": "img/mon/159_sb.webp?v=5"
    },
    "expYield": 23
   },
@@ -29029,10 +29029,10 @@ window.FM_DATA = {
     "seed": 661322817,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/160.webp?v=4",
-    "back": "img/mon/160_b.webp?v=4",
-    "shiny": "img/mon/160_s.webp?v=4",
-    "shinyBack": "img/mon/160_sb.webp?v=4"
+    "image": "img/mon/160.webp?v=5",
+    "back": "img/mon/160_b.webp?v=5",
+    "shiny": "img/mon/160_s.webp?v=5",
+    "shinyBack": "img/mon/160_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -29087,10 +29087,10 @@ window.FM_DATA = {
     "seed": 650242058,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/161.webp?v=4",
-    "back": "img/mon/161_b.webp?v=4",
-    "shiny": "img/mon/161_s.webp?v=4",
-    "shinyBack": "img/mon/161_sb.webp?v=4"
+    "image": "img/mon/161.webp?v=5",
+    "back": "img/mon/161_b.webp?v=5",
+    "shiny": "img/mon/161_s.webp?v=5",
+    "shinyBack": "img/mon/161_sb.webp?v=5"
    },
    "expYield": 23
   },
@@ -29155,10 +29155,10 @@ window.FM_DATA = {
     "seed": 650242058,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/162.webp?v=4",
-    "back": "img/mon/162_b.webp?v=4",
-    "shiny": "img/mon/162_s.webp?v=4",
-    "shinyBack": "img/mon/162_sb.webp?v=4"
+    "image": "img/mon/162.webp?v=5",
+    "back": "img/mon/162_b.webp?v=5",
+    "shiny": "img/mon/162_s.webp?v=5",
+    "shinyBack": "img/mon/162_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -29211,10 +29211,10 @@ window.FM_DATA = {
     "seed": 656885083,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/163.webp?v=4",
-    "back": "img/mon/163_b.webp?v=4",
-    "shiny": "img/mon/163_s.webp?v=4",
-    "shinyBack": "img/mon/163_sb.webp?v=4"
+    "image": "img/mon/163.webp?v=5",
+    "back": "img/mon/163_b.webp?v=5",
+    "shiny": "img/mon/163_s.webp?v=5",
+    "shinyBack": "img/mon/163_sb.webp?v=5"
    },
    "expYield": 23
   },
@@ -29276,10 +29276,10 @@ window.FM_DATA = {
     "seed": 656885083,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/164.webp?v=4",
-    "back": "img/mon/164_b.webp?v=4",
-    "shiny": "img/mon/164_s.webp?v=4",
-    "shinyBack": "img/mon/164_sb.webp?v=4"
+    "image": "img/mon/164.webp?v=5",
+    "back": "img/mon/164_b.webp?v=5",
+    "shiny": "img/mon/164_s.webp?v=5",
+    "shinyBack": "img/mon/164_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -29335,10 +29335,10 @@ window.FM_DATA = {
     "seed": 193809924,
     "plan": "floaty",
     "size": 1,
-    "image": "img/mon/165.webp?v=4",
-    "back": "img/mon/165_b.webp?v=4",
-    "shiny": "img/mon/165_s.webp?v=4",
-    "shinyBack": "img/mon/165_sb.webp?v=4"
+    "image": "img/mon/165.webp?v=5",
+    "back": "img/mon/165_b.webp?v=5",
+    "shiny": "img/mon/165_s.webp?v=5",
+    "shinyBack": "img/mon/165_sb.webp?v=5"
    },
    "expYield": 23
   },
@@ -29406,10 +29406,10 @@ window.FM_DATA = {
     "seed": 193809924,
     "plan": "floaty",
     "size": 3,
-    "image": "img/mon/166.webp?v=4",
-    "back": "img/mon/166_b.webp?v=4",
-    "shiny": "img/mon/166_s.webp?v=4",
-    "shinyBack": "img/mon/166_sb.webp?v=4"
+    "image": "img/mon/166.webp?v=5",
+    "back": "img/mon/166_b.webp?v=5",
+    "shiny": "img/mon/166_s.webp?v=5",
+    "shinyBack": "img/mon/166_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -29464,10 +29464,10 @@ window.FM_DATA = {
     "seed": 1795880000,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/167.webp?v=4",
-    "back": "img/mon/167_b.webp?v=4",
-    "shiny": "img/mon/167_s.webp?v=4",
-    "shinyBack": "img/mon/167_sb.webp?v=4"
+    "image": "img/mon/167.webp?v=5",
+    "back": "img/mon/167_b.webp?v=5",
+    "shiny": "img/mon/167_s.webp?v=5",
+    "shinyBack": "img/mon/167_sb.webp?v=5"
    },
    "expYield": 23
   },
@@ -29531,10 +29531,10 @@ window.FM_DATA = {
     "seed": 1795880000,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/168.webp?v=4",
-    "back": "img/mon/168_b.webp?v=4",
-    "shiny": "img/mon/168_s.webp?v=4",
-    "shinyBack": "img/mon/168_sb.webp?v=4"
+    "image": "img/mon/168.webp?v=5",
+    "back": "img/mon/168_b.webp?v=5",
+    "shiny": "img/mon/168_s.webp?v=5",
+    "shinyBack": "img/mon/168_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -29585,10 +29585,10 @@ window.FM_DATA = {
     "seed": 854152064,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/169.webp?v=4",
-    "back": "img/mon/169_b.webp?v=4",
-    "shiny": "img/mon/169_s.webp?v=4",
-    "shinyBack": "img/mon/169_sb.webp?v=4"
+    "image": "img/mon/169.webp?v=5",
+    "back": "img/mon/169_b.webp?v=5",
+    "shiny": "img/mon/169_s.webp?v=5",
+    "shinyBack": "img/mon/169_sb.webp?v=5"
    },
    "expYield": 23
   },
@@ -29648,10 +29648,10 @@ window.FM_DATA = {
     "seed": 854152064,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/170.webp?v=4",
-    "back": "img/mon/170_b.webp?v=4",
-    "shiny": "img/mon/170_s.webp?v=4",
-    "shinyBack": "img/mon/170_sb.webp?v=4"
+    "image": "img/mon/170.webp?v=5",
+    "back": "img/mon/170_b.webp?v=5",
+    "shiny": "img/mon/170_s.webp?v=5",
+    "shinyBack": "img/mon/170_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -29703,10 +29703,10 @@ window.FM_DATA = {
     "seed": 90274186,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/171.webp?v=4",
-    "back": "img/mon/171_b.webp?v=4",
-    "shiny": "img/mon/171_s.webp?v=4",
-    "shinyBack": "img/mon/171_sb.webp?v=4"
+    "image": "img/mon/171.webp?v=5",
+    "back": "img/mon/171_b.webp?v=5",
+    "shiny": "img/mon/171_s.webp?v=5",
+    "shinyBack": "img/mon/171_sb.webp?v=5"
    },
    "expYield": 24
   },
@@ -29768,10 +29768,10 @@ window.FM_DATA = {
     "seed": 90274186,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/172.webp?v=4",
-    "back": "img/mon/172_b.webp?v=4",
-    "shiny": "img/mon/172_s.webp?v=4",
-    "shinyBack": "img/mon/172_sb.webp?v=4"
+    "image": "img/mon/172.webp?v=5",
+    "back": "img/mon/172_b.webp?v=5",
+    "shiny": "img/mon/172_s.webp?v=5",
+    "shinyBack": "img/mon/172_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -29824,10 +29824,10 @@ window.FM_DATA = {
     "seed": 1246884301,
     "plan": "bird",
     "size": 1,
-    "image": "img/mon/173.webp?v=4",
-    "back": "img/mon/173_b.webp?v=4",
-    "shiny": "img/mon/173_s.webp?v=4",
-    "shinyBack": "img/mon/173_sb.webp?v=4"
+    "image": "img/mon/173.webp?v=5",
+    "back": "img/mon/173_b.webp?v=5",
+    "shiny": "img/mon/173_s.webp?v=5",
+    "shinyBack": "img/mon/173_sb.webp?v=5"
    },
    "expYield": 22
   },
@@ -29895,10 +29895,10 @@ window.FM_DATA = {
     "seed": 1246884301,
     "plan": "bird",
     "size": 3,
-    "image": "img/mon/174.webp?v=4",
-    "back": "img/mon/174_b.webp?v=4",
-    "shiny": "img/mon/174_s.webp?v=4",
-    "shinyBack": "img/mon/174_sb.webp?v=4"
+    "image": "img/mon/174.webp?v=5",
+    "back": "img/mon/174_b.webp?v=5",
+    "shiny": "img/mon/174_s.webp?v=5",
+    "shinyBack": "img/mon/174_sb.webp?v=5"
    },
    "expYield": 35
   },
@@ -29951,10 +29951,10 @@ window.FM_DATA = {
     "seed": 822381261,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/175.webp?v=4",
-    "back": "img/mon/175_b.webp?v=4",
-    "shiny": "img/mon/175_s.webp?v=4",
-    "shinyBack": "img/mon/175_sb.webp?v=4"
+    "image": "img/mon/175.webp?v=5",
+    "back": "img/mon/175_b.webp?v=5",
+    "shiny": "img/mon/175_s.webp?v=5",
+    "shinyBack": "img/mon/175_sb.webp?v=5"
    },
    "expYield": 24
   },
@@ -30020,10 +30020,10 @@ window.FM_DATA = {
     "seed": 822381261,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/176.webp?v=4",
-    "back": "img/mon/176_b.webp?v=4",
-    "shiny": "img/mon/176_s.webp?v=4",
-    "shinyBack": "img/mon/176_sb.webp?v=4"
+    "image": "img/mon/176.webp?v=5",
+    "back": "img/mon/176_b.webp?v=5",
+    "shiny": "img/mon/176_s.webp?v=5",
+    "shinyBack": "img/mon/176_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -30075,10 +30075,10 @@ window.FM_DATA = {
     "seed": 339581447,
     "plan": "bug",
     "size": 1,
-    "image": "img/mon/177.webp?v=4",
-    "back": "img/mon/177_b.webp?v=4",
-    "shiny": "img/mon/177_s.webp?v=4",
-    "shinyBack": "img/mon/177_sb.webp?v=4"
+    "image": "img/mon/177.webp?v=5",
+    "back": "img/mon/177_b.webp?v=5",
+    "shiny": "img/mon/177_s.webp?v=5",
+    "shinyBack": "img/mon/177_sb.webp?v=5"
    },
    "expYield": 24
   },
@@ -30141,10 +30141,10 @@ window.FM_DATA = {
     "seed": 339581447,
     "plan": "bug",
     "size": 3,
-    "image": "img/mon/178.webp?v=4",
-    "back": "img/mon/178_b.webp?v=4",
-    "shiny": "img/mon/178_s.webp?v=4",
-    "shinyBack": "img/mon/178_sb.webp?v=4"
+    "image": "img/mon/178.webp?v=5",
+    "back": "img/mon/178_b.webp?v=5",
+    "shiny": "img/mon/178_s.webp?v=5",
+    "shinyBack": "img/mon/178_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -30195,10 +30195,10 @@ window.FM_DATA = {
     "seed": 1184139461,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/179.webp?v=4",
-    "back": "img/mon/179_b.webp?v=4",
-    "shiny": "img/mon/179_s.webp?v=4",
-    "shinyBack": "img/mon/179_sb.webp?v=4"
+    "image": "img/mon/179.webp?v=5",
+    "back": "img/mon/179_b.webp?v=5",
+    "shiny": "img/mon/179_s.webp?v=5",
+    "shinyBack": "img/mon/179_sb.webp?v=5"
    },
    "expYield": 24
   },
@@ -30259,10 +30259,10 @@ window.FM_DATA = {
     "seed": 1184139461,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/180.webp?v=4",
-    "back": "img/mon/180_b.webp?v=4",
-    "shiny": "img/mon/180_s.webp?v=4",
-    "shinyBack": "img/mon/180_sb.webp?v=4"
+    "image": "img/mon/180.webp?v=5",
+    "back": "img/mon/180_b.webp?v=5",
+    "shiny": "img/mon/180_s.webp?v=5",
+    "shinyBack": "img/mon/180_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -30313,10 +30313,10 @@ window.FM_DATA = {
     "seed": 631117905,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/181.webp?v=4",
-    "back": "img/mon/181_b.webp?v=4",
-    "shiny": "img/mon/181_s.webp?v=4",
-    "shinyBack": "img/mon/181_sb.webp?v=4"
+    "image": "img/mon/181.webp?v=5",
+    "back": "img/mon/181_b.webp?v=5",
+    "shiny": "img/mon/181_s.webp?v=5",
+    "shinyBack": "img/mon/181_sb.webp?v=5"
    },
    "expYield": 24
   },
@@ -30378,10 +30378,10 @@ window.FM_DATA = {
     "seed": 631117905,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/182.webp?v=4",
-    "back": "img/mon/182_b.webp?v=4",
-    "shiny": "img/mon/182_s.webp?v=4",
-    "shinyBack": "img/mon/182_sb.webp?v=4"
+    "image": "img/mon/182.webp?v=5",
+    "back": "img/mon/182_b.webp?v=5",
+    "shiny": "img/mon/182_s.webp?v=5",
+    "shinyBack": "img/mon/182_sb.webp?v=5"
    },
    "expYield": 37
   },
@@ -30431,10 +30431,10 @@ window.FM_DATA = {
     "seed": 2042305541,
     "plan": "bird",
     "size": 1,
-    "image": "img/mon/183.webp?v=4",
-    "back": "img/mon/183_b.webp?v=4",
-    "shiny": "img/mon/183_s.webp?v=4",
-    "shinyBack": "img/mon/183_sb.webp?v=4"
+    "image": "img/mon/183.webp?v=5",
+    "back": "img/mon/183_b.webp?v=5",
+    "shiny": "img/mon/183_s.webp?v=5",
+    "shinyBack": "img/mon/183_sb.webp?v=5"
    },
    "expYield": 22
   },
@@ -30498,10 +30498,10 @@ window.FM_DATA = {
     "seed": 2042305541,
     "plan": "bird",
     "size": 3,
-    "image": "img/mon/184.webp?v=4",
-    "back": "img/mon/184_b.webp?v=4",
-    "shiny": "img/mon/184_s.webp?v=4",
-    "shinyBack": "img/mon/184_sb.webp?v=4"
+    "image": "img/mon/184.webp?v=5",
+    "back": "img/mon/184_b.webp?v=5",
+    "shiny": "img/mon/184_s.webp?v=5",
+    "shinyBack": "img/mon/184_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -30551,10 +30551,10 @@ window.FM_DATA = {
     "seed": 2001513193,
     "plan": "floaty",
     "size": 1,
-    "image": "img/mon/185.webp?v=4",
-    "back": "img/mon/185_b.webp?v=4",
-    "shiny": "img/mon/185_s.webp?v=4",
-    "shinyBack": "img/mon/185_sb.webp?v=4"
+    "image": "img/mon/185.webp?v=5",
+    "back": "img/mon/185_b.webp?v=5",
+    "shiny": "img/mon/185_s.webp?v=5",
+    "shinyBack": "img/mon/185_sb.webp?v=5"
    },
    "expYield": 22
   },
@@ -30615,10 +30615,10 @@ window.FM_DATA = {
     "seed": 2001513193,
     "plan": "floaty",
     "size": 3,
-    "image": "img/mon/186.webp?v=4",
-    "back": "img/mon/186_b.webp?v=4",
-    "shiny": "img/mon/186_s.webp?v=4",
-    "shinyBack": "img/mon/186_sb.webp?v=4"
+    "image": "img/mon/186.webp?v=5",
+    "back": "img/mon/186_b.webp?v=5",
+    "shiny": "img/mon/186_s.webp?v=5",
+    "shinyBack": "img/mon/186_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -30670,10 +30670,10 @@ window.FM_DATA = {
     "seed": 1512189340,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/187.webp?v=4",
-    "back": "img/mon/187_b.webp?v=4",
-    "shiny": "img/mon/187_s.webp?v=4",
-    "shinyBack": "img/mon/187_sb.webp?v=4"
+    "image": "img/mon/187.webp?v=5",
+    "back": "img/mon/187_b.webp?v=5",
+    "shiny": "img/mon/187_s.webp?v=5",
+    "shinyBack": "img/mon/187_sb.webp?v=5"
    },
    "expYield": 22
   },
@@ -30732,10 +30732,10 @@ window.FM_DATA = {
     "seed": 1512189340,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/188.webp?v=4",
-    "back": "img/mon/188_b.webp?v=4",
-    "shiny": "img/mon/188_s.webp?v=4",
-    "shinyBack": "img/mon/188_sb.webp?v=4"
+    "image": "img/mon/188.webp?v=5",
+    "back": "img/mon/188_b.webp?v=5",
+    "shiny": "img/mon/188_s.webp?v=5",
+    "shinyBack": "img/mon/188_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -30785,10 +30785,10 @@ window.FM_DATA = {
     "seed": 1864428800,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/189.webp?v=4",
-    "back": "img/mon/189_b.webp?v=4",
-    "shiny": "img/mon/189_s.webp?v=4",
-    "shinyBack": "img/mon/189_sb.webp?v=4"
+    "image": "img/mon/189.webp?v=5",
+    "back": "img/mon/189_b.webp?v=5",
+    "shiny": "img/mon/189_s.webp?v=5",
+    "shinyBack": "img/mon/189_sb.webp?v=5"
    },
    "expYield": 24
   },
@@ -30845,10 +30845,10 @@ window.FM_DATA = {
     "seed": 1864428800,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/190.webp?v=4",
-    "back": "img/mon/190_b.webp?v=4",
-    "shiny": "img/mon/190_s.webp?v=4",
-    "shinyBack": "img/mon/190_sb.webp?v=4"
+    "image": "img/mon/190.webp?v=5",
+    "back": "img/mon/190_b.webp?v=5",
+    "shiny": "img/mon/190_s.webp?v=5",
+    "shinyBack": "img/mon/190_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -30913,10 +30913,10 @@ window.FM_DATA = {
     "seed": 149676447,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/191.webp?v=4",
-    "back": "img/mon/191_b.webp?v=4",
-    "shiny": "img/mon/191_s.webp?v=4",
-    "shinyBack": "img/mon/191_sb.webp?v=4"
+    "image": "img/mon/191.webp?v=5",
+    "back": "img/mon/191_b.webp?v=5",
+    "shiny": "img/mon/191_s.webp?v=5",
+    "shinyBack": "img/mon/191_sb.webp?v=5"
    },
    "expYield": 24
   },
@@ -30997,10 +30997,10 @@ window.FM_DATA = {
     "seed": 149676447,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/192.webp?v=4",
-    "back": "img/mon/192_b.webp?v=4",
-    "shiny": "img/mon/192_s.webp?v=4",
-    "shinyBack": "img/mon/192_sb.webp?v=4"
+    "image": "img/mon/192.webp?v=5",
+    "back": "img/mon/192_b.webp?v=5",
+    "shiny": "img/mon/192_s.webp?v=5",
+    "shinyBack": "img/mon/192_sb.webp?v=5"
    },
    "expYield": 37
   },
@@ -31066,10 +31066,10 @@ window.FM_DATA = {
     "seed": 1723181949,
     "plan": "fish",
     "size": 1,
-    "image": "img/mon/193.webp?v=4",
-    "back": "img/mon/193_b.webp?v=4",
-    "shiny": "img/mon/193_s.webp?v=4",
-    "shinyBack": "img/mon/193_sb.webp?v=4"
+    "image": "img/mon/193.webp?v=5",
+    "back": "img/mon/193_b.webp?v=5",
+    "shiny": "img/mon/193_s.webp?v=5",
+    "shinyBack": "img/mon/193_sb.webp?v=5"
    },
    "expYield": 24
   },
@@ -31152,10 +31152,10 @@ window.FM_DATA = {
     "seed": 1723181949,
     "plan": "fish",
     "size": 3,
-    "image": "img/mon/194.webp?v=4",
-    "back": "img/mon/194_b.webp?v=4",
-    "shiny": "img/mon/194_s.webp?v=4",
-    "shinyBack": "img/mon/194_sb.webp?v=4"
+    "image": "img/mon/194.webp?v=5",
+    "back": "img/mon/194_b.webp?v=5",
+    "shiny": "img/mon/194_s.webp?v=5",
+    "shinyBack": "img/mon/194_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -31219,10 +31219,10 @@ window.FM_DATA = {
     "seed": 957813463,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/195.webp?v=4",
-    "back": "img/mon/195_b.webp?v=4",
-    "shiny": "img/mon/195_s.webp?v=4",
-    "shinyBack": "img/mon/195_sb.webp?v=4"
+    "image": "img/mon/195.webp?v=5",
+    "back": "img/mon/195_b.webp?v=5",
+    "shiny": "img/mon/195_s.webp?v=5",
+    "shinyBack": "img/mon/195_sb.webp?v=5"
    },
    "expYield": 23
   },
@@ -31300,10 +31300,10 @@ window.FM_DATA = {
     "seed": 957813463,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/196.webp?v=4",
-    "back": "img/mon/196_b.webp?v=4",
-    "shiny": "img/mon/196_s.webp?v=4",
-    "shinyBack": "img/mon/196_sb.webp?v=4"
+    "image": "img/mon/196.webp?v=5",
+    "back": "img/mon/196_b.webp?v=5",
+    "shiny": "img/mon/196_s.webp?v=5",
+    "shinyBack": "img/mon/196_sb.webp?v=5"
    },
    "expYield": 35
   },
@@ -31371,10 +31371,10 @@ window.FM_DATA = {
     "seed": 813408035,
     "plan": "floaty",
     "size": 1,
-    "image": "img/mon/197.webp?v=4",
-    "back": "img/mon/197_b.webp?v=4",
-    "shiny": "img/mon/197_s.webp?v=4",
-    "shinyBack": "img/mon/197_sb.webp?v=4"
+    "image": "img/mon/197.webp?v=5",
+    "back": "img/mon/197_b.webp?v=5",
+    "shiny": "img/mon/197_s.webp?v=5",
+    "shinyBack": "img/mon/197_sb.webp?v=5"
    },
    "expYield": 23
   },
@@ -31456,10 +31456,10 @@ window.FM_DATA = {
     "seed": 813408035,
     "plan": "floaty",
     "size": 3,
-    "image": "img/mon/198.webp?v=4",
-    "back": "img/mon/198_b.webp?v=4",
-    "shiny": "img/mon/198_s.webp?v=4",
-    "shinyBack": "img/mon/198_sb.webp?v=4"
+    "image": "img/mon/198.webp?v=5",
+    "back": "img/mon/198_b.webp?v=5",
+    "shiny": "img/mon/198_s.webp?v=5",
+    "shinyBack": "img/mon/198_sb.webp?v=5"
    },
    "expYield": 35
   },
@@ -31522,10 +31522,10 @@ window.FM_DATA = {
     "seed": 1740909996,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/199.webp?v=4",
-    "back": "img/mon/199_b.webp?v=4",
-    "shiny": "img/mon/199_s.webp?v=4",
-    "shinyBack": "img/mon/199_sb.webp?v=4"
+    "image": "img/mon/199.webp?v=5",
+    "back": "img/mon/199_b.webp?v=5",
+    "shiny": "img/mon/199_s.webp?v=5",
+    "shinyBack": "img/mon/199_sb.webp?v=5"
    },
    "expYield": 22
   },
@@ -31606,10 +31606,10 @@ window.FM_DATA = {
     "seed": 1740909996,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/200.webp?v=4",
-    "back": "img/mon/200_b.webp?v=4",
-    "shiny": "img/mon/200_s.webp?v=4",
-    "shinyBack": "img/mon/200_sb.webp?v=4"
+    "image": "img/mon/200.webp?v=5",
+    "back": "img/mon/200_b.webp?v=5",
+    "shiny": "img/mon/200_s.webp?v=5",
+    "shinyBack": "img/mon/200_sb.webp?v=5"
    },
    "expYield": 32
   },
@@ -31675,10 +31675,10 @@ window.FM_DATA = {
     "seed": 997310479,
     "plan": "floaty",
     "size": 1,
-    "image": "img/mon/201.webp?v=4",
-    "back": "img/mon/201_b.webp?v=4",
-    "shiny": "img/mon/201_s.webp?v=4",
-    "shinyBack": "img/mon/201_sb.webp?v=4"
+    "image": "img/mon/201.webp?v=5",
+    "back": "img/mon/201_b.webp?v=5",
+    "shiny": "img/mon/201_s.webp?v=5",
+    "shinyBack": "img/mon/201_sb.webp?v=5"
    },
    "expYield": 23
   },
@@ -31760,10 +31760,10 @@ window.FM_DATA = {
     "seed": 997310479,
     "plan": "floaty",
     "size": 3,
-    "image": "img/mon/202.webp?v=4",
-    "back": "img/mon/202_b.webp?v=4",
-    "shiny": "img/mon/202_s.webp?v=4",
-    "shinyBack": "img/mon/202_sb.webp?v=4"
+    "image": "img/mon/202.webp?v=5",
+    "back": "img/mon/202_b.webp?v=5",
+    "shiny": "img/mon/202_s.webp?v=5",
+    "shinyBack": "img/mon/202_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -31831,10 +31831,10 @@ window.FM_DATA = {
     "seed": 129144958,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/203.webp?v=4",
-    "back": "img/mon/203_b.webp?v=4",
-    "shiny": "img/mon/203_s.webp?v=4",
-    "shinyBack": "img/mon/203_sb.webp?v=4"
+    "image": "img/mon/203.webp?v=5",
+    "back": "img/mon/203_b.webp?v=5",
+    "shiny": "img/mon/203_s.webp?v=5",
+    "shinyBack": "img/mon/203_sb.webp?v=5"
    },
    "expYield": 20
   },
@@ -31916,10 +31916,10 @@ window.FM_DATA = {
     "seed": 129144958,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/204.webp?v=4",
-    "back": "img/mon/204_b.webp?v=4",
-    "shiny": "img/mon/204_s.webp?v=4",
-    "shinyBack": "img/mon/204_sb.webp?v=4"
+    "image": "img/mon/204.webp?v=5",
+    "back": "img/mon/204_b.webp?v=5",
+    "shiny": "img/mon/204_s.webp?v=5",
+    "shinyBack": "img/mon/204_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -32013,10 +32013,10 @@ window.FM_DATA = {
     "seed": 129144958,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/205.webp?v=4",
-    "back": "img/mon/205_b.webp?v=4",
-    "shiny": "img/mon/205_s.webp?v=4",
-    "shinyBack": "img/mon/205_sb.webp?v=4"
+    "image": "img/mon/205.webp?v=5",
+    "back": "img/mon/205_b.webp?v=5",
+    "shiny": "img/mon/205_s.webp?v=5",
+    "shinyBack": "img/mon/205_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -32080,10 +32080,10 @@ window.FM_DATA = {
     "seed": 2144407451,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/206.webp?v=4",
-    "back": "img/mon/206_b.webp?v=4",
-    "shiny": "img/mon/206_s.webp?v=4",
-    "shinyBack": "img/mon/206_sb.webp?v=4"
+    "image": "img/mon/206.webp?v=5",
+    "back": "img/mon/206_b.webp?v=5",
+    "shiny": "img/mon/206_s.webp?v=5",
+    "shinyBack": "img/mon/206_sb.webp?v=5"
    },
    "expYield": 19
   },
@@ -32164,10 +32164,10 @@ window.FM_DATA = {
     "seed": 2144407451,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/207.webp?v=4",
-    "back": "img/mon/207_b.webp?v=4",
-    "shiny": "img/mon/207_s.webp?v=4",
-    "shinyBack": "img/mon/207_sb.webp?v=4"
+    "image": "img/mon/207.webp?v=5",
+    "back": "img/mon/207_b.webp?v=5",
+    "shiny": "img/mon/207_s.webp?v=5",
+    "shinyBack": "img/mon/207_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -32258,10 +32258,10 @@ window.FM_DATA = {
     "seed": 2144407451,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/208.webp?v=4",
-    "back": "img/mon/208_b.webp?v=4",
-    "shiny": "img/mon/208_s.webp?v=4",
-    "shinyBack": "img/mon/208_sb.webp?v=4"
+    "image": "img/mon/208.webp?v=5",
+    "back": "img/mon/208_b.webp?v=5",
+    "shiny": "img/mon/208_s.webp?v=5",
+    "shinyBack": "img/mon/208_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -32327,10 +32327,10 @@ window.FM_DATA = {
     "seed": 53614740,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/209.webp?v=4",
-    "back": "img/mon/209_b.webp?v=4",
-    "shiny": "img/mon/209_s.webp?v=4",
-    "shinyBack": "img/mon/209_sb.webp?v=4"
+    "image": "img/mon/209.webp?v=5",
+    "back": "img/mon/209_b.webp?v=5",
+    "shiny": "img/mon/209_s.webp?v=5",
+    "shinyBack": "img/mon/209_sb.webp?v=5"
    },
    "expYield": 19
   },
@@ -32409,10 +32409,10 @@ window.FM_DATA = {
     "seed": 53614740,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/210.webp?v=4",
-    "back": "img/mon/210_b.webp?v=4",
-    "shiny": "img/mon/210_s.webp?v=4",
-    "shinyBack": "img/mon/210_sb.webp?v=4"
+    "image": "img/mon/210.webp?v=5",
+    "back": "img/mon/210_b.webp?v=5",
+    "shiny": "img/mon/210_s.webp?v=5",
+    "shinyBack": "img/mon/210_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -32502,10 +32502,10 @@ window.FM_DATA = {
     "seed": 53614740,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/211.webp?v=4",
-    "back": "img/mon/211_b.webp?v=4",
-    "shiny": "img/mon/211_s.webp?v=4",
-    "shinyBack": "img/mon/211_sb.webp?v=4"
+    "image": "img/mon/211.webp?v=5",
+    "back": "img/mon/211_b.webp?v=5",
+    "shiny": "img/mon/211_s.webp?v=5",
+    "shinyBack": "img/mon/211_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -32572,10 +32572,10 @@ window.FM_DATA = {
     "seed": 1849646317,
     "plan": "floaty",
     "size": 1,
-    "image": "img/mon/212.webp?v=4",
-    "back": "img/mon/212_b.webp?v=4",
-    "shiny": "img/mon/212_s.webp?v=4",
-    "shinyBack": "img/mon/212_sb.webp?v=4"
+    "image": "img/mon/212.webp?v=5",
+    "back": "img/mon/212_b.webp?v=5",
+    "shiny": "img/mon/212_s.webp?v=5",
+    "shinyBack": "img/mon/212_sb.webp?v=5"
    },
    "expYield": 20
   },
@@ -32659,10 +32659,10 @@ window.FM_DATA = {
     "seed": 1849646317,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/213.webp?v=4",
-    "back": "img/mon/213_b.webp?v=4",
-    "shiny": "img/mon/213_s.webp?v=4",
-    "shinyBack": "img/mon/213_sb.webp?v=4"
+    "image": "img/mon/213.webp?v=5",
+    "back": "img/mon/213_b.webp?v=5",
+    "shiny": "img/mon/213_s.webp?v=5",
+    "shinyBack": "img/mon/213_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -32753,10 +32753,10 @@ window.FM_DATA = {
     "seed": 1849646317,
     "plan": "floaty",
     "size": 3,
-    "image": "img/mon/214.webp?v=4",
-    "back": "img/mon/214_b.webp?v=4",
-    "shiny": "img/mon/214_s.webp?v=4",
-    "shinyBack": "img/mon/214_sb.webp?v=4"
+    "image": "img/mon/214.webp?v=5",
+    "back": "img/mon/214_b.webp?v=5",
+    "shiny": "img/mon/214_s.webp?v=5",
+    "shinyBack": "img/mon/214_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -32823,10 +32823,10 @@ window.FM_DATA = {
     "seed": 75930800,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/215.webp?v=4",
-    "back": "img/mon/215_b.webp?v=4",
-    "shiny": "img/mon/215_s.webp?v=4",
-    "shinyBack": "img/mon/215_sb.webp?v=4"
+    "image": "img/mon/215.webp?v=5",
+    "back": "img/mon/215_b.webp?v=5",
+    "shiny": "img/mon/215_s.webp?v=5",
+    "shinyBack": "img/mon/215_sb.webp?v=5"
    },
    "expYield": 21
   },
@@ -32909,10 +32909,10 @@ window.FM_DATA = {
     "seed": 75930800,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/216.webp?v=4",
-    "back": "img/mon/216_b.webp?v=4",
-    "shiny": "img/mon/216_s.webp?v=4",
-    "shinyBack": "img/mon/216_sb.webp?v=4"
+    "image": "img/mon/216.webp?v=5",
+    "back": "img/mon/216_b.webp?v=5",
+    "shiny": "img/mon/216_s.webp?v=5",
+    "shinyBack": "img/mon/216_sb.webp?v=5"
    },
    "expYield": 29
   },
@@ -33006,10 +33006,10 @@ window.FM_DATA = {
     "seed": 75930800,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/217.webp?v=4",
-    "back": "img/mon/217_b.webp?v=4",
-    "shiny": "img/mon/217_s.webp?v=4",
-    "shinyBack": "img/mon/217_sb.webp?v=4"
+    "image": "img/mon/217.webp?v=5",
+    "back": "img/mon/217_b.webp?v=5",
+    "shiny": "img/mon/217_s.webp?v=5",
+    "shinyBack": "img/mon/217_sb.webp?v=5"
    },
    "expYield": 38
   },
@@ -33075,10 +33075,10 @@ window.FM_DATA = {
     "seed": 756261945,
     "plan": "floaty",
     "size": 1,
-    "image": "img/mon/218.webp?v=4",
-    "back": "img/mon/218_b.webp?v=4",
-    "shiny": "img/mon/218_s.webp?v=4",
-    "shinyBack": "img/mon/218_sb.webp?v=4"
+    "image": "img/mon/218.webp?v=5",
+    "back": "img/mon/218_b.webp?v=5",
+    "shiny": "img/mon/218_s.webp?v=5",
+    "shinyBack": "img/mon/218_sb.webp?v=5"
    },
    "expYield": 21
   },
@@ -33159,10 +33159,10 @@ window.FM_DATA = {
     "seed": 756261945,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/219.webp?v=4",
-    "back": "img/mon/219_b.webp?v=4",
-    "shiny": "img/mon/219_s.webp?v=4",
-    "shinyBack": "img/mon/219_sb.webp?v=4"
+    "image": "img/mon/219.webp?v=5",
+    "back": "img/mon/219_b.webp?v=5",
+    "shiny": "img/mon/219_s.webp?v=5",
+    "shinyBack": "img/mon/219_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -33255,10 +33255,10 @@ window.FM_DATA = {
     "seed": 756261945,
     "plan": "floaty",
     "size": 3,
-    "image": "img/mon/220.webp?v=4",
-    "back": "img/mon/220_b.webp?v=4",
-    "shiny": "img/mon/220_s.webp?v=4",
-    "shinyBack": "img/mon/220_sb.webp?v=4"
+    "image": "img/mon/220.webp?v=5",
+    "back": "img/mon/220_b.webp?v=5",
+    "shiny": "img/mon/220_s.webp?v=5",
+    "shinyBack": "img/mon/220_sb.webp?v=5"
    },
    "expYield": 37
   },
@@ -33321,10 +33321,10 @@ window.FM_DATA = {
     "seed": 1730571909,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/221.webp?v=4",
-    "back": "img/mon/221_b.webp?v=4",
-    "shiny": "img/mon/221_s.webp?v=4",
-    "shinyBack": "img/mon/221_sb.webp?v=4"
+    "image": "img/mon/221.webp?v=5",
+    "back": "img/mon/221_b.webp?v=5",
+    "shiny": "img/mon/221_s.webp?v=5",
+    "shinyBack": "img/mon/221_sb.webp?v=5"
    },
    "expYield": 20
   },
@@ -33408,10 +33408,10 @@ window.FM_DATA = {
     "seed": 1730571909,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/222.webp?v=4",
-    "back": "img/mon/222_b.webp?v=4",
-    "shiny": "img/mon/222_s.webp?v=4",
-    "shinyBack": "img/mon/222_sb.webp?v=4"
+    "image": "img/mon/222.webp?v=5",
+    "back": "img/mon/222_b.webp?v=5",
+    "shiny": "img/mon/222_s.webp?v=5",
+    "shinyBack": "img/mon/222_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -33505,10 +33505,10 @@ window.FM_DATA = {
     "seed": 1730571909,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/223.webp?v=4",
-    "back": "img/mon/223_b.webp?v=4",
-    "shiny": "img/mon/223_s.webp?v=4",
-    "shinyBack": "img/mon/223_sb.webp?v=4"
+    "image": "img/mon/223.webp?v=5",
+    "back": "img/mon/223_b.webp?v=5",
+    "shiny": "img/mon/223_s.webp?v=5",
+    "shinyBack": "img/mon/223_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -33572,10 +33572,10 @@ window.FM_DATA = {
     "seed": 1874167075,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/224.webp?v=4",
-    "back": "img/mon/224_b.webp?v=4",
-    "shiny": "img/mon/224_s.webp?v=4",
-    "shinyBack": "img/mon/224_sb.webp?v=4"
+    "image": "img/mon/224.webp?v=5",
+    "back": "img/mon/224_b.webp?v=5",
+    "shiny": "img/mon/224_s.webp?v=5",
+    "shinyBack": "img/mon/224_sb.webp?v=5"
    },
    "expYield": 20
   },
@@ -33660,10 +33660,10 @@ window.FM_DATA = {
     "seed": 1874167075,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/225.webp?v=4",
-    "back": "img/mon/225_b.webp?v=4",
-    "shiny": "img/mon/225_s.webp?v=4",
-    "shinyBack": "img/mon/225_sb.webp?v=4"
+    "image": "img/mon/225.webp?v=5",
+    "back": "img/mon/225_b.webp?v=5",
+    "shiny": "img/mon/225_s.webp?v=5",
+    "shinyBack": "img/mon/225_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -33755,10 +33755,10 @@ window.FM_DATA = {
     "seed": 1874167075,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/226.webp?v=4",
-    "back": "img/mon/226_b.webp?v=4",
-    "shiny": "img/mon/226_s.webp?v=4",
-    "shinyBack": "img/mon/226_sb.webp?v=4"
+    "image": "img/mon/226.webp?v=5",
+    "back": "img/mon/226_b.webp?v=5",
+    "shiny": "img/mon/226_s.webp?v=5",
+    "shinyBack": "img/mon/226_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -33824,10 +33824,10 @@ window.FM_DATA = {
     "seed": 1415344355,
     "plan": "bug",
     "size": 1,
-    "image": "img/mon/227.webp?v=4",
-    "back": "img/mon/227_b.webp?v=4",
-    "shiny": "img/mon/227_s.webp?v=4",
-    "shinyBack": "img/mon/227_sb.webp?v=4"
+    "image": "img/mon/227.webp?v=5",
+    "back": "img/mon/227_b.webp?v=5",
+    "shiny": "img/mon/227_s.webp?v=5",
+    "shinyBack": "img/mon/227_sb.webp?v=5"
    },
    "expYield": 19
   },
@@ -33913,10 +33913,10 @@ window.FM_DATA = {
     "seed": 1415344355,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/228.webp?v=4",
-    "back": "img/mon/228_b.webp?v=4",
-    "shiny": "img/mon/228_s.webp?v=4",
-    "shinyBack": "img/mon/228_sb.webp?v=4"
+    "image": "img/mon/228.webp?v=5",
+    "back": "img/mon/228_b.webp?v=5",
+    "shiny": "img/mon/228_s.webp?v=5",
+    "shinyBack": "img/mon/228_sb.webp?v=5"
    },
    "expYield": 26
   },
@@ -34015,10 +34015,10 @@ window.FM_DATA = {
     "seed": 1415344355,
     "plan": "bug",
     "size": 3,
-    "image": "img/mon/229.webp?v=4",
-    "back": "img/mon/229_b.webp?v=4",
-    "shiny": "img/mon/229_s.webp?v=4",
-    "shinyBack": "img/mon/229_sb.webp?v=4"
+    "image": "img/mon/229.webp?v=5",
+    "back": "img/mon/229_b.webp?v=5",
+    "shiny": "img/mon/229_s.webp?v=5",
+    "shinyBack": "img/mon/229_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -34081,10 +34081,10 @@ window.FM_DATA = {
     "seed": 1905837711,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/230.webp?v=4",
-    "back": "img/mon/230_b.webp?v=4",
-    "shiny": "img/mon/230_s.webp?v=4",
-    "shinyBack": "img/mon/230_sb.webp?v=4"
+    "image": "img/mon/230.webp?v=5",
+    "back": "img/mon/230_b.webp?v=5",
+    "shiny": "img/mon/230_s.webp?v=5",
+    "shinyBack": "img/mon/230_sb.webp?v=5"
    },
    "expYield": 19
   },
@@ -34169,10 +34169,10 @@ window.FM_DATA = {
     "seed": 1905837711,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/231.webp?v=4",
-    "back": "img/mon/231_b.webp?v=4",
-    "shiny": "img/mon/231_s.webp?v=4",
-    "shinyBack": "img/mon/231_sb.webp?v=4"
+    "image": "img/mon/231.webp?v=5",
+    "back": "img/mon/231_b.webp?v=5",
+    "shiny": "img/mon/231_s.webp?v=5",
+    "shinyBack": "img/mon/231_sb.webp?v=5"
    },
    "expYield": 26
   },
@@ -34268,10 +34268,10 @@ window.FM_DATA = {
     "seed": 1905837711,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/232.webp?v=4",
-    "back": "img/mon/232_b.webp?v=4",
-    "shiny": "img/mon/232_s.webp?v=4",
-    "shinyBack": "img/mon/232_sb.webp?v=4"
+    "image": "img/mon/232.webp?v=5",
+    "back": "img/mon/232_b.webp?v=5",
+    "shiny": "img/mon/232_s.webp?v=5",
+    "shinyBack": "img/mon/232_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -34339,10 +34339,10 @@ window.FM_DATA = {
     "seed": 298690537,
     "plan": "serpent",
     "size": 1,
-    "image": "img/mon/233.webp?v=4",
-    "back": "img/mon/233_b.webp?v=4",
-    "shiny": "img/mon/233_s.webp?v=4",
-    "shinyBack": "img/mon/233_sb.webp?v=4"
+    "image": "img/mon/233.webp?v=5",
+    "back": "img/mon/233_b.webp?v=5",
+    "shiny": "img/mon/233_s.webp?v=5",
+    "shinyBack": "img/mon/233_sb.webp?v=5"
    },
    "expYield": 21
   },
@@ -34430,10 +34430,10 @@ window.FM_DATA = {
     "seed": 298690537,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/234.webp?v=4",
-    "back": "img/mon/234_b.webp?v=4",
-    "shiny": "img/mon/234_s.webp?v=4",
-    "shinyBack": "img/mon/234_sb.webp?v=4"
+    "image": "img/mon/234.webp?v=5",
+    "back": "img/mon/234_b.webp?v=5",
+    "shiny": "img/mon/234_s.webp?v=5",
+    "shinyBack": "img/mon/234_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -34530,10 +34530,10 @@ window.FM_DATA = {
     "seed": 298690537,
     "plan": "serpent",
     "size": 3,
-    "image": "img/mon/235.webp?v=4",
-    "back": "img/mon/235_b.webp?v=4",
-    "shiny": "img/mon/235_s.webp?v=4",
-    "shinyBack": "img/mon/235_sb.webp?v=4"
+    "image": "img/mon/235.webp?v=5",
+    "back": "img/mon/235_b.webp?v=5",
+    "shiny": "img/mon/235_s.webp?v=5",
+    "shinyBack": "img/mon/235_sb.webp?v=5"
    },
    "expYield": 37
   },
@@ -34596,10 +34596,10 @@ window.FM_DATA = {
     "seed": 559313454,
     "plan": "bird",
     "size": 1,
-    "image": "img/mon/236.webp?v=4",
-    "back": "img/mon/236_b.webp?v=4",
-    "shiny": "img/mon/236_s.webp?v=4",
-    "shinyBack": "img/mon/236_sb.webp?v=4"
+    "image": "img/mon/236.webp?v=5",
+    "back": "img/mon/236_b.webp?v=5",
+    "shiny": "img/mon/236_s.webp?v=5",
+    "shinyBack": "img/mon/236_sb.webp?v=5"
    },
    "expYield": 20
   },
@@ -34681,10 +34681,10 @@ window.FM_DATA = {
     "seed": 559313454,
     "plan": "bird",
     "size": 2,
-    "image": "img/mon/237.webp?v=4",
-    "back": "img/mon/237_b.webp?v=4",
-    "shiny": "img/mon/237_s.webp?v=4",
-    "shinyBack": "img/mon/237_sb.webp?v=4"
+    "image": "img/mon/237.webp?v=5",
+    "back": "img/mon/237_b.webp?v=5",
+    "shiny": "img/mon/237_s.webp?v=5",
+    "shinyBack": "img/mon/237_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -34776,10 +34776,10 @@ window.FM_DATA = {
     "seed": 559313454,
     "plan": "bird",
     "size": 3,
-    "image": "img/mon/238.webp?v=4",
-    "back": "img/mon/238_b.webp?v=4",
-    "shiny": "img/mon/238_s.webp?v=4",
-    "shinyBack": "img/mon/238_sb.webp?v=4"
+    "image": "img/mon/238.webp?v=5",
+    "back": "img/mon/238_b.webp?v=5",
+    "shiny": "img/mon/238_s.webp?v=5",
+    "shinyBack": "img/mon/238_sb.webp?v=5"
    },
    "expYield": 35
   },
@@ -34846,10 +34846,10 @@ window.FM_DATA = {
     "seed": 1004354289,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/239.webp?v=4",
-    "back": "img/mon/239_b.webp?v=4",
-    "shiny": "img/mon/239_s.webp?v=4",
-    "shinyBack": "img/mon/239_sb.webp?v=4"
+    "image": "img/mon/239.webp?v=5",
+    "back": "img/mon/239_b.webp?v=5",
+    "shiny": "img/mon/239_s.webp?v=5",
+    "shinyBack": "img/mon/239_sb.webp?v=5"
    },
    "expYield": 22
   },
@@ -34929,10 +34929,10 @@ window.FM_DATA = {
     "seed": 1004354289,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/240.webp?v=4",
-    "back": "img/mon/240_b.webp?v=4",
-    "shiny": "img/mon/240_s.webp?v=4",
-    "shinyBack": "img/mon/240_sb.webp?v=4"
+    "image": "img/mon/240.webp?v=5",
+    "back": "img/mon/240_b.webp?v=5",
+    "shiny": "img/mon/240_s.webp?v=5",
+    "shinyBack": "img/mon/240_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -35024,10 +35024,10 @@ window.FM_DATA = {
     "seed": 1004354289,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/241.webp?v=4",
-    "back": "img/mon/241_b.webp?v=4",
-    "shiny": "img/mon/241_s.webp?v=4",
-    "shinyBack": "img/mon/241_sb.webp?v=4"
+    "image": "img/mon/241.webp?v=5",
+    "back": "img/mon/241_b.webp?v=5",
+    "shiny": "img/mon/241_s.webp?v=5",
+    "shinyBack": "img/mon/241_sb.webp?v=5"
    },
    "expYield": 38
   },
@@ -35087,10 +35087,10 @@ window.FM_DATA = {
     "seed": 1356115868,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/242.webp?v=4",
-    "back": "img/mon/242_b.webp?v=4",
-    "shiny": "img/mon/242_s.webp?v=4",
-    "shinyBack": "img/mon/242_sb.webp?v=4"
+    "image": "img/mon/242.webp?v=5",
+    "back": "img/mon/242_b.webp?v=5",
+    "shiny": "img/mon/242_s.webp?v=5",
+    "shinyBack": "img/mon/242_sb.webp?v=5"
    },
    "expYield": 20
   },
@@ -35170,10 +35170,10 @@ window.FM_DATA = {
     "seed": 1356115868,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/243.webp?v=4",
-    "back": "img/mon/243_b.webp?v=4",
-    "shiny": "img/mon/243_s.webp?v=4",
-    "shinyBack": "img/mon/243_sb.webp?v=4"
+    "image": "img/mon/243.webp?v=5",
+    "back": "img/mon/243_b.webp?v=5",
+    "shiny": "img/mon/243_s.webp?v=5",
+    "shinyBack": "img/mon/243_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -35262,10 +35262,10 @@ window.FM_DATA = {
     "seed": 1356115868,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/244.webp?v=4",
-    "back": "img/mon/244_b.webp?v=4",
-    "shiny": "img/mon/244_s.webp?v=4",
-    "shinyBack": "img/mon/244_sb.webp?v=4"
+    "image": "img/mon/244.webp?v=5",
+    "back": "img/mon/244_b.webp?v=5",
+    "shiny": "img/mon/244_s.webp?v=5",
+    "shinyBack": "img/mon/244_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -35332,10 +35332,10 @@ window.FM_DATA = {
     "seed": 1379094953,
     "plan": "quad",
     "size": 1,
-    "image": "img/mon/245.webp?v=4",
-    "back": "img/mon/245_b.webp?v=4",
-    "shiny": "img/mon/245_s.webp?v=4",
-    "shinyBack": "img/mon/245_sb.webp?v=4"
+    "image": "img/mon/245.webp?v=5",
+    "back": "img/mon/245_b.webp?v=5",
+    "shiny": "img/mon/245_s.webp?v=5",
+    "shinyBack": "img/mon/245_sb.webp?v=5"
    },
    "expYield": 20
   },
@@ -35420,10 +35420,10 @@ window.FM_DATA = {
     "seed": 1379094953,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/246.webp?v=4",
-    "back": "img/mon/246_b.webp?v=4",
-    "shiny": "img/mon/246_s.webp?v=4",
-    "shinyBack": "img/mon/246_sb.webp?v=4"
+    "image": "img/mon/246.webp?v=5",
+    "back": "img/mon/246_b.webp?v=5",
+    "shiny": "img/mon/246_s.webp?v=5",
+    "shinyBack": "img/mon/246_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -35519,10 +35519,10 @@ window.FM_DATA = {
     "seed": 1379094953,
     "plan": "quad",
     "size": 3,
-    "image": "img/mon/247.webp?v=4",
-    "back": "img/mon/247_b.webp?v=4",
-    "shiny": "img/mon/247_s.webp?v=4",
-    "shinyBack": "img/mon/247_sb.webp?v=4"
+    "image": "img/mon/247.webp?v=5",
+    "back": "img/mon/247_b.webp?v=5",
+    "shiny": "img/mon/247_s.webp?v=5",
+    "shinyBack": "img/mon/247_sb.webp?v=5"
    },
    "expYield": 35
   },
@@ -35584,10 +35584,10 @@ window.FM_DATA = {
     "seed": 237108579,
     "plan": "floaty",
     "size": 1,
-    "image": "img/mon/248.webp?v=4",
-    "back": "img/mon/248_b.webp?v=4",
-    "shiny": "img/mon/248_s.webp?v=4",
-    "shinyBack": "img/mon/248_sb.webp?v=4"
+    "image": "img/mon/248.webp?v=5",
+    "back": "img/mon/248_b.webp?v=5",
+    "shiny": "img/mon/248_s.webp?v=5",
+    "shinyBack": "img/mon/248_sb.webp?v=5"
    },
    "expYield": 20
   },
@@ -35670,10 +35670,10 @@ window.FM_DATA = {
     "seed": 237108579,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/249.webp?v=4",
-    "back": "img/mon/249_b.webp?v=4",
-    "shiny": "img/mon/249_s.webp?v=4",
-    "shinyBack": "img/mon/249_sb.webp?v=4"
+    "image": "img/mon/249.webp?v=5",
+    "back": "img/mon/249_b.webp?v=5",
+    "shiny": "img/mon/249_s.webp?v=5",
+    "shinyBack": "img/mon/249_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -35771,10 +35771,10 @@ window.FM_DATA = {
     "seed": 237108579,
     "plan": "floaty",
     "size": 3,
-    "image": "img/mon/250.webp?v=4",
-    "back": "img/mon/250_b.webp?v=4",
-    "shiny": "img/mon/250_s.webp?v=4",
-    "shinyBack": "img/mon/250_sb.webp?v=4"
+    "image": "img/mon/250.webp?v=5",
+    "back": "img/mon/250_b.webp?v=5",
+    "shiny": "img/mon/250_s.webp?v=5",
+    "shinyBack": "img/mon/250_sb.webp?v=5"
    },
    "expYield": 35
   },
@@ -35839,10 +35839,10 @@ window.FM_DATA = {
     "seed": 1303587315,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/251.webp?v=4",
-    "back": "img/mon/251_b.webp?v=4",
-    "shiny": "img/mon/251_s.webp?v=4",
-    "shinyBack": "img/mon/251_sb.webp?v=4"
+    "image": "img/mon/251.webp?v=5",
+    "back": "img/mon/251_b.webp?v=5",
+    "shiny": "img/mon/251_s.webp?v=5",
+    "shinyBack": "img/mon/251_sb.webp?v=5"
    },
    "expYield": 19
   },
@@ -35925,10 +35925,10 @@ window.FM_DATA = {
     "seed": 1303587315,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/252.webp?v=4",
-    "back": "img/mon/252_b.webp?v=4",
-    "shiny": "img/mon/252_s.webp?v=4",
-    "shinyBack": "img/mon/252_sb.webp?v=4"
+    "image": "img/mon/252.webp?v=5",
+    "back": "img/mon/252_b.webp?v=5",
+    "shiny": "img/mon/252_s.webp?v=5",
+    "shinyBack": "img/mon/252_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -36022,10 +36022,10 @@ window.FM_DATA = {
     "seed": 1303587315,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/253.webp?v=4",
-    "back": "img/mon/253_b.webp?v=4",
-    "shiny": "img/mon/253_s.webp?v=4",
-    "shinyBack": "img/mon/253_sb.webp?v=4"
+    "image": "img/mon/253.webp?v=5",
+    "back": "img/mon/253_b.webp?v=5",
+    "shiny": "img/mon/253_s.webp?v=5",
+    "shinyBack": "img/mon/253_sb.webp?v=5"
    },
    "expYield": 35
   },
@@ -36089,10 +36089,10 @@ window.FM_DATA = {
     "seed": 1590799807,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/254.webp?v=4",
-    "back": "img/mon/254_b.webp?v=4",
-    "shiny": "img/mon/254_s.webp?v=4",
-    "shinyBack": "img/mon/254_sb.webp?v=4"
+    "image": "img/mon/254.webp?v=5",
+    "back": "img/mon/254_b.webp?v=5",
+    "shiny": "img/mon/254_s.webp?v=5",
+    "shinyBack": "img/mon/254_sb.webp?v=5"
    },
    "expYield": 20
   },
@@ -36174,10 +36174,10 @@ window.FM_DATA = {
     "seed": 1590799807,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/255.webp?v=4",
-    "back": "img/mon/255_b.webp?v=4",
-    "shiny": "img/mon/255_s.webp?v=4",
-    "shinyBack": "img/mon/255_sb.webp?v=4"
+    "image": "img/mon/255.webp?v=5",
+    "back": "img/mon/255_b.webp?v=5",
+    "shiny": "img/mon/255_s.webp?v=5",
+    "shinyBack": "img/mon/255_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -36269,10 +36269,10 @@ window.FM_DATA = {
     "seed": 1590799807,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/256.webp?v=4",
-    "back": "img/mon/256_b.webp?v=4",
-    "shiny": "img/mon/256_s.webp?v=4",
-    "shinyBack": "img/mon/256_sb.webp?v=4"
+    "image": "img/mon/256.webp?v=5",
+    "back": "img/mon/256_b.webp?v=5",
+    "shiny": "img/mon/256_s.webp?v=5",
+    "shinyBack": "img/mon/256_sb.webp?v=5"
    },
    "expYield": 37
   },
@@ -36333,10 +36333,10 @@ window.FM_DATA = {
     "seed": 860016009,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/257.webp?v=4",
-    "back": "img/mon/257_b.webp?v=4",
-    "shiny": "img/mon/257_s.webp?v=4",
-    "shinyBack": "img/mon/257_sb.webp?v=4"
+    "image": "img/mon/257.webp?v=5",
+    "back": "img/mon/257_b.webp?v=5",
+    "shiny": "img/mon/257_s.webp?v=5",
+    "shinyBack": "img/mon/257_sb.webp?v=5"
    },
    "expYield": 19
   },
@@ -36413,10 +36413,10 @@ window.FM_DATA = {
     "seed": 860016009,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/258.webp?v=4",
-    "back": "img/mon/258_b.webp?v=4",
-    "shiny": "img/mon/258_s.webp?v=4",
-    "shinyBack": "img/mon/258_sb.webp?v=4"
+    "image": "img/mon/258.webp?v=5",
+    "back": "img/mon/258_b.webp?v=5",
+    "shiny": "img/mon/258_s.webp?v=5",
+    "shinyBack": "img/mon/258_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -36509,10 +36509,10 @@ window.FM_DATA = {
     "seed": 860016009,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/259.webp?v=4",
-    "back": "img/mon/259_b.webp?v=4",
-    "shiny": "img/mon/259_s.webp?v=4",
-    "shinyBack": "img/mon/259_sb.webp?v=4"
+    "image": "img/mon/259.webp?v=5",
+    "back": "img/mon/259_b.webp?v=5",
+    "shiny": "img/mon/259_s.webp?v=5",
+    "shinyBack": "img/mon/259_sb.webp?v=5"
    },
    "expYield": 35
   },
@@ -36576,10 +36576,10 @@ window.FM_DATA = {
     "seed": 1400792947,
     "plan": "bug",
     "size": 1,
-    "image": "img/mon/260.webp?v=4",
-    "back": "img/mon/260_b.webp?v=4",
-    "shiny": "img/mon/260_s.webp?v=4",
-    "shinyBack": "img/mon/260_sb.webp?v=4"
+    "image": "img/mon/260.webp?v=5",
+    "back": "img/mon/260_b.webp?v=5",
+    "shiny": "img/mon/260_s.webp?v=5",
+    "shinyBack": "img/mon/260_sb.webp?v=5"
    },
    "expYield": 20
   },
@@ -36665,10 +36665,10 @@ window.FM_DATA = {
     "seed": 1400792947,
     "plan": "bug",
     "size": 2,
-    "image": "img/mon/261.webp?v=4",
-    "back": "img/mon/261_b.webp?v=4",
-    "shiny": "img/mon/261_s.webp?v=4",
-    "shinyBack": "img/mon/261_sb.webp?v=4"
+    "image": "img/mon/261.webp?v=5",
+    "back": "img/mon/261_b.webp?v=5",
+    "shiny": "img/mon/261_s.webp?v=5",
+    "shinyBack": "img/mon/261_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -36762,10 +36762,10 @@ window.FM_DATA = {
     "seed": 1400792947,
     "plan": "bug",
     "size": 3,
-    "image": "img/mon/262.webp?v=4",
-    "back": "img/mon/262_b.webp?v=4",
-    "shiny": "img/mon/262_s.webp?v=4",
-    "shinyBack": "img/mon/262_sb.webp?v=4"
+    "image": "img/mon/262.webp?v=5",
+    "back": "img/mon/262_b.webp?v=5",
+    "shiny": "img/mon/262_s.webp?v=5",
+    "shinyBack": "img/mon/262_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -36829,10 +36829,10 @@ window.FM_DATA = {
     "seed": 875127857,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/263.webp?v=4",
-    "back": "img/mon/263_b.webp?v=4",
-    "shiny": "img/mon/263_s.webp?v=4",
-    "shinyBack": "img/mon/263_sb.webp?v=4"
+    "image": "img/mon/263.webp?v=5",
+    "back": "img/mon/263_b.webp?v=5",
+    "shiny": "img/mon/263_s.webp?v=5",
+    "shinyBack": "img/mon/263_sb.webp?v=5"
    },
    "expYield": 20
   },
@@ -36917,10 +36917,10 @@ window.FM_DATA = {
     "seed": 875127857,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/264.webp?v=4",
-    "back": "img/mon/264_b.webp?v=4",
-    "shiny": "img/mon/264_s.webp?v=4",
-    "shinyBack": "img/mon/264_sb.webp?v=4"
+    "image": "img/mon/264.webp?v=5",
+    "back": "img/mon/264_b.webp?v=5",
+    "shiny": "img/mon/264_s.webp?v=5",
+    "shinyBack": "img/mon/264_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -37014,10 +37014,10 @@ window.FM_DATA = {
     "seed": 875127857,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/265.webp?v=4",
-    "back": "img/mon/265_b.webp?v=4",
-    "shiny": "img/mon/265_s.webp?v=4",
-    "shinyBack": "img/mon/265_sb.webp?v=4"
+    "image": "img/mon/265.webp?v=5",
+    "back": "img/mon/265_b.webp?v=5",
+    "shiny": "img/mon/265_s.webp?v=5",
+    "shinyBack": "img/mon/265_sb.webp?v=5"
    },
    "expYield": 35
   },
@@ -37081,10 +37081,10 @@ window.FM_DATA = {
     "seed": 555264226,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/266.webp?v=4",
-    "back": "img/mon/266_b.webp?v=4",
-    "shiny": "img/mon/266_s.webp?v=4",
-    "shinyBack": "img/mon/266_sb.webp?v=4"
+    "image": "img/mon/266.webp?v=5",
+    "back": "img/mon/266_b.webp?v=5",
+    "shiny": "img/mon/266_s.webp?v=5",
+    "shinyBack": "img/mon/266_sb.webp?v=5"
    },
    "expYield": 21
   },
@@ -37165,10 +37165,10 @@ window.FM_DATA = {
     "seed": 555264226,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/267.webp?v=4",
-    "back": "img/mon/267_b.webp?v=4",
-    "shiny": "img/mon/267_s.webp?v=4",
-    "shinyBack": "img/mon/267_sb.webp?v=4"
+    "image": "img/mon/267.webp?v=5",
+    "back": "img/mon/267_b.webp?v=5",
+    "shiny": "img/mon/267_s.webp?v=5",
+    "shinyBack": "img/mon/267_sb.webp?v=5"
    },
    "expYield": 29
   },
@@ -37262,10 +37262,10 @@ window.FM_DATA = {
     "seed": 555264226,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/268.webp?v=4",
-    "back": "img/mon/268_b.webp?v=4",
-    "shiny": "img/mon/268_s.webp?v=4",
-    "shinyBack": "img/mon/268_sb.webp?v=4"
+    "image": "img/mon/268.webp?v=5",
+    "back": "img/mon/268_b.webp?v=5",
+    "shiny": "img/mon/268_s.webp?v=5",
+    "shinyBack": "img/mon/268_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -37329,10 +37329,10 @@ window.FM_DATA = {
     "seed": 520627747,
     "plan": "serpent",
     "size": 1,
-    "image": "img/mon/269.webp?v=4",
-    "back": "img/mon/269_b.webp?v=4",
-    "shiny": "img/mon/269_s.webp?v=4",
-    "shinyBack": "img/mon/269_sb.webp?v=4"
+    "image": "img/mon/269.webp?v=5",
+    "back": "img/mon/269_b.webp?v=5",
+    "shiny": "img/mon/269_s.webp?v=5",
+    "shinyBack": "img/mon/269_sb.webp?v=5"
    },
    "expYield": 20
   },
@@ -37416,10 +37416,10 @@ window.FM_DATA = {
     "seed": 520627747,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/270.webp?v=4",
-    "back": "img/mon/270_b.webp?v=4",
-    "shiny": "img/mon/270_s.webp?v=4",
-    "shinyBack": "img/mon/270_sb.webp?v=4"
+    "image": "img/mon/270.webp?v=5",
+    "back": "img/mon/270_b.webp?v=5",
+    "shiny": "img/mon/270_s.webp?v=5",
+    "shinyBack": "img/mon/270_sb.webp?v=5"
    },
    "expYield": 28
   },
@@ -37510,10 +37510,10 @@ window.FM_DATA = {
     "seed": 520627747,
     "plan": "serpent",
     "size": 3,
-    "image": "img/mon/271.webp?v=4",
-    "back": "img/mon/271_b.webp?v=4",
-    "shiny": "img/mon/271_s.webp?v=4",
-    "shinyBack": "img/mon/271_sb.webp?v=4"
+    "image": "img/mon/271.webp?v=5",
+    "back": "img/mon/271_b.webp?v=5",
+    "shiny": "img/mon/271_s.webp?v=5",
+    "shinyBack": "img/mon/271_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -37575,10 +37575,10 @@ window.FM_DATA = {
     "seed": 1046992643,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/272.webp?v=4",
-    "back": "img/mon/272_b.webp?v=4",
-    "shiny": "img/mon/272_s.webp?v=4",
-    "shinyBack": "img/mon/272_sb.webp?v=4"
+    "image": "img/mon/272.webp?v=5",
+    "back": "img/mon/272_b.webp?v=5",
+    "shiny": "img/mon/272_s.webp?v=5",
+    "shinyBack": "img/mon/272_sb.webp?v=5"
    },
    "expYield": 22
   },
@@ -37660,10 +37660,10 @@ window.FM_DATA = {
     "seed": 1046992643,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/273.webp?v=4",
-    "back": "img/mon/273_b.webp?v=4",
-    "shiny": "img/mon/273_s.webp?v=4",
-    "shinyBack": "img/mon/273_sb.webp?v=4"
+    "image": "img/mon/273.webp?v=5",
+    "back": "img/mon/273_b.webp?v=5",
+    "shiny": "img/mon/273_s.webp?v=5",
+    "shinyBack": "img/mon/273_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -37755,10 +37755,10 @@ window.FM_DATA = {
     "seed": 1046992643,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/274.webp?v=4",
-    "back": "img/mon/274_b.webp?v=4",
-    "shiny": "img/mon/274_s.webp?v=4",
-    "shinyBack": "img/mon/274_sb.webp?v=4"
+    "image": "img/mon/274.webp?v=5",
+    "back": "img/mon/274_b.webp?v=5",
+    "shiny": "img/mon/274_s.webp?v=5",
+    "shinyBack": "img/mon/274_sb.webp?v=5"
    },
    "expYield": 38
   },
@@ -37825,10 +37825,10 @@ window.FM_DATA = {
     "seed": 1539448173,
     "plan": "blob",
     "size": 1,
-    "image": "img/mon/275.webp?v=4",
-    "back": "img/mon/275_b.webp?v=4",
-    "shiny": "img/mon/275_s.webp?v=4",
-    "shinyBack": "img/mon/275_sb.webp?v=4"
+    "image": "img/mon/275.webp?v=5",
+    "back": "img/mon/275_b.webp?v=5",
+    "shiny": "img/mon/275_s.webp?v=5",
+    "shinyBack": "img/mon/275_sb.webp?v=5"
    },
    "expYield": 21
   },
@@ -37910,10 +37910,10 @@ window.FM_DATA = {
     "seed": 1539448173,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/276.webp?v=4",
-    "back": "img/mon/276_b.webp?v=4",
-    "shiny": "img/mon/276_s.webp?v=4",
-    "shinyBack": "img/mon/276_sb.webp?v=4"
+    "image": "img/mon/276.webp?v=5",
+    "back": "img/mon/276_b.webp?v=5",
+    "shiny": "img/mon/276_s.webp?v=5",
+    "shinyBack": "img/mon/276_sb.webp?v=5"
    },
    "expYield": 30
   },
@@ -38007,10 +38007,10 @@ window.FM_DATA = {
     "seed": 1539448173,
     "plan": "blob",
     "size": 3,
-    "image": "img/mon/277.webp?v=4",
-    "back": "img/mon/277_b.webp?v=4",
-    "shiny": "img/mon/277_s.webp?v=4",
-    "shinyBack": "img/mon/277_sb.webp?v=4"
+    "image": "img/mon/277.webp?v=5",
+    "back": "img/mon/277_b.webp?v=5",
+    "shiny": "img/mon/277_s.webp?v=5",
+    "shinyBack": "img/mon/277_sb.webp?v=5"
    },
    "expYield": 37
   },
@@ -38073,10 +38073,10 @@ window.FM_DATA = {
     "seed": 803922484,
     "plan": "biped",
     "size": 1,
-    "image": "img/mon/278.webp?v=4",
-    "back": "img/mon/278_b.webp?v=4",
-    "shiny": "img/mon/278_s.webp?v=4",
-    "shinyBack": "img/mon/278_sb.webp?v=4"
+    "image": "img/mon/278.webp?v=5",
+    "back": "img/mon/278_b.webp?v=5",
+    "shiny": "img/mon/278_s.webp?v=5",
+    "shinyBack": "img/mon/278_sb.webp?v=5"
    },
    "expYield": 20
   },
@@ -38157,10 +38157,10 @@ window.FM_DATA = {
     "seed": 803922484,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/279.webp?v=4",
-    "back": "img/mon/279_b.webp?v=4",
-    "shiny": "img/mon/279_s.webp?v=4",
-    "shinyBack": "img/mon/279_sb.webp?v=4"
+    "image": "img/mon/279.webp?v=5",
+    "back": "img/mon/279_b.webp?v=5",
+    "shiny": "img/mon/279_s.webp?v=5",
+    "shinyBack": "img/mon/279_sb.webp?v=5"
    },
    "expYield": 27
   },
@@ -38256,10 +38256,10 @@ window.FM_DATA = {
     "seed": 803922484,
     "plan": "biped",
     "size": 3,
-    "image": "img/mon/280.webp?v=4",
-    "back": "img/mon/280_b.webp?v=4",
-    "shiny": "img/mon/280_s.webp?v=4",
-    "shinyBack": "img/mon/280_sb.webp?v=4"
+    "image": "img/mon/280.webp?v=5",
+    "back": "img/mon/280_b.webp?v=5",
+    "shiny": "img/mon/280_s.webp?v=5",
+    "shinyBack": "img/mon/280_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -38326,10 +38326,10 @@ window.FM_DATA = {
     "seed": 1204990460,
     "plan": "serpent",
     "size": 2,
-    "image": "img/mon/281.webp?v=4",
-    "back": "img/mon/281_b.webp?v=4",
-    "shiny": "img/mon/281_s.webp?v=4",
-    "shinyBack": "img/mon/281_sb.webp?v=4"
+    "image": "img/mon/281.webp?v=5",
+    "back": "img/mon/281_b.webp?v=5",
+    "shiny": "img/mon/281_s.webp?v=5",
+    "shinyBack": "img/mon/281_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -38393,10 +38393,10 @@ window.FM_DATA = {
     "seed": 338969032,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/282.webp?v=4",
-    "back": "img/mon/282_b.webp?v=4",
-    "shiny": "img/mon/282_s.webp?v=4",
-    "shinyBack": "img/mon/282_sb.webp?v=4"
+    "image": "img/mon/282.webp?v=5",
+    "back": "img/mon/282_b.webp?v=5",
+    "shiny": "img/mon/282_s.webp?v=5",
+    "shinyBack": "img/mon/282_sb.webp?v=5"
    },
    "expYield": 38
   },
@@ -38464,10 +38464,10 @@ window.FM_DATA = {
     "seed": 521293036,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/283.webp?v=4",
-    "back": "img/mon/283_b.webp?v=4",
-    "shiny": "img/mon/283_s.webp?v=4",
-    "shinyBack": "img/mon/283_sb.webp?v=4"
+    "image": "img/mon/283.webp?v=5",
+    "back": "img/mon/283_b.webp?v=5",
+    "shiny": "img/mon/283_s.webp?v=5",
+    "shinyBack": "img/mon/283_sb.webp?v=5"
    },
    "expYield": 35
   },
@@ -38534,10 +38534,10 @@ window.FM_DATA = {
     "seed": 826535291,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/284.webp?v=4",
-    "back": "img/mon/284_b.webp?v=4",
-    "shiny": "img/mon/284_s.webp?v=4",
-    "shinyBack": "img/mon/284_sb.webp?v=4"
+    "image": "img/mon/284.webp?v=5",
+    "back": "img/mon/284_b.webp?v=5",
+    "shiny": "img/mon/284_s.webp?v=5",
+    "shinyBack": "img/mon/284_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -38607,10 +38607,10 @@ window.FM_DATA = {
     "seed": 461056005,
     "plan": "quad",
     "size": 2,
-    "image": "img/mon/285.webp?v=4",
-    "back": "img/mon/285_b.webp?v=4",
-    "shiny": "img/mon/285_s.webp?v=4",
-    "shinyBack": "img/mon/285_sb.webp?v=4"
+    "image": "img/mon/285.webp?v=5",
+    "back": "img/mon/285_b.webp?v=5",
+    "shiny": "img/mon/285_s.webp?v=5",
+    "shinyBack": "img/mon/285_sb.webp?v=5"
    },
    "expYield": 33
   },
@@ -38677,10 +38677,10 @@ window.FM_DATA = {
     "seed": 476946810,
     "plan": "fish",
     "size": 2,
-    "image": "img/mon/286.webp?v=4",
-    "back": "img/mon/286_b.webp?v=4",
-    "shiny": "img/mon/286_s.webp?v=4",
-    "shinyBack": "img/mon/286_sb.webp?v=4"
+    "image": "img/mon/286.webp?v=5",
+    "back": "img/mon/286_b.webp?v=5",
+    "shiny": "img/mon/286_s.webp?v=5",
+    "shinyBack": "img/mon/286_sb.webp?v=5"
    },
    "expYield": 35
   },
@@ -38747,10 +38747,10 @@ window.FM_DATA = {
     "seed": 618230377,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/287.webp?v=4",
-    "back": "img/mon/287_b.webp?v=4",
-    "shiny": "img/mon/287_s.webp?v=4",
-    "shinyBack": "img/mon/287_sb.webp?v=4"
+    "image": "img/mon/287.webp?v=5",
+    "back": "img/mon/287_b.webp?v=5",
+    "shiny": "img/mon/287_s.webp?v=5",
+    "shinyBack": "img/mon/287_sb.webp?v=5"
    },
    "expYield": 36
   },
@@ -38817,10 +38817,10 @@ window.FM_DATA = {
     "seed": 619506457,
     "plan": "biped",
     "size": 2,
-    "image": "img/mon/288.webp?v=4",
-    "back": "img/mon/288_b.webp?v=4",
-    "shiny": "img/mon/288_s.webp?v=4",
-    "shinyBack": "img/mon/288_sb.webp?v=4"
+    "image": "img/mon/288.webp?v=5",
+    "back": "img/mon/288_b.webp?v=5",
+    "shiny": "img/mon/288_s.webp?v=5",
+    "shinyBack": "img/mon/288_sb.webp?v=5"
    },
    "expYield": 34
   },
@@ -38889,10 +38889,10 @@ window.FM_DATA = {
     "seed": 666292681,
     "plan": "floaty",
     "size": 2,
-    "image": "img/mon/289.webp?v=4",
-    "back": "img/mon/289_b.webp?v=4",
-    "shiny": "img/mon/289_s.webp?v=4",
-    "shinyBack": "img/mon/289_sb.webp?v=4"
+    "image": "img/mon/289.webp?v=5",
+    "back": "img/mon/289_b.webp?v=5",
+    "shiny": "img/mon/289_s.webp?v=5",
+    "shinyBack": "img/mon/289_sb.webp?v=5"
    },
    "expYield": 38
   },
@@ -38958,10 +38958,10 @@ window.FM_DATA = {
     "seed": 532451178,
     "plan": "blob",
     "size": 2,
-    "image": "img/mon/290.webp?v=4",
-    "back": "img/mon/290_b.webp?v=4",
-    "shiny": "img/mon/290_s.webp?v=4",
-    "shinyBack": "img/mon/290_sb.webp?v=4"
+    "image": "img/mon/290.webp?v=5",
+    "back": "img/mon/290_b.webp?v=5",
+    "shiny": "img/mon/290_s.webp?v=5",
+    "shinyBack": "img/mon/290_sb.webp?v=5"
    },
    "expYield": 37
   },
@@ -39027,10 +39027,10 @@ window.FM_DATA = {
     "seed": 2128467257,
     "plan": "blob",
     "size": 4,
-    "image": "img/mon/291.webp?v=4",
-    "back": "img/mon/291_b.webp?v=4",
-    "shiny": "img/mon/291_s.webp?v=4",
-    "shinyBack": "img/mon/291_sb.webp?v=4"
+    "image": "img/mon/291.webp?v=5",
+    "back": "img/mon/291_b.webp?v=5",
+    "shiny": "img/mon/291_s.webp?v=5",
+    "shinyBack": "img/mon/291_sb.webp?v=5"
    },
    "expYield": 45
   },
@@ -39097,10 +39097,10 @@ window.FM_DATA = {
     "seed": 2146471731,
     "plan": "floaty",
     "size": 4,
-    "image": "img/mon/292.webp?v=4",
-    "back": "img/mon/292_b.webp?v=4",
-    "shiny": "img/mon/292_s.webp?v=4",
-    "shinyBack": "img/mon/292_sb.webp?v=4"
+    "image": "img/mon/292.webp?v=5",
+    "back": "img/mon/292_b.webp?v=5",
+    "shiny": "img/mon/292_s.webp?v=5",
+    "shinyBack": "img/mon/292_sb.webp?v=5"
    },
    "expYield": 45
   },
@@ -39170,10 +39170,10 @@ window.FM_DATA = {
     "seed": 1143261558,
     "plan": "blob",
     "size": 4,
-    "image": "img/mon/293.webp?v=4",
-    "back": "img/mon/293_b.webp?v=4",
-    "shiny": "img/mon/293_s.webp?v=4",
-    "shinyBack": "img/mon/293_sb.webp?v=4"
+    "image": "img/mon/293.webp?v=5",
+    "back": "img/mon/293_b.webp?v=5",
+    "shiny": "img/mon/293_s.webp?v=5",
+    "shinyBack": "img/mon/293_sb.webp?v=5"
    },
    "expYield": 47
   },
@@ -39241,10 +39241,10 @@ window.FM_DATA = {
     "seed": 85788102,
     "plan": "biped",
     "size": 4,
-    "image": "img/mon/294.webp?v=4",
-    "back": "img/mon/294_b.webp?v=4",
-    "shiny": "img/mon/294_s.webp?v=4",
-    "shinyBack": "img/mon/294_sb.webp?v=4"
+    "image": "img/mon/294.webp?v=5",
+    "back": "img/mon/294_b.webp?v=5",
+    "shiny": "img/mon/294_s.webp?v=5",
+    "shinyBack": "img/mon/294_sb.webp?v=5"
    },
    "expYield": 46
   },
@@ -39310,10 +39310,10 @@ window.FM_DATA = {
     "seed": 1698483960,
     "plan": "blob",
     "size": 4,
-    "image": "img/mon/295.webp?v=4",
-    "back": "img/mon/295_b.webp?v=4",
-    "shiny": "img/mon/295_s.webp?v=4",
-    "shinyBack": "img/mon/295_sb.webp?v=4"
+    "image": "img/mon/295.webp?v=5",
+    "back": "img/mon/295_b.webp?v=5",
+    "shiny": "img/mon/295_s.webp?v=5",
+    "shinyBack": "img/mon/295_sb.webp?v=5"
    },
    "expYield": 48
   },
@@ -39381,10 +39381,10 @@ window.FM_DATA = {
     "seed": 84185918,
     "plan": "quad",
     "size": 4,
-    "image": "img/mon/296.webp?v=4",
-    "back": "img/mon/296_b.webp?v=4",
-    "shiny": "img/mon/296_s.webp?v=4",
-    "shinyBack": "img/mon/296_sb.webp?v=4"
+    "image": "img/mon/296.webp?v=5",
+    "back": "img/mon/296_b.webp?v=5",
+    "shiny": "img/mon/296_s.webp?v=5",
+    "shinyBack": "img/mon/296_sb.webp?v=5"
    },
    "expYield": 47
   },
@@ -39452,10 +39452,10 @@ window.FM_DATA = {
     "seed": 1439092862,
     "plan": "quad",
     "size": 4,
-    "image": "img/mon/297.webp?v=4",
-    "back": "img/mon/297_b.webp?v=4",
-    "shiny": "img/mon/297_s.webp?v=4",
-    "shinyBack": "img/mon/297_sb.webp?v=4"
+    "image": "img/mon/297.webp?v=5",
+    "back": "img/mon/297_b.webp?v=5",
+    "shiny": "img/mon/297_s.webp?v=5",
+    "shinyBack": "img/mon/297_sb.webp?v=5"
    },
    "expYield": 45
   },
@@ -39522,10 +39522,10 @@ window.FM_DATA = {
     "seed": 1595634159,
     "plan": "quad",
     "size": 4,
-    "image": "img/mon/298.webp?v=4",
-    "back": "img/mon/298_b.webp?v=4",
-    "shiny": "img/mon/298_s.webp?v=4",
-    "shinyBack": "img/mon/298_sb.webp?v=4"
+    "image": "img/mon/298.webp?v=5",
+    "back": "img/mon/298_b.webp?v=5",
+    "shiny": "img/mon/298_s.webp?v=5",
+    "shinyBack": "img/mon/298_sb.webp?v=5"
    },
    "expYield": 47
   },
@@ -39591,10 +39591,10 @@ window.FM_DATA = {
     "seed": 1209124063,
     "plan": "biped",
     "size": 4,
-    "image": "img/mon/299.webp?v=4",
-    "back": "img/mon/299_b.webp?v=4",
-    "shiny": "img/mon/299_s.webp?v=4",
-    "shinyBack": "img/mon/299_sb.webp?v=4"
+    "image": "img/mon/299.webp?v=5",
+    "back": "img/mon/299_b.webp?v=5",
+    "shiny": "img/mon/299_s.webp?v=5",
+    "shinyBack": "img/mon/299_sb.webp?v=5"
    },
    "expYield": 47
   },
@@ -39662,10 +39662,10 @@ window.FM_DATA = {
     "seed": 2002357192,
     "plan": "biped",
     "size": 4,
-    "image": "img/mon/300.webp?v=4",
-    "back": "img/mon/300_b.webp?v=4",
-    "shiny": "img/mon/300_s.webp?v=4",
-    "shinyBack": "img/mon/300_sb.webp?v=4"
+    "image": "img/mon/300.webp?v=5",
+    "back": "img/mon/300_b.webp?v=5",
+    "shiny": "img/mon/300_s.webp?v=5",
+    "shinyBack": "img/mon/300_sb.webp?v=5"
    },
    "expYield": 44
   },
@@ -58424,15 +58424,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 1511832536,
-    "image": "img/people/hero_normal_face.webp?v=4",
-    "full": "img/people/hero_normal_full.webp?v=4",
-    "back": "img/people/hero_normal_back.webp?v=4",
-    "walk": "img/people/hero_normal_walk.webp?v=4",
+    "image": "img/people/hero_normal_face.webp?v=5",
+    "full": "img/people/hero_normal_full.webp?v=5",
+    "back": "img/people/hero_normal_back.webp?v=5",
+    "walk": "img/people/hero_normal_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_normal_foe.webp?v=4",
+    "foe": "img/people/hero_normal_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -58459,15 +58459,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 1772023327,
-    "image": "img/people/hero_fire_face.webp?v=4",
-    "full": "img/people/hero_fire_full.webp?v=4",
-    "back": "img/people/hero_fire_back.webp?v=4",
-    "walk": "img/people/hero_fire_walk.webp?v=4",
+    "image": "img/people/hero_fire_face.webp?v=5",
+    "full": "img/people/hero_fire_full.webp?v=5",
+    "back": "img/people/hero_fire_back.webp?v=5",
+    "walk": "img/people/hero_fire_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_fire_foe.webp?v=4",
+    "foe": "img/people/hero_fire_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -58493,15 +58493,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 1518483155,
-    "image": "img/people/hero_water_face.webp?v=4",
-    "full": "img/people/hero_water_full.webp?v=4",
-    "back": "img/people/hero_water_back.webp?v=4",
-    "walk": "img/people/hero_water_walk.webp?v=4",
+    "image": "img/people/hero_water_face.webp?v=5",
+    "full": "img/people/hero_water_full.webp?v=5",
+    "back": "img/people/hero_water_back.webp?v=5",
+    "walk": "img/people/hero_water_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_water_foe.webp?v=4",
+    "foe": "img/people/hero_water_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -58527,15 +58527,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 156104451,
-    "image": "img/people/hero_grass_face.webp?v=4",
-    "full": "img/people/hero_grass_full.webp?v=4",
-    "back": "img/people/hero_grass_back.webp?v=4",
-    "walk": "img/people/hero_grass_walk.webp?v=4",
+    "image": "img/people/hero_grass_face.webp?v=5",
+    "full": "img/people/hero_grass_full.webp?v=5",
+    "back": "img/people/hero_grass_back.webp?v=5",
+    "walk": "img/people/hero_grass_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_grass_foe.webp?v=4",
+    "foe": "img/people/hero_grass_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -58562,15 +58562,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 1098832738,
-    "image": "img/people/hero_electric_face.webp?v=4",
-    "full": "img/people/hero_electric_full.webp?v=4",
-    "back": "img/people/hero_electric_back.webp?v=4",
-    "walk": "img/people/hero_electric_walk.webp?v=4",
+    "image": "img/people/hero_electric_face.webp?v=5",
+    "full": "img/people/hero_electric_full.webp?v=5",
+    "back": "img/people/hero_electric_back.webp?v=5",
+    "walk": "img/people/hero_electric_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_electric_foe.webp?v=4",
+    "foe": "img/people/hero_electric_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -58597,15 +58597,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 1976449694,
-    "image": "img/people/hero_ice_face.webp?v=4",
-    "full": "img/people/hero_ice_full.webp?v=4",
-    "back": "img/people/hero_ice_back.webp?v=4",
-    "walk": "img/people/hero_ice_walk.webp?v=4",
+    "image": "img/people/hero_ice_face.webp?v=5",
+    "full": "img/people/hero_ice_full.webp?v=5",
+    "back": "img/people/hero_ice_back.webp?v=5",
+    "walk": "img/people/hero_ice_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_ice_foe.webp?v=4",
+    "foe": "img/people/hero_ice_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -58631,15 +58631,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 1377928032,
-    "image": "img/people/hero_fighting_face.webp?v=4",
-    "full": "img/people/hero_fighting_full.webp?v=4",
-    "back": "img/people/hero_fighting_back.webp?v=4",
-    "walk": "img/people/hero_fighting_walk.webp?v=4",
+    "image": "img/people/hero_fighting_face.webp?v=5",
+    "full": "img/people/hero_fighting_full.webp?v=5",
+    "back": "img/people/hero_fighting_back.webp?v=5",
+    "walk": "img/people/hero_fighting_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_fighting_foe.webp?v=4",
+    "foe": "img/people/hero_fighting_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -58666,15 +58666,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 1030339972,
-    "image": "img/people/hero_poison_face.webp?v=4",
-    "full": "img/people/hero_poison_full.webp?v=4",
-    "back": "img/people/hero_poison_back.webp?v=4",
-    "walk": "img/people/hero_poison_walk.webp?v=4",
+    "image": "img/people/hero_poison_face.webp?v=5",
+    "full": "img/people/hero_poison_full.webp?v=5",
+    "back": "img/people/hero_poison_back.webp?v=5",
+    "walk": "img/people/hero_poison_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_poison_foe.webp?v=4",
+    "foe": "img/people/hero_poison_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -58701,15 +58701,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 695119593,
-    "image": "img/people/hero_ground_face.webp?v=4",
-    "full": "img/people/hero_ground_full.webp?v=4",
-    "back": "img/people/hero_ground_back.webp?v=4",
-    "walk": "img/people/hero_ground_walk.webp?v=4",
+    "image": "img/people/hero_ground_face.webp?v=5",
+    "full": "img/people/hero_ground_full.webp?v=5",
+    "back": "img/people/hero_ground_back.webp?v=5",
+    "walk": "img/people/hero_ground_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_ground_foe.webp?v=4",
+    "foe": "img/people/hero_ground_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -58735,15 +58735,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 552891049,
-    "image": "img/people/hero_flying_face.webp?v=4",
-    "full": "img/people/hero_flying_full.webp?v=4",
-    "back": "img/people/hero_flying_back.webp?v=4",
-    "walk": "img/people/hero_flying_walk.webp?v=4",
+    "image": "img/people/hero_flying_face.webp?v=5",
+    "full": "img/people/hero_flying_full.webp?v=5",
+    "back": "img/people/hero_flying_back.webp?v=5",
+    "walk": "img/people/hero_flying_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_flying_foe.webp?v=4",
+    "foe": "img/people/hero_flying_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -58769,15 +58769,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 606543427,
-    "image": "img/people/hero_psychic_face.webp?v=4",
-    "full": "img/people/hero_psychic_full.webp?v=4",
-    "back": "img/people/hero_psychic_back.webp?v=4",
-    "walk": "img/people/hero_psychic_walk.webp?v=4",
+    "image": "img/people/hero_psychic_face.webp?v=5",
+    "full": "img/people/hero_psychic_full.webp?v=5",
+    "back": "img/people/hero_psychic_back.webp?v=5",
+    "walk": "img/people/hero_psychic_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_psychic_foe.webp?v=4",
+    "foe": "img/people/hero_psychic_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -58803,15 +58803,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 838357797,
-    "image": "img/people/hero_bug_face.webp?v=4",
-    "full": "img/people/hero_bug_full.webp?v=4",
-    "back": "img/people/hero_bug_back.webp?v=4",
-    "walk": "img/people/hero_bug_walk.webp?v=4",
+    "image": "img/people/hero_bug_face.webp?v=5",
+    "full": "img/people/hero_bug_full.webp?v=5",
+    "back": "img/people/hero_bug_back.webp?v=5",
+    "walk": "img/people/hero_bug_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_bug_foe.webp?v=4",
+    "foe": "img/people/hero_bug_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -58837,15 +58837,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 375446169,
-    "image": "img/people/hero_rock_face.webp?v=4",
-    "full": "img/people/hero_rock_full.webp?v=4",
-    "back": "img/people/hero_rock_back.webp?v=4",
-    "walk": "img/people/hero_rock_walk.webp?v=4",
+    "image": "img/people/hero_rock_face.webp?v=5",
+    "full": "img/people/hero_rock_full.webp?v=5",
+    "back": "img/people/hero_rock_back.webp?v=5",
+    "walk": "img/people/hero_rock_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_rock_foe.webp?v=4",
+    "foe": "img/people/hero_rock_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -58871,15 +58871,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 1295271669,
-    "image": "img/people/hero_ghost_face.webp?v=4",
-    "full": "img/people/hero_ghost_full.webp?v=4",
-    "back": "img/people/hero_ghost_back.webp?v=4",
-    "walk": "img/people/hero_ghost_walk.webp?v=4",
+    "image": "img/people/hero_ghost_face.webp?v=5",
+    "full": "img/people/hero_ghost_full.webp?v=5",
+    "back": "img/people/hero_ghost_back.webp?v=5",
+    "walk": "img/people/hero_ghost_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_ghost_foe.webp?v=4",
+    "foe": "img/people/hero_ghost_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -58905,15 +58905,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 998613879,
-    "image": "img/people/hero_dragon_face.webp?v=4",
-    "full": "img/people/hero_dragon_full.webp?v=4",
-    "back": "img/people/hero_dragon_back.webp?v=4",
-    "walk": "img/people/hero_dragon_walk.webp?v=4",
+    "image": "img/people/hero_dragon_face.webp?v=5",
+    "full": "img/people/hero_dragon_full.webp?v=5",
+    "back": "img/people/hero_dragon_back.webp?v=5",
+    "walk": "img/people/hero_dragon_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_dragon_foe.webp?v=4",
+    "foe": "img/people/hero_dragon_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -58939,15 +58939,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 1744658658,
-    "image": "img/people/hero_dark_face.webp?v=4",
-    "full": "img/people/hero_dark_full.webp?v=4",
-    "back": "img/people/hero_dark_back.webp?v=4",
-    "walk": "img/people/hero_dark_walk.webp?v=4",
+    "image": "img/people/hero_dark_face.webp?v=5",
+    "full": "img/people/hero_dark_full.webp?v=5",
+    "back": "img/people/hero_dark_back.webp?v=5",
+    "walk": "img/people/hero_dark_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_dark_foe.webp?v=4",
+    "foe": "img/people/hero_dark_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -58976,15 +58976,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 1583186797,
-    "image": "img/people/hero_steel_face.webp?v=4",
-    "full": "img/people/hero_steel_full.webp?v=4",
-    "back": "img/people/hero_steel_back.webp?v=4",
-    "walk": "img/people/hero_steel_walk.webp?v=4",
+    "image": "img/people/hero_steel_face.webp?v=5",
+    "full": "img/people/hero_steel_full.webp?v=5",
+    "back": "img/people/hero_steel_back.webp?v=5",
+    "walk": "img/people/hero_steel_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_steel_foe.webp?v=4",
+    "foe": "img/people/hero_steel_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59010,15 +59010,15 @@ window.FM_DATA = {
    },
    "portrait": {
     "seed": 166372557,
-    "image": "img/people/hero_fairy_face.webp?v=4",
-    "full": "img/people/hero_fairy_full.webp?v=4",
-    "back": "img/people/hero_fairy_back.webp?v=4",
-    "walk": "img/people/hero_fairy_walk.webp?v=4",
+    "image": "img/people/hero_fairy_face.webp?v=5",
+    "full": "img/people/hero_fairy_full.webp?v=5",
+    "back": "img/people/hero_fairy_back.webp?v=5",
+    "walk": "img/people/hero_fairy_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/hero_fairy_foe.webp?v=4",
+    "foe": "img/people/hero_fairy_foe.webp?v=5",
     "foeFlip": false
    }
   }
@@ -59054,15 +59054,15 @@ window.FM_DATA = {
    "lose": "まいった！ きみの ふつうは とくべつだったね。",
    "portrait": {
     "seed": 165614839,
-    "image": "img/people/gym_normal_face.webp?v=4",
-    "full": "img/people/gym_normal_full.webp?v=4",
-    "back": "img/people/gym_normal_back.webp?v=4",
-    "walk": "img/people/gym_normal_walk.webp?v=4",
+    "image": "img/people/gym_normal_face.webp?v=5",
+    "full": "img/people/gym_normal_full.webp?v=5",
+    "back": "img/people/gym_normal_back.webp?v=5",
+    "walk": "img/people/gym_normal_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_normal_foe.webp?v=4",
+    "foe": "img/people/gym_normal_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59097,15 +59097,15 @@ window.FM_DATA = {
    "lose": "あっつい バトルだったわ… みとめてあげる！",
    "portrait": {
     "seed": 826080017,
-    "image": "img/people/gym_fire_face.webp?v=4",
-    "full": "img/people/gym_fire_full.webp?v=4",
-    "back": "img/people/gym_fire_back.webp?v=4",
-    "walk": "img/people/gym_fire_walk.webp?v=4",
+    "image": "img/people/gym_fire_face.webp?v=5",
+    "full": "img/people/gym_fire_full.webp?v=5",
+    "back": "img/people/gym_fire_back.webp?v=5",
+    "walk": "img/people/gym_fire_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_fire_foe.webp?v=4",
+    "foe": "img/people/gym_fire_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59139,15 +59139,15 @@ window.FM_DATA = {
    "lose": "なみに のまれたのは おれの ほうだったか！",
    "portrait": {
     "seed": 56634838,
-    "image": "img/people/gym_water_face.webp?v=4",
-    "full": "img/people/gym_water_full.webp?v=4",
-    "back": "img/people/gym_water_back.webp?v=4",
-    "walk": "img/people/gym_water_walk.webp?v=4",
+    "image": "img/people/gym_water_face.webp?v=5",
+    "full": "img/people/gym_water_full.webp?v=5",
+    "back": "img/people/gym_water_back.webp?v=5",
+    "walk": "img/people/gym_water_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_water_foe.webp?v=4",
+    "foe": "img/people/gym_water_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59181,15 +59181,15 @@ window.FM_DATA = {
    "lose": "うふふ… わかい めが よく そだっているわ。",
    "portrait": {
     "seed": 755743297,
-    "image": "img/people/gym_grass_face.webp?v=4",
-    "full": "img/people/gym_grass_full.webp?v=4",
-    "back": "img/people/gym_grass_back.webp?v=4",
-    "walk": "img/people/gym_grass_walk.webp?v=4",
+    "image": "img/people/gym_grass_face.webp?v=5",
+    "full": "img/people/gym_grass_full.webp?v=5",
+    "back": "img/people/gym_grass_back.webp?v=5",
+    "walk": "img/people/gym_grass_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_grass_foe.webp?v=4",
+    "foe": "img/people/gym_grass_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59222,15 +59222,15 @@ window.FM_DATA = {
    "lose": "くぅ〜っ！ さいこうに シビれた！",
    "portrait": {
     "seed": 1533199756,
-    "image": "img/people/gym_electric_face.webp?v=4",
-    "full": "img/people/gym_electric_full.webp?v=4",
-    "back": "img/people/gym_electric_back.webp?v=4",
-    "walk": "img/people/gym_electric_walk.webp?v=4",
+    "image": "img/people/gym_electric_face.webp?v=5",
+    "full": "img/people/gym_electric_full.webp?v=5",
+    "back": "img/people/gym_electric_back.webp?v=5",
+    "walk": "img/people/gym_electric_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_electric_foe.webp?v=4",
+    "foe": "img/people/gym_electric_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59265,15 +59265,15 @@ window.FM_DATA = {
    "lose": "わたしの こころまで とかされるとは…",
    "portrait": {
     "seed": 558968022,
-    "image": "img/people/gym_ice_face.webp?v=4",
-    "full": "img/people/gym_ice_full.webp?v=4",
-    "back": "img/people/gym_ice_back.webp?v=4",
-    "walk": "img/people/gym_ice_walk.webp?v=4",
+    "image": "img/people/gym_ice_face.webp?v=5",
+    "full": "img/people/gym_ice_full.webp?v=5",
+    "back": "img/people/gym_ice_back.webp?v=5",
+    "walk": "img/people/gym_ice_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_ice_foe.webp?v=4",
+    "foe": "img/people/gym_ice_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59307,15 +59307,15 @@ window.FM_DATA = {
    "lose": "おす… きみの きあい、ほんものだ！",
    "portrait": {
     "seed": 24383123,
-    "image": "img/people/gym_fighting_face.webp?v=4",
-    "full": "img/people/gym_fighting_full.webp?v=4",
-    "back": "img/people/gym_fighting_back.webp?v=4",
-    "walk": "img/people/gym_fighting_walk.webp?v=4",
+    "image": "img/people/gym_fighting_face.webp?v=5",
+    "full": "img/people/gym_fighting_full.webp?v=5",
+    "back": "img/people/gym_fighting_back.webp?v=5",
+    "walk": "img/people/gym_fighting_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_fighting_foe.webp?v=4",
+    "foe": "img/people/gym_fighting_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59350,15 +59350,15 @@ window.FM_DATA = {
    "lose": "どくが まわったのは わたしの ほうでしたか…",
    "portrait": {
     "seed": 2093181995,
-    "image": "img/people/gym_poison_face.webp?v=4",
-    "full": "img/people/gym_poison_full.webp?v=4",
-    "back": "img/people/gym_poison_back.webp?v=4",
-    "walk": "img/people/gym_poison_walk.webp?v=4",
+    "image": "img/people/gym_poison_face.webp?v=5",
+    "full": "img/people/gym_poison_full.webp?v=5",
+    "back": "img/people/gym_poison_back.webp?v=5",
+    "walk": "img/people/gym_poison_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_poison_foe.webp?v=4",
+    "foe": "img/people/gym_poison_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59393,15 +59393,15 @@ window.FM_DATA = {
    "lose": "じひびきが するほどの つよさだ！",
    "portrait": {
     "seed": 1507971296,
-    "image": "img/people/gym_ground_face.webp?v=4",
-    "full": "img/people/gym_ground_full.webp?v=4",
-    "back": "img/people/gym_ground_back.webp?v=4",
-    "walk": "img/people/gym_ground_walk.webp?v=4",
+    "image": "img/people/gym_ground_face.webp?v=5",
+    "full": "img/people/gym_ground_full.webp?v=5",
+    "back": "img/people/gym_ground_back.webp?v=5",
+    "walk": "img/people/gym_ground_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_ground_foe.webp?v=4",
+    "foe": "img/people/gym_ground_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59436,15 +59436,15 @@ window.FM_DATA = {
    "lose": "きみは もっと たかく とべる！",
    "portrait": {
     "seed": 328266010,
-    "image": "img/people/gym_flying_face.webp?v=4",
-    "full": "img/people/gym_flying_full.webp?v=4",
-    "back": "img/people/gym_flying_back.webp?v=4",
-    "walk": "img/people/gym_flying_walk.webp?v=4",
+    "image": "img/people/gym_flying_face.webp?v=5",
+    "full": "img/people/gym_flying_full.webp?v=5",
+    "back": "img/people/gym_flying_back.webp?v=5",
+    "walk": "img/people/gym_flying_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_flying_foe.webp?v=4",
+    "foe": "img/people/gym_flying_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59479,15 +59479,15 @@ window.FM_DATA = {
    "lose": "みらいが… かわった…？",
    "portrait": {
     "seed": 1286443163,
-    "image": "img/people/gym_psychic_face.webp?v=4",
-    "full": "img/people/gym_psychic_full.webp?v=4",
-    "back": "img/people/gym_psychic_back.webp?v=4",
-    "walk": "img/people/gym_psychic_walk.webp?v=4",
+    "image": "img/people/gym_psychic_face.webp?v=5",
+    "full": "img/people/gym_psychic_full.webp?v=5",
+    "back": "img/people/gym_psychic_back.webp?v=5",
+    "walk": "img/people/gym_psychic_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_psychic_foe.webp?v=4",
+    "foe": "img/people/gym_psychic_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59521,15 +59521,15 @@ window.FM_DATA = {
    "lose": "むしの ように ねばりづよいね、きみ！",
    "portrait": {
     "seed": 1869646479,
-    "image": "img/people/gym_bug_face.webp?v=4",
-    "full": "img/people/gym_bug_full.webp?v=4",
-    "back": "img/people/gym_bug_back.webp?v=4",
-    "walk": "img/people/gym_bug_walk.webp?v=4",
+    "image": "img/people/gym_bug_face.webp?v=5",
+    "full": "img/people/gym_bug_full.webp?v=5",
+    "back": "img/people/gym_bug_back.webp?v=5",
+    "walk": "img/people/gym_bug_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_bug_foe.webp?v=4",
+    "foe": "img/people/gym_bug_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59563,15 +59563,15 @@ window.FM_DATA = {
    "lose": "がははっ！ いわを くだくとはな！",
    "portrait": {
     "seed": 933237043,
-    "image": "img/people/gym_rock_face.webp?v=4",
-    "full": "img/people/gym_rock_full.webp?v=4",
-    "back": "img/people/gym_rock_back.webp?v=4",
-    "walk": "img/people/gym_rock_walk.webp?v=4",
+    "image": "img/people/gym_rock_face.webp?v=5",
+    "full": "img/people/gym_rock_full.webp?v=5",
+    "back": "img/people/gym_rock_back.webp?v=5",
+    "walk": "img/people/gym_rock_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_rock_foe.webp?v=4",
+    "foe": "img/people/gym_rock_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -59605,15 +59605,15 @@ window.FM_DATA = {
    "lose": "おや… つれていかれるのは わたしの ほうですか…",
    "portrait": {
     "seed": 1125608327,
-    "image": "img/people/gym_ghost_face.webp?v=4",
-    "full": "img/people/gym_ghost_full.webp?v=4",
-    "back": "img/people/gym_ghost_back.webp?v=4",
-    "walk": "img/people/gym_ghost_walk.webp?v=4",
+    "image": "img/people/gym_ghost_face.webp?v=5",
+    "full": "img/people/gym_ghost_full.webp?v=5",
+    "back": "img/people/gym_ghost_back.webp?v=5",
+    "walk": "img/people/gym_ghost_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_ghost_foe.webp?v=4",
+    "foe": "img/people/gym_ghost_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59647,15 +59647,15 @@ window.FM_DATA = {
    "lose": "りゅうが あなたを みとめたようね。",
    "portrait": {
     "seed": 929706605,
-    "image": "img/people/gym_dragon_face.webp?v=4",
-    "full": "img/people/gym_dragon_full.webp?v=4",
-    "back": "img/people/gym_dragon_back.webp?v=4",
-    "walk": "img/people/gym_dragon_walk.webp?v=4",
+    "image": "img/people/gym_dragon_face.webp?v=5",
+    "full": "img/people/gym_dragon_full.webp?v=5",
+    "back": "img/people/gym_dragon_back.webp?v=5",
+    "walk": "img/people/gym_dragon_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_dragon_foe.webp?v=4",
+    "foe": "img/people/gym_dragon_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -59689,15 +59689,15 @@ window.FM_DATA = {
    "lose": "ちっ… やるじゃねえか。",
    "portrait": {
     "seed": 1166764677,
-    "image": "img/people/gym_dark_face.webp?v=4",
-    "full": "img/people/gym_dark_full.webp?v=4",
-    "back": "img/people/gym_dark_back.webp?v=4",
-    "walk": "img/people/gym_dark_walk.webp?v=4",
+    "image": "img/people/gym_dark_face.webp?v=5",
+    "full": "img/people/gym_dark_full.webp?v=5",
+    "back": "img/people/gym_dark_back.webp?v=5",
+    "walk": "img/people/gym_dark_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_dark_foe.webp?v=4",
+    "foe": "img/people/gym_dark_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59741,15 +59741,15 @@ window.FM_DATA = {
    "lose": "わたしの よろいに ひびが はいるなんて…",
    "portrait": {
     "seed": 962256094,
-    "image": "img/people/gym_steel_face.webp?v=4",
-    "full": "img/people/gym_steel_full.webp?v=4",
-    "back": "img/people/gym_steel_back.webp?v=4",
-    "walk": "img/people/gym_steel_walk.webp?v=4",
+    "image": "img/people/gym_steel_face.webp?v=5",
+    "full": "img/people/gym_steel_full.webp?v=5",
+    "back": "img/people/gym_steel_back.webp?v=5",
+    "walk": "img/people/gym_steel_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_steel_foe.webp?v=4",
+    "foe": "img/people/gym_steel_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -59784,15 +59784,15 @@ window.FM_DATA = {
    "lose": "まけちゃった… でも たのしかった♪",
    "portrait": {
     "seed": 1533013107,
-    "image": "img/people/gym_fairy_face.webp?v=4",
-    "full": "img/people/gym_fairy_full.webp?v=4",
-    "back": "img/people/gym_fairy_back.webp?v=4",
-    "walk": "img/people/gym_fairy_walk.webp?v=4",
+    "image": "img/people/gym_fairy_face.webp?v=5",
+    "full": "img/people/gym_fairy_full.webp?v=5",
+    "back": "img/people/gym_fairy_back.webp?v=5",
+    "walk": "img/people/gym_fairy_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gym_fairy_foe.webp?v=4",
+    "foe": "img/people/gym_fairy_foe.webp?v=5",
     "foeFlip": false
    }
   }
@@ -59832,15 +59832,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 92014494,
-    "image": "img/people/elite_normal_face.webp?v=4",
-    "full": "img/people/elite_normal_full.webp?v=4",
-    "back": "img/people/elite_normal_back.webp?v=4",
-    "walk": "img/people/elite_normal_walk.webp?v=4",
+    "image": "img/people/elite_normal_face.webp?v=5",
+    "full": "img/people/elite_normal_full.webp?v=5",
+    "back": "img/people/elite_normal_back.webp?v=5",
+    "walk": "img/people/elite_normal_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_normal_foe.webp?v=4",
+    "foe": "img/people/elite_normal_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59879,15 +59879,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 1791559186,
-    "image": "img/people/elite_fire_face.webp?v=4",
-    "full": "img/people/elite_fire_full.webp?v=4",
-    "back": "img/people/elite_fire_back.webp?v=4",
-    "walk": "img/people/elite_fire_walk.webp?v=4",
+    "image": "img/people/elite_fire_face.webp?v=5",
+    "full": "img/people/elite_fire_full.webp?v=5",
+    "back": "img/people/elite_fire_back.webp?v=5",
+    "walk": "img/people/elite_fire_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_fire_foe.webp?v=4",
+    "foe": "img/people/elite_fire_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59925,15 +59925,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 1108447689,
-    "image": "img/people/elite_water_face.webp?v=4",
-    "full": "img/people/elite_water_full.webp?v=4",
-    "back": "img/people/elite_water_back.webp?v=4",
-    "walk": "img/people/elite_water_walk.webp?v=4",
+    "image": "img/people/elite_water_face.webp?v=5",
+    "full": "img/people/elite_water_full.webp?v=5",
+    "back": "img/people/elite_water_back.webp?v=5",
+    "walk": "img/people/elite_water_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_water_foe.webp?v=4",
+    "foe": "img/people/elite_water_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -59971,15 +59971,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 866162685,
-    "image": "img/people/elite_grass_face.webp?v=4",
-    "full": "img/people/elite_grass_full.webp?v=4",
-    "back": "img/people/elite_grass_back.webp?v=4",
-    "walk": "img/people/elite_grass_walk.webp?v=4",
+    "image": "img/people/elite_grass_face.webp?v=5",
+    "full": "img/people/elite_grass_full.webp?v=5",
+    "back": "img/people/elite_grass_back.webp?v=5",
+    "walk": "img/people/elite_grass_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_grass_foe.webp?v=4",
+    "foe": "img/people/elite_grass_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60016,15 +60016,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 1016321651,
-    "image": "img/people/elite_electric_face.webp?v=4",
-    "full": "img/people/elite_electric_full.webp?v=4",
-    "back": "img/people/elite_electric_back.webp?v=4",
-    "walk": "img/people/elite_electric_walk.webp?v=4",
+    "image": "img/people/elite_electric_face.webp?v=5",
+    "full": "img/people/elite_electric_full.webp?v=5",
+    "back": "img/people/elite_electric_back.webp?v=5",
+    "walk": "img/people/elite_electric_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_electric_foe.webp?v=4",
+    "foe": "img/people/elite_electric_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60063,15 +60063,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 2024337444,
-    "image": "img/people/elite_ice_face.webp?v=4",
-    "full": "img/people/elite_ice_full.webp?v=4",
-    "back": "img/people/elite_ice_back.webp?v=4",
-    "walk": "img/people/elite_ice_walk.webp?v=4",
+    "image": "img/people/elite_ice_face.webp?v=5",
+    "full": "img/people/elite_ice_full.webp?v=5",
+    "back": "img/people/elite_ice_back.webp?v=5",
+    "walk": "img/people/elite_ice_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_ice_foe.webp?v=4",
+    "foe": "img/people/elite_ice_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60109,15 +60109,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 1544992212,
-    "image": "img/people/elite_fighting_face.webp?v=4",
-    "full": "img/people/elite_fighting_full.webp?v=4",
-    "back": "img/people/elite_fighting_back.webp?v=4",
-    "walk": "img/people/elite_fighting_walk.webp?v=4",
+    "image": "img/people/elite_fighting_face.webp?v=5",
+    "full": "img/people/elite_fighting_full.webp?v=5",
+    "back": "img/people/elite_fighting_back.webp?v=5",
+    "walk": "img/people/elite_fighting_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_fighting_foe.webp?v=4",
+    "foe": "img/people/elite_fighting_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60156,15 +60156,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 710776496,
-    "image": "img/people/elite_poison_face.webp?v=4",
-    "full": "img/people/elite_poison_full.webp?v=4",
-    "back": "img/people/elite_poison_back.webp?v=4",
-    "walk": "img/people/elite_poison_walk.webp?v=4",
+    "image": "img/people/elite_poison_face.webp?v=5",
+    "full": "img/people/elite_poison_full.webp?v=5",
+    "back": "img/people/elite_poison_back.webp?v=5",
+    "walk": "img/people/elite_poison_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_poison_foe.webp?v=4",
+    "foe": "img/people/elite_poison_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -60203,15 +60203,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 342069987,
-    "image": "img/people/elite_ground_face.webp?v=4",
-    "full": "img/people/elite_ground_full.webp?v=4",
-    "back": "img/people/elite_ground_back.webp?v=4",
-    "walk": "img/people/elite_ground_walk.webp?v=4",
+    "image": "img/people/elite_ground_face.webp?v=5",
+    "full": "img/people/elite_ground_full.webp?v=5",
+    "back": "img/people/elite_ground_back.webp?v=5",
+    "walk": "img/people/elite_ground_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_ground_foe.webp?v=4",
+    "foe": "img/people/elite_ground_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -60250,15 +60250,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 242404566,
-    "image": "img/people/elite_flying_face.webp?v=4",
-    "full": "img/people/elite_flying_full.webp?v=4",
-    "back": "img/people/elite_flying_back.webp?v=4",
-    "walk": "img/people/elite_flying_walk.webp?v=4",
+    "image": "img/people/elite_flying_face.webp?v=5",
+    "full": "img/people/elite_flying_full.webp?v=5",
+    "back": "img/people/elite_flying_back.webp?v=5",
+    "walk": "img/people/elite_flying_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_flying_foe.webp?v=4",
+    "foe": "img/people/elite_flying_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60297,15 +60297,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 749603367,
-    "image": "img/people/elite_psychic_face.webp?v=4",
-    "full": "img/people/elite_psychic_full.webp?v=4",
-    "back": "img/people/elite_psychic_back.webp?v=4",
-    "walk": "img/people/elite_psychic_walk.webp?v=4",
+    "image": "img/people/elite_psychic_face.webp?v=5",
+    "full": "img/people/elite_psychic_full.webp?v=5",
+    "back": "img/people/elite_psychic_back.webp?v=5",
+    "walk": "img/people/elite_psychic_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_psychic_foe.webp?v=4",
+    "foe": "img/people/elite_psychic_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60343,15 +60343,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 161221299,
-    "image": "img/people/elite_bug_face.webp?v=4",
-    "full": "img/people/elite_bug_full.webp?v=4",
-    "back": "img/people/elite_bug_back.webp?v=4",
-    "walk": "img/people/elite_bug_walk.webp?v=4",
+    "image": "img/people/elite_bug_face.webp?v=5",
+    "full": "img/people/elite_bug_full.webp?v=5",
+    "back": "img/people/elite_bug_back.webp?v=5",
+    "walk": "img/people/elite_bug_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_bug_foe.webp?v=4",
+    "foe": "img/people/elite_bug_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60389,15 +60389,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 7329876,
-    "image": "img/people/elite_rock_face.webp?v=4",
-    "full": "img/people/elite_rock_full.webp?v=4",
-    "back": "img/people/elite_rock_back.webp?v=4",
-    "walk": "img/people/elite_rock_walk.webp?v=4",
+    "image": "img/people/elite_rock_face.webp?v=5",
+    "full": "img/people/elite_rock_full.webp?v=5",
+    "back": "img/people/elite_rock_back.webp?v=5",
+    "walk": "img/people/elite_rock_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_rock_foe.webp?v=4",
+    "foe": "img/people/elite_rock_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -60435,15 +60435,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 965025317,
-    "image": "img/people/elite_ghost_face.webp?v=4",
-    "full": "img/people/elite_ghost_full.webp?v=4",
-    "back": "img/people/elite_ghost_back.webp?v=4",
-    "walk": "img/people/elite_ghost_walk.webp?v=4",
+    "image": "img/people/elite_ghost_face.webp?v=5",
+    "full": "img/people/elite_ghost_full.webp?v=5",
+    "back": "img/people/elite_ghost_back.webp?v=5",
+    "walk": "img/people/elite_ghost_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_ghost_foe.webp?v=4",
+    "foe": "img/people/elite_ghost_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60481,15 +60481,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 176341512,
-    "image": "img/people/elite_dragon_face.webp?v=4",
-    "full": "img/people/elite_dragon_full.webp?v=4",
-    "back": "img/people/elite_dragon_back.webp?v=4",
-    "walk": "img/people/elite_dragon_walk.webp?v=4",
+    "image": "img/people/elite_dragon_face.webp?v=5",
+    "full": "img/people/elite_dragon_full.webp?v=5",
+    "back": "img/people/elite_dragon_back.webp?v=5",
+    "walk": "img/people/elite_dragon_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_dragon_foe.webp?v=4",
+    "foe": "img/people/elite_dragon_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60527,15 +60527,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 1587201338,
-    "image": "img/people/elite_dark_face.webp?v=4",
-    "full": "img/people/elite_dark_full.webp?v=4",
-    "back": "img/people/elite_dark_back.webp?v=4",
-    "walk": "img/people/elite_dark_walk.webp?v=4",
+    "image": "img/people/elite_dark_face.webp?v=5",
+    "full": "img/people/elite_dark_full.webp?v=5",
+    "back": "img/people/elite_dark_back.webp?v=5",
+    "walk": "img/people/elite_dark_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_dark_foe.webp?v=4",
+    "foe": "img/people/elite_dark_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60583,15 +60583,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 1918588536,
-    "image": "img/people/elite_steel_face.webp?v=4",
-    "full": "img/people/elite_steel_full.webp?v=4",
-    "back": "img/people/elite_steel_back.webp?v=4",
-    "walk": "img/people/elite_steel_walk.webp?v=4",
+    "image": "img/people/elite_steel_face.webp?v=5",
+    "full": "img/people/elite_steel_full.webp?v=5",
+    "back": "img/people/elite_steel_back.webp?v=5",
+    "walk": "img/people/elite_steel_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_steel_foe.webp?v=4",
+    "foe": "img/people/elite_steel_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60630,15 +60630,15 @@ window.FM_DATA = {
    "lose": "みごとだ。さきへ すすむが いい。",
    "portrait": {
     "seed": 1586377213,
-    "image": "img/people/elite_fairy_face.webp?v=4",
-    "full": "img/people/elite_fairy_full.webp?v=4",
-    "back": "img/people/elite_fairy_back.webp?v=4",
-    "walk": "img/people/elite_fairy_walk.webp?v=4",
+    "image": "img/people/elite_fairy_face.webp?v=5",
+    "full": "img/people/elite_fairy_full.webp?v=5",
+    "back": "img/people/elite_fairy_back.webp?v=5",
+    "walk": "img/people/elite_fairy_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/elite_fairy_foe.webp?v=4",
+    "foe": "img/people/elite_fairy_foe.webp?v=5",
     "foeFlip": false
    }
   }
@@ -60679,15 +60679,15 @@ window.FM_DATA = {
    "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 1630478510,
-    "image": "img/people/champ_normal_face.webp?v=4",
-    "full": "img/people/champ_normal_full.webp?v=4",
-    "back": "img/people/champ_normal_back.webp?v=4",
-    "walk": "img/people/champ_normal_walk.webp?v=4",
+    "image": "img/people/champ_normal_face.webp?v=5",
+    "full": "img/people/champ_normal_full.webp?v=5",
+    "back": "img/people/champ_normal_back.webp?v=5",
+    "walk": "img/people/champ_normal_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_normal_foe.webp?v=4",
+    "foe": "img/people/champ_normal_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60727,15 +60727,15 @@ window.FM_DATA = {
    "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 1289935821,
-    "image": "img/people/champ_fire_face.webp?v=4",
-    "full": "img/people/champ_fire_full.webp?v=4",
-    "back": "img/people/champ_fire_back.webp?v=4",
-    "walk": "img/people/champ_fire_walk.webp?v=4",
+    "image": "img/people/champ_fire_face.webp?v=5",
+    "full": "img/people/champ_fire_full.webp?v=5",
+    "back": "img/people/champ_fire_back.webp?v=5",
+    "walk": "img/people/champ_fire_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_fire_foe.webp?v=4",
+    "foe": "img/people/champ_fire_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60774,15 +60774,15 @@ window.FM_DATA = {
    "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 1783359548,
-    "image": "img/people/champ_water_face.webp?v=4",
-    "full": "img/people/champ_water_full.webp?v=4",
-    "back": "img/people/champ_water_back.webp?v=4",
-    "walk": "img/people/champ_water_walk.webp?v=4",
+    "image": "img/people/champ_water_face.webp?v=5",
+    "full": "img/people/champ_water_full.webp?v=5",
+    "back": "img/people/champ_water_back.webp?v=5",
+    "walk": "img/people/champ_water_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_water_foe.webp?v=4",
+    "foe": "img/people/champ_water_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -60821,15 +60821,15 @@ window.FM_DATA = {
    "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 956080041,
-    "image": "img/people/champ_grass_face.webp?v=4",
-    "full": "img/people/champ_grass_full.webp?v=4",
-    "back": "img/people/champ_grass_back.webp?v=4",
-    "walk": "img/people/champ_grass_walk.webp?v=4",
+    "image": "img/people/champ_grass_face.webp?v=5",
+    "full": "img/people/champ_grass_full.webp?v=5",
+    "back": "img/people/champ_grass_back.webp?v=5",
+    "walk": "img/people/champ_grass_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_grass_foe.webp?v=4",
+    "foe": "img/people/champ_grass_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60867,15 +60867,15 @@ window.FM_DATA = {
    "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 321405363,
-    "image": "img/people/champ_electric_face.webp?v=4",
-    "full": "img/people/champ_electric_full.webp?v=4",
-    "back": "img/people/champ_electric_back.webp?v=4",
-    "walk": "img/people/champ_electric_walk.webp?v=4",
+    "image": "img/people/champ_electric_face.webp?v=5",
+    "full": "img/people/champ_electric_full.webp?v=5",
+    "back": "img/people/champ_electric_back.webp?v=5",
+    "walk": "img/people/champ_electric_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_electric_foe.webp?v=4",
+    "foe": "img/people/champ_electric_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60915,15 +60915,15 @@ window.FM_DATA = {
    "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 518219445,
-    "image": "img/people/champ_ice_face.webp?v=4",
-    "full": "img/people/champ_ice_full.webp?v=4",
-    "back": "img/people/champ_ice_back.webp?v=4",
-    "walk": "img/people/champ_ice_walk.webp?v=4",
+    "image": "img/people/champ_ice_face.webp?v=5",
+    "full": "img/people/champ_ice_full.webp?v=5",
+    "back": "img/people/champ_ice_back.webp?v=5",
+    "walk": "img/people/champ_ice_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_ice_foe.webp?v=4",
+    "foe": "img/people/champ_ice_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -60962,15 +60962,15 @@ window.FM_DATA = {
    "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 474413813,
-    "image": "img/people/champ_fighting_face.webp?v=4",
-    "full": "img/people/champ_fighting_full.webp?v=4",
-    "back": "img/people/champ_fighting_back.webp?v=4",
-    "walk": "img/people/champ_fighting_walk.webp?v=4",
+    "image": "img/people/champ_fighting_face.webp?v=5",
+    "full": "img/people/champ_fighting_full.webp?v=5",
+    "back": "img/people/champ_fighting_back.webp?v=5",
+    "walk": "img/people/champ_fighting_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_fighting_foe.webp?v=4",
+    "foe": "img/people/champ_fighting_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -61010,15 +61010,15 @@ window.FM_DATA = {
    "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 1549396935,
-    "image": "img/people/champ_poison_face.webp?v=4",
-    "full": "img/people/champ_poison_full.webp?v=4",
-    "back": "img/people/champ_poison_back.webp?v=4",
-    "walk": "img/people/champ_poison_walk.webp?v=4",
+    "image": "img/people/champ_poison_face.webp?v=5",
+    "full": "img/people/champ_poison_full.webp?v=5",
+    "back": "img/people/champ_poison_back.webp?v=5",
+    "walk": "img/people/champ_poison_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_poison_foe.webp?v=4",
+    "foe": "img/people/champ_poison_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -61058,15 +61058,15 @@ window.FM_DATA = {
    "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 40922266,
-    "image": "img/people/champ_ground_face.webp?v=4",
-    "full": "img/people/champ_ground_full.webp?v=4",
-    "back": "img/people/champ_ground_back.webp?v=4",
-    "walk": "img/people/champ_ground_walk.webp?v=4",
+    "image": "img/people/champ_ground_face.webp?v=5",
+    "full": "img/people/champ_ground_full.webp?v=5",
+    "back": "img/people/champ_ground_back.webp?v=5",
+    "walk": "img/people/champ_ground_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_ground_foe.webp?v=4",
+    "foe": "img/people/champ_ground_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -61106,15 +61106,15 @@ window.FM_DATA = {
    "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 970693918,
-    "image": "img/people/champ_flying_face.webp?v=4",
-    "full": "img/people/champ_flying_full.webp?v=4",
-    "back": "img/people/champ_flying_back.webp?v=4",
-    "walk": "img/people/champ_flying_walk.webp?v=4",
+    "image": "img/people/champ_flying_face.webp?v=5",
+    "full": "img/people/champ_flying_full.webp?v=5",
+    "back": "img/people/champ_flying_back.webp?v=5",
+    "walk": "img/people/champ_flying_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_flying_foe.webp?v=4",
+    "foe": "img/people/champ_flying_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -61154,15 +61154,15 @@ window.FM_DATA = {
    "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 287773484,
-    "image": "img/people/champ_psychic_face.webp?v=4",
-    "full": "img/people/champ_psychic_full.webp?v=4",
-    "back": "img/people/champ_psychic_back.webp?v=4",
-    "walk": "img/people/champ_psychic_walk.webp?v=4",
+    "image": "img/people/champ_psychic_face.webp?v=5",
+    "full": "img/people/champ_psychic_full.webp?v=5",
+    "back": "img/people/champ_psychic_back.webp?v=5",
+    "walk": "img/people/champ_psychic_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_psychic_foe.webp?v=4",
+    "foe": "img/people/champ_psychic_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -61201,15 +61201,15 @@ window.FM_DATA = {
    "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 2027567714,
-    "image": "img/people/champ_bug_face.webp?v=4",
-    "full": "img/people/champ_bug_full.webp?v=4",
-    "back": "img/people/champ_bug_back.webp?v=4",
-    "walk": "img/people/champ_bug_walk.webp?v=4",
+    "image": "img/people/champ_bug_face.webp?v=5",
+    "full": "img/people/champ_bug_full.webp?v=5",
+    "back": "img/people/champ_bug_back.webp?v=5",
+    "walk": "img/people/champ_bug_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_bug_foe.webp?v=4",
+    "foe": "img/people/champ_bug_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -61248,15 +61248,15 @@ window.FM_DATA = {
    "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 613873177,
-    "image": "img/people/champ_rock_face.webp?v=4",
-    "full": "img/people/champ_rock_full.webp?v=4",
-    "back": "img/people/champ_rock_back.webp?v=4",
-    "walk": "img/people/champ_rock_walk.webp?v=4",
+    "image": "img/people/champ_rock_face.webp?v=5",
+    "full": "img/people/champ_rock_full.webp?v=5",
+    "back": "img/people/champ_rock_back.webp?v=5",
+    "walk": "img/people/champ_rock_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_rock_foe.webp?v=4",
+    "foe": "img/people/champ_rock_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -61295,15 +61295,15 @@ window.FM_DATA = {
    "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 1707960497,
-    "image": "img/people/champ_ghost_face.webp?v=4",
-    "full": "img/people/champ_ghost_full.webp?v=4",
-    "back": "img/people/champ_ghost_back.webp?v=4",
-    "walk": "img/people/champ_ghost_walk.webp?v=4",
+    "image": "img/people/champ_ghost_face.webp?v=5",
+    "full": "img/people/champ_ghost_full.webp?v=5",
+    "back": "img/people/champ_ghost_back.webp?v=5",
+    "walk": "img/people/champ_ghost_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_ghost_foe.webp?v=4",
+    "foe": "img/people/champ_ghost_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -61342,15 +61342,15 @@ window.FM_DATA = {
    "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 1028907305,
-    "image": "img/people/champ_dragon_face.webp?v=4",
-    "full": "img/people/champ_dragon_full.webp?v=4",
-    "back": "img/people/champ_dragon_back.webp?v=4",
-    "walk": "img/people/champ_dragon_walk.webp?v=4",
+    "image": "img/people/champ_dragon_face.webp?v=5",
+    "full": "img/people/champ_dragon_full.webp?v=5",
+    "back": "img/people/champ_dragon_back.webp?v=5",
+    "walk": "img/people/champ_dragon_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_dragon_foe.webp?v=4",
+    "foe": "img/people/champ_dragon_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -61389,15 +61389,15 @@ window.FM_DATA = {
    "lose": "きみこそが あたらしい おうじゃだ…！ おめでとう！",
    "portrait": {
     "seed": 608164130,
-    "image": "img/people/champ_dark_face.webp?v=4",
-    "full": "img/people/champ_dark_full.webp?v=4",
-    "back": "img/people/champ_dark_back.webp?v=4",
-    "walk": "img/people/champ_dark_walk.webp?v=4",
+    "image": "img/people/champ_dark_face.webp?v=5",
+    "full": "img/people/champ_dark_full.webp?v=5",
+    "back": "img/people/champ_dark_back.webp?v=5",
+    "walk": "img/people/champ_dark_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_dark_foe.webp?v=4",
+    "foe": "img/people/champ_dark_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -61446,15 +61446,15 @@ window.FM_DATA = {
    "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 1955855796,
-    "image": "img/people/champ_steel_face.webp?v=4",
-    "full": "img/people/champ_steel_full.webp?v=4",
-    "back": "img/people/champ_steel_back.webp?v=4",
-    "walk": "img/people/champ_steel_walk.webp?v=4",
+    "image": "img/people/champ_steel_face.webp?v=5",
+    "full": "img/people/champ_steel_full.webp?v=5",
+    "back": "img/people/champ_steel_back.webp?v=5",
+    "walk": "img/people/champ_steel_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_steel_foe.webp?v=4",
+    "foe": "img/people/champ_steel_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -61494,15 +61494,15 @@ window.FM_DATA = {
    "lose": "あなたこそが あたらしい おうじゃよ…！ おめでとう！",
    "portrait": {
     "seed": 197170075,
-    "image": "img/people/champ_fairy_face.webp?v=4",
-    "full": "img/people/champ_fairy_full.webp?v=4",
-    "back": "img/people/champ_fairy_back.webp?v=4",
-    "walk": "img/people/champ_fairy_walk.webp?v=4",
+    "image": "img/people/champ_fairy_face.webp?v=5",
+    "full": "img/people/champ_fairy_full.webp?v=5",
+    "back": "img/people/champ_fairy_back.webp?v=5",
+    "walk": "img/people/champ_fairy_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/champ_fairy_foe.webp?v=4",
+    "foe": "img/people/champ_fairy_foe.webp?v=5",
     "foeFlip": false
    }
   }
@@ -61515,15 +61515,15 @@ window.FM_DATA = {
   "type": "psychic",
   "portrait": {
    "seed": 777,
-   "image": "img/people/prof_face.webp?v=4",
-   "full": "img/people/prof_full.webp?v=4",
-   "back": "img/people/prof_back.webp?v=4",
-   "walk": "img/people/prof_walk.webp?v=4",
+   "image": "img/people/prof_face.webp?v=5",
+   "full": "img/people/prof_full.webp?v=5",
+   "back": "img/people/prof_back.webp?v=5",
+   "walk": "img/people/prof_walk.webp?v=5",
    "walkCell": [
     64,
     88
    ],
-   "foe": "img/people/prof_foe.webp?v=4",
+   "foe": "img/people/prof_foe.webp?v=5",
    "foeFlip": false
   }
  },
@@ -61567,15 +61567,15 @@ window.FM_DATA = {
     "lose2": "そんな… ボス、あとは たのみます…！",
     "portrait": {
      "seed": 998417985,
-     "image": "img/people/evilexec2_face.webp?v=4",
-     "full": "img/people/evilexec2_full.webp?v=4",
-     "back": "img/people/evilexec2_back.webp?v=4",
-     "walk": "img/people/evilexec2_walk.webp?v=4",
+     "image": "img/people/evilexec2_face.webp?v=5",
+     "full": "img/people/evilexec2_full.webp?v=5",
+     "back": "img/people/evilexec2_back.webp?v=5",
+     "walk": "img/people/evilexec2_walk.webp?v=5",
      "walkCell": [
       64,
       88
      ],
-     "foe": "img/people/evilexec2_foe.webp?v=4",
+     "foe": "img/people/evilexec2_foe.webp?v=5",
      "foeFlip": false
     }
    },
@@ -61609,15 +61609,15 @@ window.FM_DATA = {
     "lose": "ばかな… ボス、あとは たのみます…！",
     "portrait": {
      "seed": 2089930414,
-     "image": "img/people/evilexec1_face.webp?v=4",
-     "full": "img/people/evilexec1_full.webp?v=4",
-     "back": "img/people/evilexec1_back.webp?v=4",
-     "walk": "img/people/evilexec1_walk.webp?v=4",
+     "image": "img/people/evilexec1_face.webp?v=5",
+     "full": "img/people/evilexec1_full.webp?v=5",
+     "back": "img/people/evilexec1_back.webp?v=5",
+     "walk": "img/people/evilexec1_walk.webp?v=5",
      "walkCell": [
       64,
       88
      ],
-     "foe": "img/people/evilexec1_foe.webp?v=4",
+     "foe": "img/people/evilexec1_foe.webp?v=5",
      "foeFlip": false
     }
    },
@@ -61626,15 +61626,15 @@ window.FM_DATA = {
      "gender": "m",
      "portrait": {
       "seed": 650816430,
-      "image": "img/people/grunt1_face.webp?v=4",
-      "full": "img/people/grunt1_full.webp?v=4",
-      "back": "img/people/grunt1_back.webp?v=4",
-      "walk": "img/people/grunt1_walk.webp?v=4",
+      "image": "img/people/grunt1_face.webp?v=5",
+      "full": "img/people/grunt1_full.webp?v=5",
+      "back": "img/people/grunt1_back.webp?v=5",
+      "walk": "img/people/grunt1_walk.webp?v=5",
       "walkCell": [
        64,
        88
       ],
-      "foe": "img/people/grunt1_foe.webp?v=4",
+      "foe": "img/people/grunt1_foe.webp?v=5",
       "foeFlip": false
      }
     },
@@ -61642,15 +61642,15 @@ window.FM_DATA = {
      "gender": "f",
      "portrait": {
       "seed": 1155163523,
-      "image": "img/people/grunt2_face.webp?v=4",
-      "full": "img/people/grunt2_full.webp?v=4",
-      "back": "img/people/grunt2_back.webp?v=4",
-      "walk": "img/people/grunt2_walk.webp?v=4",
+      "image": "img/people/grunt2_face.webp?v=5",
+      "full": "img/people/grunt2_full.webp?v=5",
+      "back": "img/people/grunt2_back.webp?v=5",
+      "walk": "img/people/grunt2_walk.webp?v=5",
       "walkCell": [
        64,
        88
       ],
-      "foe": "img/people/grunt2_foe.webp?v=4",
+      "foe": "img/people/grunt2_foe.webp?v=5",
       "foeFlip": false
      }
     }
@@ -61689,15 +61689,15 @@ window.FM_DATA = {
     "lose": "ばかな… わたしの けいかくが… こんな こどもに…！",
     "portrait": {
      "seed": 1506319863,
-     "image": "img/people/evilboss1_face.webp?v=4",
-     "full": "img/people/evilboss1_full.webp?v=4",
-     "back": "img/people/evilboss1_back.webp?v=4",
-     "walk": "img/people/evilboss1_walk.webp?v=4",
+     "image": "img/people/evilboss1_face.webp?v=5",
+     "full": "img/people/evilboss1_full.webp?v=5",
+     "back": "img/people/evilboss1_back.webp?v=5",
+     "walk": "img/people/evilboss1_walk.webp?v=5",
      "walkCell": [
       64,
       88
      ],
-     "foe": "img/people/evilboss1_foe.webp?v=4",
+     "foe": "img/people/evilboss1_foe.webp?v=5",
      "foeFlip": false
     }
    }
@@ -61740,15 +61740,15 @@ window.FM_DATA = {
     "lose2": "そんな… ボス、あとは たのみます…！",
     "portrait": {
      "seed": 872989908,
-     "image": "img/people/evilexec5_face.webp?v=4",
-     "full": "img/people/evilexec5_full.webp?v=4",
-     "back": "img/people/evilexec5_back.webp?v=4",
-     "walk": "img/people/evilexec5_walk.webp?v=4",
+     "image": "img/people/evilexec5_face.webp?v=5",
+     "full": "img/people/evilexec5_full.webp?v=5",
+     "back": "img/people/evilexec5_back.webp?v=5",
+     "walk": "img/people/evilexec5_walk.webp?v=5",
      "walkCell": [
       64,
       88
      ],
-     "foe": "img/people/evilexec5_foe.webp?v=4",
+     "foe": "img/people/evilexec5_foe.webp?v=5",
      "foeFlip": false
     }
    },
@@ -61791,15 +61791,15 @@ window.FM_DATA = {
     "lose": "ばかな… ボス、あとは たのみます…！",
     "portrait": {
      "seed": 1775623473,
-     "image": "img/people/evilexec4_face.webp?v=4",
-     "full": "img/people/evilexec4_full.webp?v=4",
-     "back": "img/people/evilexec4_back.webp?v=4",
-     "walk": "img/people/evilexec4_walk.webp?v=4",
+     "image": "img/people/evilexec4_face.webp?v=5",
+     "full": "img/people/evilexec4_full.webp?v=5",
+     "back": "img/people/evilexec4_back.webp?v=5",
+     "walk": "img/people/evilexec4_walk.webp?v=5",
      "walkCell": [
       64,
       88
      ],
-     "foe": "img/people/evilexec4_foe.webp?v=4",
+     "foe": "img/people/evilexec4_foe.webp?v=5",
      "foeFlip": true
     }
    },
@@ -61808,15 +61808,15 @@ window.FM_DATA = {
      "gender": "m",
      "portrait": {
       "seed": 1784451736,
-      "image": "img/people/grunt1_face.webp?v=4",
-      "full": "img/people/grunt1_full.webp?v=4",
-      "back": "img/people/grunt1_back.webp?v=4",
-      "walk": "img/people/grunt1_walk.webp?v=4",
+      "image": "img/people/grunt1_face.webp?v=5",
+      "full": "img/people/grunt1_full.webp?v=5",
+      "back": "img/people/grunt1_back.webp?v=5",
+      "walk": "img/people/grunt1_walk.webp?v=5",
       "walkCell": [
        64,
        88
       ],
-      "foe": "img/people/grunt1_foe.webp?v=4",
+      "foe": "img/people/grunt1_foe.webp?v=5",
       "foeFlip": false
      }
     },
@@ -61824,15 +61824,15 @@ window.FM_DATA = {
      "gender": "f",
      "portrait": {
       "seed": 1865819038,
-      "image": "img/people/grunt2_face.webp?v=4",
-      "full": "img/people/grunt2_full.webp?v=4",
-      "back": "img/people/grunt2_back.webp?v=4",
-      "walk": "img/people/grunt2_walk.webp?v=4",
+      "image": "img/people/grunt2_face.webp?v=5",
+      "full": "img/people/grunt2_full.webp?v=5",
+      "back": "img/people/grunt2_back.webp?v=5",
+      "walk": "img/people/grunt2_walk.webp?v=5",
       "walkCell": [
        64,
        88
       ],
-      "foe": "img/people/grunt2_foe.webp?v=4",
+      "foe": "img/people/grunt2_foe.webp?v=5",
       "foeFlip": false
      }
     }
@@ -61881,15 +61881,15 @@ window.FM_DATA = {
     "lose": "ばかな… わたしの けいかくが… こんな こどもに…！",
     "portrait": {
      "seed": 971241728,
-     "image": "img/people/evilboss4_face.webp?v=4",
-     "full": "img/people/evilboss4_full.webp?v=4",
-     "back": "img/people/evilboss4_back.webp?v=4",
-     "walk": "img/people/evilboss4_walk.webp?v=4",
+     "image": "img/people/evilboss4_face.webp?v=5",
+     "full": "img/people/evilboss4_full.webp?v=5",
+     "back": "img/people/evilboss4_back.webp?v=5",
+     "walk": "img/people/evilboss4_walk.webp?v=5",
      "walkCell": [
       64,
       88
      ],
-     "foe": "img/people/evilboss4_foe.webp?v=4",
+     "foe": "img/people/evilboss4_foe.webp?v=5",
      "foeFlip": false
     }
    }
@@ -61934,15 +61934,15 @@ window.FM_DATA = {
     "lose2": "そんな… ボス、あとは たのみます…！",
     "portrait": {
      "seed": 1713637569,
-     "image": "img/people/evilexec3_face.webp?v=4",
-     "full": "img/people/evilexec3_full.webp?v=4",
-     "back": "img/people/evilexec3_back.webp?v=4",
-     "walk": "img/people/evilexec3_walk.webp?v=4",
+     "image": "img/people/evilexec3_face.webp?v=5",
+     "full": "img/people/evilexec3_full.webp?v=5",
+     "back": "img/people/evilexec3_back.webp?v=5",
+     "walk": "img/people/evilexec3_walk.webp?v=5",
      "walkCell": [
       64,
       88
      ],
-     "foe": "img/people/evilexec3_foe.webp?v=4",
+     "foe": "img/people/evilexec3_foe.webp?v=5",
      "foeFlip": false
     }
    },
@@ -61976,15 +61976,15 @@ window.FM_DATA = {
     "lose": "ばかな… ボス、あとは たのみます…！",
     "portrait": {
      "seed": 707505255,
-     "image": "img/people/evilexec8_face.webp?v=4",
-     "full": "img/people/evilexec8_full.webp?v=4",
-     "back": "img/people/evilexec8_back.webp?v=4",
-     "walk": "img/people/evilexec8_walk.webp?v=4",
+     "image": "img/people/evilexec8_face.webp?v=5",
+     "full": "img/people/evilexec8_full.webp?v=5",
+     "back": "img/people/evilexec8_back.webp?v=5",
+     "walk": "img/people/evilexec8_walk.webp?v=5",
      "walkCell": [
       64,
       88
      ],
-     "foe": "img/people/evilexec8_foe.webp?v=4",
+     "foe": "img/people/evilexec8_foe.webp?v=5",
      "foeFlip": false
     }
    },
@@ -61993,15 +61993,15 @@ window.FM_DATA = {
      "gender": "m",
      "portrait": {
       "seed": 447155808,
-      "image": "img/people/grunt1_face.webp?v=4",
-      "full": "img/people/grunt1_full.webp?v=4",
-      "back": "img/people/grunt1_back.webp?v=4",
-      "walk": "img/people/grunt1_walk.webp?v=4",
+      "image": "img/people/grunt1_face.webp?v=5",
+      "full": "img/people/grunt1_full.webp?v=5",
+      "back": "img/people/grunt1_back.webp?v=5",
+      "walk": "img/people/grunt1_walk.webp?v=5",
       "walkCell": [
        64,
        88
       ],
-      "foe": "img/people/grunt1_foe.webp?v=4",
+      "foe": "img/people/grunt1_foe.webp?v=5",
       "foeFlip": false
      }
     },
@@ -62009,15 +62009,15 @@ window.FM_DATA = {
      "gender": "f",
      "portrait": {
       "seed": 944401654,
-      "image": "img/people/grunt2_face.webp?v=4",
-      "full": "img/people/grunt2_full.webp?v=4",
-      "back": "img/people/grunt2_back.webp?v=4",
-      "walk": "img/people/grunt2_walk.webp?v=4",
+      "image": "img/people/grunt2_face.webp?v=5",
+      "full": "img/people/grunt2_full.webp?v=5",
+      "back": "img/people/grunt2_back.webp?v=5",
+      "walk": "img/people/grunt2_walk.webp?v=5",
       "walkCell": [
        64,
        88
       ],
-      "foe": "img/people/grunt2_foe.webp?v=4",
+      "foe": "img/people/grunt2_foe.webp?v=5",
       "foeFlip": false
      }
     }
@@ -62057,15 +62057,15 @@ window.FM_DATA = {
     "lose": "ばかな… わたしの けいかくが… こんな こどもに…！",
     "portrait": {
      "seed": 651731546,
-     "image": "img/people/evilboss3_face.webp?v=4",
-     "full": "img/people/evilboss3_full.webp?v=4",
-     "back": "img/people/evilboss3_back.webp?v=4",
-     "walk": "img/people/evilboss3_walk.webp?v=4",
+     "image": "img/people/evilboss3_face.webp?v=5",
+     "full": "img/people/evilboss3_full.webp?v=5",
+     "back": "img/people/evilboss3_back.webp?v=5",
+     "walk": "img/people/evilboss3_walk.webp?v=5",
      "walkCell": [
       64,
       88
      ],
-     "foe": "img/people/evilboss3_foe.webp?v=4",
+     "foe": "img/people/evilboss3_foe.webp?v=5",
      "foeFlip": false
     }
    }
@@ -62110,15 +62110,15 @@ window.FM_DATA = {
     "lose2": "そんな… ボス、あとは たのみます…！",
     "portrait": {
      "seed": 541598775,
-     "image": "img/people/evilexec6_face.webp?v=4",
-     "full": "img/people/evilexec6_full.webp?v=4",
-     "back": "img/people/evilexec6_back.webp?v=4",
-     "walk": "img/people/evilexec6_walk.webp?v=4",
+     "image": "img/people/evilexec6_face.webp?v=5",
+     "full": "img/people/evilexec6_full.webp?v=5",
+     "back": "img/people/evilexec6_back.webp?v=5",
+     "walk": "img/people/evilexec6_walk.webp?v=5",
      "walkCell": [
       64,
       88
      ],
-     "foe": "img/people/evilexec6_foe.webp?v=4",
+     "foe": "img/people/evilexec6_foe.webp?v=5",
      "foeFlip": false
     }
    },
@@ -62151,15 +62151,15 @@ window.FM_DATA = {
     "lose": "ばかな… ボス、あとは たのみます…！",
     "portrait": {
      "seed": 598593280,
-     "image": "img/people/evilexec7_face.webp?v=4",
-     "full": "img/people/evilexec7_full.webp?v=4",
-     "back": "img/people/evilexec7_back.webp?v=4",
-     "walk": "img/people/evilexec7_walk.webp?v=4",
+     "image": "img/people/evilexec7_face.webp?v=5",
+     "full": "img/people/evilexec7_full.webp?v=5",
+     "back": "img/people/evilexec7_back.webp?v=5",
+     "walk": "img/people/evilexec7_walk.webp?v=5",
      "walkCell": [
       64,
       88
      ],
-     "foe": "img/people/evilexec7_foe.webp?v=4",
+     "foe": "img/people/evilexec7_foe.webp?v=5",
      "foeFlip": false
     }
    },
@@ -62168,15 +62168,15 @@ window.FM_DATA = {
      "gender": "m",
      "portrait": {
       "seed": 238541899,
-      "image": "img/people/grunt1_face.webp?v=4",
-      "full": "img/people/grunt1_full.webp?v=4",
-      "back": "img/people/grunt1_back.webp?v=4",
-      "walk": "img/people/grunt1_walk.webp?v=4",
+      "image": "img/people/grunt1_face.webp?v=5",
+      "full": "img/people/grunt1_full.webp?v=5",
+      "back": "img/people/grunt1_back.webp?v=5",
+      "walk": "img/people/grunt1_walk.webp?v=5",
       "walkCell": [
        64,
        88
       ],
-      "foe": "img/people/grunt1_foe.webp?v=4",
+      "foe": "img/people/grunt1_foe.webp?v=5",
       "foeFlip": false
      }
     },
@@ -62184,15 +62184,15 @@ window.FM_DATA = {
      "gender": "f",
      "portrait": {
       "seed": 1100173559,
-      "image": "img/people/grunt2_face.webp?v=4",
-      "full": "img/people/grunt2_full.webp?v=4",
-      "back": "img/people/grunt2_back.webp?v=4",
-      "walk": "img/people/grunt2_walk.webp?v=4",
+      "image": "img/people/grunt2_face.webp?v=5",
+      "full": "img/people/grunt2_full.webp?v=5",
+      "back": "img/people/grunt2_back.webp?v=5",
+      "walk": "img/people/grunt2_walk.webp?v=5",
       "walkCell": [
        64,
        88
       ],
-      "foe": "img/people/grunt2_foe.webp?v=4",
+      "foe": "img/people/grunt2_foe.webp?v=5",
       "foeFlip": false
      }
     }
@@ -62231,15 +62231,15 @@ window.FM_DATA = {
     "lose": "ばかな… わたしの けいかくが… こんな こどもに…！",
     "portrait": {
      "seed": 1824513948,
-     "image": "img/people/evilboss2_face.webp?v=4",
-     "full": "img/people/evilboss2_full.webp?v=4",
-     "back": "img/people/evilboss2_back.webp?v=4",
-     "walk": "img/people/evilboss2_walk.webp?v=4",
+     "image": "img/people/evilboss2_face.webp?v=5",
+     "full": "img/people/evilboss2_full.webp?v=5",
+     "back": "img/people/evilboss2_back.webp?v=5",
+     "walk": "img/people/evilboss2_walk.webp?v=5",
      "walkCell": [
       64,
       88
      ],
-     "foe": "img/people/evilboss2_foe.webp?v=4",
+     "foe": "img/people/evilboss2_foe.webp?v=5",
      "foeFlip": false
     }
    }
@@ -65259,15 +65259,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_normal_01_face.webp?v=4",
-    "full": "img/people/gc_normal_01_full.webp?v=4",
-    "back": "img/people/gc_normal_01_back.webp?v=4",
-    "walk": "img/people/gc_normal_01_walk.webp?v=4",
+    "image": "img/people/gc_normal_01_face.webp?v=5",
+    "full": "img/people/gc_normal_01_full.webp?v=5",
+    "back": "img/people/gc_normal_01_back.webp?v=5",
+    "walk": "img/people/gc_normal_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_normal_01_foe.webp?v=4",
+    "foe": "img/people/gc_normal_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65282,15 +65282,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_normal_02_face.webp?v=4",
-    "full": "img/people/gc_normal_02_full.webp?v=4",
-    "back": "img/people/gc_normal_02_back.webp?v=4",
-    "walk": "img/people/gc_normal_02_walk.webp?v=4",
+    "image": "img/people/gc_normal_02_face.webp?v=5",
+    "full": "img/people/gc_normal_02_full.webp?v=5",
+    "back": "img/people/gc_normal_02_back.webp?v=5",
+    "walk": "img/people/gc_normal_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_normal_02_foe.webp?v=4",
+    "foe": "img/people/gc_normal_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65305,15 +65305,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_normal_03_face.webp?v=4",
-    "full": "img/people/gc_normal_03_full.webp?v=4",
-    "back": "img/people/gc_normal_03_back.webp?v=4",
-    "walk": "img/people/gc_normal_03_walk.webp?v=4",
+    "image": "img/people/gc_normal_03_face.webp?v=5",
+    "full": "img/people/gc_normal_03_full.webp?v=5",
+    "back": "img/people/gc_normal_03_back.webp?v=5",
+    "walk": "img/people/gc_normal_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_normal_03_foe.webp?v=4",
+    "foe": "img/people/gc_normal_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65328,15 +65328,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_normal_04_face.webp?v=4",
-    "full": "img/people/gc_normal_04_full.webp?v=4",
-    "back": "img/people/gc_normal_04_back.webp?v=4",
-    "walk": "img/people/gc_normal_04_walk.webp?v=4",
+    "image": "img/people/gc_normal_04_face.webp?v=5",
+    "full": "img/people/gc_normal_04_full.webp?v=5",
+    "back": "img/people/gc_normal_04_back.webp?v=5",
+    "walk": "img/people/gc_normal_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_normal_04_foe.webp?v=4",
+    "foe": "img/people/gc_normal_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65351,15 +65351,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_normal_05_face.webp?v=4",
-    "full": "img/people/gc_normal_05_full.webp?v=4",
-    "back": "img/people/gc_normal_05_back.webp?v=4",
-    "walk": "img/people/gc_normal_05_walk.webp?v=4",
+    "image": "img/people/gc_normal_05_face.webp?v=5",
+    "full": "img/people/gc_normal_05_full.webp?v=5",
+    "back": "img/people/gc_normal_05_back.webp?v=5",
+    "walk": "img/people/gc_normal_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_normal_05_foe.webp?v=4",
+    "foe": "img/people/gc_normal_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65374,15 +65374,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_normal_06_face.webp?v=4",
-    "full": "img/people/gc_normal_06_full.webp?v=4",
-    "back": "img/people/gc_normal_06_back.webp?v=4",
-    "walk": "img/people/gc_normal_06_walk.webp?v=4",
+    "image": "img/people/gc_normal_06_face.webp?v=5",
+    "full": "img/people/gc_normal_06_full.webp?v=5",
+    "back": "img/people/gc_normal_06_back.webp?v=5",
+    "walk": "img/people/gc_normal_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_normal_06_foe.webp?v=4",
+    "foe": "img/people/gc_normal_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65397,15 +65397,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_normal_07_face.webp?v=4",
-    "full": "img/people/gc_normal_07_full.webp?v=4",
-    "back": "img/people/gc_normal_07_back.webp?v=4",
-    "walk": "img/people/gc_normal_07_walk.webp?v=4",
+    "image": "img/people/gc_normal_07_face.webp?v=5",
+    "full": "img/people/gc_normal_07_full.webp?v=5",
+    "back": "img/people/gc_normal_07_back.webp?v=5",
+    "walk": "img/people/gc_normal_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_normal_07_foe.webp?v=4",
+    "foe": "img/people/gc_normal_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65420,15 +65420,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_normal_08_face.webp?v=4",
-    "full": "img/people/gc_normal_08_full.webp?v=4",
-    "back": "img/people/gc_normal_08_back.webp?v=4",
-    "walk": "img/people/gc_normal_08_walk.webp?v=4",
+    "image": "img/people/gc_normal_08_face.webp?v=5",
+    "full": "img/people/gc_normal_08_full.webp?v=5",
+    "back": "img/people/gc_normal_08_back.webp?v=5",
+    "walk": "img/people/gc_normal_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_normal_08_foe.webp?v=4",
+    "foe": "img/people/gc_normal_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65443,15 +65443,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_normal_09_face.webp?v=4",
-    "full": "img/people/gc_normal_09_full.webp?v=4",
-    "back": "img/people/gc_normal_09_back.webp?v=4",
-    "walk": "img/people/gc_normal_09_walk.webp?v=4",
+    "image": "img/people/gc_normal_09_face.webp?v=5",
+    "full": "img/people/gc_normal_09_full.webp?v=5",
+    "back": "img/people/gc_normal_09_back.webp?v=5",
+    "walk": "img/people/gc_normal_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_normal_09_foe.webp?v=4",
+    "foe": "img/people/gc_normal_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65466,15 +65466,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_normal_10_face.webp?v=4",
-    "full": "img/people/gc_normal_10_full.webp?v=4",
-    "back": "img/people/gc_normal_10_back.webp?v=4",
-    "walk": "img/people/gc_normal_10_walk.webp?v=4",
+    "image": "img/people/gc_normal_10_face.webp?v=5",
+    "full": "img/people/gc_normal_10_full.webp?v=5",
+    "back": "img/people/gc_normal_10_back.webp?v=5",
+    "walk": "img/people/gc_normal_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_normal_10_foe.webp?v=4",
+    "foe": "img/people/gc_normal_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65489,15 +65489,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fire_01_face.webp?v=4",
-    "full": "img/people/gc_fire_01_full.webp?v=4",
-    "back": "img/people/gc_fire_01_back.webp?v=4",
-    "walk": "img/people/gc_fire_01_walk.webp?v=4",
+    "image": "img/people/gc_fire_01_face.webp?v=5",
+    "full": "img/people/gc_fire_01_full.webp?v=5",
+    "back": "img/people/gc_fire_01_back.webp?v=5",
+    "walk": "img/people/gc_fire_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fire_01_foe.webp?v=4",
+    "foe": "img/people/gc_fire_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65512,15 +65512,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fire_02_face.webp?v=4",
-    "full": "img/people/gc_fire_02_full.webp?v=4",
-    "back": "img/people/gc_fire_02_back.webp?v=4",
-    "walk": "img/people/gc_fire_02_walk.webp?v=4",
+    "image": "img/people/gc_fire_02_face.webp?v=5",
+    "full": "img/people/gc_fire_02_full.webp?v=5",
+    "back": "img/people/gc_fire_02_back.webp?v=5",
+    "walk": "img/people/gc_fire_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fire_02_foe.webp?v=4",
+    "foe": "img/people/gc_fire_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65535,15 +65535,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fire_03_face.webp?v=4",
-    "full": "img/people/gc_fire_03_full.webp?v=4",
-    "back": "img/people/gc_fire_03_back.webp?v=4",
-    "walk": "img/people/gc_fire_03_walk.webp?v=4",
+    "image": "img/people/gc_fire_03_face.webp?v=5",
+    "full": "img/people/gc_fire_03_full.webp?v=5",
+    "back": "img/people/gc_fire_03_back.webp?v=5",
+    "walk": "img/people/gc_fire_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fire_03_foe.webp?v=4",
+    "foe": "img/people/gc_fire_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65558,15 +65558,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fire_04_face.webp?v=4",
-    "full": "img/people/gc_fire_04_full.webp?v=4",
-    "back": "img/people/gc_fire_04_back.webp?v=4",
-    "walk": "img/people/gc_fire_04_walk.webp?v=4",
+    "image": "img/people/gc_fire_04_face.webp?v=5",
+    "full": "img/people/gc_fire_04_full.webp?v=5",
+    "back": "img/people/gc_fire_04_back.webp?v=5",
+    "walk": "img/people/gc_fire_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fire_04_foe.webp?v=4",
+    "foe": "img/people/gc_fire_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65581,15 +65581,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fire_05_face.webp?v=4",
-    "full": "img/people/gc_fire_05_full.webp?v=4",
-    "back": "img/people/gc_fire_05_back.webp?v=4",
-    "walk": "img/people/gc_fire_05_walk.webp?v=4",
+    "image": "img/people/gc_fire_05_face.webp?v=5",
+    "full": "img/people/gc_fire_05_full.webp?v=5",
+    "back": "img/people/gc_fire_05_back.webp?v=5",
+    "walk": "img/people/gc_fire_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fire_05_foe.webp?v=4",
+    "foe": "img/people/gc_fire_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65604,15 +65604,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fire_06_face.webp?v=4",
-    "full": "img/people/gc_fire_06_full.webp?v=4",
-    "back": "img/people/gc_fire_06_back.webp?v=4",
-    "walk": "img/people/gc_fire_06_walk.webp?v=4",
+    "image": "img/people/gc_fire_06_face.webp?v=5",
+    "full": "img/people/gc_fire_06_full.webp?v=5",
+    "back": "img/people/gc_fire_06_back.webp?v=5",
+    "walk": "img/people/gc_fire_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fire_06_foe.webp?v=4",
+    "foe": "img/people/gc_fire_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65627,15 +65627,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fire_07_face.webp?v=4",
-    "full": "img/people/gc_fire_07_full.webp?v=4",
-    "back": "img/people/gc_fire_07_back.webp?v=4",
-    "walk": "img/people/gc_fire_07_walk.webp?v=4",
+    "image": "img/people/gc_fire_07_face.webp?v=5",
+    "full": "img/people/gc_fire_07_full.webp?v=5",
+    "back": "img/people/gc_fire_07_back.webp?v=5",
+    "walk": "img/people/gc_fire_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fire_07_foe.webp?v=4",
+    "foe": "img/people/gc_fire_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65650,15 +65650,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fire_08_face.webp?v=4",
-    "full": "img/people/gc_fire_08_full.webp?v=4",
-    "back": "img/people/gc_fire_08_back.webp?v=4",
-    "walk": "img/people/gc_fire_08_walk.webp?v=4",
+    "image": "img/people/gc_fire_08_face.webp?v=5",
+    "full": "img/people/gc_fire_08_full.webp?v=5",
+    "back": "img/people/gc_fire_08_back.webp?v=5",
+    "walk": "img/people/gc_fire_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fire_08_foe.webp?v=4",
+    "foe": "img/people/gc_fire_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65673,15 +65673,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fire_09_face.webp?v=4",
-    "full": "img/people/gc_fire_09_full.webp?v=4",
-    "back": "img/people/gc_fire_09_back.webp?v=4",
-    "walk": "img/people/gc_fire_09_walk.webp?v=4",
+    "image": "img/people/gc_fire_09_face.webp?v=5",
+    "full": "img/people/gc_fire_09_full.webp?v=5",
+    "back": "img/people/gc_fire_09_back.webp?v=5",
+    "walk": "img/people/gc_fire_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fire_09_foe.webp?v=4",
+    "foe": "img/people/gc_fire_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65696,15 +65696,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fire_10_face.webp?v=4",
-    "full": "img/people/gc_fire_10_full.webp?v=4",
-    "back": "img/people/gc_fire_10_back.webp?v=4",
-    "walk": "img/people/gc_fire_10_walk.webp?v=4",
+    "image": "img/people/gc_fire_10_face.webp?v=5",
+    "full": "img/people/gc_fire_10_full.webp?v=5",
+    "back": "img/people/gc_fire_10_back.webp?v=5",
+    "walk": "img/people/gc_fire_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fire_10_foe.webp?v=4",
+    "foe": "img/people/gc_fire_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65719,15 +65719,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_water_01_face.webp?v=4",
-    "full": "img/people/gc_water_01_full.webp?v=4",
-    "back": "img/people/gc_water_01_back.webp?v=4",
-    "walk": "img/people/gc_water_01_walk.webp?v=4",
+    "image": "img/people/gc_water_01_face.webp?v=5",
+    "full": "img/people/gc_water_01_full.webp?v=5",
+    "back": "img/people/gc_water_01_back.webp?v=5",
+    "walk": "img/people/gc_water_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_water_01_foe.webp?v=4",
+    "foe": "img/people/gc_water_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65742,15 +65742,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_water_02_face.webp?v=4",
-    "full": "img/people/gc_water_02_full.webp?v=4",
-    "back": "img/people/gc_water_02_back.webp?v=4",
-    "walk": "img/people/gc_water_02_walk.webp?v=4",
+    "image": "img/people/gc_water_02_face.webp?v=5",
+    "full": "img/people/gc_water_02_full.webp?v=5",
+    "back": "img/people/gc_water_02_back.webp?v=5",
+    "walk": "img/people/gc_water_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_water_02_foe.webp?v=4",
+    "foe": "img/people/gc_water_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65765,15 +65765,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_water_03_face.webp?v=4",
-    "full": "img/people/gc_water_03_full.webp?v=4",
-    "back": "img/people/gc_water_03_back.webp?v=4",
-    "walk": "img/people/gc_water_03_walk.webp?v=4",
+    "image": "img/people/gc_water_03_face.webp?v=5",
+    "full": "img/people/gc_water_03_full.webp?v=5",
+    "back": "img/people/gc_water_03_back.webp?v=5",
+    "walk": "img/people/gc_water_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_water_03_foe.webp?v=4",
+    "foe": "img/people/gc_water_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65788,15 +65788,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_water_04_face.webp?v=4",
-    "full": "img/people/gc_water_04_full.webp?v=4",
-    "back": "img/people/gc_water_04_back.webp?v=4",
-    "walk": "img/people/gc_water_04_walk.webp?v=4",
+    "image": "img/people/gc_water_04_face.webp?v=5",
+    "full": "img/people/gc_water_04_full.webp?v=5",
+    "back": "img/people/gc_water_04_back.webp?v=5",
+    "walk": "img/people/gc_water_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_water_04_foe.webp?v=4",
+    "foe": "img/people/gc_water_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65811,15 +65811,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_water_05_face.webp?v=4",
-    "full": "img/people/gc_water_05_full.webp?v=4",
-    "back": "img/people/gc_water_05_back.webp?v=4",
-    "walk": "img/people/gc_water_05_walk.webp?v=4",
+    "image": "img/people/gc_water_05_face.webp?v=5",
+    "full": "img/people/gc_water_05_full.webp?v=5",
+    "back": "img/people/gc_water_05_back.webp?v=5",
+    "walk": "img/people/gc_water_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_water_05_foe.webp?v=4",
+    "foe": "img/people/gc_water_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65834,15 +65834,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_water_06_face.webp?v=4",
-    "full": "img/people/gc_water_06_full.webp?v=4",
-    "back": "img/people/gc_water_06_back.webp?v=4",
-    "walk": "img/people/gc_water_06_walk.webp?v=4",
+    "image": "img/people/gc_water_06_face.webp?v=5",
+    "full": "img/people/gc_water_06_full.webp?v=5",
+    "back": "img/people/gc_water_06_back.webp?v=5",
+    "walk": "img/people/gc_water_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_water_06_foe.webp?v=4",
+    "foe": "img/people/gc_water_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65857,15 +65857,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_water_07_face.webp?v=4",
-    "full": "img/people/gc_water_07_full.webp?v=4",
-    "back": "img/people/gc_water_07_back.webp?v=4",
-    "walk": "img/people/gc_water_07_walk.webp?v=4",
+    "image": "img/people/gc_water_07_face.webp?v=5",
+    "full": "img/people/gc_water_07_full.webp?v=5",
+    "back": "img/people/gc_water_07_back.webp?v=5",
+    "walk": "img/people/gc_water_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_water_07_foe.webp?v=4",
+    "foe": "img/people/gc_water_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65880,15 +65880,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_water_08_face.webp?v=4",
-    "full": "img/people/gc_water_08_full.webp?v=4",
-    "back": "img/people/gc_water_08_back.webp?v=4",
-    "walk": "img/people/gc_water_08_walk.webp?v=4",
+    "image": "img/people/gc_water_08_face.webp?v=5",
+    "full": "img/people/gc_water_08_full.webp?v=5",
+    "back": "img/people/gc_water_08_back.webp?v=5",
+    "walk": "img/people/gc_water_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_water_08_foe.webp?v=4",
+    "foe": "img/people/gc_water_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65903,15 +65903,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_water_09_face.webp?v=4",
-    "full": "img/people/gc_water_09_full.webp?v=4",
-    "back": "img/people/gc_water_09_back.webp?v=4",
-    "walk": "img/people/gc_water_09_walk.webp?v=4",
+    "image": "img/people/gc_water_09_face.webp?v=5",
+    "full": "img/people/gc_water_09_full.webp?v=5",
+    "back": "img/people/gc_water_09_back.webp?v=5",
+    "walk": "img/people/gc_water_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_water_09_foe.webp?v=4",
+    "foe": "img/people/gc_water_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65926,15 +65926,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_water_10_face.webp?v=4",
-    "full": "img/people/gc_water_10_full.webp?v=4",
-    "back": "img/people/gc_water_10_back.webp?v=4",
-    "walk": "img/people/gc_water_10_walk.webp?v=4",
+    "image": "img/people/gc_water_10_face.webp?v=5",
+    "full": "img/people/gc_water_10_full.webp?v=5",
+    "back": "img/people/gc_water_10_back.webp?v=5",
+    "walk": "img/people/gc_water_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_water_10_foe.webp?v=4",
+    "foe": "img/people/gc_water_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65949,15 +65949,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_grass_01_face.webp?v=4",
-    "full": "img/people/gc_grass_01_full.webp?v=4",
-    "back": "img/people/gc_grass_01_back.webp?v=4",
-    "walk": "img/people/gc_grass_01_walk.webp?v=4",
+    "image": "img/people/gc_grass_01_face.webp?v=5",
+    "full": "img/people/gc_grass_01_full.webp?v=5",
+    "back": "img/people/gc_grass_01_back.webp?v=5",
+    "walk": "img/people/gc_grass_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_grass_01_foe.webp?v=4",
+    "foe": "img/people/gc_grass_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65972,15 +65972,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_grass_02_face.webp?v=4",
-    "full": "img/people/gc_grass_02_full.webp?v=4",
-    "back": "img/people/gc_grass_02_back.webp?v=4",
-    "walk": "img/people/gc_grass_02_walk.webp?v=4",
+    "image": "img/people/gc_grass_02_face.webp?v=5",
+    "full": "img/people/gc_grass_02_full.webp?v=5",
+    "back": "img/people/gc_grass_02_back.webp?v=5",
+    "walk": "img/people/gc_grass_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_grass_02_foe.webp?v=4",
+    "foe": "img/people/gc_grass_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -65995,15 +65995,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_grass_03_face.webp?v=4",
-    "full": "img/people/gc_grass_03_full.webp?v=4",
-    "back": "img/people/gc_grass_03_back.webp?v=4",
-    "walk": "img/people/gc_grass_03_walk.webp?v=4",
+    "image": "img/people/gc_grass_03_face.webp?v=5",
+    "full": "img/people/gc_grass_03_full.webp?v=5",
+    "back": "img/people/gc_grass_03_back.webp?v=5",
+    "walk": "img/people/gc_grass_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_grass_03_foe.webp?v=4",
+    "foe": "img/people/gc_grass_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66018,15 +66018,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_grass_04_face.webp?v=4",
-    "full": "img/people/gc_grass_04_full.webp?v=4",
-    "back": "img/people/gc_grass_04_back.webp?v=4",
-    "walk": "img/people/gc_grass_04_walk.webp?v=4",
+    "image": "img/people/gc_grass_04_face.webp?v=5",
+    "full": "img/people/gc_grass_04_full.webp?v=5",
+    "back": "img/people/gc_grass_04_back.webp?v=5",
+    "walk": "img/people/gc_grass_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_grass_04_foe.webp?v=4",
+    "foe": "img/people/gc_grass_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66041,15 +66041,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_grass_05_face.webp?v=4",
-    "full": "img/people/gc_grass_05_full.webp?v=4",
-    "back": "img/people/gc_grass_05_back.webp?v=4",
-    "walk": "img/people/gc_grass_05_walk.webp?v=4",
+    "image": "img/people/gc_grass_05_face.webp?v=5",
+    "full": "img/people/gc_grass_05_full.webp?v=5",
+    "back": "img/people/gc_grass_05_back.webp?v=5",
+    "walk": "img/people/gc_grass_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_grass_05_foe.webp?v=4",
+    "foe": "img/people/gc_grass_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66064,15 +66064,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_grass_06_face.webp?v=4",
-    "full": "img/people/gc_grass_06_full.webp?v=4",
-    "back": "img/people/gc_grass_06_back.webp?v=4",
-    "walk": "img/people/gc_grass_06_walk.webp?v=4",
+    "image": "img/people/gc_grass_06_face.webp?v=5",
+    "full": "img/people/gc_grass_06_full.webp?v=5",
+    "back": "img/people/gc_grass_06_back.webp?v=5",
+    "walk": "img/people/gc_grass_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_grass_06_foe.webp?v=4",
+    "foe": "img/people/gc_grass_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66087,15 +66087,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_grass_07_face.webp?v=4",
-    "full": "img/people/gc_grass_07_full.webp?v=4",
-    "back": "img/people/gc_grass_07_back.webp?v=4",
-    "walk": "img/people/gc_grass_07_walk.webp?v=4",
+    "image": "img/people/gc_grass_07_face.webp?v=5",
+    "full": "img/people/gc_grass_07_full.webp?v=5",
+    "back": "img/people/gc_grass_07_back.webp?v=5",
+    "walk": "img/people/gc_grass_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_grass_07_foe.webp?v=4",
+    "foe": "img/people/gc_grass_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66110,15 +66110,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_grass_08_face.webp?v=4",
-    "full": "img/people/gc_grass_08_full.webp?v=4",
-    "back": "img/people/gc_grass_08_back.webp?v=4",
-    "walk": "img/people/gc_grass_08_walk.webp?v=4",
+    "image": "img/people/gc_grass_08_face.webp?v=5",
+    "full": "img/people/gc_grass_08_full.webp?v=5",
+    "back": "img/people/gc_grass_08_back.webp?v=5",
+    "walk": "img/people/gc_grass_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_grass_08_foe.webp?v=4",
+    "foe": "img/people/gc_grass_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66133,15 +66133,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_grass_09_face.webp?v=4",
-    "full": "img/people/gc_grass_09_full.webp?v=4",
-    "back": "img/people/gc_grass_09_back.webp?v=4",
-    "walk": "img/people/gc_grass_09_walk.webp?v=4",
+    "image": "img/people/gc_grass_09_face.webp?v=5",
+    "full": "img/people/gc_grass_09_full.webp?v=5",
+    "back": "img/people/gc_grass_09_back.webp?v=5",
+    "walk": "img/people/gc_grass_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_grass_09_foe.webp?v=4",
+    "foe": "img/people/gc_grass_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66156,15 +66156,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_grass_10_face.webp?v=4",
-    "full": "img/people/gc_grass_10_full.webp?v=4",
-    "back": "img/people/gc_grass_10_back.webp?v=4",
-    "walk": "img/people/gc_grass_10_walk.webp?v=4",
+    "image": "img/people/gc_grass_10_face.webp?v=5",
+    "full": "img/people/gc_grass_10_full.webp?v=5",
+    "back": "img/people/gc_grass_10_back.webp?v=5",
+    "walk": "img/people/gc_grass_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_grass_10_foe.webp?v=4",
+    "foe": "img/people/gc_grass_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66179,15 +66179,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_electric_01_face.webp?v=4",
-    "full": "img/people/gc_electric_01_full.webp?v=4",
-    "back": "img/people/gc_electric_01_back.webp?v=4",
-    "walk": "img/people/gc_electric_01_walk.webp?v=4",
+    "image": "img/people/gc_electric_01_face.webp?v=5",
+    "full": "img/people/gc_electric_01_full.webp?v=5",
+    "back": "img/people/gc_electric_01_back.webp?v=5",
+    "walk": "img/people/gc_electric_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_electric_01_foe.webp?v=4",
+    "foe": "img/people/gc_electric_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66202,15 +66202,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_electric_02_face.webp?v=4",
-    "full": "img/people/gc_electric_02_full.webp?v=4",
-    "back": "img/people/gc_electric_02_back.webp?v=4",
-    "walk": "img/people/gc_electric_02_walk.webp?v=4",
+    "image": "img/people/gc_electric_02_face.webp?v=5",
+    "full": "img/people/gc_electric_02_full.webp?v=5",
+    "back": "img/people/gc_electric_02_back.webp?v=5",
+    "walk": "img/people/gc_electric_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_electric_02_foe.webp?v=4",
+    "foe": "img/people/gc_electric_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66225,15 +66225,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_electric_03_face.webp?v=4",
-    "full": "img/people/gc_electric_03_full.webp?v=4",
-    "back": "img/people/gc_electric_03_back.webp?v=4",
-    "walk": "img/people/gc_electric_03_walk.webp?v=4",
+    "image": "img/people/gc_electric_03_face.webp?v=5",
+    "full": "img/people/gc_electric_03_full.webp?v=5",
+    "back": "img/people/gc_electric_03_back.webp?v=5",
+    "walk": "img/people/gc_electric_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_electric_03_foe.webp?v=4",
+    "foe": "img/people/gc_electric_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66248,15 +66248,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_electric_04_face.webp?v=4",
-    "full": "img/people/gc_electric_04_full.webp?v=4",
-    "back": "img/people/gc_electric_04_back.webp?v=4",
-    "walk": "img/people/gc_electric_04_walk.webp?v=4",
+    "image": "img/people/gc_electric_04_face.webp?v=5",
+    "full": "img/people/gc_electric_04_full.webp?v=5",
+    "back": "img/people/gc_electric_04_back.webp?v=5",
+    "walk": "img/people/gc_electric_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_electric_04_foe.webp?v=4",
+    "foe": "img/people/gc_electric_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66271,15 +66271,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_electric_05_face.webp?v=4",
-    "full": "img/people/gc_electric_05_full.webp?v=4",
-    "back": "img/people/gc_electric_05_back.webp?v=4",
-    "walk": "img/people/gc_electric_05_walk.webp?v=4",
+    "image": "img/people/gc_electric_05_face.webp?v=5",
+    "full": "img/people/gc_electric_05_full.webp?v=5",
+    "back": "img/people/gc_electric_05_back.webp?v=5",
+    "walk": "img/people/gc_electric_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_electric_05_foe.webp?v=4",
+    "foe": "img/people/gc_electric_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66294,15 +66294,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_electric_06_face.webp?v=4",
-    "full": "img/people/gc_electric_06_full.webp?v=4",
-    "back": "img/people/gc_electric_06_back.webp?v=4",
-    "walk": "img/people/gc_electric_06_walk.webp?v=4",
+    "image": "img/people/gc_electric_06_face.webp?v=5",
+    "full": "img/people/gc_electric_06_full.webp?v=5",
+    "back": "img/people/gc_electric_06_back.webp?v=5",
+    "walk": "img/people/gc_electric_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_electric_06_foe.webp?v=4",
+    "foe": "img/people/gc_electric_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66317,15 +66317,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_electric_07_face.webp?v=4",
-    "full": "img/people/gc_electric_07_full.webp?v=4",
-    "back": "img/people/gc_electric_07_back.webp?v=4",
-    "walk": "img/people/gc_electric_07_walk.webp?v=4",
+    "image": "img/people/gc_electric_07_face.webp?v=5",
+    "full": "img/people/gc_electric_07_full.webp?v=5",
+    "back": "img/people/gc_electric_07_back.webp?v=5",
+    "walk": "img/people/gc_electric_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_electric_07_foe.webp?v=4",
+    "foe": "img/people/gc_electric_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66340,15 +66340,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_electric_08_face.webp?v=4",
-    "full": "img/people/gc_electric_08_full.webp?v=4",
-    "back": "img/people/gc_electric_08_back.webp?v=4",
-    "walk": "img/people/gc_electric_08_walk.webp?v=4",
+    "image": "img/people/gc_electric_08_face.webp?v=5",
+    "full": "img/people/gc_electric_08_full.webp?v=5",
+    "back": "img/people/gc_electric_08_back.webp?v=5",
+    "walk": "img/people/gc_electric_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_electric_08_foe.webp?v=4",
+    "foe": "img/people/gc_electric_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66363,15 +66363,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_electric_09_face.webp?v=4",
-    "full": "img/people/gc_electric_09_full.webp?v=4",
-    "back": "img/people/gc_electric_09_back.webp?v=4",
-    "walk": "img/people/gc_electric_09_walk.webp?v=4",
+    "image": "img/people/gc_electric_09_face.webp?v=5",
+    "full": "img/people/gc_electric_09_full.webp?v=5",
+    "back": "img/people/gc_electric_09_back.webp?v=5",
+    "walk": "img/people/gc_electric_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_electric_09_foe.webp?v=4",
+    "foe": "img/people/gc_electric_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66386,15 +66386,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_electric_10_face.webp?v=4",
-    "full": "img/people/gc_electric_10_full.webp?v=4",
-    "back": "img/people/gc_electric_10_back.webp?v=4",
-    "walk": "img/people/gc_electric_10_walk.webp?v=4",
+    "image": "img/people/gc_electric_10_face.webp?v=5",
+    "full": "img/people/gc_electric_10_full.webp?v=5",
+    "back": "img/people/gc_electric_10_back.webp?v=5",
+    "walk": "img/people/gc_electric_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_electric_10_foe.webp?v=4",
+    "foe": "img/people/gc_electric_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66409,15 +66409,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ice_01_face.webp?v=4",
-    "full": "img/people/gc_ice_01_full.webp?v=4",
-    "back": "img/people/gc_ice_01_back.webp?v=4",
-    "walk": "img/people/gc_ice_01_walk.webp?v=4",
+    "image": "img/people/gc_ice_01_face.webp?v=5",
+    "full": "img/people/gc_ice_01_full.webp?v=5",
+    "back": "img/people/gc_ice_01_back.webp?v=5",
+    "walk": "img/people/gc_ice_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ice_01_foe.webp?v=4",
+    "foe": "img/people/gc_ice_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66432,15 +66432,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ice_02_face.webp?v=4",
-    "full": "img/people/gc_ice_02_full.webp?v=4",
-    "back": "img/people/gc_ice_02_back.webp?v=4",
-    "walk": "img/people/gc_ice_02_walk.webp?v=4",
+    "image": "img/people/gc_ice_02_face.webp?v=5",
+    "full": "img/people/gc_ice_02_full.webp?v=5",
+    "back": "img/people/gc_ice_02_back.webp?v=5",
+    "walk": "img/people/gc_ice_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ice_02_foe.webp?v=4",
+    "foe": "img/people/gc_ice_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66455,15 +66455,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ice_03_face.webp?v=4",
-    "full": "img/people/gc_ice_03_full.webp?v=4",
-    "back": "img/people/gc_ice_03_back.webp?v=4",
-    "walk": "img/people/gc_ice_03_walk.webp?v=4",
+    "image": "img/people/gc_ice_03_face.webp?v=5",
+    "full": "img/people/gc_ice_03_full.webp?v=5",
+    "back": "img/people/gc_ice_03_back.webp?v=5",
+    "walk": "img/people/gc_ice_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ice_03_foe.webp?v=4",
+    "foe": "img/people/gc_ice_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66478,15 +66478,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ice_04_face.webp?v=4",
-    "full": "img/people/gc_ice_04_full.webp?v=4",
-    "back": "img/people/gc_ice_04_back.webp?v=4",
-    "walk": "img/people/gc_ice_04_walk.webp?v=4",
+    "image": "img/people/gc_ice_04_face.webp?v=5",
+    "full": "img/people/gc_ice_04_full.webp?v=5",
+    "back": "img/people/gc_ice_04_back.webp?v=5",
+    "walk": "img/people/gc_ice_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ice_04_foe.webp?v=4",
+    "foe": "img/people/gc_ice_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66501,15 +66501,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ice_05_face.webp?v=4",
-    "full": "img/people/gc_ice_05_full.webp?v=4",
-    "back": "img/people/gc_ice_05_back.webp?v=4",
-    "walk": "img/people/gc_ice_05_walk.webp?v=4",
+    "image": "img/people/gc_ice_05_face.webp?v=5",
+    "full": "img/people/gc_ice_05_full.webp?v=5",
+    "back": "img/people/gc_ice_05_back.webp?v=5",
+    "walk": "img/people/gc_ice_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ice_05_foe.webp?v=4",
+    "foe": "img/people/gc_ice_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66524,15 +66524,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ice_06_face.webp?v=4",
-    "full": "img/people/gc_ice_06_full.webp?v=4",
-    "back": "img/people/gc_ice_06_back.webp?v=4",
-    "walk": "img/people/gc_ice_06_walk.webp?v=4",
+    "image": "img/people/gc_ice_06_face.webp?v=5",
+    "full": "img/people/gc_ice_06_full.webp?v=5",
+    "back": "img/people/gc_ice_06_back.webp?v=5",
+    "walk": "img/people/gc_ice_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ice_06_foe.webp?v=4",
+    "foe": "img/people/gc_ice_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66547,15 +66547,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ice_07_face.webp?v=4",
-    "full": "img/people/gc_ice_07_full.webp?v=4",
-    "back": "img/people/gc_ice_07_back.webp?v=4",
-    "walk": "img/people/gc_ice_07_walk.webp?v=4",
+    "image": "img/people/gc_ice_07_face.webp?v=5",
+    "full": "img/people/gc_ice_07_full.webp?v=5",
+    "back": "img/people/gc_ice_07_back.webp?v=5",
+    "walk": "img/people/gc_ice_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ice_07_foe.webp?v=4",
+    "foe": "img/people/gc_ice_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66570,15 +66570,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ice_08_face.webp?v=4",
-    "full": "img/people/gc_ice_08_full.webp?v=4",
-    "back": "img/people/gc_ice_08_back.webp?v=4",
-    "walk": "img/people/gc_ice_08_walk.webp?v=4",
+    "image": "img/people/gc_ice_08_face.webp?v=5",
+    "full": "img/people/gc_ice_08_full.webp?v=5",
+    "back": "img/people/gc_ice_08_back.webp?v=5",
+    "walk": "img/people/gc_ice_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ice_08_foe.webp?v=4",
+    "foe": "img/people/gc_ice_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66593,15 +66593,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ice_09_face.webp?v=4",
-    "full": "img/people/gc_ice_09_full.webp?v=4",
-    "back": "img/people/gc_ice_09_back.webp?v=4",
-    "walk": "img/people/gc_ice_09_walk.webp?v=4",
+    "image": "img/people/gc_ice_09_face.webp?v=5",
+    "full": "img/people/gc_ice_09_full.webp?v=5",
+    "back": "img/people/gc_ice_09_back.webp?v=5",
+    "walk": "img/people/gc_ice_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ice_09_foe.webp?v=4",
+    "foe": "img/people/gc_ice_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66616,15 +66616,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ice_10_face.webp?v=4",
-    "full": "img/people/gc_ice_10_full.webp?v=4",
-    "back": "img/people/gc_ice_10_back.webp?v=4",
-    "walk": "img/people/gc_ice_10_walk.webp?v=4",
+    "image": "img/people/gc_ice_10_face.webp?v=5",
+    "full": "img/people/gc_ice_10_full.webp?v=5",
+    "back": "img/people/gc_ice_10_back.webp?v=5",
+    "walk": "img/people/gc_ice_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ice_10_foe.webp?v=4",
+    "foe": "img/people/gc_ice_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66639,15 +66639,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fighting_01_face.webp?v=4",
-    "full": "img/people/gc_fighting_01_full.webp?v=4",
-    "back": "img/people/gc_fighting_01_back.webp?v=4",
-    "walk": "img/people/gc_fighting_01_walk.webp?v=4",
+    "image": "img/people/gc_fighting_01_face.webp?v=5",
+    "full": "img/people/gc_fighting_01_full.webp?v=5",
+    "back": "img/people/gc_fighting_01_back.webp?v=5",
+    "walk": "img/people/gc_fighting_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fighting_01_foe.webp?v=4",
+    "foe": "img/people/gc_fighting_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66662,15 +66662,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fighting_02_face.webp?v=4",
-    "full": "img/people/gc_fighting_02_full.webp?v=4",
-    "back": "img/people/gc_fighting_02_back.webp?v=4",
-    "walk": "img/people/gc_fighting_02_walk.webp?v=4",
+    "image": "img/people/gc_fighting_02_face.webp?v=5",
+    "full": "img/people/gc_fighting_02_full.webp?v=5",
+    "back": "img/people/gc_fighting_02_back.webp?v=5",
+    "walk": "img/people/gc_fighting_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fighting_02_foe.webp?v=4",
+    "foe": "img/people/gc_fighting_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66685,15 +66685,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fighting_03_face.webp?v=4",
-    "full": "img/people/gc_fighting_03_full.webp?v=4",
-    "back": "img/people/gc_fighting_03_back.webp?v=4",
-    "walk": "img/people/gc_fighting_03_walk.webp?v=4",
+    "image": "img/people/gc_fighting_03_face.webp?v=5",
+    "full": "img/people/gc_fighting_03_full.webp?v=5",
+    "back": "img/people/gc_fighting_03_back.webp?v=5",
+    "walk": "img/people/gc_fighting_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fighting_03_foe.webp?v=4",
+    "foe": "img/people/gc_fighting_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66708,15 +66708,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fighting_04_face.webp?v=4",
-    "full": "img/people/gc_fighting_04_full.webp?v=4",
-    "back": "img/people/gc_fighting_04_back.webp?v=4",
-    "walk": "img/people/gc_fighting_04_walk.webp?v=4",
+    "image": "img/people/gc_fighting_04_face.webp?v=5",
+    "full": "img/people/gc_fighting_04_full.webp?v=5",
+    "back": "img/people/gc_fighting_04_back.webp?v=5",
+    "walk": "img/people/gc_fighting_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fighting_04_foe.webp?v=4",
+    "foe": "img/people/gc_fighting_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66731,15 +66731,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fighting_05_face.webp?v=4",
-    "full": "img/people/gc_fighting_05_full.webp?v=4",
-    "back": "img/people/gc_fighting_05_back.webp?v=4",
-    "walk": "img/people/gc_fighting_05_walk.webp?v=4",
+    "image": "img/people/gc_fighting_05_face.webp?v=5",
+    "full": "img/people/gc_fighting_05_full.webp?v=5",
+    "back": "img/people/gc_fighting_05_back.webp?v=5",
+    "walk": "img/people/gc_fighting_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fighting_05_foe.webp?v=4",
+    "foe": "img/people/gc_fighting_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66754,15 +66754,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fighting_06_face.webp?v=4",
-    "full": "img/people/gc_fighting_06_full.webp?v=4",
-    "back": "img/people/gc_fighting_06_back.webp?v=4",
-    "walk": "img/people/gc_fighting_06_walk.webp?v=4",
+    "image": "img/people/gc_fighting_06_face.webp?v=5",
+    "full": "img/people/gc_fighting_06_full.webp?v=5",
+    "back": "img/people/gc_fighting_06_back.webp?v=5",
+    "walk": "img/people/gc_fighting_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fighting_06_foe.webp?v=4",
+    "foe": "img/people/gc_fighting_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66777,15 +66777,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fighting_07_face.webp?v=4",
-    "full": "img/people/gc_fighting_07_full.webp?v=4",
-    "back": "img/people/gc_fighting_07_back.webp?v=4",
-    "walk": "img/people/gc_fighting_07_walk.webp?v=4",
+    "image": "img/people/gc_fighting_07_face.webp?v=5",
+    "full": "img/people/gc_fighting_07_full.webp?v=5",
+    "back": "img/people/gc_fighting_07_back.webp?v=5",
+    "walk": "img/people/gc_fighting_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fighting_07_foe.webp?v=4",
+    "foe": "img/people/gc_fighting_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66800,15 +66800,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fighting_08_face.webp?v=4",
-    "full": "img/people/gc_fighting_08_full.webp?v=4",
-    "back": "img/people/gc_fighting_08_back.webp?v=4",
-    "walk": "img/people/gc_fighting_08_walk.webp?v=4",
+    "image": "img/people/gc_fighting_08_face.webp?v=5",
+    "full": "img/people/gc_fighting_08_full.webp?v=5",
+    "back": "img/people/gc_fighting_08_back.webp?v=5",
+    "walk": "img/people/gc_fighting_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fighting_08_foe.webp?v=4",
+    "foe": "img/people/gc_fighting_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66823,15 +66823,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fighting_09_face.webp?v=4",
-    "full": "img/people/gc_fighting_09_full.webp?v=4",
-    "back": "img/people/gc_fighting_09_back.webp?v=4",
-    "walk": "img/people/gc_fighting_09_walk.webp?v=4",
+    "image": "img/people/gc_fighting_09_face.webp?v=5",
+    "full": "img/people/gc_fighting_09_full.webp?v=5",
+    "back": "img/people/gc_fighting_09_back.webp?v=5",
+    "walk": "img/people/gc_fighting_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fighting_09_foe.webp?v=4",
+    "foe": "img/people/gc_fighting_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66846,15 +66846,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fighting_10_face.webp?v=4",
-    "full": "img/people/gc_fighting_10_full.webp?v=4",
-    "back": "img/people/gc_fighting_10_back.webp?v=4",
-    "walk": "img/people/gc_fighting_10_walk.webp?v=4",
+    "image": "img/people/gc_fighting_10_face.webp?v=5",
+    "full": "img/people/gc_fighting_10_full.webp?v=5",
+    "back": "img/people/gc_fighting_10_back.webp?v=5",
+    "walk": "img/people/gc_fighting_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fighting_10_foe.webp?v=4",
+    "foe": "img/people/gc_fighting_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66869,15 +66869,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_poison_01_face.webp?v=4",
-    "full": "img/people/gc_poison_01_full.webp?v=4",
-    "back": "img/people/gc_poison_01_back.webp?v=4",
-    "walk": "img/people/gc_poison_01_walk.webp?v=4",
+    "image": "img/people/gc_poison_01_face.webp?v=5",
+    "full": "img/people/gc_poison_01_full.webp?v=5",
+    "back": "img/people/gc_poison_01_back.webp?v=5",
+    "walk": "img/people/gc_poison_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_poison_01_foe.webp?v=4",
+    "foe": "img/people/gc_poison_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66892,15 +66892,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_poison_02_face.webp?v=4",
-    "full": "img/people/gc_poison_02_full.webp?v=4",
-    "back": "img/people/gc_poison_02_back.webp?v=4",
-    "walk": "img/people/gc_poison_02_walk.webp?v=4",
+    "image": "img/people/gc_poison_02_face.webp?v=5",
+    "full": "img/people/gc_poison_02_full.webp?v=5",
+    "back": "img/people/gc_poison_02_back.webp?v=5",
+    "walk": "img/people/gc_poison_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_poison_02_foe.webp?v=4",
+    "foe": "img/people/gc_poison_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66915,15 +66915,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_poison_03_face.webp?v=4",
-    "full": "img/people/gc_poison_03_full.webp?v=4",
-    "back": "img/people/gc_poison_03_back.webp?v=4",
-    "walk": "img/people/gc_poison_03_walk.webp?v=4",
+    "image": "img/people/gc_poison_03_face.webp?v=5",
+    "full": "img/people/gc_poison_03_full.webp?v=5",
+    "back": "img/people/gc_poison_03_back.webp?v=5",
+    "walk": "img/people/gc_poison_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_poison_03_foe.webp?v=4",
+    "foe": "img/people/gc_poison_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66938,15 +66938,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_poison_04_face.webp?v=4",
-    "full": "img/people/gc_poison_04_full.webp?v=4",
-    "back": "img/people/gc_poison_04_back.webp?v=4",
-    "walk": "img/people/gc_poison_04_walk.webp?v=4",
+    "image": "img/people/gc_poison_04_face.webp?v=5",
+    "full": "img/people/gc_poison_04_full.webp?v=5",
+    "back": "img/people/gc_poison_04_back.webp?v=5",
+    "walk": "img/people/gc_poison_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_poison_04_foe.webp?v=4",
+    "foe": "img/people/gc_poison_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66961,15 +66961,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_poison_05_face.webp?v=4",
-    "full": "img/people/gc_poison_05_full.webp?v=4",
-    "back": "img/people/gc_poison_05_back.webp?v=4",
-    "walk": "img/people/gc_poison_05_walk.webp?v=4",
+    "image": "img/people/gc_poison_05_face.webp?v=5",
+    "full": "img/people/gc_poison_05_full.webp?v=5",
+    "back": "img/people/gc_poison_05_back.webp?v=5",
+    "walk": "img/people/gc_poison_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_poison_05_foe.webp?v=4",
+    "foe": "img/people/gc_poison_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -66984,15 +66984,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_poison_06_face.webp?v=4",
-    "full": "img/people/gc_poison_06_full.webp?v=4",
-    "back": "img/people/gc_poison_06_back.webp?v=4",
-    "walk": "img/people/gc_poison_06_walk.webp?v=4",
+    "image": "img/people/gc_poison_06_face.webp?v=5",
+    "full": "img/people/gc_poison_06_full.webp?v=5",
+    "back": "img/people/gc_poison_06_back.webp?v=5",
+    "walk": "img/people/gc_poison_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_poison_06_foe.webp?v=4",
+    "foe": "img/people/gc_poison_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67007,15 +67007,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_poison_07_face.webp?v=4",
-    "full": "img/people/gc_poison_07_full.webp?v=4",
-    "back": "img/people/gc_poison_07_back.webp?v=4",
-    "walk": "img/people/gc_poison_07_walk.webp?v=4",
+    "image": "img/people/gc_poison_07_face.webp?v=5",
+    "full": "img/people/gc_poison_07_full.webp?v=5",
+    "back": "img/people/gc_poison_07_back.webp?v=5",
+    "walk": "img/people/gc_poison_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_poison_07_foe.webp?v=4",
+    "foe": "img/people/gc_poison_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67030,15 +67030,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_poison_08_face.webp?v=4",
-    "full": "img/people/gc_poison_08_full.webp?v=4",
-    "back": "img/people/gc_poison_08_back.webp?v=4",
-    "walk": "img/people/gc_poison_08_walk.webp?v=4",
+    "image": "img/people/gc_poison_08_face.webp?v=5",
+    "full": "img/people/gc_poison_08_full.webp?v=5",
+    "back": "img/people/gc_poison_08_back.webp?v=5",
+    "walk": "img/people/gc_poison_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_poison_08_foe.webp?v=4",
+    "foe": "img/people/gc_poison_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67053,15 +67053,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_poison_09_face.webp?v=4",
-    "full": "img/people/gc_poison_09_full.webp?v=4",
-    "back": "img/people/gc_poison_09_back.webp?v=4",
-    "walk": "img/people/gc_poison_09_walk.webp?v=4",
+    "image": "img/people/gc_poison_09_face.webp?v=5",
+    "full": "img/people/gc_poison_09_full.webp?v=5",
+    "back": "img/people/gc_poison_09_back.webp?v=5",
+    "walk": "img/people/gc_poison_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_poison_09_foe.webp?v=4",
+    "foe": "img/people/gc_poison_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67076,15 +67076,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_poison_10_face.webp?v=4",
-    "full": "img/people/gc_poison_10_full.webp?v=4",
-    "back": "img/people/gc_poison_10_back.webp?v=4",
-    "walk": "img/people/gc_poison_10_walk.webp?v=4",
+    "image": "img/people/gc_poison_10_face.webp?v=5",
+    "full": "img/people/gc_poison_10_full.webp?v=5",
+    "back": "img/people/gc_poison_10_back.webp?v=5",
+    "walk": "img/people/gc_poison_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_poison_10_foe.webp?v=4",
+    "foe": "img/people/gc_poison_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67099,15 +67099,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ground_01_face.webp?v=4",
-    "full": "img/people/gc_ground_01_full.webp?v=4",
-    "back": "img/people/gc_ground_01_back.webp?v=4",
-    "walk": "img/people/gc_ground_01_walk.webp?v=4",
+    "image": "img/people/gc_ground_01_face.webp?v=5",
+    "full": "img/people/gc_ground_01_full.webp?v=5",
+    "back": "img/people/gc_ground_01_back.webp?v=5",
+    "walk": "img/people/gc_ground_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ground_01_foe.webp?v=4",
+    "foe": "img/people/gc_ground_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67122,15 +67122,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ground_02_face.webp?v=4",
-    "full": "img/people/gc_ground_02_full.webp?v=4",
-    "back": "img/people/gc_ground_02_back.webp?v=4",
-    "walk": "img/people/gc_ground_02_walk.webp?v=4",
+    "image": "img/people/gc_ground_02_face.webp?v=5",
+    "full": "img/people/gc_ground_02_full.webp?v=5",
+    "back": "img/people/gc_ground_02_back.webp?v=5",
+    "walk": "img/people/gc_ground_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ground_02_foe.webp?v=4",
+    "foe": "img/people/gc_ground_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67145,15 +67145,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ground_03_face.webp?v=4",
-    "full": "img/people/gc_ground_03_full.webp?v=4",
-    "back": "img/people/gc_ground_03_back.webp?v=4",
-    "walk": "img/people/gc_ground_03_walk.webp?v=4",
+    "image": "img/people/gc_ground_03_face.webp?v=5",
+    "full": "img/people/gc_ground_03_full.webp?v=5",
+    "back": "img/people/gc_ground_03_back.webp?v=5",
+    "walk": "img/people/gc_ground_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ground_03_foe.webp?v=4",
+    "foe": "img/people/gc_ground_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67168,15 +67168,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ground_04_face.webp?v=4",
-    "full": "img/people/gc_ground_04_full.webp?v=4",
-    "back": "img/people/gc_ground_04_back.webp?v=4",
-    "walk": "img/people/gc_ground_04_walk.webp?v=4",
+    "image": "img/people/gc_ground_04_face.webp?v=5",
+    "full": "img/people/gc_ground_04_full.webp?v=5",
+    "back": "img/people/gc_ground_04_back.webp?v=5",
+    "walk": "img/people/gc_ground_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ground_04_foe.webp?v=4",
+    "foe": "img/people/gc_ground_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67191,15 +67191,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ground_05_face.webp?v=4",
-    "full": "img/people/gc_ground_05_full.webp?v=4",
-    "back": "img/people/gc_ground_05_back.webp?v=4",
-    "walk": "img/people/gc_ground_05_walk.webp?v=4",
+    "image": "img/people/gc_ground_05_face.webp?v=5",
+    "full": "img/people/gc_ground_05_full.webp?v=5",
+    "back": "img/people/gc_ground_05_back.webp?v=5",
+    "walk": "img/people/gc_ground_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ground_05_foe.webp?v=4",
+    "foe": "img/people/gc_ground_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67214,15 +67214,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ground_06_face.webp?v=4",
-    "full": "img/people/gc_ground_06_full.webp?v=4",
-    "back": "img/people/gc_ground_06_back.webp?v=4",
-    "walk": "img/people/gc_ground_06_walk.webp?v=4",
+    "image": "img/people/gc_ground_06_face.webp?v=5",
+    "full": "img/people/gc_ground_06_full.webp?v=5",
+    "back": "img/people/gc_ground_06_back.webp?v=5",
+    "walk": "img/people/gc_ground_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ground_06_foe.webp?v=4",
+    "foe": "img/people/gc_ground_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67237,15 +67237,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ground_07_face.webp?v=4",
-    "full": "img/people/gc_ground_07_full.webp?v=4",
-    "back": "img/people/gc_ground_07_back.webp?v=4",
-    "walk": "img/people/gc_ground_07_walk.webp?v=4",
+    "image": "img/people/gc_ground_07_face.webp?v=5",
+    "full": "img/people/gc_ground_07_full.webp?v=5",
+    "back": "img/people/gc_ground_07_back.webp?v=5",
+    "walk": "img/people/gc_ground_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ground_07_foe.webp?v=4",
+    "foe": "img/people/gc_ground_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67260,15 +67260,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ground_08_face.webp?v=4",
-    "full": "img/people/gc_ground_08_full.webp?v=4",
-    "back": "img/people/gc_ground_08_back.webp?v=4",
-    "walk": "img/people/gc_ground_08_walk.webp?v=4",
+    "image": "img/people/gc_ground_08_face.webp?v=5",
+    "full": "img/people/gc_ground_08_full.webp?v=5",
+    "back": "img/people/gc_ground_08_back.webp?v=5",
+    "walk": "img/people/gc_ground_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ground_08_foe.webp?v=4",
+    "foe": "img/people/gc_ground_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67283,15 +67283,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ground_09_face.webp?v=4",
-    "full": "img/people/gc_ground_09_full.webp?v=4",
-    "back": "img/people/gc_ground_09_back.webp?v=4",
-    "walk": "img/people/gc_ground_09_walk.webp?v=4",
+    "image": "img/people/gc_ground_09_face.webp?v=5",
+    "full": "img/people/gc_ground_09_full.webp?v=5",
+    "back": "img/people/gc_ground_09_back.webp?v=5",
+    "walk": "img/people/gc_ground_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ground_09_foe.webp?v=4",
+    "foe": "img/people/gc_ground_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67306,15 +67306,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ground_10_face.webp?v=4",
-    "full": "img/people/gc_ground_10_full.webp?v=4",
-    "back": "img/people/gc_ground_10_back.webp?v=4",
-    "walk": "img/people/gc_ground_10_walk.webp?v=4",
+    "image": "img/people/gc_ground_10_face.webp?v=5",
+    "full": "img/people/gc_ground_10_full.webp?v=5",
+    "back": "img/people/gc_ground_10_back.webp?v=5",
+    "walk": "img/people/gc_ground_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ground_10_foe.webp?v=4",
+    "foe": "img/people/gc_ground_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67329,15 +67329,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_flying_01_face.webp?v=4",
-    "full": "img/people/gc_flying_01_full.webp?v=4",
-    "back": "img/people/gc_flying_01_back.webp?v=4",
-    "walk": "img/people/gc_flying_01_walk.webp?v=4",
+    "image": "img/people/gc_flying_01_face.webp?v=5",
+    "full": "img/people/gc_flying_01_full.webp?v=5",
+    "back": "img/people/gc_flying_01_back.webp?v=5",
+    "walk": "img/people/gc_flying_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_flying_01_foe.webp?v=4",
+    "foe": "img/people/gc_flying_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67352,15 +67352,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_flying_02_face.webp?v=4",
-    "full": "img/people/gc_flying_02_full.webp?v=4",
-    "back": "img/people/gc_flying_02_back.webp?v=4",
-    "walk": "img/people/gc_flying_02_walk.webp?v=4",
+    "image": "img/people/gc_flying_02_face.webp?v=5",
+    "full": "img/people/gc_flying_02_full.webp?v=5",
+    "back": "img/people/gc_flying_02_back.webp?v=5",
+    "walk": "img/people/gc_flying_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_flying_02_foe.webp?v=4",
+    "foe": "img/people/gc_flying_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67375,15 +67375,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_flying_03_face.webp?v=4",
-    "full": "img/people/gc_flying_03_full.webp?v=4",
-    "back": "img/people/gc_flying_03_back.webp?v=4",
-    "walk": "img/people/gc_flying_03_walk.webp?v=4",
+    "image": "img/people/gc_flying_03_face.webp?v=5",
+    "full": "img/people/gc_flying_03_full.webp?v=5",
+    "back": "img/people/gc_flying_03_back.webp?v=5",
+    "walk": "img/people/gc_flying_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_flying_03_foe.webp?v=4",
+    "foe": "img/people/gc_flying_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67398,15 +67398,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_flying_04_face.webp?v=4",
-    "full": "img/people/gc_flying_04_full.webp?v=4",
-    "back": "img/people/gc_flying_04_back.webp?v=4",
-    "walk": "img/people/gc_flying_04_walk.webp?v=4",
+    "image": "img/people/gc_flying_04_face.webp?v=5",
+    "full": "img/people/gc_flying_04_full.webp?v=5",
+    "back": "img/people/gc_flying_04_back.webp?v=5",
+    "walk": "img/people/gc_flying_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_flying_04_foe.webp?v=4",
+    "foe": "img/people/gc_flying_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67421,15 +67421,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_flying_05_face.webp?v=4",
-    "full": "img/people/gc_flying_05_full.webp?v=4",
-    "back": "img/people/gc_flying_05_back.webp?v=4",
-    "walk": "img/people/gc_flying_05_walk.webp?v=4",
+    "image": "img/people/gc_flying_05_face.webp?v=5",
+    "full": "img/people/gc_flying_05_full.webp?v=5",
+    "back": "img/people/gc_flying_05_back.webp?v=5",
+    "walk": "img/people/gc_flying_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_flying_05_foe.webp?v=4",
+    "foe": "img/people/gc_flying_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67444,15 +67444,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_flying_06_face.webp?v=4",
-    "full": "img/people/gc_flying_06_full.webp?v=4",
-    "back": "img/people/gc_flying_06_back.webp?v=4",
-    "walk": "img/people/gc_flying_06_walk.webp?v=4",
+    "image": "img/people/gc_flying_06_face.webp?v=5",
+    "full": "img/people/gc_flying_06_full.webp?v=5",
+    "back": "img/people/gc_flying_06_back.webp?v=5",
+    "walk": "img/people/gc_flying_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_flying_06_foe.webp?v=4",
+    "foe": "img/people/gc_flying_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67467,15 +67467,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_flying_07_face.webp?v=4",
-    "full": "img/people/gc_flying_07_full.webp?v=4",
-    "back": "img/people/gc_flying_07_back.webp?v=4",
-    "walk": "img/people/gc_flying_07_walk.webp?v=4",
+    "image": "img/people/gc_flying_07_face.webp?v=5",
+    "full": "img/people/gc_flying_07_full.webp?v=5",
+    "back": "img/people/gc_flying_07_back.webp?v=5",
+    "walk": "img/people/gc_flying_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_flying_07_foe.webp?v=4",
+    "foe": "img/people/gc_flying_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67490,15 +67490,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_flying_08_face.webp?v=4",
-    "full": "img/people/gc_flying_08_full.webp?v=4",
-    "back": "img/people/gc_flying_08_back.webp?v=4",
-    "walk": "img/people/gc_flying_08_walk.webp?v=4",
+    "image": "img/people/gc_flying_08_face.webp?v=5",
+    "full": "img/people/gc_flying_08_full.webp?v=5",
+    "back": "img/people/gc_flying_08_back.webp?v=5",
+    "walk": "img/people/gc_flying_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_flying_08_foe.webp?v=4",
+    "foe": "img/people/gc_flying_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67513,15 +67513,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_flying_09_face.webp?v=4",
-    "full": "img/people/gc_flying_09_full.webp?v=4",
-    "back": "img/people/gc_flying_09_back.webp?v=4",
-    "walk": "img/people/gc_flying_09_walk.webp?v=4",
+    "image": "img/people/gc_flying_09_face.webp?v=5",
+    "full": "img/people/gc_flying_09_full.webp?v=5",
+    "back": "img/people/gc_flying_09_back.webp?v=5",
+    "walk": "img/people/gc_flying_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_flying_09_foe.webp?v=4",
+    "foe": "img/people/gc_flying_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67536,15 +67536,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_flying_10_face.webp?v=4",
-    "full": "img/people/gc_flying_10_full.webp?v=4",
-    "back": "img/people/gc_flying_10_back.webp?v=4",
-    "walk": "img/people/gc_flying_10_walk.webp?v=4",
+    "image": "img/people/gc_flying_10_face.webp?v=5",
+    "full": "img/people/gc_flying_10_full.webp?v=5",
+    "back": "img/people/gc_flying_10_back.webp?v=5",
+    "walk": "img/people/gc_flying_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_flying_10_foe.webp?v=4",
+    "foe": "img/people/gc_flying_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67559,15 +67559,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_psychic_01_face.webp?v=4",
-    "full": "img/people/gc_psychic_01_full.webp?v=4",
-    "back": "img/people/gc_psychic_01_back.webp?v=4",
-    "walk": "img/people/gc_psychic_01_walk.webp?v=4",
+    "image": "img/people/gc_psychic_01_face.webp?v=5",
+    "full": "img/people/gc_psychic_01_full.webp?v=5",
+    "back": "img/people/gc_psychic_01_back.webp?v=5",
+    "walk": "img/people/gc_psychic_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_psychic_01_foe.webp?v=4",
+    "foe": "img/people/gc_psychic_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67582,15 +67582,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_psychic_02_face.webp?v=4",
-    "full": "img/people/gc_psychic_02_full.webp?v=4",
-    "back": "img/people/gc_psychic_02_back.webp?v=4",
-    "walk": "img/people/gc_psychic_02_walk.webp?v=4",
+    "image": "img/people/gc_psychic_02_face.webp?v=5",
+    "full": "img/people/gc_psychic_02_full.webp?v=5",
+    "back": "img/people/gc_psychic_02_back.webp?v=5",
+    "walk": "img/people/gc_psychic_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_psychic_02_foe.webp?v=4",
+    "foe": "img/people/gc_psychic_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67605,15 +67605,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_psychic_03_face.webp?v=4",
-    "full": "img/people/gc_psychic_03_full.webp?v=4",
-    "back": "img/people/gc_psychic_03_back.webp?v=4",
-    "walk": "img/people/gc_psychic_03_walk.webp?v=4",
+    "image": "img/people/gc_psychic_03_face.webp?v=5",
+    "full": "img/people/gc_psychic_03_full.webp?v=5",
+    "back": "img/people/gc_psychic_03_back.webp?v=5",
+    "walk": "img/people/gc_psychic_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_psychic_03_foe.webp?v=4",
+    "foe": "img/people/gc_psychic_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67628,15 +67628,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_psychic_04_face.webp?v=4",
-    "full": "img/people/gc_psychic_04_full.webp?v=4",
-    "back": "img/people/gc_psychic_04_back.webp?v=4",
-    "walk": "img/people/gc_psychic_04_walk.webp?v=4",
+    "image": "img/people/gc_psychic_04_face.webp?v=5",
+    "full": "img/people/gc_psychic_04_full.webp?v=5",
+    "back": "img/people/gc_psychic_04_back.webp?v=5",
+    "walk": "img/people/gc_psychic_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_psychic_04_foe.webp?v=4",
+    "foe": "img/people/gc_psychic_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67651,15 +67651,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_psychic_05_face.webp?v=4",
-    "full": "img/people/gc_psychic_05_full.webp?v=4",
-    "back": "img/people/gc_psychic_05_back.webp?v=4",
-    "walk": "img/people/gc_psychic_05_walk.webp?v=4",
+    "image": "img/people/gc_psychic_05_face.webp?v=5",
+    "full": "img/people/gc_psychic_05_full.webp?v=5",
+    "back": "img/people/gc_psychic_05_back.webp?v=5",
+    "walk": "img/people/gc_psychic_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_psychic_05_foe.webp?v=4",
+    "foe": "img/people/gc_psychic_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67674,15 +67674,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_psychic_06_face.webp?v=4",
-    "full": "img/people/gc_psychic_06_full.webp?v=4",
-    "back": "img/people/gc_psychic_06_back.webp?v=4",
-    "walk": "img/people/gc_psychic_06_walk.webp?v=4",
+    "image": "img/people/gc_psychic_06_face.webp?v=5",
+    "full": "img/people/gc_psychic_06_full.webp?v=5",
+    "back": "img/people/gc_psychic_06_back.webp?v=5",
+    "walk": "img/people/gc_psychic_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_psychic_06_foe.webp?v=4",
+    "foe": "img/people/gc_psychic_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67697,15 +67697,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_psychic_07_face.webp?v=4",
-    "full": "img/people/gc_psychic_07_full.webp?v=4",
-    "back": "img/people/gc_psychic_07_back.webp?v=4",
-    "walk": "img/people/gc_psychic_07_walk.webp?v=4",
+    "image": "img/people/gc_psychic_07_face.webp?v=5",
+    "full": "img/people/gc_psychic_07_full.webp?v=5",
+    "back": "img/people/gc_psychic_07_back.webp?v=5",
+    "walk": "img/people/gc_psychic_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_psychic_07_foe.webp?v=4",
+    "foe": "img/people/gc_psychic_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67720,15 +67720,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_psychic_08_face.webp?v=4",
-    "full": "img/people/gc_psychic_08_full.webp?v=4",
-    "back": "img/people/gc_psychic_08_back.webp?v=4",
-    "walk": "img/people/gc_psychic_08_walk.webp?v=4",
+    "image": "img/people/gc_psychic_08_face.webp?v=5",
+    "full": "img/people/gc_psychic_08_full.webp?v=5",
+    "back": "img/people/gc_psychic_08_back.webp?v=5",
+    "walk": "img/people/gc_psychic_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_psychic_08_foe.webp?v=4",
+    "foe": "img/people/gc_psychic_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67743,15 +67743,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_psychic_09_face.webp?v=4",
-    "full": "img/people/gc_psychic_09_full.webp?v=4",
-    "back": "img/people/gc_psychic_09_back.webp?v=4",
-    "walk": "img/people/gc_psychic_09_walk.webp?v=4",
+    "image": "img/people/gc_psychic_09_face.webp?v=5",
+    "full": "img/people/gc_psychic_09_full.webp?v=5",
+    "back": "img/people/gc_psychic_09_back.webp?v=5",
+    "walk": "img/people/gc_psychic_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_psychic_09_foe.webp?v=4",
+    "foe": "img/people/gc_psychic_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67766,15 +67766,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_psychic_10_face.webp?v=4",
-    "full": "img/people/gc_psychic_10_full.webp?v=4",
-    "back": "img/people/gc_psychic_10_back.webp?v=4",
-    "walk": "img/people/gc_psychic_10_walk.webp?v=4",
+    "image": "img/people/gc_psychic_10_face.webp?v=5",
+    "full": "img/people/gc_psychic_10_full.webp?v=5",
+    "back": "img/people/gc_psychic_10_back.webp?v=5",
+    "walk": "img/people/gc_psychic_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_psychic_10_foe.webp?v=4",
+    "foe": "img/people/gc_psychic_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67789,15 +67789,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_bug_01_face.webp?v=4",
-    "full": "img/people/gc_bug_01_full.webp?v=4",
-    "back": "img/people/gc_bug_01_back.webp?v=4",
-    "walk": "img/people/gc_bug_01_walk.webp?v=4",
+    "image": "img/people/gc_bug_01_face.webp?v=5",
+    "full": "img/people/gc_bug_01_full.webp?v=5",
+    "back": "img/people/gc_bug_01_back.webp?v=5",
+    "walk": "img/people/gc_bug_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_bug_01_foe.webp?v=4",
+    "foe": "img/people/gc_bug_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67812,15 +67812,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_bug_02_face.webp?v=4",
-    "full": "img/people/gc_bug_02_full.webp?v=4",
-    "back": "img/people/gc_bug_02_back.webp?v=4",
-    "walk": "img/people/gc_bug_02_walk.webp?v=4",
+    "image": "img/people/gc_bug_02_face.webp?v=5",
+    "full": "img/people/gc_bug_02_full.webp?v=5",
+    "back": "img/people/gc_bug_02_back.webp?v=5",
+    "walk": "img/people/gc_bug_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_bug_02_foe.webp?v=4",
+    "foe": "img/people/gc_bug_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67835,15 +67835,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_bug_03_face.webp?v=4",
-    "full": "img/people/gc_bug_03_full.webp?v=4",
-    "back": "img/people/gc_bug_03_back.webp?v=4",
-    "walk": "img/people/gc_bug_03_walk.webp?v=4",
+    "image": "img/people/gc_bug_03_face.webp?v=5",
+    "full": "img/people/gc_bug_03_full.webp?v=5",
+    "back": "img/people/gc_bug_03_back.webp?v=5",
+    "walk": "img/people/gc_bug_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_bug_03_foe.webp?v=4",
+    "foe": "img/people/gc_bug_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67858,15 +67858,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_bug_04_face.webp?v=4",
-    "full": "img/people/gc_bug_04_full.webp?v=4",
-    "back": "img/people/gc_bug_04_back.webp?v=4",
-    "walk": "img/people/gc_bug_04_walk.webp?v=4",
+    "image": "img/people/gc_bug_04_face.webp?v=5",
+    "full": "img/people/gc_bug_04_full.webp?v=5",
+    "back": "img/people/gc_bug_04_back.webp?v=5",
+    "walk": "img/people/gc_bug_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_bug_04_foe.webp?v=4",
+    "foe": "img/people/gc_bug_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67881,15 +67881,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_bug_05_face.webp?v=4",
-    "full": "img/people/gc_bug_05_full.webp?v=4",
-    "back": "img/people/gc_bug_05_back.webp?v=4",
-    "walk": "img/people/gc_bug_05_walk.webp?v=4",
+    "image": "img/people/gc_bug_05_face.webp?v=5",
+    "full": "img/people/gc_bug_05_full.webp?v=5",
+    "back": "img/people/gc_bug_05_back.webp?v=5",
+    "walk": "img/people/gc_bug_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_bug_05_foe.webp?v=4",
+    "foe": "img/people/gc_bug_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67904,15 +67904,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_bug_06_face.webp?v=4",
-    "full": "img/people/gc_bug_06_full.webp?v=4",
-    "back": "img/people/gc_bug_06_back.webp?v=4",
-    "walk": "img/people/gc_bug_06_walk.webp?v=4",
+    "image": "img/people/gc_bug_06_face.webp?v=5",
+    "full": "img/people/gc_bug_06_full.webp?v=5",
+    "back": "img/people/gc_bug_06_back.webp?v=5",
+    "walk": "img/people/gc_bug_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_bug_06_foe.webp?v=4",
+    "foe": "img/people/gc_bug_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67927,15 +67927,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_bug_07_face.webp?v=4",
-    "full": "img/people/gc_bug_07_full.webp?v=4",
-    "back": "img/people/gc_bug_07_back.webp?v=4",
-    "walk": "img/people/gc_bug_07_walk.webp?v=4",
+    "image": "img/people/gc_bug_07_face.webp?v=5",
+    "full": "img/people/gc_bug_07_full.webp?v=5",
+    "back": "img/people/gc_bug_07_back.webp?v=5",
+    "walk": "img/people/gc_bug_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_bug_07_foe.webp?v=4",
+    "foe": "img/people/gc_bug_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67950,15 +67950,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_bug_08_face.webp?v=4",
-    "full": "img/people/gc_bug_08_full.webp?v=4",
-    "back": "img/people/gc_bug_08_back.webp?v=4",
-    "walk": "img/people/gc_bug_08_walk.webp?v=4",
+    "image": "img/people/gc_bug_08_face.webp?v=5",
+    "full": "img/people/gc_bug_08_full.webp?v=5",
+    "back": "img/people/gc_bug_08_back.webp?v=5",
+    "walk": "img/people/gc_bug_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_bug_08_foe.webp?v=4",
+    "foe": "img/people/gc_bug_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67973,15 +67973,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_bug_09_face.webp?v=4",
-    "full": "img/people/gc_bug_09_full.webp?v=4",
-    "back": "img/people/gc_bug_09_back.webp?v=4",
-    "walk": "img/people/gc_bug_09_walk.webp?v=4",
+    "image": "img/people/gc_bug_09_face.webp?v=5",
+    "full": "img/people/gc_bug_09_full.webp?v=5",
+    "back": "img/people/gc_bug_09_back.webp?v=5",
+    "walk": "img/people/gc_bug_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_bug_09_foe.webp?v=4",
+    "foe": "img/people/gc_bug_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -67996,15 +67996,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_bug_10_face.webp?v=4",
-    "full": "img/people/gc_bug_10_full.webp?v=4",
-    "back": "img/people/gc_bug_10_back.webp?v=4",
-    "walk": "img/people/gc_bug_10_walk.webp?v=4",
+    "image": "img/people/gc_bug_10_face.webp?v=5",
+    "full": "img/people/gc_bug_10_full.webp?v=5",
+    "back": "img/people/gc_bug_10_back.webp?v=5",
+    "walk": "img/people/gc_bug_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_bug_10_foe.webp?v=4",
+    "foe": "img/people/gc_bug_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68019,15 +68019,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_rock_01_face.webp?v=4",
-    "full": "img/people/gc_rock_01_full.webp?v=4",
-    "back": "img/people/gc_rock_01_back.webp?v=4",
-    "walk": "img/people/gc_rock_01_walk.webp?v=4",
+    "image": "img/people/gc_rock_01_face.webp?v=5",
+    "full": "img/people/gc_rock_01_full.webp?v=5",
+    "back": "img/people/gc_rock_01_back.webp?v=5",
+    "walk": "img/people/gc_rock_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_rock_01_foe.webp?v=4",
+    "foe": "img/people/gc_rock_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68042,15 +68042,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_rock_02_face.webp?v=4",
-    "full": "img/people/gc_rock_02_full.webp?v=4",
-    "back": "img/people/gc_rock_02_back.webp?v=4",
-    "walk": "img/people/gc_rock_02_walk.webp?v=4",
+    "image": "img/people/gc_rock_02_face.webp?v=5",
+    "full": "img/people/gc_rock_02_full.webp?v=5",
+    "back": "img/people/gc_rock_02_back.webp?v=5",
+    "walk": "img/people/gc_rock_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_rock_02_foe.webp?v=4",
+    "foe": "img/people/gc_rock_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68065,15 +68065,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_rock_03_face.webp?v=4",
-    "full": "img/people/gc_rock_03_full.webp?v=4",
-    "back": "img/people/gc_rock_03_back.webp?v=4",
-    "walk": "img/people/gc_rock_03_walk.webp?v=4",
+    "image": "img/people/gc_rock_03_face.webp?v=5",
+    "full": "img/people/gc_rock_03_full.webp?v=5",
+    "back": "img/people/gc_rock_03_back.webp?v=5",
+    "walk": "img/people/gc_rock_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_rock_03_foe.webp?v=4",
+    "foe": "img/people/gc_rock_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68088,15 +68088,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_rock_04_face.webp?v=4",
-    "full": "img/people/gc_rock_04_full.webp?v=4",
-    "back": "img/people/gc_rock_04_back.webp?v=4",
-    "walk": "img/people/gc_rock_04_walk.webp?v=4",
+    "image": "img/people/gc_rock_04_face.webp?v=5",
+    "full": "img/people/gc_rock_04_full.webp?v=5",
+    "back": "img/people/gc_rock_04_back.webp?v=5",
+    "walk": "img/people/gc_rock_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_rock_04_foe.webp?v=4",
+    "foe": "img/people/gc_rock_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68111,15 +68111,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_rock_05_face.webp?v=4",
-    "full": "img/people/gc_rock_05_full.webp?v=4",
-    "back": "img/people/gc_rock_05_back.webp?v=4",
-    "walk": "img/people/gc_rock_05_walk.webp?v=4",
+    "image": "img/people/gc_rock_05_face.webp?v=5",
+    "full": "img/people/gc_rock_05_full.webp?v=5",
+    "back": "img/people/gc_rock_05_back.webp?v=5",
+    "walk": "img/people/gc_rock_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_rock_05_foe.webp?v=4",
+    "foe": "img/people/gc_rock_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68134,15 +68134,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_rock_06_face.webp?v=4",
-    "full": "img/people/gc_rock_06_full.webp?v=4",
-    "back": "img/people/gc_rock_06_back.webp?v=4",
-    "walk": "img/people/gc_rock_06_walk.webp?v=4",
+    "image": "img/people/gc_rock_06_face.webp?v=5",
+    "full": "img/people/gc_rock_06_full.webp?v=5",
+    "back": "img/people/gc_rock_06_back.webp?v=5",
+    "walk": "img/people/gc_rock_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_rock_06_foe.webp?v=4",
+    "foe": "img/people/gc_rock_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68157,15 +68157,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_rock_07_face.webp?v=4",
-    "full": "img/people/gc_rock_07_full.webp?v=4",
-    "back": "img/people/gc_rock_07_back.webp?v=4",
-    "walk": "img/people/gc_rock_07_walk.webp?v=4",
+    "image": "img/people/gc_rock_07_face.webp?v=5",
+    "full": "img/people/gc_rock_07_full.webp?v=5",
+    "back": "img/people/gc_rock_07_back.webp?v=5",
+    "walk": "img/people/gc_rock_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_rock_07_foe.webp?v=4",
+    "foe": "img/people/gc_rock_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68180,15 +68180,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_rock_08_face.webp?v=4",
-    "full": "img/people/gc_rock_08_full.webp?v=4",
-    "back": "img/people/gc_rock_08_back.webp?v=4",
-    "walk": "img/people/gc_rock_08_walk.webp?v=4",
+    "image": "img/people/gc_rock_08_face.webp?v=5",
+    "full": "img/people/gc_rock_08_full.webp?v=5",
+    "back": "img/people/gc_rock_08_back.webp?v=5",
+    "walk": "img/people/gc_rock_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_rock_08_foe.webp?v=4",
+    "foe": "img/people/gc_rock_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68203,15 +68203,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_rock_09_face.webp?v=4",
-    "full": "img/people/gc_rock_09_full.webp?v=4",
-    "back": "img/people/gc_rock_09_back.webp?v=4",
-    "walk": "img/people/gc_rock_09_walk.webp?v=4",
+    "image": "img/people/gc_rock_09_face.webp?v=5",
+    "full": "img/people/gc_rock_09_full.webp?v=5",
+    "back": "img/people/gc_rock_09_back.webp?v=5",
+    "walk": "img/people/gc_rock_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_rock_09_foe.webp?v=4",
+    "foe": "img/people/gc_rock_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68226,15 +68226,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_rock_10_face.webp?v=4",
-    "full": "img/people/gc_rock_10_full.webp?v=4",
-    "back": "img/people/gc_rock_10_back.webp?v=4",
-    "walk": "img/people/gc_rock_10_walk.webp?v=4",
+    "image": "img/people/gc_rock_10_face.webp?v=5",
+    "full": "img/people/gc_rock_10_full.webp?v=5",
+    "back": "img/people/gc_rock_10_back.webp?v=5",
+    "walk": "img/people/gc_rock_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_rock_10_foe.webp?v=4",
+    "foe": "img/people/gc_rock_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68249,15 +68249,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ghost_01_face.webp?v=4",
-    "full": "img/people/gc_ghost_01_full.webp?v=4",
-    "back": "img/people/gc_ghost_01_back.webp?v=4",
-    "walk": "img/people/gc_ghost_01_walk.webp?v=4",
+    "image": "img/people/gc_ghost_01_face.webp?v=5",
+    "full": "img/people/gc_ghost_01_full.webp?v=5",
+    "back": "img/people/gc_ghost_01_back.webp?v=5",
+    "walk": "img/people/gc_ghost_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ghost_01_foe.webp?v=4",
+    "foe": "img/people/gc_ghost_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68272,15 +68272,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ghost_02_face.webp?v=4",
-    "full": "img/people/gc_ghost_02_full.webp?v=4",
-    "back": "img/people/gc_ghost_02_back.webp?v=4",
-    "walk": "img/people/gc_ghost_02_walk.webp?v=4",
+    "image": "img/people/gc_ghost_02_face.webp?v=5",
+    "full": "img/people/gc_ghost_02_full.webp?v=5",
+    "back": "img/people/gc_ghost_02_back.webp?v=5",
+    "walk": "img/people/gc_ghost_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ghost_02_foe.webp?v=4",
+    "foe": "img/people/gc_ghost_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68295,15 +68295,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ghost_03_face.webp?v=4",
-    "full": "img/people/gc_ghost_03_full.webp?v=4",
-    "back": "img/people/gc_ghost_03_back.webp?v=4",
-    "walk": "img/people/gc_ghost_03_walk.webp?v=4",
+    "image": "img/people/gc_ghost_03_face.webp?v=5",
+    "full": "img/people/gc_ghost_03_full.webp?v=5",
+    "back": "img/people/gc_ghost_03_back.webp?v=5",
+    "walk": "img/people/gc_ghost_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ghost_03_foe.webp?v=4",
+    "foe": "img/people/gc_ghost_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68318,15 +68318,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ghost_04_face.webp?v=4",
-    "full": "img/people/gc_ghost_04_full.webp?v=4",
-    "back": "img/people/gc_ghost_04_back.webp?v=4",
-    "walk": "img/people/gc_ghost_04_walk.webp?v=4",
+    "image": "img/people/gc_ghost_04_face.webp?v=5",
+    "full": "img/people/gc_ghost_04_full.webp?v=5",
+    "back": "img/people/gc_ghost_04_back.webp?v=5",
+    "walk": "img/people/gc_ghost_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ghost_04_foe.webp?v=4",
+    "foe": "img/people/gc_ghost_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68341,15 +68341,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ghost_05_face.webp?v=4",
-    "full": "img/people/gc_ghost_05_full.webp?v=4",
-    "back": "img/people/gc_ghost_05_back.webp?v=4",
-    "walk": "img/people/gc_ghost_05_walk.webp?v=4",
+    "image": "img/people/gc_ghost_05_face.webp?v=5",
+    "full": "img/people/gc_ghost_05_full.webp?v=5",
+    "back": "img/people/gc_ghost_05_back.webp?v=5",
+    "walk": "img/people/gc_ghost_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ghost_05_foe.webp?v=4",
+    "foe": "img/people/gc_ghost_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68364,15 +68364,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ghost_06_face.webp?v=4",
-    "full": "img/people/gc_ghost_06_full.webp?v=4",
-    "back": "img/people/gc_ghost_06_back.webp?v=4",
-    "walk": "img/people/gc_ghost_06_walk.webp?v=4",
+    "image": "img/people/gc_ghost_06_face.webp?v=5",
+    "full": "img/people/gc_ghost_06_full.webp?v=5",
+    "back": "img/people/gc_ghost_06_back.webp?v=5",
+    "walk": "img/people/gc_ghost_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ghost_06_foe.webp?v=4",
+    "foe": "img/people/gc_ghost_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68387,15 +68387,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ghost_07_face.webp?v=4",
-    "full": "img/people/gc_ghost_07_full.webp?v=4",
-    "back": "img/people/gc_ghost_07_back.webp?v=4",
-    "walk": "img/people/gc_ghost_07_walk.webp?v=4",
+    "image": "img/people/gc_ghost_07_face.webp?v=5",
+    "full": "img/people/gc_ghost_07_full.webp?v=5",
+    "back": "img/people/gc_ghost_07_back.webp?v=5",
+    "walk": "img/people/gc_ghost_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ghost_07_foe.webp?v=4",
+    "foe": "img/people/gc_ghost_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68410,15 +68410,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ghost_08_face.webp?v=4",
-    "full": "img/people/gc_ghost_08_full.webp?v=4",
-    "back": "img/people/gc_ghost_08_back.webp?v=4",
-    "walk": "img/people/gc_ghost_08_walk.webp?v=4",
+    "image": "img/people/gc_ghost_08_face.webp?v=5",
+    "full": "img/people/gc_ghost_08_full.webp?v=5",
+    "back": "img/people/gc_ghost_08_back.webp?v=5",
+    "walk": "img/people/gc_ghost_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ghost_08_foe.webp?v=4",
+    "foe": "img/people/gc_ghost_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68433,15 +68433,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ghost_09_face.webp?v=4",
-    "full": "img/people/gc_ghost_09_full.webp?v=4",
-    "back": "img/people/gc_ghost_09_back.webp?v=4",
-    "walk": "img/people/gc_ghost_09_walk.webp?v=4",
+    "image": "img/people/gc_ghost_09_face.webp?v=5",
+    "full": "img/people/gc_ghost_09_full.webp?v=5",
+    "back": "img/people/gc_ghost_09_back.webp?v=5",
+    "walk": "img/people/gc_ghost_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ghost_09_foe.webp?v=4",
+    "foe": "img/people/gc_ghost_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68456,15 +68456,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_ghost_10_face.webp?v=4",
-    "full": "img/people/gc_ghost_10_full.webp?v=4",
-    "back": "img/people/gc_ghost_10_back.webp?v=4",
-    "walk": "img/people/gc_ghost_10_walk.webp?v=4",
+    "image": "img/people/gc_ghost_10_face.webp?v=5",
+    "full": "img/people/gc_ghost_10_full.webp?v=5",
+    "back": "img/people/gc_ghost_10_back.webp?v=5",
+    "walk": "img/people/gc_ghost_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_ghost_10_foe.webp?v=4",
+    "foe": "img/people/gc_ghost_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68479,15 +68479,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dragon_01_face.webp?v=4",
-    "full": "img/people/gc_dragon_01_full.webp?v=4",
-    "back": "img/people/gc_dragon_01_back.webp?v=4",
-    "walk": "img/people/gc_dragon_01_walk.webp?v=4",
+    "image": "img/people/gc_dragon_01_face.webp?v=5",
+    "full": "img/people/gc_dragon_01_full.webp?v=5",
+    "back": "img/people/gc_dragon_01_back.webp?v=5",
+    "walk": "img/people/gc_dragon_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dragon_01_foe.webp?v=4",
+    "foe": "img/people/gc_dragon_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68502,15 +68502,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dragon_02_face.webp?v=4",
-    "full": "img/people/gc_dragon_02_full.webp?v=4",
-    "back": "img/people/gc_dragon_02_back.webp?v=4",
-    "walk": "img/people/gc_dragon_02_walk.webp?v=4",
+    "image": "img/people/gc_dragon_02_face.webp?v=5",
+    "full": "img/people/gc_dragon_02_full.webp?v=5",
+    "back": "img/people/gc_dragon_02_back.webp?v=5",
+    "walk": "img/people/gc_dragon_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dragon_02_foe.webp?v=4",
+    "foe": "img/people/gc_dragon_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68525,15 +68525,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dragon_03_face.webp?v=4",
-    "full": "img/people/gc_dragon_03_full.webp?v=4",
-    "back": "img/people/gc_dragon_03_back.webp?v=4",
-    "walk": "img/people/gc_dragon_03_walk.webp?v=4",
+    "image": "img/people/gc_dragon_03_face.webp?v=5",
+    "full": "img/people/gc_dragon_03_full.webp?v=5",
+    "back": "img/people/gc_dragon_03_back.webp?v=5",
+    "walk": "img/people/gc_dragon_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dragon_03_foe.webp?v=4",
+    "foe": "img/people/gc_dragon_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68548,15 +68548,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dragon_04_face.webp?v=4",
-    "full": "img/people/gc_dragon_04_full.webp?v=4",
-    "back": "img/people/gc_dragon_04_back.webp?v=4",
-    "walk": "img/people/gc_dragon_04_walk.webp?v=4",
+    "image": "img/people/gc_dragon_04_face.webp?v=5",
+    "full": "img/people/gc_dragon_04_full.webp?v=5",
+    "back": "img/people/gc_dragon_04_back.webp?v=5",
+    "walk": "img/people/gc_dragon_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dragon_04_foe.webp?v=4",
+    "foe": "img/people/gc_dragon_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68571,15 +68571,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dragon_05_face.webp?v=4",
-    "full": "img/people/gc_dragon_05_full.webp?v=4",
-    "back": "img/people/gc_dragon_05_back.webp?v=4",
-    "walk": "img/people/gc_dragon_05_walk.webp?v=4",
+    "image": "img/people/gc_dragon_05_face.webp?v=5",
+    "full": "img/people/gc_dragon_05_full.webp?v=5",
+    "back": "img/people/gc_dragon_05_back.webp?v=5",
+    "walk": "img/people/gc_dragon_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dragon_05_foe.webp?v=4",
+    "foe": "img/people/gc_dragon_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68594,15 +68594,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dragon_06_face.webp?v=4",
-    "full": "img/people/gc_dragon_06_full.webp?v=4",
-    "back": "img/people/gc_dragon_06_back.webp?v=4",
-    "walk": "img/people/gc_dragon_06_walk.webp?v=4",
+    "image": "img/people/gc_dragon_06_face.webp?v=5",
+    "full": "img/people/gc_dragon_06_full.webp?v=5",
+    "back": "img/people/gc_dragon_06_back.webp?v=5",
+    "walk": "img/people/gc_dragon_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dragon_06_foe.webp?v=4",
+    "foe": "img/people/gc_dragon_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68617,15 +68617,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dragon_07_face.webp?v=4",
-    "full": "img/people/gc_dragon_07_full.webp?v=4",
-    "back": "img/people/gc_dragon_07_back.webp?v=4",
-    "walk": "img/people/gc_dragon_07_walk.webp?v=4",
+    "image": "img/people/gc_dragon_07_face.webp?v=5",
+    "full": "img/people/gc_dragon_07_full.webp?v=5",
+    "back": "img/people/gc_dragon_07_back.webp?v=5",
+    "walk": "img/people/gc_dragon_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dragon_07_foe.webp?v=4",
+    "foe": "img/people/gc_dragon_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68640,15 +68640,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dragon_08_face.webp?v=4",
-    "full": "img/people/gc_dragon_08_full.webp?v=4",
-    "back": "img/people/gc_dragon_08_back.webp?v=4",
-    "walk": "img/people/gc_dragon_08_walk.webp?v=4",
+    "image": "img/people/gc_dragon_08_face.webp?v=5",
+    "full": "img/people/gc_dragon_08_full.webp?v=5",
+    "back": "img/people/gc_dragon_08_back.webp?v=5",
+    "walk": "img/people/gc_dragon_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dragon_08_foe.webp?v=4",
+    "foe": "img/people/gc_dragon_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68663,15 +68663,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dragon_09_face.webp?v=4",
-    "full": "img/people/gc_dragon_09_full.webp?v=4",
-    "back": "img/people/gc_dragon_09_back.webp?v=4",
-    "walk": "img/people/gc_dragon_09_walk.webp?v=4",
+    "image": "img/people/gc_dragon_09_face.webp?v=5",
+    "full": "img/people/gc_dragon_09_full.webp?v=5",
+    "back": "img/people/gc_dragon_09_back.webp?v=5",
+    "walk": "img/people/gc_dragon_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dragon_09_foe.webp?v=4",
+    "foe": "img/people/gc_dragon_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68686,15 +68686,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dragon_10_face.webp?v=4",
-    "full": "img/people/gc_dragon_10_full.webp?v=4",
-    "back": "img/people/gc_dragon_10_back.webp?v=4",
-    "walk": "img/people/gc_dragon_10_walk.webp?v=4",
+    "image": "img/people/gc_dragon_10_face.webp?v=5",
+    "full": "img/people/gc_dragon_10_full.webp?v=5",
+    "back": "img/people/gc_dragon_10_back.webp?v=5",
+    "walk": "img/people/gc_dragon_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dragon_10_foe.webp?v=4",
+    "foe": "img/people/gc_dragon_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68709,15 +68709,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dark_01_face.webp?v=4",
-    "full": "img/people/gc_dark_01_full.webp?v=4",
-    "back": "img/people/gc_dark_01_back.webp?v=4",
-    "walk": "img/people/gc_dark_01_walk.webp?v=4",
+    "image": "img/people/gc_dark_01_face.webp?v=5",
+    "full": "img/people/gc_dark_01_full.webp?v=5",
+    "back": "img/people/gc_dark_01_back.webp?v=5",
+    "walk": "img/people/gc_dark_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dark_01_foe.webp?v=4",
+    "foe": "img/people/gc_dark_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68732,15 +68732,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dark_02_face.webp?v=4",
-    "full": "img/people/gc_dark_02_full.webp?v=4",
-    "back": "img/people/gc_dark_02_back.webp?v=4",
-    "walk": "img/people/gc_dark_02_walk.webp?v=4",
+    "image": "img/people/gc_dark_02_face.webp?v=5",
+    "full": "img/people/gc_dark_02_full.webp?v=5",
+    "back": "img/people/gc_dark_02_back.webp?v=5",
+    "walk": "img/people/gc_dark_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dark_02_foe.webp?v=4",
+    "foe": "img/people/gc_dark_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68755,15 +68755,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dark_03_face.webp?v=4",
-    "full": "img/people/gc_dark_03_full.webp?v=4",
-    "back": "img/people/gc_dark_03_back.webp?v=4",
-    "walk": "img/people/gc_dark_03_walk.webp?v=4",
+    "image": "img/people/gc_dark_03_face.webp?v=5",
+    "full": "img/people/gc_dark_03_full.webp?v=5",
+    "back": "img/people/gc_dark_03_back.webp?v=5",
+    "walk": "img/people/gc_dark_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dark_03_foe.webp?v=4",
+    "foe": "img/people/gc_dark_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68778,15 +68778,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dark_04_face.webp?v=4",
-    "full": "img/people/gc_dark_04_full.webp?v=4",
-    "back": "img/people/gc_dark_04_back.webp?v=4",
-    "walk": "img/people/gc_dark_04_walk.webp?v=4",
+    "image": "img/people/gc_dark_04_face.webp?v=5",
+    "full": "img/people/gc_dark_04_full.webp?v=5",
+    "back": "img/people/gc_dark_04_back.webp?v=5",
+    "walk": "img/people/gc_dark_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dark_04_foe.webp?v=4",
+    "foe": "img/people/gc_dark_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68801,15 +68801,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dark_05_face.webp?v=4",
-    "full": "img/people/gc_dark_05_full.webp?v=4",
-    "back": "img/people/gc_dark_05_back.webp?v=4",
-    "walk": "img/people/gc_dark_05_walk.webp?v=4",
+    "image": "img/people/gc_dark_05_face.webp?v=5",
+    "full": "img/people/gc_dark_05_full.webp?v=5",
+    "back": "img/people/gc_dark_05_back.webp?v=5",
+    "walk": "img/people/gc_dark_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dark_05_foe.webp?v=4",
+    "foe": "img/people/gc_dark_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68824,15 +68824,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dark_06_face.webp?v=4",
-    "full": "img/people/gc_dark_06_full.webp?v=4",
-    "back": "img/people/gc_dark_06_back.webp?v=4",
-    "walk": "img/people/gc_dark_06_walk.webp?v=4",
+    "image": "img/people/gc_dark_06_face.webp?v=5",
+    "full": "img/people/gc_dark_06_full.webp?v=5",
+    "back": "img/people/gc_dark_06_back.webp?v=5",
+    "walk": "img/people/gc_dark_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dark_06_foe.webp?v=4",
+    "foe": "img/people/gc_dark_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68847,15 +68847,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dark_07_face.webp?v=4",
-    "full": "img/people/gc_dark_07_full.webp?v=4",
-    "back": "img/people/gc_dark_07_back.webp?v=4",
-    "walk": "img/people/gc_dark_07_walk.webp?v=4",
+    "image": "img/people/gc_dark_07_face.webp?v=5",
+    "full": "img/people/gc_dark_07_full.webp?v=5",
+    "back": "img/people/gc_dark_07_back.webp?v=5",
+    "walk": "img/people/gc_dark_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dark_07_foe.webp?v=4",
+    "foe": "img/people/gc_dark_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68870,15 +68870,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dark_08_face.webp?v=4",
-    "full": "img/people/gc_dark_08_full.webp?v=4",
-    "back": "img/people/gc_dark_08_back.webp?v=4",
-    "walk": "img/people/gc_dark_08_walk.webp?v=4",
+    "image": "img/people/gc_dark_08_face.webp?v=5",
+    "full": "img/people/gc_dark_08_full.webp?v=5",
+    "back": "img/people/gc_dark_08_back.webp?v=5",
+    "walk": "img/people/gc_dark_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dark_08_foe.webp?v=4",
+    "foe": "img/people/gc_dark_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68893,15 +68893,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dark_09_face.webp?v=4",
-    "full": "img/people/gc_dark_09_full.webp?v=4",
-    "back": "img/people/gc_dark_09_back.webp?v=4",
-    "walk": "img/people/gc_dark_09_walk.webp?v=4",
+    "image": "img/people/gc_dark_09_face.webp?v=5",
+    "full": "img/people/gc_dark_09_full.webp?v=5",
+    "back": "img/people/gc_dark_09_back.webp?v=5",
+    "walk": "img/people/gc_dark_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dark_09_foe.webp?v=4",
+    "foe": "img/people/gc_dark_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68916,15 +68916,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_dark_10_face.webp?v=4",
-    "full": "img/people/gc_dark_10_full.webp?v=4",
-    "back": "img/people/gc_dark_10_back.webp?v=4",
-    "walk": "img/people/gc_dark_10_walk.webp?v=4",
+    "image": "img/people/gc_dark_10_face.webp?v=5",
+    "full": "img/people/gc_dark_10_full.webp?v=5",
+    "back": "img/people/gc_dark_10_back.webp?v=5",
+    "walk": "img/people/gc_dark_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_dark_10_foe.webp?v=4",
+    "foe": "img/people/gc_dark_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68939,15 +68939,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_steel_01_face.webp?v=4",
-    "full": "img/people/gc_steel_01_full.webp?v=4",
-    "back": "img/people/gc_steel_01_back.webp?v=4",
-    "walk": "img/people/gc_steel_01_walk.webp?v=4",
+    "image": "img/people/gc_steel_01_face.webp?v=5",
+    "full": "img/people/gc_steel_01_full.webp?v=5",
+    "back": "img/people/gc_steel_01_back.webp?v=5",
+    "walk": "img/people/gc_steel_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_steel_01_foe.webp?v=4",
+    "foe": "img/people/gc_steel_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68962,15 +68962,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_steel_02_face.webp?v=4",
-    "full": "img/people/gc_steel_02_full.webp?v=4",
-    "back": "img/people/gc_steel_02_back.webp?v=4",
-    "walk": "img/people/gc_steel_02_walk.webp?v=4",
+    "image": "img/people/gc_steel_02_face.webp?v=5",
+    "full": "img/people/gc_steel_02_full.webp?v=5",
+    "back": "img/people/gc_steel_02_back.webp?v=5",
+    "walk": "img/people/gc_steel_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_steel_02_foe.webp?v=4",
+    "foe": "img/people/gc_steel_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -68985,15 +68985,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_steel_03_face.webp?v=4",
-    "full": "img/people/gc_steel_03_full.webp?v=4",
-    "back": "img/people/gc_steel_03_back.webp?v=4",
-    "walk": "img/people/gc_steel_03_walk.webp?v=4",
+    "image": "img/people/gc_steel_03_face.webp?v=5",
+    "full": "img/people/gc_steel_03_full.webp?v=5",
+    "back": "img/people/gc_steel_03_back.webp?v=5",
+    "walk": "img/people/gc_steel_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_steel_03_foe.webp?v=4",
+    "foe": "img/people/gc_steel_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69008,15 +69008,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_steel_04_face.webp?v=4",
-    "full": "img/people/gc_steel_04_full.webp?v=4",
-    "back": "img/people/gc_steel_04_back.webp?v=4",
-    "walk": "img/people/gc_steel_04_walk.webp?v=4",
+    "image": "img/people/gc_steel_04_face.webp?v=5",
+    "full": "img/people/gc_steel_04_full.webp?v=5",
+    "back": "img/people/gc_steel_04_back.webp?v=5",
+    "walk": "img/people/gc_steel_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_steel_04_foe.webp?v=4",
+    "foe": "img/people/gc_steel_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69031,15 +69031,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_steel_05_face.webp?v=4",
-    "full": "img/people/gc_steel_05_full.webp?v=4",
-    "back": "img/people/gc_steel_05_back.webp?v=4",
-    "walk": "img/people/gc_steel_05_walk.webp?v=4",
+    "image": "img/people/gc_steel_05_face.webp?v=5",
+    "full": "img/people/gc_steel_05_full.webp?v=5",
+    "back": "img/people/gc_steel_05_back.webp?v=5",
+    "walk": "img/people/gc_steel_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_steel_05_foe.webp?v=4",
+    "foe": "img/people/gc_steel_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69054,15 +69054,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_steel_06_face.webp?v=4",
-    "full": "img/people/gc_steel_06_full.webp?v=4",
-    "back": "img/people/gc_steel_06_back.webp?v=4",
-    "walk": "img/people/gc_steel_06_walk.webp?v=4",
+    "image": "img/people/gc_steel_06_face.webp?v=5",
+    "full": "img/people/gc_steel_06_full.webp?v=5",
+    "back": "img/people/gc_steel_06_back.webp?v=5",
+    "walk": "img/people/gc_steel_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_steel_06_foe.webp?v=4",
+    "foe": "img/people/gc_steel_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69077,15 +69077,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_steel_07_face.webp?v=4",
-    "full": "img/people/gc_steel_07_full.webp?v=4",
-    "back": "img/people/gc_steel_07_back.webp?v=4",
-    "walk": "img/people/gc_steel_07_walk.webp?v=4",
+    "image": "img/people/gc_steel_07_face.webp?v=5",
+    "full": "img/people/gc_steel_07_full.webp?v=5",
+    "back": "img/people/gc_steel_07_back.webp?v=5",
+    "walk": "img/people/gc_steel_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_steel_07_foe.webp?v=4",
+    "foe": "img/people/gc_steel_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69100,15 +69100,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_steel_08_face.webp?v=4",
-    "full": "img/people/gc_steel_08_full.webp?v=4",
-    "back": "img/people/gc_steel_08_back.webp?v=4",
-    "walk": "img/people/gc_steel_08_walk.webp?v=4",
+    "image": "img/people/gc_steel_08_face.webp?v=5",
+    "full": "img/people/gc_steel_08_full.webp?v=5",
+    "back": "img/people/gc_steel_08_back.webp?v=5",
+    "walk": "img/people/gc_steel_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_steel_08_foe.webp?v=4",
+    "foe": "img/people/gc_steel_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69123,15 +69123,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_steel_09_face.webp?v=4",
-    "full": "img/people/gc_steel_09_full.webp?v=4",
-    "back": "img/people/gc_steel_09_back.webp?v=4",
-    "walk": "img/people/gc_steel_09_walk.webp?v=4",
+    "image": "img/people/gc_steel_09_face.webp?v=5",
+    "full": "img/people/gc_steel_09_full.webp?v=5",
+    "back": "img/people/gc_steel_09_back.webp?v=5",
+    "walk": "img/people/gc_steel_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_steel_09_foe.webp?v=4",
+    "foe": "img/people/gc_steel_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69146,15 +69146,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_steel_10_face.webp?v=4",
-    "full": "img/people/gc_steel_10_full.webp?v=4",
-    "back": "img/people/gc_steel_10_back.webp?v=4",
-    "walk": "img/people/gc_steel_10_walk.webp?v=4",
+    "image": "img/people/gc_steel_10_face.webp?v=5",
+    "full": "img/people/gc_steel_10_full.webp?v=5",
+    "back": "img/people/gc_steel_10_back.webp?v=5",
+    "walk": "img/people/gc_steel_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_steel_10_foe.webp?v=4",
+    "foe": "img/people/gc_steel_10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69169,15 +69169,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fairy_01_face.webp?v=4",
-    "full": "img/people/gc_fairy_01_full.webp?v=4",
-    "back": "img/people/gc_fairy_01_back.webp?v=4",
-    "walk": "img/people/gc_fairy_01_walk.webp?v=4",
+    "image": "img/people/gc_fairy_01_face.webp?v=5",
+    "full": "img/people/gc_fairy_01_full.webp?v=5",
+    "back": "img/people/gc_fairy_01_back.webp?v=5",
+    "walk": "img/people/gc_fairy_01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fairy_01_foe.webp?v=4",
+    "foe": "img/people/gc_fairy_01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69192,15 +69192,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fairy_02_face.webp?v=4",
-    "full": "img/people/gc_fairy_02_full.webp?v=4",
-    "back": "img/people/gc_fairy_02_back.webp?v=4",
-    "walk": "img/people/gc_fairy_02_walk.webp?v=4",
+    "image": "img/people/gc_fairy_02_face.webp?v=5",
+    "full": "img/people/gc_fairy_02_full.webp?v=5",
+    "back": "img/people/gc_fairy_02_back.webp?v=5",
+    "walk": "img/people/gc_fairy_02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fairy_02_foe.webp?v=4",
+    "foe": "img/people/gc_fairy_02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69215,15 +69215,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fairy_03_face.webp?v=4",
-    "full": "img/people/gc_fairy_03_full.webp?v=4",
-    "back": "img/people/gc_fairy_03_back.webp?v=4",
-    "walk": "img/people/gc_fairy_03_walk.webp?v=4",
+    "image": "img/people/gc_fairy_03_face.webp?v=5",
+    "full": "img/people/gc_fairy_03_full.webp?v=5",
+    "back": "img/people/gc_fairy_03_back.webp?v=5",
+    "walk": "img/people/gc_fairy_03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fairy_03_foe.webp?v=4",
+    "foe": "img/people/gc_fairy_03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69238,15 +69238,15 @@ window.FM_DATA = {
    "rarity": "R",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fairy_04_face.webp?v=4",
-    "full": "img/people/gc_fairy_04_full.webp?v=4",
-    "back": "img/people/gc_fairy_04_back.webp?v=4",
-    "walk": "img/people/gc_fairy_04_walk.webp?v=4",
+    "image": "img/people/gc_fairy_04_face.webp?v=5",
+    "full": "img/people/gc_fairy_04_full.webp?v=5",
+    "back": "img/people/gc_fairy_04_back.webp?v=5",
+    "walk": "img/people/gc_fairy_04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fairy_04_foe.webp?v=4",
+    "foe": "img/people/gc_fairy_04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69261,15 +69261,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fairy_05_face.webp?v=4",
-    "full": "img/people/gc_fairy_05_full.webp?v=4",
-    "back": "img/people/gc_fairy_05_back.webp?v=4",
-    "walk": "img/people/gc_fairy_05_walk.webp?v=4",
+    "image": "img/people/gc_fairy_05_face.webp?v=5",
+    "full": "img/people/gc_fairy_05_full.webp?v=5",
+    "back": "img/people/gc_fairy_05_back.webp?v=5",
+    "walk": "img/people/gc_fairy_05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fairy_05_foe.webp?v=4",
+    "foe": "img/people/gc_fairy_05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69284,15 +69284,15 @@ window.FM_DATA = {
    "rarity": "UR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fairy_06_face.webp?v=4",
-    "full": "img/people/gc_fairy_06_full.webp?v=4",
-    "back": "img/people/gc_fairy_06_back.webp?v=4",
-    "walk": "img/people/gc_fairy_06_walk.webp?v=4",
+    "image": "img/people/gc_fairy_06_face.webp?v=5",
+    "full": "img/people/gc_fairy_06_full.webp?v=5",
+    "back": "img/people/gc_fairy_06_back.webp?v=5",
+    "walk": "img/people/gc_fairy_06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fairy_06_foe.webp?v=4",
+    "foe": "img/people/gc_fairy_06_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69307,15 +69307,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fairy_07_face.webp?v=4",
-    "full": "img/people/gc_fairy_07_full.webp?v=4",
-    "back": "img/people/gc_fairy_07_back.webp?v=4",
-    "walk": "img/people/gc_fairy_07_walk.webp?v=4",
+    "image": "img/people/gc_fairy_07_face.webp?v=5",
+    "full": "img/people/gc_fairy_07_full.webp?v=5",
+    "back": "img/people/gc_fairy_07_back.webp?v=5",
+    "walk": "img/people/gc_fairy_07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fairy_07_foe.webp?v=4",
+    "foe": "img/people/gc_fairy_07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69330,15 +69330,15 @@ window.FM_DATA = {
    "rarity": "SR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fairy_08_face.webp?v=4",
-    "full": "img/people/gc_fairy_08_full.webp?v=4",
-    "back": "img/people/gc_fairy_08_back.webp?v=4",
-    "walk": "img/people/gc_fairy_08_walk.webp?v=4",
+    "image": "img/people/gc_fairy_08_face.webp?v=5",
+    "full": "img/people/gc_fairy_08_full.webp?v=5",
+    "back": "img/people/gc_fairy_08_back.webp?v=5",
+    "walk": "img/people/gc_fairy_08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fairy_08_foe.webp?v=4",
+    "foe": "img/people/gc_fairy_08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69353,15 +69353,15 @@ window.FM_DATA = {
    "rarity": "SSR",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fairy_09_face.webp?v=4",
-    "full": "img/people/gc_fairy_09_full.webp?v=4",
-    "back": "img/people/gc_fairy_09_back.webp?v=4",
-    "walk": "img/people/gc_fairy_09_walk.webp?v=4",
+    "image": "img/people/gc_fairy_09_face.webp?v=5",
+    "full": "img/people/gc_fairy_09_full.webp?v=5",
+    "back": "img/people/gc_fairy_09_back.webp?v=5",
+    "walk": "img/people/gc_fairy_09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fairy_09_foe.webp?v=4",
+    "foe": "img/people/gc_fairy_09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69376,15 +69376,15 @@ window.FM_DATA = {
    "rarity": "N",
    "portrait": {
     "seed": 0,
-    "image": "img/people/gc_fairy_10_face.webp?v=4",
-    "full": "img/people/gc_fairy_10_full.webp?v=4",
-    "back": "img/people/gc_fairy_10_back.webp?v=4",
-    "walk": "img/people/gc_fairy_10_walk.webp?v=4",
+    "image": "img/people/gc_fairy_10_face.webp?v=5",
+    "full": "img/people/gc_fairy_10_full.webp?v=5",
+    "back": "img/people/gc_fairy_10_back.webp?v=5",
+    "walk": "img/people/gc_fairy_10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/gc_fairy_10_foe.webp?v=4",
+    "foe": "img/people/gc_fairy_10_foe.webp?v=5",
     "foeFlip": false
    }
   }
@@ -69405,15 +69405,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 1827535937,
-    "image": "img/people/trainer01_face.webp?v=4",
-    "full": "img/people/trainer01_full.webp?v=4",
-    "back": "img/people/trainer01_back.webp?v=4",
-    "walk": "img/people/trainer01_walk.webp?v=4",
+    "image": "img/people/trainer01_face.webp?v=5",
+    "full": "img/people/trainer01_full.webp?v=5",
+    "back": "img/people/trainer01_back.webp?v=5",
+    "walk": "img/people/trainer01_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer01_foe.webp?v=4",
+    "foe": "img/people/trainer01_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69428,15 +69428,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 1944038285,
-    "image": "img/people/trainer02_face.webp?v=4",
-    "full": "img/people/trainer02_full.webp?v=4",
-    "back": "img/people/trainer02_back.webp?v=4",
-    "walk": "img/people/trainer02_walk.webp?v=4",
+    "image": "img/people/trainer02_face.webp?v=5",
+    "full": "img/people/trainer02_full.webp?v=5",
+    "back": "img/people/trainer02_back.webp?v=5",
+    "walk": "img/people/trainer02_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer02_foe.webp?v=4",
+    "foe": "img/people/trainer02_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69450,15 +69450,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 884893696,
-    "image": "img/people/trainer03_face.webp?v=4",
-    "full": "img/people/trainer03_full.webp?v=4",
-    "back": "img/people/trainer03_back.webp?v=4",
-    "walk": "img/people/trainer03_walk.webp?v=4",
+    "image": "img/people/trainer03_face.webp?v=5",
+    "full": "img/people/trainer03_full.webp?v=5",
+    "back": "img/people/trainer03_back.webp?v=5",
+    "walk": "img/people/trainer03_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer03_foe.webp?v=4",
+    "foe": "img/people/trainer03_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69471,15 +69471,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 1227937556,
-    "image": "img/people/trainer04_face.webp?v=4",
-    "full": "img/people/trainer04_full.webp?v=4",
-    "back": "img/people/trainer04_back.webp?v=4",
-    "walk": "img/people/trainer04_walk.webp?v=4",
+    "image": "img/people/trainer04_face.webp?v=5",
+    "full": "img/people/trainer04_full.webp?v=5",
+    "back": "img/people/trainer04_back.webp?v=5",
+    "walk": "img/people/trainer04_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer04_foe.webp?v=4",
+    "foe": "img/people/trainer04_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69492,15 +69492,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 1847947906,
-    "image": "img/people/trainer05_face.webp?v=4",
-    "full": "img/people/trainer05_full.webp?v=4",
-    "back": "img/people/trainer05_back.webp?v=4",
-    "walk": "img/people/trainer05_walk.webp?v=4",
+    "image": "img/people/trainer05_face.webp?v=5",
+    "full": "img/people/trainer05_full.webp?v=5",
+    "back": "img/people/trainer05_back.webp?v=5",
+    "walk": "img/people/trainer05_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer05_foe.webp?v=4",
+    "foe": "img/people/trainer05_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69515,15 +69515,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 1012402609,
-    "image": "img/people/trainer06_face.webp?v=4",
-    "full": "img/people/trainer06_full.webp?v=4",
-    "back": "img/people/trainer06_back.webp?v=4",
-    "walk": "img/people/trainer06_walk.webp?v=4",
+    "image": "img/people/trainer06_face.webp?v=5",
+    "full": "img/people/trainer06_full.webp?v=5",
+    "back": "img/people/trainer06_back.webp?v=5",
+    "walk": "img/people/trainer06_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer06_foe.webp?v=4",
+    "foe": "img/people/trainer06_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -69536,15 +69536,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 839965588,
-    "image": "img/people/trainer07_face.webp?v=4",
-    "full": "img/people/trainer07_full.webp?v=4",
-    "back": "img/people/trainer07_back.webp?v=4",
-    "walk": "img/people/trainer07_walk.webp?v=4",
+    "image": "img/people/trainer07_face.webp?v=5",
+    "full": "img/people/trainer07_full.webp?v=5",
+    "back": "img/people/trainer07_back.webp?v=5",
+    "walk": "img/people/trainer07_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer07_foe.webp?v=4",
+    "foe": "img/people/trainer07_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69557,15 +69557,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 482555333,
-    "image": "img/people/trainer08_face.webp?v=4",
-    "full": "img/people/trainer08_full.webp?v=4",
-    "back": "img/people/trainer08_back.webp?v=4",
-    "walk": "img/people/trainer08_walk.webp?v=4",
+    "image": "img/people/trainer08_face.webp?v=5",
+    "full": "img/people/trainer08_full.webp?v=5",
+    "back": "img/people/trainer08_back.webp?v=5",
+    "walk": "img/people/trainer08_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer08_foe.webp?v=4",
+    "foe": "img/people/trainer08_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69579,15 +69579,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 1205829888,
-    "image": "img/people/trainer09_face.webp?v=4",
-    "full": "img/people/trainer09_full.webp?v=4",
-    "back": "img/people/trainer09_back.webp?v=4",
-    "walk": "img/people/trainer09_walk.webp?v=4",
+    "image": "img/people/trainer09_face.webp?v=5",
+    "full": "img/people/trainer09_full.webp?v=5",
+    "back": "img/people/trainer09_back.webp?v=5",
+    "walk": "img/people/trainer09_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer09_foe.webp?v=4",
+    "foe": "img/people/trainer09_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69600,15 +69600,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 40215137,
-    "image": "img/people/trainer10_face.webp?v=4",
-    "full": "img/people/trainer10_full.webp?v=4",
-    "back": "img/people/trainer10_back.webp?v=4",
-    "walk": "img/people/trainer10_walk.webp?v=4",
+    "image": "img/people/trainer10_face.webp?v=5",
+    "full": "img/people/trainer10_full.webp?v=5",
+    "back": "img/people/trainer10_back.webp?v=5",
+    "walk": "img/people/trainer10_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer10_foe.webp?v=4",
+    "foe": "img/people/trainer10_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69623,15 +69623,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 789440859,
-    "image": "img/people/trainer11_face.webp?v=4",
-    "full": "img/people/trainer11_full.webp?v=4",
-    "back": "img/people/trainer11_back.webp?v=4",
-    "walk": "img/people/trainer11_walk.webp?v=4",
+    "image": "img/people/trainer11_face.webp?v=5",
+    "full": "img/people/trainer11_full.webp?v=5",
+    "back": "img/people/trainer11_back.webp?v=5",
+    "walk": "img/people/trainer11_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer11_foe.webp?v=4",
+    "foe": "img/people/trainer11_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69645,15 +69645,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 633013799,
-    "image": "img/people/trainer12_face.webp?v=4",
-    "full": "img/people/trainer12_full.webp?v=4",
-    "back": "img/people/trainer12_back.webp?v=4",
-    "walk": "img/people/trainer12_walk.webp?v=4",
+    "image": "img/people/trainer12_face.webp?v=5",
+    "full": "img/people/trainer12_full.webp?v=5",
+    "back": "img/people/trainer12_back.webp?v=5",
+    "walk": "img/people/trainer12_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer12_foe.webp?v=4",
+    "foe": "img/people/trainer12_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69667,15 +69667,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 488780452,
-    "image": "img/people/trainer13_face.webp?v=4",
-    "full": "img/people/trainer13_full.webp?v=4",
-    "back": "img/people/trainer13_back.webp?v=4",
-    "walk": "img/people/trainer13_walk.webp?v=4",
+    "image": "img/people/trainer13_face.webp?v=5",
+    "full": "img/people/trainer13_full.webp?v=5",
+    "back": "img/people/trainer13_back.webp?v=5",
+    "walk": "img/people/trainer13_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer13_foe.webp?v=4",
+    "foe": "img/people/trainer13_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69689,15 +69689,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 439762169,
-    "image": "img/people/trainer14_face.webp?v=4",
-    "full": "img/people/trainer14_full.webp?v=4",
-    "back": "img/people/trainer14_back.webp?v=4",
-    "walk": "img/people/trainer14_walk.webp?v=4",
+    "image": "img/people/trainer14_face.webp?v=5",
+    "full": "img/people/trainer14_full.webp?v=5",
+    "back": "img/people/trainer14_back.webp?v=5",
+    "walk": "img/people/trainer14_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer14_foe.webp?v=4",
+    "foe": "img/people/trainer14_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69711,15 +69711,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 697298402,
-    "image": "img/people/trainer15_face.webp?v=4",
-    "full": "img/people/trainer15_full.webp?v=4",
-    "back": "img/people/trainer15_back.webp?v=4",
-    "walk": "img/people/trainer15_walk.webp?v=4",
+    "image": "img/people/trainer15_face.webp?v=5",
+    "full": "img/people/trainer15_full.webp?v=5",
+    "back": "img/people/trainer15_back.webp?v=5",
+    "walk": "img/people/trainer15_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer15_foe.webp?v=4",
+    "foe": "img/people/trainer15_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69733,15 +69733,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 1809466603,
-    "image": "img/people/trainer16_face.webp?v=4",
-    "full": "img/people/trainer16_full.webp?v=4",
-    "back": "img/people/trainer16_back.webp?v=4",
-    "walk": "img/people/trainer16_walk.webp?v=4",
+    "image": "img/people/trainer16_face.webp?v=5",
+    "full": "img/people/trainer16_full.webp?v=5",
+    "back": "img/people/trainer16_back.webp?v=5",
+    "walk": "img/people/trainer16_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer16_foe.webp?v=4",
+    "foe": "img/people/trainer16_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69755,15 +69755,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 278095767,
-    "image": "img/people/trainer17_face.webp?v=4",
-    "full": "img/people/trainer17_full.webp?v=4",
-    "back": "img/people/trainer17_back.webp?v=4",
-    "walk": "img/people/trainer17_walk.webp?v=4",
+    "image": "img/people/trainer17_face.webp?v=5",
+    "full": "img/people/trainer17_full.webp?v=5",
+    "back": "img/people/trainer17_back.webp?v=5",
+    "walk": "img/people/trainer17_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer17_foe.webp?v=4",
+    "foe": "img/people/trainer17_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69777,15 +69777,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 968471374,
-    "image": "img/people/trainer18_face.webp?v=4",
-    "full": "img/people/trainer18_full.webp?v=4",
-    "back": "img/people/trainer18_back.webp?v=4",
-    "walk": "img/people/trainer18_walk.webp?v=4",
+    "image": "img/people/trainer18_face.webp?v=5",
+    "full": "img/people/trainer18_full.webp?v=5",
+    "back": "img/people/trainer18_back.webp?v=5",
+    "walk": "img/people/trainer18_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer18_foe.webp?v=4",
+    "foe": "img/people/trainer18_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69799,15 +69799,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 1400285148,
-    "image": "img/people/trainer19_face.webp?v=4",
-    "full": "img/people/trainer19_full.webp?v=4",
-    "back": "img/people/trainer19_back.webp?v=4",
-    "walk": "img/people/trainer19_walk.webp?v=4",
+    "image": "img/people/trainer19_face.webp?v=5",
+    "full": "img/people/trainer19_full.webp?v=5",
+    "back": "img/people/trainer19_back.webp?v=5",
+    "walk": "img/people/trainer19_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer19_foe.webp?v=4",
+    "foe": "img/people/trainer19_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69821,15 +69821,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 778313716,
-    "image": "img/people/trainer20_face.webp?v=4",
-    "full": "img/people/trainer20_full.webp?v=4",
-    "back": "img/people/trainer20_back.webp?v=4",
-    "walk": "img/people/trainer20_walk.webp?v=4",
+    "image": "img/people/trainer20_face.webp?v=5",
+    "full": "img/people/trainer20_full.webp?v=5",
+    "back": "img/people/trainer20_back.webp?v=5",
+    "walk": "img/people/trainer20_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer20_foe.webp?v=4",
+    "foe": "img/people/trainer20_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69843,15 +69843,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 182118712,
-    "image": "img/people/trainer21_face.webp?v=4",
-    "full": "img/people/trainer21_full.webp?v=4",
-    "back": "img/people/trainer21_back.webp?v=4",
-    "walk": "img/people/trainer21_walk.webp?v=4",
+    "image": "img/people/trainer21_face.webp?v=5",
+    "full": "img/people/trainer21_full.webp?v=5",
+    "back": "img/people/trainer21_back.webp?v=5",
+    "walk": "img/people/trainer21_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer21_foe.webp?v=4",
+    "foe": "img/people/trainer21_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69865,15 +69865,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 1409720275,
-    "image": "img/people/trainer22_face.webp?v=4",
-    "full": "img/people/trainer22_full.webp?v=4",
-    "back": "img/people/trainer22_back.webp?v=4",
-    "walk": "img/people/trainer22_walk.webp?v=4",
+    "image": "img/people/trainer22_face.webp?v=5",
+    "full": "img/people/trainer22_full.webp?v=5",
+    "back": "img/people/trainer22_back.webp?v=5",
+    "walk": "img/people/trainer22_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer22_foe.webp?v=4",
+    "foe": "img/people/trainer22_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69887,15 +69887,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 638790994,
-    "image": "img/people/trainer23_face.webp?v=4",
-    "full": "img/people/trainer23_full.webp?v=4",
-    "back": "img/people/trainer23_back.webp?v=4",
-    "walk": "img/people/trainer23_walk.webp?v=4",
+    "image": "img/people/trainer23_face.webp?v=5",
+    "full": "img/people/trainer23_full.webp?v=5",
+    "back": "img/people/trainer23_back.webp?v=5",
+    "walk": "img/people/trainer23_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer23_foe.webp?v=4",
+    "foe": "img/people/trainer23_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -69910,15 +69910,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 828408541,
-    "image": "img/people/trainer24_face.webp?v=4",
-    "full": "img/people/trainer24_full.webp?v=4",
-    "back": "img/people/trainer24_back.webp?v=4",
-    "walk": "img/people/trainer24_walk.webp?v=4",
+    "image": "img/people/trainer24_face.webp?v=5",
+    "full": "img/people/trainer24_full.webp?v=5",
+    "back": "img/people/trainer24_back.webp?v=5",
+    "walk": "img/people/trainer24_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer24_foe.webp?v=4",
+    "foe": "img/people/trainer24_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69932,15 +69932,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 1860490476,
-    "image": "img/people/trainer25_face.webp?v=4",
-    "full": "img/people/trainer25_full.webp?v=4",
-    "back": "img/people/trainer25_back.webp?v=4",
-    "walk": "img/people/trainer25_walk.webp?v=4",
+    "image": "img/people/trainer25_face.webp?v=5",
+    "full": "img/people/trainer25_full.webp?v=5",
+    "back": "img/people/trainer25_back.webp?v=5",
+    "walk": "img/people/trainer25_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer25_foe.webp?v=4",
+    "foe": "img/people/trainer25_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -69954,15 +69954,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 1179002529,
-    "image": "img/people/trainer26_face.webp?v=4",
-    "full": "img/people/trainer26_full.webp?v=4",
-    "back": "img/people/trainer26_back.webp?v=4",
-    "walk": "img/people/trainer26_walk.webp?v=4",
+    "image": "img/people/trainer26_face.webp?v=5",
+    "full": "img/people/trainer26_full.webp?v=5",
+    "back": "img/people/trainer26_back.webp?v=5",
+    "walk": "img/people/trainer26_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer26_foe.webp?v=4",
+    "foe": "img/people/trainer26_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -69976,15 +69976,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 577328029,
-    "image": "img/people/trainer27_face.webp?v=4",
-    "full": "img/people/trainer27_full.webp?v=4",
-    "back": "img/people/trainer27_back.webp?v=4",
-    "walk": "img/people/trainer27_walk.webp?v=4",
+    "image": "img/people/trainer27_face.webp?v=5",
+    "full": "img/people/trainer27_full.webp?v=5",
+    "back": "img/people/trainer27_back.webp?v=5",
+    "walk": "img/people/trainer27_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer27_foe.webp?v=4",
+    "foe": "img/people/trainer27_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -69998,15 +69998,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 1403465483,
-    "image": "img/people/trainer28_face.webp?v=4",
-    "full": "img/people/trainer28_full.webp?v=4",
-    "back": "img/people/trainer28_back.webp?v=4",
-    "walk": "img/people/trainer28_walk.webp?v=4",
+    "image": "img/people/trainer28_face.webp?v=5",
+    "full": "img/people/trainer28_full.webp?v=5",
+    "back": "img/people/trainer28_back.webp?v=5",
+    "walk": "img/people/trainer28_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer28_foe.webp?v=4",
+    "foe": "img/people/trainer28_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70020,15 +70020,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 253530707,
-    "image": "img/people/trainer29_face.webp?v=4",
-    "full": "img/people/trainer29_full.webp?v=4",
-    "back": "img/people/trainer29_back.webp?v=4",
-    "walk": "img/people/trainer29_walk.webp?v=4",
+    "image": "img/people/trainer29_face.webp?v=5",
+    "full": "img/people/trainer29_full.webp?v=5",
+    "back": "img/people/trainer29_back.webp?v=5",
+    "walk": "img/people/trainer29_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer29_foe.webp?v=4",
+    "foe": "img/people/trainer29_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70041,15 +70041,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 1864115115,
-    "image": "img/people/trainer30_face.webp?v=4",
-    "full": "img/people/trainer30_full.webp?v=4",
-    "back": "img/people/trainer30_back.webp?v=4",
-    "walk": "img/people/trainer30_walk.webp?v=4",
+    "image": "img/people/trainer30_face.webp?v=5",
+    "full": "img/people/trainer30_full.webp?v=5",
+    "back": "img/people/trainer30_back.webp?v=5",
+    "walk": "img/people/trainer30_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer30_foe.webp?v=4",
+    "foe": "img/people/trainer30_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -70064,15 +70064,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 2003129206,
-    "image": "img/people/trainer31_face.webp?v=4",
-    "full": "img/people/trainer31_full.webp?v=4",
-    "back": "img/people/trainer31_back.webp?v=4",
-    "walk": "img/people/trainer31_walk.webp?v=4",
+    "image": "img/people/trainer31_face.webp?v=5",
+    "full": "img/people/trainer31_full.webp?v=5",
+    "back": "img/people/trainer31_back.webp?v=5",
+    "walk": "img/people/trainer31_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer31_foe.webp?v=4",
+    "foe": "img/people/trainer31_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70086,15 +70086,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 1821201375,
-    "image": "img/people/trainer32_face.webp?v=4",
-    "full": "img/people/trainer32_full.webp?v=4",
-    "back": "img/people/trainer32_back.webp?v=4",
-    "walk": "img/people/trainer32_walk.webp?v=4",
+    "image": "img/people/trainer32_face.webp?v=5",
+    "full": "img/people/trainer32_full.webp?v=5",
+    "back": "img/people/trainer32_back.webp?v=5",
+    "walk": "img/people/trainer32_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer32_foe.webp?v=4",
+    "foe": "img/people/trainer32_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -70109,15 +70109,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 710432011,
-    "image": "img/people/trainer33_face.webp?v=4",
-    "full": "img/people/trainer33_full.webp?v=4",
-    "back": "img/people/trainer33_back.webp?v=4",
-    "walk": "img/people/trainer33_walk.webp?v=4",
+    "image": "img/people/trainer33_face.webp?v=5",
+    "full": "img/people/trainer33_full.webp?v=5",
+    "back": "img/people/trainer33_back.webp?v=5",
+    "walk": "img/people/trainer33_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer33_foe.webp?v=4",
+    "foe": "img/people/trainer33_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70132,15 +70132,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 500365504,
-    "image": "img/people/trainer34_face.webp?v=4",
-    "full": "img/people/trainer34_full.webp?v=4",
-    "back": "img/people/trainer34_back.webp?v=4",
-    "walk": "img/people/trainer34_walk.webp?v=4",
+    "image": "img/people/trainer34_face.webp?v=5",
+    "full": "img/people/trainer34_full.webp?v=5",
+    "back": "img/people/trainer34_back.webp?v=5",
+    "walk": "img/people/trainer34_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer34_foe.webp?v=4",
+    "foe": "img/people/trainer34_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -70154,15 +70154,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 2017298801,
-    "image": "img/people/trainer35_face.webp?v=4",
-    "full": "img/people/trainer35_full.webp?v=4",
-    "back": "img/people/trainer35_back.webp?v=4",
-    "walk": "img/people/trainer35_walk.webp?v=4",
+    "image": "img/people/trainer35_face.webp?v=5",
+    "full": "img/people/trainer35_full.webp?v=5",
+    "back": "img/people/trainer35_back.webp?v=5",
+    "walk": "img/people/trainer35_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer35_foe.webp?v=4",
+    "foe": "img/people/trainer35_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70176,15 +70176,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 1094820865,
-    "image": "img/people/trainer36_face.webp?v=4",
-    "full": "img/people/trainer36_full.webp?v=4",
-    "back": "img/people/trainer36_back.webp?v=4",
-    "walk": "img/people/trainer36_walk.webp?v=4",
+    "image": "img/people/trainer36_face.webp?v=5",
+    "full": "img/people/trainer36_full.webp?v=5",
+    "back": "img/people/trainer36_back.webp?v=5",
+    "walk": "img/people/trainer36_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer36_foe.webp?v=4",
+    "foe": "img/people/trainer36_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70198,15 +70198,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 223202640,
-    "image": "img/people/trainer37_face.webp?v=4",
-    "full": "img/people/trainer37_full.webp?v=4",
-    "back": "img/people/trainer37_back.webp?v=4",
-    "walk": "img/people/trainer37_walk.webp?v=4",
+    "image": "img/people/trainer37_face.webp?v=5",
+    "full": "img/people/trainer37_full.webp?v=5",
+    "back": "img/people/trainer37_back.webp?v=5",
+    "walk": "img/people/trainer37_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer37_foe.webp?v=4",
+    "foe": "img/people/trainer37_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -70221,15 +70221,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 1374139805,
-    "image": "img/people/trainer38_face.webp?v=4",
-    "full": "img/people/trainer38_full.webp?v=4",
-    "back": "img/people/trainer38_back.webp?v=4",
-    "walk": "img/people/trainer38_walk.webp?v=4",
+    "image": "img/people/trainer38_face.webp?v=5",
+    "full": "img/people/trainer38_full.webp?v=5",
+    "back": "img/people/trainer38_back.webp?v=5",
+    "walk": "img/people/trainer38_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer38_foe.webp?v=4",
+    "foe": "img/people/trainer38_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70243,15 +70243,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 81126766,
-    "image": "img/people/trainer39_face.webp?v=4",
-    "full": "img/people/trainer39_full.webp?v=4",
-    "back": "img/people/trainer39_back.webp?v=4",
-    "walk": "img/people/trainer39_walk.webp?v=4",
+    "image": "img/people/trainer39_face.webp?v=5",
+    "full": "img/people/trainer39_full.webp?v=5",
+    "back": "img/people/trainer39_back.webp?v=5",
+    "walk": "img/people/trainer39_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer39_foe.webp?v=4",
+    "foe": "img/people/trainer39_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70265,15 +70265,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 767544671,
-    "image": "img/people/trainer40_face.webp?v=4",
-    "full": "img/people/trainer40_full.webp?v=4",
-    "back": "img/people/trainer40_back.webp?v=4",
-    "walk": "img/people/trainer40_walk.webp?v=4",
+    "image": "img/people/trainer40_face.webp?v=5",
+    "full": "img/people/trainer40_full.webp?v=5",
+    "back": "img/people/trainer40_back.webp?v=5",
+    "walk": "img/people/trainer40_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer40_foe.webp?v=4",
+    "foe": "img/people/trainer40_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70287,15 +70287,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 1164370779,
-    "image": "img/people/trainer41_face.webp?v=4",
-    "full": "img/people/trainer41_full.webp?v=4",
-    "back": "img/people/trainer41_back.webp?v=4",
-    "walk": "img/people/trainer41_walk.webp?v=4",
+    "image": "img/people/trainer41_face.webp?v=5",
+    "full": "img/people/trainer41_full.webp?v=5",
+    "back": "img/people/trainer41_back.webp?v=5",
+    "walk": "img/people/trainer41_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer41_foe.webp?v=4",
+    "foe": "img/people/trainer41_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70310,15 +70310,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 1310563093,
-    "image": "img/people/trainer42_face.webp?v=4",
-    "full": "img/people/trainer42_full.webp?v=4",
-    "back": "img/people/trainer42_back.webp?v=4",
-    "walk": "img/people/trainer42_walk.webp?v=4",
+    "image": "img/people/trainer42_face.webp?v=5",
+    "full": "img/people/trainer42_full.webp?v=5",
+    "back": "img/people/trainer42_back.webp?v=5",
+    "walk": "img/people/trainer42_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer42_foe.webp?v=4",
+    "foe": "img/people/trainer42_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70332,15 +70332,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 2086919409,
-    "image": "img/people/trainer43_face.webp?v=4",
-    "full": "img/people/trainer43_full.webp?v=4",
-    "back": "img/people/trainer43_back.webp?v=4",
-    "walk": "img/people/trainer43_walk.webp?v=4",
+    "image": "img/people/trainer43_face.webp?v=5",
+    "full": "img/people/trainer43_full.webp?v=5",
+    "back": "img/people/trainer43_back.webp?v=5",
+    "walk": "img/people/trainer43_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer43_foe.webp?v=4",
+    "foe": "img/people/trainer43_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70354,15 +70354,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 1072578091,
-    "image": "img/people/trainer44_face.webp?v=4",
-    "full": "img/people/trainer44_full.webp?v=4",
-    "back": "img/people/trainer44_back.webp?v=4",
-    "walk": "img/people/trainer44_walk.webp?v=4",
+    "image": "img/people/trainer44_face.webp?v=5",
+    "full": "img/people/trainer44_full.webp?v=5",
+    "back": "img/people/trainer44_back.webp?v=5",
+    "walk": "img/people/trainer44_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer44_foe.webp?v=4",
+    "foe": "img/people/trainer44_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -70376,15 +70376,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 1673123226,
-    "image": "img/people/trainer45_face.webp?v=4",
-    "full": "img/people/trainer45_full.webp?v=4",
-    "back": "img/people/trainer45_back.webp?v=4",
-    "walk": "img/people/trainer45_walk.webp?v=4",
+    "image": "img/people/trainer45_face.webp?v=5",
+    "full": "img/people/trainer45_full.webp?v=5",
+    "back": "img/people/trainer45_back.webp?v=5",
+    "walk": "img/people/trainer45_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer45_foe.webp?v=4",
+    "foe": "img/people/trainer45_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70398,15 +70398,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 1214486680,
-    "image": "img/people/trainer46_face.webp?v=4",
-    "full": "img/people/trainer46_full.webp?v=4",
-    "back": "img/people/trainer46_back.webp?v=4",
-    "walk": "img/people/trainer46_walk.webp?v=4",
+    "image": "img/people/trainer46_face.webp?v=5",
+    "full": "img/people/trainer46_full.webp?v=5",
+    "back": "img/people/trainer46_back.webp?v=5",
+    "walk": "img/people/trainer46_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer46_foe.webp?v=4",
+    "foe": "img/people/trainer46_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70420,15 +70420,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 650598291,
-    "image": "img/people/trainer47_face.webp?v=4",
-    "full": "img/people/trainer47_full.webp?v=4",
-    "back": "img/people/trainer47_back.webp?v=4",
-    "walk": "img/people/trainer47_walk.webp?v=4",
+    "image": "img/people/trainer47_face.webp?v=5",
+    "full": "img/people/trainer47_full.webp?v=5",
+    "back": "img/people/trainer47_back.webp?v=5",
+    "walk": "img/people/trainer47_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer47_foe.webp?v=4",
+    "foe": "img/people/trainer47_foe.webp?v=5",
     "foeFlip": true
    }
   },
@@ -70443,15 +70443,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 140780443,
-    "image": "img/people/trainer48_face.webp?v=4",
-    "full": "img/people/trainer48_full.webp?v=4",
-    "back": "img/people/trainer48_back.webp?v=4",
-    "walk": "img/people/trainer48_walk.webp?v=4",
+    "image": "img/people/trainer48_face.webp?v=5",
+    "full": "img/people/trainer48_full.webp?v=5",
+    "back": "img/people/trainer48_back.webp?v=5",
+    "walk": "img/people/trainer48_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer48_foe.webp?v=4",
+    "foe": "img/people/trainer48_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70465,15 +70465,15 @@ window.FM_DATA = {
    "gender": "m",
    "portrait": {
     "seed": 366419364,
-    "image": "img/people/trainer49_face.webp?v=4",
-    "full": "img/people/trainer49_full.webp?v=4",
-    "back": "img/people/trainer49_back.webp?v=4",
-    "walk": "img/people/trainer49_walk.webp?v=4",
+    "image": "img/people/trainer49_face.webp?v=5",
+    "full": "img/people/trainer49_full.webp?v=5",
+    "back": "img/people/trainer49_back.webp?v=5",
+    "walk": "img/people/trainer49_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer49_foe.webp?v=4",
+    "foe": "img/people/trainer49_foe.webp?v=5",
     "foeFlip": false
    }
   },
@@ -70484,15 +70484,15 @@ window.FM_DATA = {
    "gender": "f",
    "portrait": {
     "seed": 2097835744,
-    "image": "img/people/trainer50_face.webp?v=4",
-    "full": "img/people/trainer50_full.webp?v=4",
-    "back": "img/people/trainer50_back.webp?v=4",
-    "walk": "img/people/trainer50_walk.webp?v=4",
+    "image": "img/people/trainer50_face.webp?v=5",
+    "full": "img/people/trainer50_full.webp?v=5",
+    "back": "img/people/trainer50_back.webp?v=5",
+    "walk": "img/people/trainer50_walk.webp?v=5",
     "walkCell": [
      64,
      88
     ],
-    "foe": "img/people/trainer50_foe.webp?v=4",
+    "foe": "img/people/trainer50_foe.webp?v=5",
     "foeFlip": false
    }
   }

@@ -122,8 +122,12 @@ button { font-family: var(--font); }
 .parade { position: absolute; top: 268px; left: 0; right: 0; display: flex; justify-content: center; gap: 14px; }
 .pmon { animation: hop 1.2s ease-in-out infinite; filter: drop-shadow(0 6px 0 #0002); }
 @keyframes hop { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-12px) } }
-.tmenu { position: absolute; bottom: 52px; left: 50%; transform: translateX(-50%); display: grid; grid-template-columns: repeat(3, 210px); gap: 12px; }
-.tmenu .btn.big { grid-column: span 1; }
+.tmenu { position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%); width: 920px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.tmain { display: grid; grid-template-columns: 1.3fr 1.3fr 1fr 1fr 1fr; gap: 10px; width: 100%; }
+.tmain .btn { padding: 10px 6px; font-size: 18px; }
+.tmain .btn.big { font-size: 22px; }
+.tsub { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.tsub .btn { font-size: 14px; padding: 5px 12px; box-shadow: 0 3px 0 var(--line); border-width: 2px; background: linear-gradient(#ffffffe8, #e9e6f0e8); }
 .tfoot { position: absolute; bottom: 8px; left: 16px; right: 16px; display: flex; justify-content: space-between; color: #fff; font-size: 13px; text-shadow: 0 1px 0 #0008; }
 
 /* ---- 選択画面 ---- */
@@ -750,9 +754,12 @@ img.mimg.shue { filter: hue-rotate(150deg) saturate(1.3); }
 .pt .title .logo { top: 70px; } .pt .logo-main { font-size: 64px; }
 .pt .parade { top: 330px; }
 .pt .title .sun { right: 40px; top: 30px; }
-.pt .tmenu { bottom: 54px; grid-template-columns: repeat(2, 236px); gap: 12px; }
-.pt .tmenu .btn { padding: 14px 10px; font-size: 18px; }
-.pt .tmenu .btn.big { grid-column: span 2; font-size: 24px; padding: 16px; }
+.pt .tmenu { bottom: 58px; width: 500px; }
+.pt .tmain { grid-template-columns: repeat(6, 1fr); }
+.pt .tmain .btn { grid-column: span 2; padding: 12px 4px; font-size: 18px; }
+.pt .tmain .btn.big { grid-column: span 3; font-size: 24px; padding: 16px 6px; }
+.pt .tsub { gap: 6px; flex-wrap: nowrap; }
+.pt .tsub .btn { font-size: 14px; padding: 7px 8px; white-space: nowrap; }
 .pt .tfoot { flex-direction: column; align-items: center; gap: 2px; font-size: 12px; }
 /* 主人公・御三家の選択：縦に並べ、横長カード */
 .pt .pickscr { padding-top: 30px; overflow-y: auto; }
@@ -1000,9 +1007,10 @@ img.mimg.shue { filter: hue-rotate(150deg) saturate(1.3); }
    スマホ横持ち（#stage.ml：高さ600・横幅は端末の比率で960〜1400）
    画面が小さく表示されるので 文字とボタンを大きめに、横の広さを活かす
    ===================================================================== */
-.ml .tmenu { grid-template-columns: repeat(4, 250px); bottom: 40px; }
-.ml .tmenu .btn { font-size: 20px; padding: 14px 10px; }
-.ml .tmenu .btn.big { font-size: 24px; }
+.ml .tmenu { width: calc(100% - 80px); bottom: 38px; }
+.ml .tmain .btn { font-size: 20px; padding: 12px 8px; }
+.ml .tmain .btn.big { font-size: 24px; }
+.ml .tsub .btn { font-size: 16px; padding: 7px 14px; }
 .ml .logo { top: 20px; }
 .ml .parade { top: 236px; }
 .ml .dtext { font-size: 25px; }
@@ -1066,3 +1074,58 @@ img.mimg.shue { filter: hue-rotate(150deg) saturate(1.3); }
 .acbox p { margin: 2px 0; }
 .acbtns { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
 .acerr { color: #d43b3b; min-height: 1.2em; font-size: 14px; }
+
+/* ===== ガチャ：パチスロ風 演出 ===== */
+.gc-skip { position: absolute; right: 10px; bottom: 10px; z-index: 30; opacity: .85; }
+/* カットイン（色で 期待度） */
+.gc-cutin { position: absolute; left: 0; right: 0; top: 34%; height: 120px; z-index: 22; pointer-events: none; display: flex; align-items: center; justify-content: center; animation: cutbar 1.4s ease-out forwards; }
+.gc-cutin::before { content: ''; position: absolute; inset: 0; background: var(--cc); transform: skewY(-6deg); box-shadow: 0 0 40px var(--cc), inset 0 0 0 4px #fff8; }
+.gc-cutin-in { position: relative; font-size: 54px; font-weight: bold; color: #fff; -webkit-text-stroke: 3px #000a; paint-order: stroke fill; letter-spacing: 4px; animation: cuttext 1.4s ease-out forwards; display: flex; align-items: center; gap: 14px; }
+.gc-cutin-dice { font-size: 64px; animation: spin .5s linear infinite; display: inline-block; }
+.gc-cutin.c-blue { --cc: linear-gradient(90deg, #0a2a8a, #3a8aff, #0a2a8a); }
+.gc-cutin.c-green { --cc: linear-gradient(90deg, #0a5a1a, #3ad06a, #0a5a1a); }
+.gc-cutin.c-red { --cc: linear-gradient(90deg, #7a0010, #ff2a3a, #7a0010); }
+.gc-cutin.c-gold { --cc: linear-gradient(90deg, #8a5a00, #ffe36b, #8a5a00); }
+.gc-cutin.c-gold .gc-cutin-in { color: #fff6b0; -webkit-text-stroke-color: #7a3a00; }
+.gc-cutin.c-rainbow { --cc: linear-gradient(90deg, #ff0040, #ffb000, #fff200, #00e070, #00c8ff, #8040ff, #ff0080); }
+.gc-cutin.c-rainbow::before { background-size: 200% 100%; animation: rainbowbg .6s linear infinite; }
+@keyframes cutbar { 0% { transform: translateX(-110%); } 14% { transform: translateX(0); } 84% { transform: translateX(0); opacity: 1; } 100% { transform: translateX(110%); opacity: 0; } }
+@keyframes cuttext { 0%, 10% { transform: scale(2.4); opacity: 0; } 22% { transform: scale(1); opacity: 1; } 30% { transform: scale(1.12); } 38% { transform: scale(1); } }
+/* 群予告 */
+.gc-swarm { position: absolute; inset: 0; z-index: 21; pointer-events: none; overflow: hidden; }
+.gc-swarm i { position: absolute; left: -60px; font-style: normal; animation: swarmfly 1.1s linear forwards; filter: drop-shadow(0 0 6px #fff); }
+@keyframes swarmfly { to { transform: translateX(calc(100vw + 120px)) rotate(720deg); } }
+/* 暗転 */
+.gacha::after { content: ''; position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; transition: opacity .25s; z-index: 15; }
+.gacha.dark::after { opacity: .93; }
+.gacha.dark .gc-machine { z-index: 16; filter: brightness(.35); }
+.gacha.dark .gc-msg { filter: brightness(3); color: #ff3a3a; font-size: 26px; }
+/* フリーズ */
+.gacha.freeze::after { opacity: 1; transition: none; }
+.gacha.freeze .gc-machine { z-index: 16; filter: grayscale(1) brightness(.5); }
+.gacha.freeze .gc-strip.spin { animation-duration: 3s; }
+/* 確変モード */
+.gacha.kakuhen { background: radial-gradient(circle at 50% 35%, #ff3a3a, #5a0010 70%); animation: khpulse .5s ease-in-out infinite; }
+.gacha.kakuhen .gc-neon { animation-duration: 1s; background: repeating-conic-gradient(from 0deg at 50% 50%, #ffd23f44 0 8deg, transparent 8deg 16deg); }
+.gacha.urmode { background: radial-gradient(circle at 50% 35%, #fff, #2a0a4a 75%); }
+.gacha.urmode .gc-neon { inset: -60%; opacity: .7; animation-duration: 1.4s; background: repeating-conic-gradient(from 0deg at 50% 50%, #ff0040 0 8deg, #ffb000 8deg 16deg, #fff200 16deg 24deg, #00e070 24deg 32deg, #00c8ff 32deg 40deg, #8040ff 40deg 48deg); }
+@keyframes khpulse { 50% { filter: brightness(1.25) saturate(1.3); } }
+.gc-banner.kh { color: #fff200; font-size: 58px; -webkit-text-stroke: 4px #b0003a; animation: khbanner 1.8s ease-out forwards; }
+@keyframes khbanner { 0% { transform: scale(3) rotate(-8deg); opacity: 0; } 15% { transform: scale(1) rotate(-4deg); opacity: 1; } 85% { opacity: 1; } 100% { transform: scale(1.1) rotate(-4deg); opacity: 0; } }
+/* キュイン（確定ランプ） */
+.gc-machine.kakutei .gc-lamps i { background: hsl(calc(var(--i, 0) * 25deg), 95%, 60%); animation: kakutei .3s linear infinite; box-shadow: 0 0 14px #fff; }
+.gc-machine.kakutei .gc-top .gc-big { animation: rainbowtx .4s linear infinite; }
+@keyframes kakutei { 0% { filter: hue-rotate(0); } 100% { filter: hue-rotate(360deg); } }
+@keyframes rainbowtx { 0% { filter: hue-rotate(0) brightness(1.3); } 100% { filter: hue-rotate(360deg) brightness(1.3); } }
+/* SPリーチ */
+.gc-machine.spreach { animation: spzoom 1.2s ease-in-out infinite; box-shadow: 0 0 0 4px #5a0a1a, 0 0 60px #ff3a3a; }
+.gc-reel.focus { box-shadow: 0 0 0 5px #ff3a3a, 0 0 30px #ff3a3a, inset 0 10px 14px #0006; animation: focusglow .35s ease-in-out infinite; }
+@keyframes spzoom { 50% { transform: scale(1.04); } }
+@keyframes focusglow { 50% { box-shadow: 0 0 0 5px #ffd23f, 0 0 40px #ffd23f, inset 0 10px 14px #0006; } }
+/* 結果カード：オーラ・昇格 */
+.gc-results.one { grid-template-columns: 160px; justify-content: center; }
+.gc-card.aura-SSR:not(.open) { box-shadow: 0 0 30px 8px #ffd23f; }
+.gc-card.aura-UR:not(.open) { box-shadow: 0 0 34px 10px #fff; animation: rainbowbg .8s linear infinite; }
+.gc-card.promo { animation: promo .7s ease-out; }
+@keyframes promo { 0% { transform: scale(1); filter: brightness(3); } 35% { transform: scale(1.25); } 100% { transform: scale(1); filter: none; } }
+.mlayer.acblock { z-index: 9999; background: #000c; }

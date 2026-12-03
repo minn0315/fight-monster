@@ -18,6 +18,7 @@ const Game = {
       else if (c === 'scr-gacha') Gacha.screen();
     };
     Screens.title();
+    Account.boot();
   },
   vars() {
     const r = Game.run; if (!r) return {};
