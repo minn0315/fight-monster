@@ -50,7 +50,7 @@ const UI = {
     UI.refit = refit;
     fit();
     // 音の開始：ブラウザは「ユーザー操作の中」でしか音を出せないので、いろいろな操作で起動・再開する
-    ['pointerdown', 'touchend', 'click'].forEach(ev => document.addEventListener(ev, () => Sound.init(), { capture: true }));
+    ['pointerdown', 'touchstart', 'touchend', 'click'].forEach(ev => document.addEventListener(ev, () => Sound.init(), { capture: true }));
     document.addEventListener('keydown', () => Sound.init(), { capture: true });
     document.addEventListener('click', e => {
       const b = e.target.closest('button');

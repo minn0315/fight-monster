@@ -9,8 +9,10 @@ const Sound = (() => {
 
   // ---------------- 初期化 ----------------
   function init() {
-    if (ctx) { if (ctx.state !== 'running' && !document.hidden) ctx.resume().catch(() => { }); return; }
+    if (ctx) { if (ctx.state !== 'running' && !document.hidden) ctx.resume().catch(() => { }); if (cur && cur.el && cur.el.paused && !document.hidden) cur.el.play().catch(() => { }); return; }
     const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+    // iPhone：マナーモード（消音スイッチ）でも BGM が鳴るよう「再生」用セッションにする（Safari 16.4+）
+    try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) { }
     // latencyHint 'playback'：バッファを大きくして 処理落ちによる プツプツ音（バッファ不足）を ふせぐ
     try { ctx = new AC({ latencyHint: 'playback' }); } catch (e) { ctx = new AC(); }
     if (ctx.state !== 'running') ctx.resume().catch(() => { });
@@ -27,6 +29,10 @@ const Sound = (() => {
     noiseBuf = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);
     const d = noiseBuf.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
     applyVolume();
+    // iOS の電話・通知などで 'interrupted' になったら、次のタッチで再開できるよう印をつける
+    ctx.onstatechange = () => { if (ctx.state !== 'running' && !document.hidden) ctx.resume().catch(() => { }); };
+    // 無音を一瞬ならして 出力を確実に起こす（古い iOS Safari 対策）
+    try { const b = ctx.createBuffer(1, 1, 22050), s0 = ctx.createBufferSource(); s0.buffer = b; s0.connect(ctx.destination); s0.start(0); } catch (e) { }
     if (pendingKey) { const k = pendingKey; pendingKey = null; playBgm(k); }
   }
   function impulse(sec, decay) {
