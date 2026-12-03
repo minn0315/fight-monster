@@ -184,11 +184,144 @@ const Sound = (() => {
   }
   const deg2midi = (song, d, oct = 0) => { const o = Math.floor(d / 7), i = ((d % 7) + 7) % 7; return song.root - 12 + o * 12 + song.sc[i] + oct * 12; };
 
+  // ---------- 曲の 進行（1ステップ＝16分音符） ----------
+  // ・リアルタイムでも オフライン（さきに 音を つくっておく）でも 同じ ものを つかう
+  function makeSeq(song, bus, t0) {
+    if (!song._c) song._c = compose(song);
+    const comp = song._c;
+    const sd = 60 / song.bpm / 4;
+    const introSteps = song.style === 'battle' ? 32 : song.style === 'fanfare' ? 32 : 0;
+    const loopSteps = 16 * 16;                // A(8小節)+B(8小節)
+    const byA = {}, byB = {}; comp.A.forEach(n => byA[n.pos] = n); comp.B.forEach(n => byB[n.pos] = n);
+    const st = song.style;
+    const L = INST[song.lead] || INST.lead;
+    const leadVol = { brass: .11, lead: .07, strings: .08, bell: .12, epiano: .13, pluck: .1 }[song.lead] || .1;
+    const endStep = song.once ? loopSteps / 2 : Infinity;
+    const one = (step, t) => {
+      if (step < introSteps) { intro(song, bus, t, step, sd); return; }
+      const s = (step - introSteps) % loopSteps;
+      const inB = s >= 128, ss = s % 128, bar = Math.floor(ss / 16), ib = ss % 16;
+      const prog = inB ? (song.b || song.prog) : song.prog;
+      const ch = prog[bar % prog.length] - 1;
+      const n = (inB ? byB : byA)[ss];
+      // メロディ
+      if (n && !n.rest) L(bus, t, mtof(deg2midi(song, n.deg, 1)), n.len * sd * .95, leadVol);
+      // ハーモニー（3度下を薄く）
+      if (n && !n.rest && (st === 'battle' || st === 'anthem' || st === 'fanfare') && n.len >= 4) INST.strings(bus, t, mtof(deg2midi(song, n.deg - 2, 1)), n.len * sd, .03);
+      // 和音
+      const chord = [0, 2, 4].map(k => deg2midi(song, ch + k, 0));
+      if (ib === 0) {
+        if (st === 'mystic' || st === 'gentle') chord.forEach(m => INST.pad(bus, t, mtof(m), sd * 16, .035));
+        else if (st === 'anthem' || st === 'march' || st === 'fanfare') chord.forEach(m => INST.strings(bus, t, mtof(m), sd * 15, .03));
+        else if (st === 'town') chord.forEach(m => INST.epiano(bus, t, mtof(m), sd * 3, .045));
+      }
+      if (st === 'battle' && (ib === 0 || ib === 6 || ib === 12)) chord.forEach(m => INST.brass(bus, t, mtof(m), sd * 1.5, .025));
+      if (st === 'town' && ib === 10) chord.forEach(m => INST.epiano(bus, t, mtof(m), sd * 2, .035));
+      // アルペジオ
+      if (st === 'route' && ib % 2 === 0) INST.pluck(bus, t, mtof(chord[[0, 1, 2, 1, 0, 2, 1, 2][ib / 2]] + 12), sd, .035);
+      if ((st === 'mystic' || st === 'gentle') && ib % 2 === 0) INST.harp(bus, t, mtof(chord[(ib / 2) % 3] + 12 + (ib >= 8 ? 12 : 0)), sd * 2, .045);
+      if (st === 'battle' && ib % 2 === 1) INST.pluck(bus, t, mtof(chord[(ib >> 1) % 3] + 12), sd, .02);
+      // ベース
+      const root = deg2midi(song, ch, -1);
+      if (st === 'battle') { if (ib % 2 === 0) INST.bass(bus, t, mtof(root + (ib % 4 === 2 ? 12 : 0)), sd * 1.8, .16); }
+      else if (st === 'route' || st === 'town' || st === 'fanfare') { if (ib % 4 === 0) INST.bass(bus, t, mtof(deg2midi(song, ch + [0, 4, 2, 4][ib / 4], -1)), sd * 3.6, .15); }
+      else if (st === 'march' || st === 'anthem') { if (ib % 8 === 0 || ib === 14) INST.bass(bus, t, mtof(root), sd * (ib === 14 ? 2 : 6), .15); }
+      else if (ib === 0) INST.bass(bus, t, mtof(root), sd * 14, .1);
+      // ドラム
+      const D = DRUM;
+      if (st === 'battle') { if (ib % 8 === 0 || ib === 10) D.kick(bus, t, .7); if (ib === 4 || ib === 12) D.snare(bus, t, .38); D.hat(bus, t, ib % 2 ? .05 : .09); if (bar % 4 === 3 && ib >= 12) D.snare(bus, t, .22 + (ib - 12) * .05); if (ss === 0) D.crash(bus, t, .18); }
+      else if (st === 'route') { if (ib === 0 || ib === 8) D.kick(bus, t, .5); if (ib === 4 || ib === 12) D.snare(bus, t, .22); if (ib % 2 === 0) D.shaker(bus, t, .05); }
+      else if (st === 'town') { if (ib === 0 || ib === 10) D.kick(bus, t, .4); if (ib === 4 || ib === 12) D.snare(bus, t, .12); if (ib % 4 === 2) D.ohat(bus, t, .05); }
+      else if (st === 'march' || st === 'anthem' || st === 'fanfare') { if (ib === 0) D.tom(bus, t, .45, 80); if (ib === 8) D.kick(bus, t, .45); if (ib === 4 || ib === 12) D.snare(bus, t, .2); if (ib === 14 || ib === 15) D.snare(bus, t, .1); if (ss === 0) D.crash(bus, t, .14); }
+      else if (st === 'mystic') { if (ib === 0 && bar % 2 === 0) D.tom(bus, t, .3, 70); }
+    };
+    const seq = {
+      step: 0, t: t0, sd, introSteps, loopSteps, done: false,
+      loopStart: introSteps * sd, loopEnd: (song.once ? loopSteps / 2 : introSteps + loopSteps) * sd,
+      run(until, maxStep = endStep) {
+        while (seq.t < until) {
+          if (seq.step >= Math.min(endStep, maxStep)) { seq.done = seq.step >= endStep; return; }
+          one(seq.step, seq.t); seq.step++; seq.t += sd;
+        }
+      },
+    };
+    return seq;
+  }
+
+  // ---------- 曲を さきに まるごと 音に しておく（プツプツ・とぎれ たいさく） ----------
+  // その場で 何百もの 音を 合成すると 端末が 重いときに 音が とぎれるので、
+  // OfflineAudioContext で 1ループぶんを 1本の 音データに して、それを くりかえし ながす。
+  const SR = 32000, bufCache = new Map(), rendering = {};
+  const BUF_MAX = 8;
+  function cacheBuf(key, buf) { bufCache.delete(key); bufCache.set(key, buf); while (bufCache.size > BUF_MAX) bufCache.delete(bufCache.keys().next().value); }
+  function renderSong(key) {
+    if (bufCache.has(key)) { const b = bufCache.get(key); cacheBuf(key, b); return Promise.resolve(b); }
+    if (rendering[key]) return rendering[key];
+    const song = SONGS[key];
+    const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+    if (!song || !OAC || !ctx) return Promise.resolve(null);
+    const sv = [ctx, revIn, revOut, noiseBuf];
+    let off, seq;
+    try {
+      const probe = makeSeq(song, null, 0);
+      const tail = song.once ? 2.5 : 3;
+      off = new OAC(1, Math.ceil((probe.loopEnd + tail) * SR), SR);
+      ctx = off;
+      const conv = off.createConvolver(); conv.buffer = impulse(1.9, 2.6);
+      revIn = off.createGain(); revOut = off.createGain(); revOut.gain.value = .9;
+      revIn.connect(conv); conv.connect(revOut); revOut.connect(off.destination);
+      noiseBuf = off.createBuffer(1, SR * 2, SR);
+      const nd = noiseBuf.getChannelData(0); for (let i = 0; i < nd.length; i++) nd[i] = Math.random() * 2 - 1;
+      const bus = off.createGain(); bus.connect(off.destination);
+      seq = makeSeq(song, bus, 0);
+      seq.run(Infinity, song.once ? Infinity : seq.introSteps + seq.loopSteps);
+    } catch (e) { console.warn('bgm render', e); off = null; }
+    finally { [ctx, revIn, revOut, noiseBuf] = sv; }
+    if (!off) return Promise.resolve(null);
+    const p = new Promise(res => {
+      off.oncomplete = e => res(e.renderedBuffer);
+      const r = off.startRendering();
+      if (r && r.then) r.then(res, () => res(null));
+    }).then(buf => {
+      delete rendering[key];
+      if (!buf) return null;
+      // ループの おわりから はみ出た 余韻（リバーブ）を ループの はじめに かさねて、つなぎめを なめらかに
+      if (!song.once) {
+        const d = buf.getChannelData(0), a = Math.round(seq.loopStart * SR), b = Math.round(seq.loopEnd * SR);
+        for (let i = 0; b + i < d.length && a + i < b; i++) d[a + i] += d[b + i];
+      }
+      buf._loopStart = seq.loopStart; buf._loopEnd = seq.loopEnd; buf._once = !!song.once;
+      cacheBuf(key, buf);
+      return buf;
+    }, () => { delete rendering[key]; return null; });
+    rendering[key] = p;
+    return p;
+  }
+  // よく つかう 曲を ひまな ときに じゅんばんに 用意しておく
+  let warmQ = null;
+  function prewarm() {
+    if (warmQ) return;
+    warmQ = ['title', 'map1', 'battle', 'trainer', 'center', 'victory'];
+    const next = () => {
+      if (!warmQ.length) return;
+      const k = warmQ.shift();
+      if (bufCache.has(k) || (DB.data.audio && DB.data.audio.bgm && DB.data.audio.bgm[k])) return next();
+      renderSong(k).then(() => setTimeout(next, 400));
+    };
+    setTimeout(next, 1500);
+  }
+  function startBuf(c, buf, when, offset) {
+    const src = ctx.createBufferSource(); src.buffer = buf;
+    if (!buf._once) { src.loop = true; src.loopStart = buf._loopStart; src.loopEnd = buf._loopEnd; }
+    src.connect(c.bus); src.start(when, Math.max(0, offset));
+    c.src = src;
+  }
+
   function stopBgm(fade = .25) {
     if (!cur) return;
     if (cur.timer) clearInterval(cur.timer);
     if (cur.el) cur.el.pause();
-    if (cur.bus) { const g = cur.bus; try { g.gain.setTargetAtTime(0, ctx.currentTime, fade / 3); setTimeout(() => g.disconnect(), fade * 1000 + 300); } catch (e) { } }
+    if (cur.bus) { const g = cur.bus, src = cur.src; try { g.gain.cancelScheduledValues(ctx.currentTime); g.gain.setTargetAtTime(0, ctx.currentTime, fade / 3); setTimeout(() => { try { if (src) src.stop(); } catch (e) { } g.disconnect(); }, fade * 1000 + 400); } catch (e) { } }
     cur = null;
   }
   function playBgm(key) {
@@ -202,65 +335,36 @@ const Sound = (() => {
       cur = { key, el }; return;
     }
     const song = SONGS[key]; if (!song) return;
-    if (!song._c) song._c = compose(song);
-    const comp = song._c;
     const bus = ctx.createGain(); bus.gain.value = 1; bus.connect(bgmBus);
-    const sd = 60 / song.bpm / 4;            // 16分音符
-    const introSteps = song.style === 'battle' ? 32 : song.style === 'fanfare' ? 32 : 0;
-    const loopSteps = 16 * 16;                // A(8小節)+B(8小節)
-    const byA = {}, byB = {}; comp.A.forEach(n => byA[n.pos] = n); comp.B.forEach(n => byB[n.pos] = n);
-    let step = 0, t = ctx.currentTime + .1;
-    const st = song.style;
-    const L = INST[song.lead] || INST.lead;
-    const leadVol = { brass: .11, lead: .07, strings: .08, bell: .12, epiano: .13, pluck: .1 }[song.lead] || .1;
-    const sched = () => {
-      // 裏に回っていた等で予定より大きく遅れたら、たまった音を一気に鳴らさず いまの位置まで飛ばす
-      // （先読み 0.5秒。画面の処理が 重くても 音が 間に合うように）
-      if (t < ctx.currentTime + .02) { const miss = Math.ceil((ctx.currentTime + .02 - t) / sd); step += miss; t += miss * sd; }
-      while (t < ctx.currentTime + .5) {
-        if (song.once && step >= loopSteps / 2) { clearInterval(c.timer); return; }
-        if (step < introSteps) { intro(song, bus, t, step, sd); step++; t += sd; continue; }
-        const s = (step - introSteps) % loopSteps;
-        const inB = s >= 128, ss = s % 128, bar = Math.floor(ss / 16), ib = ss % 16;
-        const prog = inB ? (song.b || song.prog) : song.prog;
-        const ch = prog[bar % prog.length] - 1;
-        const n = (inB ? byB : byA)[ss];
-        // メロディ
-        if (n && !n.rest) L(bus, t, mtof(deg2midi(song, n.deg, 1)), n.len * sd * .95, leadVol);
-        // ハーモニー（3度下を薄く）
-        if (n && !n.rest && (st === 'battle' || st === 'anthem' || st === 'fanfare') && n.len >= 4) INST.strings(bus, t, mtof(deg2midi(song, n.deg - 2, 1)), n.len * sd, .03);
-        // 和音
-        const chord = [0, 2, 4].map(k => deg2midi(song, ch + k, 0));
-        if (ib === 0) {
-          if (st === 'mystic' || st === 'gentle') chord.forEach(m => INST.pad(bus, t, mtof(m), sd * 16, .035));
-          else if (st === 'anthem' || st === 'march' || st === 'fanfare') chord.forEach(m => INST.strings(bus, t, mtof(m), sd * 15, .03));
-          else if (st === 'town') chord.forEach(m => INST.epiano(bus, t, mtof(m), sd * 3, .045));
-        }
-        if (st === 'battle' && (ib === 0 || ib === 6 || ib === 12)) chord.forEach(m => INST.brass(bus, t, mtof(m), sd * 1.5, .025));
-        if (st === 'town' && ib === 10) chord.forEach(m => INST.epiano(bus, t, mtof(m), sd * 2, .035));
-        // アルペジオ
-        if (st === 'route' && ib % 2 === 0) INST.pluck(bus, t, mtof(chord[[0, 1, 2, 1, 0, 2, 1, 2][ib / 2]] + 12), sd, .035);
-        if ((st === 'mystic' || st === 'gentle') && ib % 2 === 0) INST.harp(bus, t, mtof(chord[(ib / 2) % 3] + 12 + (ib >= 8 ? 12 : 0)), sd * 2, .045);
-        if (st === 'battle' && ib % 2 === 1) INST.pluck(bus, t, mtof(chord[(ib >> 1) % 3] + 12), sd, .02);
-        // ベース
-        const root = deg2midi(song, ch, -1);
-        if (st === 'battle') { if (ib % 2 === 0) INST.bass(bus, t, mtof(root + (ib % 4 === 2 ? 12 : 0)), sd * 1.8, .16); }
-        else if (st === 'route' || st === 'town' || st === 'fanfare') { if (ib % 4 === 0) INST.bass(bus, t, mtof(deg2midi(song, ch + [0, 4, 2, 4][ib / 4], -1)), sd * 3.6, .15); }
-        else if (st === 'march' || st === 'anthem') { if (ib % 8 === 0 || ib === 14) INST.bass(bus, t, mtof(root), sd * (ib === 14 ? 2 : 6), .15); }
-        else if (ib === 0) INST.bass(bus, t, mtof(root), sd * 14, .1);
-        // ドラム
-        const D = DRUM;
-        if (st === 'battle') { if (ib % 8 === 0 || ib === 10) D.kick(bus, t, .7); if (ib === 4 || ib === 12) D.snare(bus, t, .38); D.hat(bus, t, ib % 2 ? .05 : .09); if (bar % 4 === 3 && ib >= 12) D.snare(bus, t, .22 + (ib - 12) * .05); if (ss === 0) D.crash(bus, t, .18); }
-        else if (st === 'route') { if (ib === 0 || ib === 8) D.kick(bus, t, .5); if (ib === 4 || ib === 12) D.snare(bus, t, .22); if (ib % 2 === 0) D.shaker(bus, t, .05); }
-        else if (st === 'town') { if (ib === 0 || ib === 10) D.kick(bus, t, .4); if (ib === 4 || ib === 12) D.snare(bus, t, .12); if (ib % 4 === 2) D.ohat(bus, t, .05); }
-        else if (st === 'march' || st === 'anthem' || st === 'fanfare') { if (ib === 0) D.tom(bus, t, .45, 80); if (ib === 8) D.kick(bus, t, .45); if (ib === 4 || ib === 12) D.snare(bus, t, .2); if (ib === 14 || ib === 15) D.snare(bus, t, .1); if (ss === 0) D.crash(bus, t, .14); }
-        else if (st === 'mystic') { if (ib === 0 && bar % 2 === 0) D.tom(bus, t, .3, 70); }
-        step++; t += sd;
-      }
-    };
-    const c = { key, bus };
-    c.timer = setInterval(sched, 60); sched();
+    const t0 = ctx.currentTime + .08;
+    const c = { key, bus, t0 };
     cur = c;
+    prewarm();
+    // 用意ずみなら 音データを ながすだけ
+    if (bufCache.has(key)) { const buf = bufCache.get(key); cacheBuf(key, buf); startBuf(c, buf, t0, 0); return; }
+    // まだなら その場で 合成して ならしつつ、裏で 音データを つくり、できたら そっと きりかえる
+    const seq = makeSeq(song, bus, t0);
+    const tick = () => {
+      // 裏に回っていた等で予定より大きく遅れたら、たまった音を一気に鳴らさず いまの位置まで飛ばす
+      if (seq.t < ctx.currentTime + .02) { const miss = Math.ceil((ctx.currentTime + .02 - seq.t) / seq.sd); seq.step += miss; seq.t += miss * seq.sd; }
+      seq.run(ctx.currentTime + .5);
+      if (seq.done) clearInterval(c.timer);
+    };
+    c.timer = setInterval(tick, 60); tick();
+    renderSong(key).then(buf => {
+      if (!buf || cur !== c) return;
+      const sw = ctx.currentTime + .12, el = sw - c.t0;
+      let off;
+      if (buf._once) { if (el >= buf._loopEnd) return; off = el; }
+      else off = el < buf._loopEnd ? el : buf._loopStart + ((el - buf._loopStart) % (buf._loopEnd - buf._loopStart));
+      clearInterval(c.timer);
+      const old = c.bus;
+      old.gain.setValueAtTime(1, sw); old.gain.linearRampToValueAtTime(0, sw + .06);
+      setTimeout(() => { try { old.disconnect(); } catch (e) { } }, 3500);
+      const nb = ctx.createGain(); nb.gain.setValueAtTime(0, sw); nb.gain.linearRampToValueAtTime(1, sw + .06); nb.connect(bgmBus);
+      c.bus = nb;
+      startBuf(c, buf, sw, off);
+    });
   }
   function intro(song, bus, t, step, sd) {
     // 戦闘曲：2小節の駆け上がり＋スネアロール
@@ -382,5 +486,5 @@ const Sound = (() => {
   });
   window.addEventListener('pageshow', () => { if (ctx && !document.hidden) ctx.resume().catch(() => { }); });
   window.addEventListener('focus', () => { if (ctx && ctx.state !== 'running') ctx.resume().catch(() => { }); });
-  return { init, playBgm, stopBgm, se, cry, applyVolume, get key() { return cur ? cur.key : null; } };
+  return { init, playBgm, stopBgm, se, cry, applyVolume, renderSong, get key() { return cur ? cur.key : null; }, get info() { return { cached: [...bufCache.keys()], rendering: Object.keys(rendering), buffered: !!(cur && cur.src), state: ctx && ctx.state }; } };
 })();

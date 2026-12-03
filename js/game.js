@@ -194,7 +194,7 @@ const Game = {
       Sound.playBgm(cfg.bgm || 'battle');
       const ok = await Game.battle(cfg);
       if (!ok) return;
-      if (cfg.tower && run.tower) { run.tower.floor++; Game.save(); Game.busy = false; return Tower.lobby(); }
+      if (cfg.tower && run.tower) { Game.busy = false; return Tower.advance(); }
       const node = run.map && run.map.nodes[b.node];
       if (node && node.type === 'boss' && !node.next.length) {
         if (run.stage >= DB.data.stages.length) { await Game.ending(); return; }
@@ -407,7 +407,7 @@ const Game = {
       items.length ? h('div', { class: 'ritems' }, items.map(id => h('div', null, `${DB.item(id).name} を もらった！`))) : null,
       ticket ? h('div', { class: 'ticketget' }, `🎫 ${Tickets.NAME[ticket]} を てにいれた！（ガチャで つかえる）`) : null);
     if (ticket) setTimeout(() => Sound.se('shiny'), 300);
-    await new Promise(r => { const m = UI.modal(body, { title: 'しょうり！' }); body.appendChild(h('button', { class: 'btn primary', onclick: () => m.close() }, 'OK')); m.onclose = r; });
+    await new Promise(r => { let m = null; body.appendChild(h('button', { class: 'btn primary', onclick: () => m && m.close() }, 'OK')); m = UI.modal(body, { title: 'しょうり！', cls: 'rewardm' }); m.onclose = r; });
     // レベルアップ処理
     for (const { p, g } of gains) await Game.addExp(p, g);
     // 戦闘後回復スキル

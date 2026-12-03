@@ -38,6 +38,27 @@ const Battle = (() => {
     refresh(b);
     return el;
   }
+  // ---------- バトルログ ----------
+  function addLog(t) {
+    if (!S || !S.log || !t) return;
+    const last = S.log[S.log.length - 1];
+    if (last && last.t === t && last.n === S.turn) return;
+    S.log.push({ n: S.turn, t });
+    if (S.log.length > 400) S.log.splice(0, S.log.length - 400);
+  }
+  function showLog() {
+    if (!S || !S.log) return;
+    hideTip();
+    const list = h('div', { class: 'blog' });
+    let cur = null;
+    if (!S.log.length) list.appendChild(h('p', { class: 'muted' }, 'まだ なにも おきていない'));
+    for (const e of S.log) {
+      if (e.n !== cur) { cur = e.n; list.appendChild(h('div', { class: 'blog-turn' }, e.n ? `ターン ${e.n}` : 'はじまり')); }
+      list.appendChild(h('div', { class: 'blog-line' }, e.t));
+    }
+    const m = UI.modal(list, { title: 'バトルログ', closable: true, cls: 'wide blogm' });
+    requestAnimationFrame(() => { m.body.scrollTop = m.body.scrollHeight; });
+  }
   let tipEl = null;
   function showTip(b, el) {
     hideTip();
@@ -85,6 +106,7 @@ const Battle = (() => {
   }
   async function msg(t, wait = 650) {
     S.msgEl.textContent = t;
+    addLog(t);
     S.msgEl.classList.remove('pop'); void S.msgEl.offsetWidth; S.msgEl.classList.add('pop');
     await UI.bsleep(wait);
   }
@@ -668,7 +690,7 @@ const Battle = (() => {
       pEff: Eng.effList(hero), eEff: (cfg.trainer && cfg.trainer.effects) || [],
       hpMult: cfg.hpMult || 1, slots: [[null, null, null], [null, null, null]], bench: [], enemyAll: cfg.enemies.slice(),
       rerollLeft: Eng.sumEff(Eng.effList(hero), 'reroll', 'n', 0, 'add'), chooseLeft: Eng.sumEff(Eng.effList(hero), 'chooseDice', 'n', 0, 'add'),
-      itemChoose: false, itemReroll: false,
+      itemChoose: false, itemReroll: false, log: (cfg.resume && Array.isArray(cfg.resume.log)) ? cfg.resume.log.slice(-400) : [],
       eBag: cfg.resume && cfg.resume.eBag ? cfg.resume.eBag : cfg.noItems ? {} : cfg.trainer ? (cfg.trainer.bag || Eng.genTrainerBag(cfg.trainer, cfg.bagRank || (cfg.kind === 'boss' ? (cfg.bossKind || 'gym') : 'common'), run.stage)) : {},
     };
     if (cfg.resume) {
@@ -705,7 +727,7 @@ const Battle = (() => {
       h('div', { class: 'dieBox me' }, h('span', null, 'あなた'), S.pDie),
       h('div', { class: 'midinfo' }, S.turnEl, S.initEl),
       h('div', { class: 'dieBox en' }, S.eDie, h('span', null, 'あいて')));
-    S.msgEl = h('div', { class: 'bmsg' });
+    S.msgEl = h('div', { class: 'bmsg', title: 'タップで バトルログ', onclick: () => showLog() });
     S.cmdEl = h('div', { class: 'bcmd' });
     const top = [];
     if (S.trainer) {
@@ -772,7 +794,7 @@ const Battle = (() => {
         b.mon.hp = Math.max(1, Math.round(b.hp / b.maxHp * st));
         remain.push(b.mon);
       }
-      run.battle.state = { turn: S.turn, enemies: remain.concat(S.bench), defeated: S.defeated, caught: S.caught, eBag: S.eBag };
+      run.battle.state = { turn: S.turn, enemies: remain.concat(S.bench), defeated: S.defeated, caught: S.caught, eBag: S.eBag, log: S.log.slice(-200) };
       field(0).forEach(syncHp);
       Game.save();
     };

@@ -341,8 +341,9 @@ const Screens = {
         body.appendChild(h('div', { class: 'formwrap' }, h('div', { class: 'enemyhint' }, '▲ 相手がわ（正面の 相手を こうげき）'), form));
         const mon = run.party.find(p => p.uid === sel);
         if (mon) {
-          body.appendChild(Screens.monDetail(mon, { editable: true, onChange: draw }));
-          if (run.party.length > 1) body.appendChild(h('div', { class: 'relbox' }, h('button', {
+          body.appendChild(Screens.monDetail(mon, { editable: mode !== 'locked', onChange: draw }));
+          if (mode === 'locked') body.appendChild(h('small', { class: 'muted' }, 'とうを のぼりはじめたので もちものの へんこうや ならびかえは できません'));
+          else if (run.party.length > 1) body.appendChild(h('div', { class: 'relbox' }, h('button', {
             class: 'btn sm cancel', onclick: async () => {
               if (await UI.confirm(`${DB.mon(mon.sp).name}を にがしますか？\n（もちものは バッグに もどります）`)) {
                 if (mon.held) Game.giveItem(mon.held);
@@ -357,11 +358,11 @@ const Screens = {
   },
 
   // ---------- バッグ ----------
-  bag() {
+  bag(opt = {}) {
     return new Promise(resolve => {
       const run = Game.run;
-      const cats = [['dice', 'ダイス'], ['heal', 'かいふく'], ['status', 'じょうたい'], ['battle', 'バトル'], ['held', 'もちもの'], ['special', 'とくべつ']];
-      let cat = 'heal';
+      const cats = [['dice', 'ダイス'], ['heal', 'かいふく'], ['status', 'じょうたい'], ['battle', 'バトル'], ['held', 'もちもの'], ['special', 'とくべつ']].filter(([k]) => !opt.cats || opt.cats.includes(k));
+      let cat = opt.cats ? opt.cats[0] : 'heal';
       const body = h('div', { class: 'bagscr' });
       const m = UI.modal(body, { title: 'バッグ', closable: true, cls: 'wide' });
       m.onclose = () => { Game.refreshHud && Game.refreshHud(); resolve(); };
