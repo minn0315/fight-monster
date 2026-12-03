@@ -492,5 +492,5 @@ const Sound = (() => {
   });
   window.addEventListener('pageshow', () => { if (ctx && !document.hidden) ctx.resume().catch(() => { }); });
   window.addEventListener('focus', () => { if (ctx && ctx.state !== 'running') ctx.resume().catch(() => { }); });
-  return { init, playBgm, stopBgm, se, cry, applyVolume, renderSong, get key() { return cur ? cur.key : null; }, get info() { return { cached: [...bufCache.keys()], rendering: Object.keys(rendering), buffered: !!(cur && cur.src), state: ctx && ctx.state }; } };
+  return { songs: () => Object.keys(SONGS), seKeys: () => Object.keys(SE), init, playBgm, stopBgm, se, cry, applyVolume, renderSong, get key() { return cur ? cur.key : null; }, get info() { return { cached: [...bufCache.keys()], rendering: Object.keys(rendering), buffered: !!(cur && cur.src), state: ctx && ctx.state }; } };
 })();

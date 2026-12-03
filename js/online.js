@@ -20,6 +20,8 @@ const Online = (() => {
   // ---- 通信（Supabase REST） ----
   async function api(path, opt = {}) {
     const c = cfg();
+    // デバッグ版では 共有データ（英雄認定・ランキング）に 書きこまない
+    if (window.DBG && (opt.method || 'GET') !== 'GET') throw new Error('debug');
     const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 8000);
     try {
       const r = await fetch(c.url.replace(/\/$/, '') + '/rest/v1/' + path, {

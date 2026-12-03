@@ -13,7 +13,9 @@ const Account = (() => {
 
   const meta = () => { try { return JSON.parse(rawGet.call(ls(), META)) || {}; } catch (e) { return {}; } };
   const saveMeta = m => { try { rawSet.call(ls(), META, JSON.stringify(m)); } catch (e) {} };
-  const logged = () => !!meta().token;
+  // デバッグ版の おためしモード（サンドボックス）中は 同期しない
+  const sandbox = () => { try { return rawGet.call(ls(), 'fm_dbg_backup') !== null; } catch (e) { return false; } };
+  const logged = () => !!meta().token && !sandbox();
   const cfg = () => (DB.data && DB.data.online) || {};
   const enabled = () => cfg().provider === 'supabase' && cfg().url && cfg().key;
 

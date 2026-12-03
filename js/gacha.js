@@ -104,7 +104,7 @@ const Gacha = (() => {
     let fr = 0; l.forEach(x => { if (!x.c && !x.m) { const c = pickChar(x.r); if (c) { x.c = c.id; fr += Skins.give(c.id); n++; } } }); if (fr) Tickets.addFrag(fr);
     if (n) { saveLog(l); UI.toast(`いままでの ガチャ ${n}かいぶんの キャラを うけとった！`, 3000); }
   }
-  const roll = () => { let r = Math.random() * 100; for (const [k, w] of RATES) { if (r < w) return k; r -= w; } return 'N'; };
+  const roll = () => { if (window.DBG && window.DBG.gachaRar) return window.DBG.gachaRar; let r = Math.random() * 100; for (const [k, w] of RATES) { if (r < w) return k; r -= w; } return 'N'; };
   const log = () => { try { return JSON.parse(localStorage.getItem('fm_gacha') || '[]'); } catch (e) { return []; } };
   const saveLog = l => localStorage.setItem('fm_gacha', JSON.stringify(l.slice(-500)));
   const wait = ms => new Promise(r => setTimeout(r, ms));

@@ -5,3 +5,4 @@ __pycache__/
 Thumbs.db
 editor-app/
 tools/
+dev/debug.src.js

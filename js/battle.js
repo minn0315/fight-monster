@@ -9,6 +9,9 @@ const Battle = (() => {
   const sideEff = side => side === 0 ? S.pEff : S.eEff;
   const heldEff = b => { const it = b.mon.held && DB.item(b.mon.held); return it ? it.effect : {}; };
   const typesOf = b => DB.mon(b.mon.sp).types;
+  // デバッグ版（管理者のみ）：window.DBG が ないときは なにもしない
+  const god = b => !!(window.DBG && window.DBG.god && b.side === 0);
+  const dm = (b, d) => god(b) ? 0 : d;
 
   function mkBattler(mon, side, slot, mult = 1) {
     const st = Eng.stats(mon);
@@ -165,7 +168,8 @@ const Battle = (() => {
       el.replaceChildren(...UI.dieFace(U.ri(1, 6)).childNodes);
       await UI.bsleep(55);
     }
-    const n = fixed || U.ri(1, 6);
+    const fx = window.DBG && (el === S.pDie ? window.DBG.pDice : el === S.eDie ? window.DBG.eDice : 0);
+    const n = fixed || fx || U.ri(1, 6);
     el.replaceChildren(...UI.dieFace(n).childNodes);
     el.classList.toggle('one', n === 1);
     el.classList.remove('rolling');
@@ -252,6 +256,7 @@ const Battle = (() => {
     let dmg = base * stab * eff * pm * dt * rnd * (crit ? 1.5 : 1);
     if (mv.fixedLevel) dmg = L * (crit ? 1.5 : 1);
     dmg = eff === 0 ? 0 : Math.max(1, Math.floor(dmg));
+    if (window.DBG && eff !== 0) { if (god(t)) dmg = 0; else if (window.DBG.ohko && t.side === 1) dmg = Math.max(dmg, Math.ceil(t.hp)); else if (window.DBG.dmgMult) dmg = Math.max(1, Math.floor(dmg * window.DBG.dmgMult)); }
     return { dmg, eff, crit };
   }
 
@@ -350,7 +355,7 @@ const Battle = (() => {
       if (hits > 1) await msg(`${done}かい あたった！`, 450);
       if (mv.drain && total > 0 && alive(b)) { await heal(b, Math.max(1, Math.floor(total * mv.drain))); await msg(`${nameOf(b)}は たいりょくを すいとった！`, 400); }
       if (mv.recoil && total > 0 && alive(b)) {
-        const rc = Math.max(1, Math.floor(total * mv.recoil));
+        const rc = dm(b, Math.max(1, Math.floor(total * mv.recoil)));
         b.hp = Math.max(0, b.hp - rc); syncHp(b); refresh(b); popup(b, String(rc), 'weak');
         await msg(`${nameOf(b)}は はんどうで ダメージを うけた！`, 450);
         if (b.hp <= 0) await faint(b);
@@ -386,7 +391,7 @@ const Battle = (() => {
       if (why) { popup(b, 'しっぱい', 'miss'); await anim(b.img, 'wobble', 400); await msg(`しかし うまく いかなかった…（${why}）`, 650); return; }
       anim(b.img, 'pulse', 350);
       if (mv.cond === 'give') {
-        const c = Math.max(1, Math.floor(b.maxHp / 4));
+        const c = dm(b, Math.max(1, Math.floor(b.maxHp / 4)));
         b.hp = Math.max(1, b.hp - c); syncHp(b); refresh(b); popup(b, String(c), 'weak');
         await msg(`${nameOf(b)}は じぶんの いのちを わけあたえた！`, 450);
       }
@@ -474,14 +479,14 @@ const Battle = (() => {
       if (!alive(b)) continue;
       const s = b.mon.status;
       if (s === 'poison' || s === 'burn') {
-        const d = Math.max(1, Math.floor(b.maxHp / (s === 'poison' ? 8 : 16)));
+        const d = dm(b, Math.max(1, Math.floor(b.maxHp / (s === 'poison' ? 8 : 16))));
         b.hp = Math.max(0, b.hp - d); syncHp(b); refresh(b); popup(b, String(d), 'st');
         anim(b.img, 'hit', 300);
         await msg(`${nameOf(b)}は ${Eng.STATUS_JP[s]}の ダメージを うけた！`, 450);
         if (b.hp <= 0) { await faint(b); continue; }
       }
       const he = heldEff(b);
-      if (he.selfDmg) { const d = Math.max(1, Math.floor(b.maxHp * he.selfDmg)); b.hp = Math.max(0, b.hp - d); syncHp(b); refresh(b); popup(b, String(d), 'weak'); if (b.hp <= 0) { await faint(b); continue; } }
+      if (he.selfDmg) { const d = dm(b, Math.max(1, Math.floor(b.maxHp * he.selfDmg))); b.hp = Math.max(0, b.hp - d); syncHp(b); refresh(b); popup(b, String(d), 'weak'); if (b.hp <= 0) { await faint(b); continue; } }
       let hp = Eng.sumEff(sideEff(side), 'turnHeal', 'pct', 0, 'add') + (he.turnHeal || 0);
       if (hp > 0 && b.hp < b.maxHp) await heal(b, Math.max(1, Math.floor(b.maxHp * hp)));
     }
@@ -494,7 +499,7 @@ const Battle = (() => {
       for (const side of [0, 1]) for (const b of field(side)) {
         if (!alive(b)) continue;
         hitList.push(b);
-        const d = Math.max(1, Math.floor(b.maxHp * pct));
+        const d = dm(b, Math.max(1, Math.floor(b.maxHp * pct)));
         b.hp = Math.max(0, b.hp - d); syncHp(b); refresh(b); popup(b, String(d), 'st'); anim(b.img, 'hit', 300);
       }
       await UI.bsleep(350);
@@ -510,6 +515,7 @@ const Battle = (() => {
   function setCmd(buttons) {
     S.cmdEl.innerHTML = '';
     return new Promise(resolve => {
+      S.cmdResolve = v => { S.cmdEl.innerHTML = ''; resolve(v); };
       buttons.forEach(bt => {
         if (!bt) return;
         S.cmdEl.appendChild(h('button', { class: 'btn ' + (bt.cls || ''), disabled: bt.disabled, onclick: () => { S.cmdEl.innerHTML = ''; resolve(bt.value); } }, bt.label, bt.sub ? h('small', null, bt.sub) : null));
@@ -694,7 +700,7 @@ const Battle = (() => {
       Sound.se('shake');
       dice.classList.remove('wob'); void dice.offsetWidth; dice.classList.add('wob');
       await UI.bsleep(650);
-      if (Math.random() < p) shakes++; else break;
+      if (Math.random() < p || (window.DBG && window.DBG.catchAll)) shakes++; else break;
     }
     if (shakes === 3) {
       Sound.se('catch');
@@ -722,7 +728,7 @@ const Battle = (() => {
   async function tryRun() {
     S.runTries = (S.runTries || 0) + 1;
     const ch = Math.min(1, S.runTries / 5); // 1回目 1/5、2回目 2/5 … 5回目で かならず にげられる
-    if (Math.random() < ch) { await msg('うまく にげきれた！', 600); return true; }
+    if (Math.random() < ch || (window.DBG && window.DBG.runAll)) { await msg('うまく にげきれた！', 600); return true; }
     await msg('にげられない！', 600);
     return false;
   }
@@ -859,6 +865,7 @@ const Battle = (() => {
         canCatch ? { label: 'ホカクダイス', value: 'catch', cls: 'catch' } : null,
         cfg.canRun ? { label: 'にげる', value: 'run', cls: 'cancel' } : null,
       ]);
+      if (v === 'dbg') { [...field(0), ...field(1)].forEach(refresh); result = S.forceResult || checkEnd(); S.forceResult = null; if (result) break; persist(); continue; }
       if (v === 'item') { const used = await useItemMenu(); if (used) itemUsed = true; continue; }
       let pRoll = null, skipPlayer = false;
       if (v === 'run') { if (await tryRun()) { result = 'ran'; break; } skipPlayer = true; }
@@ -902,5 +909,24 @@ const Battle = (() => {
     return { result, defeated: S.defeated, caught: S.caught, kind: S.kind, msg };
   }
 
-  return { start, get state() { return S; } };
+  // デバッグ版から つかう（コマンド待ちの ときだけ はたらく）
+  const dbg = {
+    get waiting() { return !!(S && S.cmdEl && S.cmdEl.childElementCount); },
+    field, refresh, alive,
+    end(result) {
+      if (!dbg.waiting) return false;
+      if (result === 'win') { for (const b of field(1)) if (alive(b)) { b.hp = 0; S.defeated.push(b.mon); b.el.classList.add('fainted'); } S.bench.forEach(m => S.defeated.push(m)); S.bench = []; refreshBench(); }
+      if (result === 'lose') for (const b of field(0)) { b.hp = 0; syncHp(b); }
+      S.forceResult = result; S.cmdResolve('dbg'); return true;
+    },
+    redraw() {
+      if (!S) return;
+      [...field(0), ...field(1)].forEach(b => {
+        if (b.side === 0) { b.maxHp = Eng.maxHp(b.mon); b.hp = U.clamp(b.mon.hp, 0, b.maxHp); } else b.hp = U.clamp(b.hp, 0, b.maxHp);
+        if (b.hp > 0 && b.el && b.el.classList.contains('fainted')) revived(b); else refresh(b);
+      });
+      if (dbg.waiting) S.cmdResolve('dbg');
+    },
+  };
+  return { start, dbg, get state() { return S; } };
 })();
